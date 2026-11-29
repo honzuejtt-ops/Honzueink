@@ -1,0 +1,17 @@
+Wishbar
+Mac aplikace do menu baru, která podle slovního zadání vytvoří živý widget – stačí napsat přání v jazyce uživatele.
+O nástroji
+Wishbar je aplikace pro macOS (13 a novější), která vytváří živé widgety do menu baru podle textového zadání v jazyce uživatele. Stačí popsat, co má widget zobrazovat nebo dělat – například den svozu odpadu, nadcházející zápasy, let soukromých letadel nad městem nebo kurz akcií s vlastním upozorněním – a AI jej automaticky sestaví, obvykle během jedné až tří minut. Widgety mohou posílat notifikace, opakovaně upozorňovat podle nastavené podmínky (např. při dosažení určité ceny akcie) nebo pracovat s daty z kalendáře v Macu. Aplikace nevyžaduje programování, pro vytváření widgetů stačí účet ChatGPT zdarma. Podle dostupných informací je k dispozici sedmidenní zkušební verze bez nutnosti zadávat platební kartu, poté se platí jednorázově od 19 dolarů (v rámci slevové akce) bez předplatného. K dispozici je čtrnáctidenní záruka vrácení peněz. Bezplatná verze bez časového omezení není uvedena, rozhraní je v angličtině.
+Klíčové vlastnosti
+- Vytvoření widgetu z textového zadání v jazyce uživatele
+- Sestavení widgetu obvykle během 1–3 minut
+- Notifikace a opakovaná upozornění podle podmínky (např. cena akcie)
+- Propojení s kalendářem Macu a zobrazení schůzek
+Časté dotazy
+Co Wishbar umí?
+Podle slovního zadání v jazyce uživatele vytvoří živý widget do menu baru macOS – například den svozu odpadu, sledování zápasů, kurz akcií s upozorněním nebo přehled schůzek z kalendáře.
+Kolik Wishbar stojí?
+K dispozici je sedmidenní zkušební verze zdarma bez nutnosti zadat kartu, poté se platí jednorázově od 19 dolarů (aktuální slevová akce) bez předplatného, s čtrnáctidenní zárukou vrácení peněz.
+Pro koho je Wishbar a jak začít?
+Je určen pro uživatele macOS 13 a novějšího, kteří chtějí vlastní widgety bez programování – stačí popsat přání textem a mít bezplatný účet ChatGPT.
+Kategorie

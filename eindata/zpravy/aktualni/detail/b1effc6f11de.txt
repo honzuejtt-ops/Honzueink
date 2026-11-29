@@ -1,0 +1,17 @@
+Face Analysis
+Bezplatný online analyzátor obličeje, který z jedné fotky zmapuje až 478 bodů a vypočítá symetrii a proporce obličeje přímo v prohlížeči.
+O nástroji
+Face Analysis je nástroj pro analýzu obličeje z jedné fotografie. Využívá model MediaPipe Face Landmarker, který najde až 478 bodů na obličeji, a pevné vzorce z nich spočítají čtyři měření: symetrii (dvanáct levo-pravých párů bodů), obličejové třetiny (čelo–obočí, obočí–nos, nos–brada), obličejové pětiny a poměr délky k šířce obličeje. Každé měření dostane skóre 0–100 a výsledkem je celkové skóre s hodnocením od „Foundation“ po „Showstopper“. Nástroj také upozorní na natočení hlavy, úsměv nebo zavřené oči, které by mohly ovlivnit přesnost výsledku. Bezplatný sken funguje bez registrace a nevyžaduje nahrání fotky na server – model běží přímo v prohlížeči uživatele. Výsledek lze stáhnout nebo sdílet jako kartu, s fotkou nebo bez ní. Za 17,49 dolarů (jednorázově) je k dispozici rozšířená zpráva s více než 40 měřeními ze 7 oblastí obličeje, mapou pleti, náhledy šesti účesů na vlastní fotce, určením barevného typu a doporučeným čtyřtýdenním plánem; k té je nabízena i vrácení peněz do 7 dnů. Kromě hlavního nástroje nabízí web i dílčí testy zaměřené na konkrétní otázky – test atraktivity, detektor tvaru obličeje, hledač účesů podle tvaru obličeje, test zlatého řezu obličeje nebo test náklonu očí (canthal tilt).
+Klíčové vlastnosti
+- Mapování až 478 bodů obličeje pomocí MediaPipe
+- Výpočet symetrie z dvanácti levo-pravých párů bodů
+- Analýza obličejových třetin a pětin
+- Poměr délky k šířce obličeje
+Časté dotazy
+Co přesně Face Analysis z fotky zjistí?
+Nástroj namapuje až 478 bodů obličeje a spočítá čtyři měření – symetrii, obličejové třetiny, pětiny a poměr délky k šířce – každé se skóre 0–100 a celkovým hodnocením od „Foundation“ po „Showstopper“. Zároveň upozorní na natočení hlavy nebo zavřené oči, které mohou zkreslit výsledek.
+Kolik Face Analysis stojí?
+Základní sken je zdarma bez registrace a běží přímo v prohlížeči. Za 17,49 dolarů jednorázově lze získat rozšířenou zprávu s více než 40 měřeními, mapou pleti, náhledy účesů a barevným typem, s možností vrácení peněz do 7 dnů.
+Jak začít a je potřeba se registrovat?
+Stačí nahrát jednu fotku obličeje (JPG, PNG nebo HEIC, do 30 MB) nebo použít navedenou kameru – není potřeba žádná registrace, e-mail ani platba. Fotka zůstává v prohlížeči a nikam se neposílá.
+Kategorie

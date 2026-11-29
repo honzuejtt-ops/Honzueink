@@ -1,0 +1,17 @@
+magi2 ai
+Generátor AI videí z textového promptu nebo fotky – klip až 10 sekund v rozlišení 1080p, volitelně se zvukem.
+O nástroji
+Magi2 ai je studio pro tvorbu krátkých videí pomocí modelu MAGI-2 od Sand.ai. Uživatel zadá textový prompt (až 15000 znaků) nebo nahraje obrázek (JPG, PNG či WebP do 10 MB) jako první snímek, a nástroj z něj vytvoří desetisekundový MP4 klip v rozlišení 1080p. Lze nastavit poměr stran (16:9, 9:16, 21:9, 4:3, 3:4, 1:1), zapnout generování zvuku a upravit pokročilá nastavení včetně seedu. Na stránce jsou k dispozici ukázky videí od Sand.ai a Higgsfield demonstrující pohyb kamery, vizuální styl a dialogy s odpovídajícími pohyby rtů, spolu s hotovými šablonami promptů (např. orbit kolem produktu, pomalý najezd kamery). Generování prvního videa stojí 9,9 USD za desetisekundový klip v 1080p, platba probíhá předem před vygenerováním; bezplatná varianta není uvedena. Nástroj nabízí API a vyžaduje přihlášení pro přístup do studia.
+Klíčové vlastnosti
+- Generování videa z textu nebo z fotky jako prvního snímku
+- Klip 10 sekund v rozlišení 1080p
+- Volitelné generování zvuku a dialogů se synchronizací rtů
+- Poměr stran 16:9, 9:16, 21:9, 4:3, 3:4 nebo 1:1
+Časté dotazy
+Co MAGI2 ai umí vytvořit?
+Z textového promptu (až 15000 znaků) nebo nahrané fotky vytvoří desetisekundový MP4 klip v rozlišení 1080p, volitelně i se zvukem a dialogy.
+Kolik stojí generování videa?
+První video stojí 9,9 USD za desetisekundový klip v 1080p a platí se předem před vygenerováním. K dispozici jsou i balíčky videí.
+Jak začít s tvorbou videa?
+Je potřeba se přihlásit a otevřít studio, kde se zadá text nebo nahraje obrázek, nastaví poměr stran a zvuk, a poté se video vygeneruje a stáhne jako MP4.
+Kategorie

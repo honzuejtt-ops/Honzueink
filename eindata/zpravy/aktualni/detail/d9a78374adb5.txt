@@ -1,0 +1,17 @@
+Kliv
+Kliv vytváří kompletní webové aplikace z textového popisu v konverzaci, včetně přihlášení, databáze a obchodu.
+O nástroji
+Kliv je agentní AI platforma, která na základě slovního popisu nápadu vytvoří fungující aplikaci – stačí napsat, co uživatel potřebuje, podobně jako by to popisoval příteli. Platforma pak aplikaci vygeneruje a umožňuje si ji prohlédnout a dále upravovat formou chatu s požadavky na změny. Hotové aplikace lze zveřejnit na vlastní doméně a rovnou přijímat platby. Mezi vestavěné funkce patří platby a předplatné, členské sekce, AI agenti, analytika, automatické testování, přihlášení týmu přes SSO a SCIM, zabezpečení na úrovni řádků i daň z prodeje. Podle webu lze s Klivem začít zdarma bez znalosti programování.
+Klíčové vlastnosti
+- Tvorba aplikace z textového popisu v chatu
+- Vestavěné platby, předplatné a daň z prodeje
+- Členské sekce a vlastní doména
+- SSO a SCIM přihlášení pro týmy
+Časté dotazy
+Co přesně Kliv umí vytvořit?
+Kliv na základě slovního popisu nápadu vygeneruje kompletní webovou aplikaci včetně přihlášení, databáze a obchodu, kterou lze dál upravovat chatem a zveřejnit na vlastní doméně.
+Kolik Kliv stojí?
+Kliv funguje na freemium modelu, podle webu lze začít zdarma bez znalosti programování; konkrétní ceny placených úrovní web neuvádí.
+Pro koho je Kliv určený a jak začít?
+Je určený pro kohokoliv s nápadem na aplikaci, i bez znalosti programování – stačí popsat požadovanou aplikaci vlastními slovy do chatu a Kliv ji rovnou vytvoří.
+Kategorie

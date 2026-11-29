@@ -1,0 +1,220 @@
+|T|Elon Musk dá každému americkému dítěti 1+1 akcii SpaceX|D|29.11.2026 14:00|P|Před několika týdny Elon Musk oznámil, že by chtěl dát každému dítěti v USA jednu akcii jeho společnosti SpaceX. Nakonec to budou akcie dvě.|M|SvětHW|X|Před několika týdny Elon Musk oznámil, že by chtěl dát každému dítěti v USA jednu akcii jeho společnosti SpaceX. Nakonec to budou akcie dvě.
+Elon Musk nedávno oznámil, že chce každému dítěti v USA darovat akcie své společnosti SpaceX. Původně šlo o jednu akcii, nicméně nyní tento závazek zdvojnásobil a každé dítě by mělo obdržet dvě akcie. Jednu poskytne samotná firma a druhou Musk osobně ze svého vlastního portfolia. Celková hodnota tohoto daru se při aktuálních kurzech pohybuje kolem 18 mld. USD, což z něho k dnešnímu dni dělá největší soukromý příspěvek do programu Trump Accounts.
+Pokud jde o způsob rozdávání, akcie budou přidělovány aktivním účtům v rámci systému Trump Accounts. Jde o státem podporované investiční účty pro děti pod 18 let, které mají pomoci budovat jejich bohatství od raného věku. Pro americké občany narozené mezi lety 2025 a 2028 navíc federální vláda poskytuje jednorázový příspěvek ve výši 1000 USD. Do října 2026 bylo otevřeno téměř 70 milionů takovýchto účtů.
+Akcie od společnosti SpaceX by měly být připsány již v letošním prosinci. Musk své vlastní akcie předá až v červnu 2027, protože až do té doby platí omezení jejich převodu. Samotné akcie v pátek uzavřely na hodnotě 133,59 USD, takže dvě akcie mají hodnotu okolo 267 USD. Musk doporučil, aby lidé akcie neprodávali, protože pokud SpaceX uspěje v kolonizaci Marsu a využití sluneční energie, mohla by být firma v budoucnu milionkrát hodnotnější než dnešní globální ekonomika.|E|
+|T|DDR6 paměti by mohly mít jen 74 mm, o 44 % méně než DDR5|D|29.11.2026 11:30|P|JEDEC připravuje specifikace DDR6 paměťových modulů a vypadá to, že by mohly mít na délku pouhých 74 mm. To by bylo jen něco málo nad polovinu dnešníh...|M|SvětHW|X|JEDEC připravuje specifikace DDR6 paměťových modulů a vypadá to, že by mohly mít na délku pouhých 74 mm. To by bylo jen něco málo nad polovinu dnešního stavu.
+Standardy operačních pamětí se pomalu vyvíjejí a organizace JEDEC nyní představila první náhled na připravovaný standard DDR6. Nová generace by měla přinést nejen nárůst výkonu, ale i změnu v podobě samotných modulů. Zatímco plnohodnotný modul DDR5 měří zhruba 133 mm, navrhovaný tvar pro DDR6 by měl mít délku pouze 74 mm. To znamená zkrácení o cca 44 %, což rozměry dostává zhruba na úroveň malých SO-DIMM modulů používaných v noteboocích.
+Tato změna je primárně způsobena zaměřením na datová centra a AI servery, kde je důležité dostat co nejvíce paměti blízko k CPU. Zmenšení by mělo pomoci u zátěží spojených s agentickou AI a inferencí. JEDEC v této souvislosti vyvíjí i režimy nízké spotřeby určené právě pro provoz v datových centrech.
+Pokud jde o výkon, první údaje se týkají modulů RDIMM. Ty by měly startovat na přenosových rychlostech 12 800 MT/s, což je výrazný skok oproti stropu DDR5 RDIMM, který činí 9 200 MT/s. Plánovány jsou však rychlosti 14 400 MT/s a více. K tomu dojde i k rozšíření datové sběrnice ze 64 na 96 bitů, takže díky kombinaci vyšší frekvence a širší sběrnice očekává JEDEC nárůst celkové propustnosti na dvojnásobek hned ze startu.
+V případě kapacit by DDR6 mělo podporovat čipy s hustotou 128 Gb, což odpovídá 16 GB. Výrobci budou moci tyto vrstvy skládat nad sebe, což v budoucnu umožní vznik modulů s extrémně vysokou kapacitou. Společnost Micron tak již naznačila plány na serverový modul s kapacitou 1 TB. Podle informací se první komerční moduly DDR6 očekávají až v roce 2028 nebo 2029.|E|
+|T|Důležité státní online služby nefungují, řeší se pokus o kybernetický útok|D|29.11.2026 10:39|P|Digitální a informační agentura (DIA) řeší kybernetický incident, kvůli kterému omezuje provoz důležitých státních služeb Portál občana a Portál veřej...|M|Lupa|X|Digitální a informační agentura (DIA) řeší kybernetický incident, kvůli kterému omezuje provoz důležitých státních služeb Portál občana a Portál veřejné správy. Mělo dojít k pokusu o hackerský útok.
+“Dnes v ranních hodinách (neděle 29. listopadu) jsme zaznamenali pokus o kybernetický útok na Portál občana. Situaci řešíme se všemi relevantními orgány a uživatelům se omlouváme za dočasnou nedostupnost tohoto portálu,” informovala DIA.
+“Podle našich informací nedošlo k úniku dat, z preventivních důvodů však dočasně znepřístupňujeme i Portál veřejné správy a eDoklady,” doplnil Jan Palata z oddělení komunikace státní agentury.
+DIA zatím nezveřejnila podrobnější informace. Ty podle svého prohlášení připravuje k publikování v dohledné době.
+Digitální a informační agentura na problému spolupracuje s Národním úřadem pro kybernetickou a informační bezpečnost (NÚKIB), který u podobných případů poskytuje asistenci, a to i z role autority dané zákonem o kybernetické bezpečnosti.|E|
+|T|Sigma vyvíjí kompaktní objektiv 50mm F1.4 CL DG | Contemporary|D|29.11.2026 10:15|P|Společnost Sigma oznámila, že připravuje nový kompaktní objektiv, 50mm F1.4 CL DG | Contemporary. Půjde tedy o světelnou padesátku.|M|Digimanie|X|Společnost Sigma oznámila, že připravuje nový kompaktní objektiv, 50mm F1.4 CL DG | Contemporary. Půjde tedy o světelnou padesátku.
+Společnost Sigma se pokouší změnit trend velkých a těžkých světelných objektivů a oznamuje vývoj nového modelu 50mm F1.4 CL DG | Contemporary. Jde o první zástupce nové linie v rámci řady I, který kombinuje vysokou světelnost s kompaktním celkovým provedením. Objektiv bude k dispozici pro bajonety L-Mount a Sony E-mount.
+Optická soustava se skládá z 9 členů uspořádaných do 6 skupin, přičemž v konstrukci jsou využity 3 asférické členy a jeden element z FLD skla. Sigma u tohoto modelu minimalizovala aberace pomocí simulací, aby dosáhla jemnějšího vykreslení a příjemného bokeh efektu. Světelnost činí F1,4, přesto má celý objektiv velmi kompaktní stavbu, která je výrazně menší než u standardních světelných padesátek.
+Zajímavostí je systém zaostřování, kde Sigma sází na nově vyvinutý motorek RDD (Rotary Direct Drive). Namísto vnitřního ostření využívá objektiv mechanismus posunu celé optické soustavy, což umožnilo udržet malý průměr tubusu. Praktickou funkcí je automatické přepnutí do manuálního ostření v momentě, kdy fotograf otočí kroužkem během práce s AF, nepotřebuje tak přepínač AF/MF.
+Novinka má celokovové tělo se sluneční clonou a clonovým kroužkem. K dispozici je také magnetická kovová krytka objektivu. Na těle najdeme stupnici vzdáleností od minimální zaostřovací vzdálenosti i stupnici hloubky ostrosti. Samozřejmostí je odolnost vůči prachu a postříkání vodou, přičemž přední člen je vybaven vrstvou odpuzující vodu a mastnotu. Do prodeje objektiv půjde na počátku jara roku 2027.|E|
+|T|Proklikáš se až na vrchol? V adventním Skill Tree hrajeme o Lenovo LOQ s GeForce RTX 5060|D|29.11.2026 10:00|P|První adventní nedělí startuje vánoční Skill Tree. Postupuj patry, otestuj znalosti o moderních hrách a noteboocích s RTX technologiemi a hraj o dvace...|M|SvětHW|X|První adventní nedělí startuje vánoční Skill Tree. Postupuj patry, otestuj znalosti o moderních hrách a noteboocích s RTX technologiemi a hraj o dvacet myší či výkonný notebook Lenovo LOQ.
+Máš přehled v tom, jak fungují moderní herní technologie, které dnes tahají snímkovou frekvenci i vizuál u největších pecek? A co všechno obsahuje herní notebook, aby to v přenosném těle vše zvládl? Právě dnes, o první adventní neděli 29. listopadu, startuje na webu Hrej.cz speciální Vánoční Skill Tree, který jsme připravili ve spolupráci se značkami Lenovo a NVIDIA.
+Celý projekt funguje přesně jako strom dovedností ve hrách, jednotlivá patra na sebe přímo navazují a bez splnění nižší úrovně se neposuneš dál. Dnes se otevírá úvodní kmen spolu s prvním patrem a každou další adventní neděli přibudou nové větve otázek zaměřené na aktuální hry, technologie DLSS i konstrukci herních notebooků.
+Každým dokončeným patrem se navíc automaticky zařadíš do týdenního slosování o celkem 20 herních myší Lenovo Legion M220 Surge Green (vždy 5 kusů o 2., 3. a 4. adventní neděli a finálně 23. prosince). 23. prosince ve 12:00 pak strom uzavřeme a vylosujeme také jednoho výherce hlavní ceny - nepřehlédnutelného limetkového notebooku Lenovo LOQ 15AHP11 v edici Surge Green s grafikou NVIDIA GeForce RTX 5060.
+První kmen a úvodní patro už na tebe čekají. Přejdi na Hrej.cz, otestuj své znalosti, odemkni první skilly a zapoj se do hry o ceny hned od prvního týdne.|E|
+|T|Na wattech u nabíječky už nezáleží tolik jako dřív. Co je AVS a proč ho potřebují nové iPhony|D|29.11.2026 08:00|P|Nejnovější iPhony se nejrychleji nabijí jen s nabíječkou, která umí AVS. Co ale tato zkratka znamená a jak poznat správnou nabíječku.|M|Cnews|X|Většina lidí se při výběru nabíječky dívá hlavně na to, kolik wattů zvládne. S iPhonem 18 Pro to ale přestává stačit. Nejrychleji se totiž nabije jen adaptérem s výkonem alespoň 60 W, který zároveň podporuje AVS (Adjustable Voltage Supply). S ním se dostane na 50 % zhruba za 15 minut. Stejný požadavek má i skládací iPhone Duo.
+Napětí na míru telefonu nebo notebooku
+Klasické USB-C nabíječky se standardem Power Delivery nabízejí několik pevných úrovní napětí (typicky 5, 9, 15 a 20 V), a zařízení si z nich vybere tu nejbližší. AVS umí napětí doladit po krocích 0,1 V, u silnějších adaptérů v rozsahu 9 až 20 V. Telefon nebo notebook tak dostává napětí bližší tomu, co právě potřebuje a nemusí ho tolik převádět vlastní elektronikou. Výsledkem mohou být menší ztráty a méně tepla, což baterii dlouhodobě prospívá.
+Nejde přitom o úplnou novinku. Podobný princip přinesla už funkce PPS, AVS pak specifikace USB PD 3.2 rozšířila na běžné nabíječky do 100 W. U adaptérů nad 27 W je dokonce povinná, starší modely ji ale často nemají.
+Starou nabíječku vyhazovat nemusíte
+Nabíječka bez AVS pořád rychle telefon nabije, jen nedosáhne nejvyšší rychlosti. Kupovat kvůli němu 100W adaptér bez AVS tedy nemá smysl. Požadavek naopak splňuje i oficiální 40W adaptér od Applu, který zvládne až 60 W. Pokud se tak poohlížíte po nákupu nové nabíječky, více než po wattech se dívejte po přítomnosti standardu AVS. Pozor také na kabel. Řada běžných USB-C kabelů zvládne nejvýše 60 W, pro vyšší výkon je potřeba kabel s čipem e-marker.|E|
+|T|magi2 ai|D|29.11.2026 07:23|P|Generátor AI videí z textového promptu nebo fotky – klip až 10 sekund v rozlišení 1080p, volitelně se zvukem.|M|EJAJ|X|magi2 ai
+Generátor AI videí z textového promptu nebo fotky – klip až 10 sekund v rozlišení 1080p, volitelně se zvukem.
+O nástroji
+Magi2 ai je studio pro tvorbu krátkých videí pomocí modelu MAGI-2 od Sand.ai. Uživatel zadá textový prompt (až 15000 znaků) nebo nahraje obrázek (JPG, PNG či WebP do 10 MB) jako první snímek, a nástroj z něj vytvoří desetisekundový MP4 klip v rozlišení 1080p. Lze nastavit poměr stran (16:9, 9:16, 21:9, 4:3, 3:4, 1:1), zapnout generování zvuku a upravit pokročilá nastavení včetně seedu. Na stránce jsou k dispozici ukázky videí od Sand.ai a Higgsfield demonstrující pohyb kamery, vizuální styl a dialogy s odpovídajícími pohyby rtů, spolu s hotovými šablonami promptů (např. orbit kolem produktu, pomalý najezd kamery). Generování prvního videa stojí 9,9 USD za desetisekundový klip v 1080p, platba probíhá předem před vygenerováním; bezplatná varianta není uvedena. Nástroj nabízí API a vyžaduje přihlášení pro přístup do studia.
+Klíčové vlastnosti
+- Generování videa z textu nebo z fotky jako prvního snímku
+- Klip 10 sekund v rozlišení 1080p
+- Volitelné generování zvuku a dialogů se synchronizací rtů
+- Poměr stran 16:9, 9:16, 21:9, 4:3, 3:4 nebo 1:1
+Časté dotazy
+Co MAGI2 ai umí vytvořit?
+Z textového promptu (až 15000 znaků) nebo nahrané fotky vytvoří desetisekundový MP4 klip v rozlišení 1080p, volitelně i se zvukem a dialogy.
+Kolik stojí generování videa?
+První video stojí 9,9 USD za desetisekundový klip v 1080p a platí se předem před vygenerováním. K dispozici jsou i balíčky videí.
+Jak začít s tvorbou videa?
+Je potřeba se přihlásit a otevřít studio, kde se zadá text nebo nahraje obrázek, nastaví poměr stran a zvuk, a poté se video vygeneruje a stáhne jako MP4.
+Kategorie|E|
+|T|Stem Split AI|D|29.11.2026 07:22|P|Nástroj pro rozdělení skladby na pět stop – vokály, instrumentál, bicí, baskytaru a ostatní – s bezplatným náhledem a placeným stažením.|M|EJAJ|X|Stem Split AI
+Nástroj pro rozdělení skladby na pět stop – vokály, instrumentál, bicí, baskytaru a ostatní – s bezplatným náhledem a placeným stažením.
+O nástroji
+Stem Split AI rozdělí nahranou skladbu (MP3, WAV, FLAC, M4A nebo OGG, max. 90 MB a 10 minut) na pět samostatných stop: vokály, instrumentál, bicí, basu a ostatní. Zpracování probíhá na serverech nástroje, náhled všech pěti stop (30 sekund od 0:30 skladby) je obvykle hotový zhruba za minutu a lze jej poslechnout zdarma – bez účtu jednou denně, po přihlášení pětkrát denně. Stažení celé skladby se zpoplatňuje: 125 kreditů ($0,50) za jednu skladbu, přičemž $5 odpovídá 1 250 kreditům na deset skladeb, bez předplatného. Po zaplacení uživatel získá všech pět stop ve formátech MP3 (320 kbps) a WAV (16bit, 44,1 kHz), které zůstávají uloženy v sekci „My files“ po dobu 7 dní. Nástroj je určen například pro odstranění vokálů, tvorbu instrumentálu, akapely, karaoke verze, remixy nebo nácvik jednotlivé stopy.
+Klíčové vlastnosti
+- Rozdělení skladby na 5 stop: vokály, instrumentál, bicí, baska, ostatní
+- Podpora formátů MP3, WAV, FLAC, M4A, OGG (max. 90 MB, 10 minut)
+- Zpracování na serverech, náhled hotový zhruba za minutu
+- Náhled 30 sekund všech pěti stop zdarma denně
+Časté dotazy
+Co přesně Stem Split AI umí?
+Nahranou skladbu rozdělí na pět samostatných stop – vokály, instrumentál, bicí, basu a ostatní – a umožní je zvlášť poslechnout nebo stáhnout. Hodí se například na odstranění vokálů, tvorbu instrumentálu, akapely, karaoke nebo nácvik jednotlivé stopy.
+Kolik to stojí?
+Náhled všech pěti stop je zdarma (jednou denně bez účtu, pětkrát denně po přihlášení). Stažení celé skladby stojí 125 kreditů ($0,50), přičemž $5 koupí 1 250 kreditů na deset skladeb, bez předplatného.
+Jak začít a pro koho je nástroj určený?
+Stačí nahrát soubor MP3, WAV, FLAC, M4A nebo OGG (max. 90 MB, 10 minut) přímo na webu, bez nutnosti registrace. Vhodné je to pro hudebníky, DJe a tvůrce remixů, karaoke verzí nebo nácvičných podkladů.
+Kategorie|E|
+|T|Face Analysis|D|29.11.2026 07:22|P|Bezplatný online analyzátor obličeje, který z jedné fotky zmapuje až 478 bodů a vypočítá symetrii a proporce obličeje přímo v prohlížeči.|M|EJAJ|X|Face Analysis
+Bezplatný online analyzátor obličeje, který z jedné fotky zmapuje až 478 bodů a vypočítá symetrii a proporce obličeje přímo v prohlížeči.
+O nástroji
+Face Analysis je nástroj pro analýzu obličeje z jedné fotografie. Využívá model MediaPipe Face Landmarker, který najde až 478 bodů na obličeji, a pevné vzorce z nich spočítají čtyři měření: symetrii (dvanáct levo-pravých párů bodů), obličejové třetiny (čelo–obočí, obočí–nos, nos–brada), obličejové pětiny a poměr délky k šířce obličeje. Každé měření dostane skóre 0–100 a výsledkem je celkové skóre s hodnocením od „Foundation“ po „Showstopper“. Nástroj také upozorní na natočení hlavy, úsměv nebo zavřené oči, které by mohly ovlivnit přesnost výsledku. Bezplatný sken funguje bez registrace a nevyžaduje nahrání fotky na server – model běží přímo v prohlížeči uživatele. Výsledek lze stáhnout nebo sdílet jako kartu, s fotkou nebo bez ní. Za 17,49 dolarů (jednorázově) je k dispozici rozšířená zpráva s více než 40 měřeními ze 7 oblastí obličeje, mapou pleti, náhledy šesti účesů na vlastní fotce, určením barevného typu a doporučeným čtyřtýdenním plánem; k té je nabízena i vrácení peněz do 7 dnů. Kromě hlavního nástroje nabízí web i dílčí testy zaměřené na konkrétní otázky – test atraktivity, detektor tvaru obličeje, hledač účesů podle tvaru obličeje, test zlatého řezu obličeje nebo test náklonu očí (canthal tilt).
+Klíčové vlastnosti
+- Mapování až 478 bodů obličeje pomocí MediaPipe
+- Výpočet symetrie z dvanácti levo-pravých párů bodů
+- Analýza obličejových třetin a pětin
+- Poměr délky k šířce obličeje
+Časté dotazy
+Co přesně Face Analysis z fotky zjistí?
+Nástroj namapuje až 478 bodů obličeje a spočítá čtyři měření – symetrii, obličejové třetiny, pětiny a poměr délky k šířce – každé se skóre 0–100 a celkovým hodnocením od „Foundation“ po „Showstopper“. Zároveň upozorní na natočení hlavy nebo zavřené oči, které mohou zkreslit výsledek.
+Kolik Face Analysis stojí?
+Základní sken je zdarma bez registrace a běží přímo v prohlížeči. Za 17,49 dolarů jednorázově lze získat rozšířenou zprávu s více než 40 měřeními, mapou pleti, náhledy účesů a barevným typem, s možností vrácení peněz do 7 dnů.
+Jak začít a je potřeba se registrovat?
+Stačí nahrát jednu fotku obličeje (JPG, PNG nebo HEIC, do 30 MB) nebo použít navedenou kameru – není potřeba žádná registrace, e-mail ani platba. Fotka zůstává v prohlížeči a nikam se neposílá.
+Kategorie|E|
+|T|Tellreel|D|29.11.2026 07:22|P|AI generátor faceless videí, který z vybraného tématu vytvoří scénář, ilustrace, dabing a titulky pro YouTube Shorts, TikTok či Reels.|M|EJAJ|X|Tellreel
+AI generátor faceless videí, který z vybraného tématu vytvoří scénář, ilustrace, dabing a titulky pro YouTube Shorts, TikTok či Reels.
+O nástroji
+Tellreel je nástroj pro automatické vytváření tzv. faceless videí – krátkých vertikálních videí (1080×1920) bez tváře tvůrce před kamerou. Stačí vybrat téma nebo niku (např. strašidelné příběhy, historická fakta, mytologie, motivace) a AI napíše scénář na 30, 60 nebo 90 sekund, vygeneruje ilustrace scén v jednom z osmi vizuálních stylů, namluví text jedním z deseti hlasů a přidá animované titulky zvýrazňující slovo po slově. Celé hotové video vznikne přibližně za 3 minuty a lze jej stáhnout jako MP4 včetně názvu, popisku a hashtagů. Nástroj nabízí také „autopilota“ kanálu, kdy lze nastavit automatické generování nových videí podle harmonogramu (např. třikrát týdně nebo denně), přičemž si pamatuje dříve použité názvy, aby se obsah neopakoval. Součástí je i ochrana proti použití skutečných osob či chráněných postav a každé video je označeno jako vygenerované pomocí AI. Vyzkoušet lze zdarma jedno náhledové video s vodoznakem bez nutnosti zadávat platební kartu. Placený tarif Starter začíná na 29 dolarech měsíčně a zahrnuje 30 videí bez vodoznaku v plném rozlišení 1080p, což odpovídá publikování jednoho videa denně na jednom kanálu. Předplatné lze kdykoliv zrušit.
+Klíčové vlastnosti
+- Scénář, ilustrace, dabing a titulky z jednoho tématu
+- Osm vizuálních stylů s konzistentní postavou ve scénách
+- Deset hlasů namluvení s normalizací hlasitosti
+- Animované titulky zvýrazňující slovo po slově
+Časté dotazy
+Co přesně Tellreel umí vytvořit?
+Z vybraného tématu nebo niky vygeneruje kompletní faceless video – scénář na 30, 60 nebo 90 sekund, ilustrace scén, namluvený dabing a animované titulky. Hotové vertikální video (1080×1920) je ke stažení i s názvem, popiskem a hashtagy přibližně za 3 minuty.
+Kolik Tellreel stojí?
+Zdarma lze vyzkoušet jedno náhledové video s vodoznakem bez karty. Placený tarif Starter od 29 dolarů měsíčně nabízí 30 videí bez vodoznaku v plném 1080p rozlišení, tedy jedno video denně na jednom kanálu, a lze ho kdykoliv zrušit.
+Pro koho je Tellreel vhodný a jak začít?
+Hodí se pro provozovatele faceless kanálů na YouTube Shorts, TikToku či Reels, kteří chtějí publikovat pravidelně bez natáčení a editace. Stačí vybrat niku nebo napsat vlastní téma a vyzkoušet první scénář zdarma bez registrace.
+Kategorie|E|
+|T|MagicRemover|D|29.11.2026 07:22|P|AI nástroj pro odstranění lidí, objektů, textu nebo vodoznaků z fotek jedním tahem štětce, bez nutnosti registrace.|M|EJAJ|X|MagicRemover
+AI nástroj pro odstranění lidí, objektů, textu nebo vodoznaků z fotek jedním tahem štětce, bez nutnosti registrace.
+O nástroji
+MagicRemover je online nástroj na úpravu fotografií pomocí AI, který umí odstranit nechtěné objekty, osoby, text, vodoznaky, loga nebo nálepky a emoji z obrázků. Stačí přes danou oblast přetáhnout štětcem a AI model dopočítá, jak by pozadí mělo vypadat – ať už jde o oblohu, zeď, vodu nebo chodník. Funguje na JPG a PNG souborech do velikosti zhruba 10 MB. Nástroj nabízí k dispozici 2 úpravy zdarma denně, po přihlášení pak další 2 navíc. Podle údajů na webu zpracoval od července 2026 již přes 660 000 obrázků pro více než 170 000 uživatelů. Přesný ceník za rozšířené používání nad rámec denního limitu v dostupných podkladech uveden není. K dispozici je také propojení s dalšími nástroji stejné rodiny – generátorem obrázků (za kredity), nebo sesterskými weby zaměřenými na úpravu titulních obrázků, rozdělování fotek na vrstvy či odstraňování textu z videí. Rozhraní je v angličtině a práce s API je u nástroje zmíněna.
+Klíčové vlastnosti
+- Odstranění osob, objektů, textu i vodoznaků jedním tahem štětce
+- AI inpainting rekonstruuje pozadí (oblohu, zeď, vodu, chodník)
+- Podpora JPG a PNG souborů do cca 10 MB
+- Žádná registrace ani platební karta pro základní použití
+Časté dotazy
+Co přesně MagicRemover umí odstranit z fotky?
+Jedním tahem štětce odstraní lidi, objekty, text, vodoznaky, loga i nálepky či emoji z JPG a PNG fotek do cca 10 MB, přičemž AI dopočítá realistické pozadí.
+Kolik úprav lze udělat zdarma a co stojí další použití?
+Zdarma jsou 2 úpravy denně bez registrace, po přihlášení přes Google pak další 2 navíc. Ceník pro rozšířené používání nad tento denní limit web neuvádí.
+Musím se registrovat, abych nástroj mohl používat?
+Ne, základní použití funguje bez registrace, karty i vodoznaku – stačí nahrát fotku a přetáhnout štětcem přes nechtěnou oblast.
+Kategorie|E|
+|T|InteriorStage|D|29.11.2026 07:22|P|Nástroj promění fotku prázdné místnosti v návrh s nábytkem a dekoracemi podle zvoleného stylu – ideální před nákupem nebo stěhováním.|M|EJAJ|X|InteriorStage
+Nástroj promění fotku prázdné místnosti v návrh s nábytkem a dekoracemi podle zvoleného stylu – ideální před nákupem nebo stěhováním.
+O nástroji
+InteriorStage je AI nástroj pro navrhování interiéru z fotky prázdného prostoru. Uživatel nahraje jasnou fotografii prázdné místnosti, zvolí si styl (například Modern, Luxury, Warm nebo Cinematic) a nástroj vytvoří vizualizaci možného zařízení nábytkem a dekoracemi – přičemž zachovává okna, stěny, podlahu a osvětlení z původního snímku. Je určen hlavně majitelům domů a nájemníkům, kteří chtějí před nákupem nábytku nebo nastěhováním vidět, jak by mohl prostor vypadat zařízený, a funguje nejlépe s fotkami prázdných místností. Vedle statických návrhů umožňuje nástroj spojit více návrhů pokojů do krátkého videa s přechody a hudbou, které lze uložit jako pohyblivou nástěnku nápadů nebo sdílet s lidmi pomáhajícími s výběrem nábytku. Placené tarify zahrnují jednorázový balíček Room Pack za 12 dolarů (30 návrhů bez vodoznaku, platnost 30 dní), měsíční tarif za 19 dolarů (150 návrhů měsíčně a 10 videí v rozlišení 720p) a tarif Pro za 49 dolarů měsíčně (400 návrhů, 20 videí v 1080p a komerční využití pro designéry a realitní projekty). Bezplatná verze podle dostupných informací není k dispozici.
+Klíčové vlastnosti
+- Zachování oken, stěn, podlahy a osvětlení z fotky
+- Výběr stylu Modern, Luxury, Warm nebo Cinematic
+- Spojení více návrhů do videa s přechody a hudbou
+- Room Pack 30 návrhů bez vodoznaku na 30 dní
+Časté dotazy
+Co InteriorStage přesně umí?
+Z fotky prázdné místnosti vytvoří vizualizaci zařízení nábytkem a dekoracemi podle zvoleného stylu, přičemž zachová okna, stěny, podlahu a osvětlení z originálu. Více návrhů lze spojit do krátkého videa s přechody a hudbou.
+Kolik InteriorStage stojí?
+Jednorázový Room Pack za 12 dolarů nabízí 30 návrhů bez vodoznaku s platností 30 dní, měsíční tarif za 19 dolarů dává 150 návrhů a 10 videí v 720p, tarif Pro za 49 dolarů měsíčně pak 400 návrhů, 20 videí v 1080p a komerční využití.
+Pro koho je nástroj určený a jak začít?
+Je určen majitelům domů a nájemníkům, kteří chtějí před nákupem nábytku nebo stěhováním vidět, jak by mohl prostor vypadat zařízený. Stačí nahrát jasnou fotku prázdné místnosti a zvolit styl návrhu.
+Kategorie|E|
+|T|HumanTone|D|29.11.2026 07:22|P|HumanTone přepisuje AI generované texty do přirozené češtiny a odstraňuje strojové formulace i doslovné překlady z angličtiny.|M|EJAJ|X|HumanTone
+HumanTone přepisuje AI generované texty do přirozené češtiny a odstraňuje strojové formulace i doslovné překlady z angličtiny.
+O nástroji
+HumanTone je AI humanizér zaměřený na přepis textů z ChatGPT, Claude, Gemini a dalších nástrojů do podoby, která zní jako psaná rodilým mluvčím. Nástroj cílí konkrétně na problémy AI textů v češtině – přehnaně formální rejstřík, mechanické obraty a přímé překlady anglických vazeb, které čeští čtenáři i redaktoři snadno odhalí. Přepis probíhá sémanticky a lze nastavit vlastní instrukce, například tón (přirozený, profesionální) nebo cílové publikum. Součástí nabídky je i AI detektor, kterým si uživatel může ověřit pravděpodobnost, že text bude vyhodnocen jako AI generovaný, ještě před publikací. HumanTone dále nabízí doplňkové textové nástroje – vyhledávání skrytých Unicode znaků, kontrolu čitelnosti podle šesti formulí a porovnání dvou textů po slovech. K dispozici je API s oficiálními SDK pro Node.js, Python, PHP, Go a Ruby, dále MCP server pro napojení na Claude, Cursor, VSCode či Codex a integrace přes n8n nebo Make. Nástroj podporuje více než 60 jazyků, včetně češtiny, a nabízí specializované verze pro SEO, sociální sítě, e-mail marketing, prodej, e-commerce, PR i hledání práce. Vyzkoušet jej lze zdarma s 1 000 slovy bez nutnosti zadávat platební kartu.
+Klíčové vlastnosti
+- Přepis AI textů do přirozené češtiny
+- Vlastní instrukce pro tón a cílové publikum
+- AI detektor pro ověření pravděpodobnosti AI textu
+- Vyhledávání skrytých Unicode znaků
+Časté dotazy
+Co HumanTone konkrétně dělá?
+Přepisuje texty vygenerované ChatGPT, Claude, Gemini a dalšími nástroji tak, aby zněly jako psané rodilým mluvčím – odstraňuje přehnaně formální rejstřík, mechanické obraty a přímé překlady z angličtiny. Navíc nabízí AI detektor, kontrolu čitelnosti, porovnání textů a hledání skrytých Unicode znaků.
+Kolik HumanTone stojí?
+Nástroj funguje na principu freemium – k dispozici je 1 000 slov zdarma bez nutnosti zadávat platební kartu, placené varianty pak odemykají vyšší limity.
+Pro koho je HumanTone vhodný a jak začít?
+Hodí se pro copywritery, marketéry, obchodníky i uchazeče o práci, kteří potřebují upravit AI texty do přirozené češtiny pro SEO, sociální sítě, e-maily nebo PR. Stačí se zaregistrovat na webu a vyzkoušet humanizaci zdarma.
+Kategorie|E|
+|T|Wishbar|D|29.11.2026 07:22|P|Mac aplikace do menu baru, která podle slovního zadání vytvoří živý widget – stačí napsat přání v jazyce uživatele.|M|EJAJ|X|Wishbar
+Mac aplikace do menu baru, která podle slovního zadání vytvoří živý widget – stačí napsat přání v jazyce uživatele.
+O nástroji
+Wishbar je aplikace pro macOS (13 a novější), která vytváří živé widgety do menu baru podle textového zadání v jazyce uživatele. Stačí popsat, co má widget zobrazovat nebo dělat – například den svozu odpadu, nadcházející zápasy, let soukromých letadel nad městem nebo kurz akcií s vlastním upozorněním – a AI jej automaticky sestaví, obvykle během jedné až tří minut. Widgety mohou posílat notifikace, opakovaně upozorňovat podle nastavené podmínky (např. při dosažení určité ceny akcie) nebo pracovat s daty z kalendáře v Macu. Aplikace nevyžaduje programování, pro vytváření widgetů stačí účet ChatGPT zdarma. Podle dostupných informací je k dispozici sedmidenní zkušební verze bez nutnosti zadávat platební kartu, poté se platí jednorázově od 19 dolarů (v rámci slevové akce) bez předplatného. K dispozici je čtrnáctidenní záruka vrácení peněz. Bezplatná verze bez časového omezení není uvedena, rozhraní je v angličtině.
+Klíčové vlastnosti
+- Vytvoření widgetu z textového zadání v jazyce uživatele
+- Sestavení widgetu obvykle během 1–3 minut
+- Notifikace a opakovaná upozornění podle podmínky (např. cena akcie)
+- Propojení s kalendářem Macu a zobrazení schůzek
+Časté dotazy
+Co Wishbar umí?
+Podle slovního zadání v jazyce uživatele vytvoří živý widget do menu baru macOS – například den svozu odpadu, sledování zápasů, kurz akcií s upozorněním nebo přehled schůzek z kalendáře.
+Kolik Wishbar stojí?
+K dispozici je sedmidenní zkušební verze zdarma bez nutnosti zadat kartu, poté se platí jednorázově od 19 dolarů (aktuální slevová akce) bez předplatného, s čtrnáctidenní zárukou vrácení peněz.
+Pro koho je Wishbar a jak začít?
+Je určen pro uživatele macOS 13 a novějšího, kteří chtějí vlastní widgety bez programování – stačí popsat přání textem a mít bezplatný účet ChatGPT.
+Kategorie|E|
+|T|Kliv|D|29.11.2026 07:22|P|Kliv vytváří kompletní webové aplikace z textového popisu v konverzaci, včetně přihlášení, databáze a obchodu.|M|EJAJ|X|Kliv
+Kliv vytváří kompletní webové aplikace z textového popisu v konverzaci, včetně přihlášení, databáze a obchodu.
+O nástroji
+Kliv je agentní AI platforma, která na základě slovního popisu nápadu vytvoří fungující aplikaci – stačí napsat, co uživatel potřebuje, podobně jako by to popisoval příteli. Platforma pak aplikaci vygeneruje a umožňuje si ji prohlédnout a dále upravovat formou chatu s požadavky na změny. Hotové aplikace lze zveřejnit na vlastní doméně a rovnou přijímat platby. Mezi vestavěné funkce patří platby a předplatné, členské sekce, AI agenti, analytika, automatické testování, přihlášení týmu přes SSO a SCIM, zabezpečení na úrovni řádků i daň z prodeje. Podle webu lze s Klivem začít zdarma bez znalosti programování.
+Klíčové vlastnosti
+- Tvorba aplikace z textového popisu v chatu
+- Vestavěné platby, předplatné a daň z prodeje
+- Členské sekce a vlastní doména
+- SSO a SCIM přihlášení pro týmy
+Časté dotazy
+Co přesně Kliv umí vytvořit?
+Kliv na základě slovního popisu nápadu vygeneruje kompletní webovou aplikaci včetně přihlášení, databáze a obchodu, kterou lze dál upravovat chatem a zveřejnit na vlastní doméně.
+Kolik Kliv stojí?
+Kliv funguje na freemium modelu, podle webu lze začít zdarma bez znalosti programování; konkrétní ceny placených úrovní web neuvádí.
+Pro koho je Kliv určený a jak začít?
+Je určený pro kohokoliv s nápadem na aplikaci, i bez znalosti programování – stačí popsat požadovanou aplikaci vlastními slovy do chatu a Kliv ji rovnou vytvoří.
+Kategorie|E|
+|T|AI Christmas|D|29.11.2026 07:22|P|Generátor vánočních fotek a přání – nahrajte jednu fotku na osobu či mazlíčka a AI vytvoří společný snímek v zimní scéně.|M|EJAJ|X|AI Christmas
+Generátor vánočních fotek a přání – nahrajte jednu fotku na osobu či mazlíčka a AI vytvoří společný snímek v zimní scéně.
+O nástroji
+AI Christmas umožňuje nahrát až 6 samostatných fotek (jedna na osobu nebo zvíře) a vybrat vánoční scénu – vánoční stromek, sladěná pyžama, zasněženou chatu, krb, Santovu dílnu nebo vánoční trh. Nástroj výsledné postavy poskládá do jednoho společného snímku tak, aby si každý zachoval podobu i oblečení z vlastní fotky. Hotová fotka vznikne přibližně za minutu až dvě a lze ji sdílet jako online přání (otevírá se jako obálka se sněhem a hudbou), vytisknout ve formátu 5×7 v 300 dpi (PNG nebo PDF), nebo z ní vytvořit 10sekundové video s hudbou (mávání, padající sníh, rozbalování dárku). První náhled je zdarma, bez registrace, včetně jednoho dalšího bezplatného pokusu o přegenerování – výsledná fotka je ovšem s vodoznakem. Odemčení HD verze bez vodoznaku stojí od 9,99 USD za balíček 12 kreditů (až 12 HD fotek nebo 1 video), větší balíček 50 kreditů vyjde na 19,99 USD. Nahrané fotky a videa se podle uvedené informace automaticky mažou do 7 dní, online přání do 90 dní, a nepoužívají se k trénování AI; fotky dětí lze nahrávat jen jako rodič nebo zákonný zástupce.
+Klíčové vlastnosti
+- Spojí až 6 samostatných fotek do jedné scény
+- 6 vánočních scén včetně chaty a trhu
+- Zachová podobu i oblečení z originální fotky
+- Tisk 5×7 v 300 dpi jako PNG nebo PDF
+Časté dotazy
+Co AI Christmas přesně vytvoří?
+Nahrajete samostatnou fotku za každou osobu nebo mazlíčka (až 6), vyberete vánoční scénu a nástroj je poskládá do jednoho společného snímku, kde si každý zachová svou podobu i oblečení. Výsledek lze poslat jako online přání, vytisknout ve formátu 5×7 nebo z něj udělat 10sekundové video.
+Kolik to stojí?
+První náhled a jedno přegenerování jsou zdarma bez registrace, ale s vodoznakem. HD verze bez vodoznaku vyjde od 9,99 USD za 12 kreditů (12 HD fotek nebo 1 video), větší balíček 50 kreditů stojí 19,99 USD.
+Jak začít a pro koho je nástroj vhodný?
+Stačí bez registrace nahrát fotky jednotlivých členů rodiny či domácích mazlíčků, vybrat scénu a vygenerovat náhled zdarma. Hodí se pro rodiny, které chtějí společnou vánoční fotku i bez společného focení – fotky dětí smí nahrávat jen rodič nebo zákonný zástupce.
+Kategorie|E|
+|T|FFmpeg s AI Super Resolution pro Intel oneAPI, Plasma 6.9 s dalšími vylepšeními|D|29.11.2026 00:00|P|Týden v KDE přináší opravený KRunner či vylepšený Dolphin, týden v GNOME zejména o rozšířeních desktopu, vývojová verze Wine 11.23 pro 64bit ARM macOS...|M|Root|X|Týden v KDE: posouváme Plasmu 6.9 dál
+Nic šokujícího ani převratného, hlavním tématem tohoto uplynulého týdne byla nová verze prostředí KDE Plasma 6.9, které dostává řadu praktických novinek, různá dílčí vylepšení uživatelského rozhraní i opravy chyb. Vývojáři opět vylepšují i starší řady 6.8 či 6.6.
+Uživatele softwarové klávesnice potěší nejvýraznější novinka pro Plasmu 6.9, přímá podpora zadávání emoji – novinka primárně pro uživatele dotykových zařízení a varianty prostředí Plasma Mobile. Bluetooth widget nově zobrazuje samostatné stavy baterie jednotlivých částí zařízení (například sluchátek a jejich nabíjecího pouzdra), u touchpadu zase lze nastavit, jak dlouho má zůstat deaktivovaný po psaní nebo použití trackpointu. Nastavení myši nově umožňuje otočit osu jejího pohybu.
+Plasma 6.9 přinese několik drobných, ale užitečných změn: kontextová nabídka složek na ploše dostane položku „Vytvořit nový“, podobně jako správce souborů Dolphin, přehlednější výběr obrazovky při připojení monitoru / stisknutí Meta+P u konfigurací se třemi a více monitory. Stránka pro asociace souborů v Nastavení systému je překopána do novějšího vzhledu díky převodu do Qt Quick. Nastavení pro škálování XWayland aplikací na HiDPI monitorech se přesouvá na stránku podpory legacy X11 aplikací.
+Plasma 6.8.4 zase přinese vylepšené chování u Správce úloh, kde při přetažení aplikace na panel se nově umístí přesně tam, kam ji uživatel pustí, nikoliv automaticky na konec seznamu.
+Opraveny jsou různé problémy, které mohly způsobit pád KWin při přihlašování nebo potíže s monitory po probuzení počítače, řešeno je občasné blikání obrazovek týkající se ovladačů Intel GPU, KRunner už nebude neustále padat při extrémně dlouhém zadávání textu, Discover rychleji zobrazí aplikace na systémech s PackageKit a řešen je opět widget sítí, konkrétně jeho zbytečné zatěžování CPU. Kirigami aplikace se lépe přizpůsobí nastavenému vzhledu prostředí díky aktualizaci v balíku KDE Frameworks 6.33.
+Zkrátka v tomto týdnu, dostatečně daleko od uvedení Plasmy 6.8 a dostatečně daleko též od vydání Plasmy 6.9, jsme ve fázi, kdy vývojáři primárně přináší různá vylepšení. Revoluci jsme si odbyli s šest-osmičkou, Plasma 6.9 se zatím rýsuje jako celkem povedená aktualizace prostředí, kde významnou část vývoje nespolykalo ladění Wayland kompozitoru. Víc z novinek v přehledu Nateho Grahama a Johna Venesse.
+Týden v GNOME #276: několik vylepšených rozšíření
+V projektu GNOME a jeho viditelných novinkách byl týden již tradičně poklidnější. Máme tu tak novou verzi nástroje pro tvorbu UML a SysML diagramů Gaphor 3.4.0 s pár vylepšeními, z aplikací třetích stran je to word-sys PDF Editor 1.12.1 s vylepšeným rozhraním, přesouváním stránek mezi dokumenty, formátováním formulářů (podpora ISO 32000–1 Rich Text AcroForms) a integrací se SyncTeX pro LaTeX, či nově s polskou lokalizací (česká zatím není). Dále je zmíněna verze hudebního přehrávače Vinyl 1.7.0 (podpora ukládání velikosti okna a stavu náhodného přehrávání, vylepšené ovládání skladeb a posouvání časové osy touchpadem).
+Rozšíření pro GNOME Shell zahrnují Now Playing Card, kde je nová animace zvukového spektra, nastavitelná hlasitost, lepší podpora VLC či Bluetooth sluchátek. Další rozšíření Simple Pleasures kombinuje některé prvky úprav vzhledu UI, lze s ním například zaoblit rohy panelu, skrýt titulky oken, přesunout ovládací tlačítka oken do horní lišty nebo upravit chování pracovních ploch – rozšíření je forkem jiného, Essential Tweaks (nebylo aktualizováno pro GNOME 51, proto fork), s prvky z dalšího rozšíření Unite Shell.
+Další vylepšení dostávají Rewaita 1.1.8c (rozmazání pozadí oken a popoverů v aplikacích GTK 4.21.1 a novějších), RustConn 0.26.5 (širší správa SSH, RDP a VNC, sdílení relací atd.), Gir.Core 0.9.0-preview.2 (podpora GNOME 51 a .NET 11).
+Vývojová verze Wine 11.23
+Vývoj projektu Wine pokračuje další zkušební verzí. Ta tentokrát přináší nadstandardních 40 hlášení o chybách, která byla uzavřena. Balík dostává podporu ARM64 verze macOS, přidáá novou verzi 2.2 balíku VKD3D, obsahuje podporu AVX instrukci pro 32bit emulaci na ARM64 a lepší podporu pro generování C++ hlaviček v rámci WIDL.
+Nejstarší uzavřená chyba týkající se mailového klienta Pegasus si na své uzavření počkala 18 let.
+Ovladač pro Microsoft ReFS vznikl s pomocí reverzního inženýrství s AI
+Linux má nový ovladač pro souborový systém ReFS, známý ze systémů Windows Server. Vznikl pomoc reverzního inženýrství s umělou inteligencí Claude Code od Anthropicu. Pro Linux toho zatím moc nebylo, Microsoft nikdy nezveřejnil dokumentaci ReFS, existoval tak pouze uzavřený ovladač od Paragon Software a nástroje mimo linuxový kernel, jmenovitě refsprogs, nedávno přejmenované na OpenReFS – zatím nejnadějnější cesta.
+Nově tu máme projekt linux-refs, který se snaží o podporu čtení ReFS a Microsoft Storage Spaces, vše za pomoci AI od Anthropicu. Cílem je jak jaderný, tak FUSE ovladač, plus příslušné nástroje. Projekt má v tuto chvíli úvodní verzi, zatím nepodporuje oddíly využívající BitLocker a neumí ani zápis dat. Podrobnosti o misi projektu a jeho současných možnostech shrnuje přehled na GitHubu projektu.
+FFmpeg dostává AI Super Resolution pro Intel oneVPL
+Projekt FFmpeg se rozšiřuje o další z filtrů. Konkrétně z dílen Intelu do něj míří filtr pro zvyšování rozlišení s pomocí AI přes firemní rozhraní Intel oneAPI Video Processing Library (oneVPL). Tato věc přibyla v oneVPL před dvěma lety, nyní se v podobě filtru vf_vpp_qsv a nové volby ai_sr dostává i do FFmpegu. Na všech Intle GPU s podporou tak bude možné novou techniku využívat, kód už je v upstreamu projektu.
+Ve výchozím nastavení je podpora vypnutá, fungovat bude pokud bude FFMpeg zkompilován s oneVPL 2.13 či novějším. Typické použití, například pro škálování SD videa 960×540, je parametrem  vpp_qsv=ai_sr=1:w=1920:h=1080.|E|

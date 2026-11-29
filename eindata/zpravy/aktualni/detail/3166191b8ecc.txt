@@ -1,0 +1,17 @@
+MagicRemover
+AI nástroj pro odstranění lidí, objektů, textu nebo vodoznaků z fotek jedním tahem štětce, bez nutnosti registrace.
+O nástroji
+MagicRemover je online nástroj na úpravu fotografií pomocí AI, který umí odstranit nechtěné objekty, osoby, text, vodoznaky, loga nebo nálepky a emoji z obrázků. Stačí přes danou oblast přetáhnout štětcem a AI model dopočítá, jak by pozadí mělo vypadat – ať už jde o oblohu, zeď, vodu nebo chodník. Funguje na JPG a PNG souborech do velikosti zhruba 10 MB. Nástroj nabízí k dispozici 2 úpravy zdarma denně, po přihlášení pak další 2 navíc. Podle údajů na webu zpracoval od července 2026 již přes 660 000 obrázků pro více než 170 000 uživatelů. Přesný ceník za rozšířené používání nad rámec denního limitu v dostupných podkladech uveden není. K dispozici je také propojení s dalšími nástroji stejné rodiny – generátorem obrázků (za kredity), nebo sesterskými weby zaměřenými na úpravu titulních obrázků, rozdělování fotek na vrstvy či odstraňování textu z videí. Rozhraní je v angličtině a práce s API je u nástroje zmíněna.
+Klíčové vlastnosti
+- Odstranění osob, objektů, textu i vodoznaků jedním tahem štětce
+- AI inpainting rekonstruuje pozadí (oblohu, zeď, vodu, chodník)
+- Podpora JPG a PNG souborů do cca 10 MB
+- Žádná registrace ani platební karta pro základní použití
+Časté dotazy
+Co přesně MagicRemover umí odstranit z fotky?
+Jedním tahem štětce odstraní lidi, objekty, text, vodoznaky, loga i nálepky či emoji z JPG a PNG fotek do cca 10 MB, přičemž AI dopočítá realistické pozadí.
+Kolik úprav lze udělat zdarma a co stojí další použití?
+Zdarma jsou 2 úpravy denně bez registrace, po přihlášení přes Google pak další 2 navíc. Ceník pro rozšířené používání nad tento denní limit web neuvádí.
+Musím se registrovat, abych nástroj mohl používat?
+Ne, základní použití funguje bez registrace, karty i vodoznaku – stačí nahrát fotku a přetáhnout štětcem přes nechtěnou oblast.
+Kategorie

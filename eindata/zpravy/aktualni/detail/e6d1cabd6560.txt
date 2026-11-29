@@ -1,0 +1,17 @@
+HumanTone
+HumanTone přepisuje AI generované texty do přirozené češtiny a odstraňuje strojové formulace i doslovné překlady z angličtiny.
+O nástroji
+HumanTone je AI humanizér zaměřený na přepis textů z ChatGPT, Claude, Gemini a dalších nástrojů do podoby, která zní jako psaná rodilým mluvčím. Nástroj cílí konkrétně na problémy AI textů v češtině – přehnaně formální rejstřík, mechanické obraty a přímé překlady anglických vazeb, které čeští čtenáři i redaktoři snadno odhalí. Přepis probíhá sémanticky a lze nastavit vlastní instrukce, například tón (přirozený, profesionální) nebo cílové publikum. Součástí nabídky je i AI detektor, kterým si uživatel může ověřit pravděpodobnost, že text bude vyhodnocen jako AI generovaný, ještě před publikací. HumanTone dále nabízí doplňkové textové nástroje – vyhledávání skrytých Unicode znaků, kontrolu čitelnosti podle šesti formulí a porovnání dvou textů po slovech. K dispozici je API s oficiálními SDK pro Node.js, Python, PHP, Go a Ruby, dále MCP server pro napojení na Claude, Cursor, VSCode či Codex a integrace přes n8n nebo Make. Nástroj podporuje více než 60 jazyků, včetně češtiny, a nabízí specializované verze pro SEO, sociální sítě, e-mail marketing, prodej, e-commerce, PR i hledání práce. Vyzkoušet jej lze zdarma s 1 000 slovy bez nutnosti zadávat platební kartu.
+Klíčové vlastnosti
+- Přepis AI textů do přirozené češtiny
+- Vlastní instrukce pro tón a cílové publikum
+- AI detektor pro ověření pravděpodobnosti AI textu
+- Vyhledávání skrytých Unicode znaků
+Časté dotazy
+Co HumanTone konkrétně dělá?
+Přepisuje texty vygenerované ChatGPT, Claude, Gemini a dalšími nástroji tak, aby zněly jako psané rodilým mluvčím – odstraňuje přehnaně formální rejstřík, mechanické obraty a přímé překlady z angličtiny. Navíc nabízí AI detektor, kontrolu čitelnosti, porovnání textů a hledání skrytých Unicode znaků.
+Kolik HumanTone stojí?
+Nástroj funguje na principu freemium – k dispozici je 1 000 slov zdarma bez nutnosti zadávat platební kartu, placené varianty pak odemykají vyšší limity.
+Pro koho je HumanTone vhodný a jak začít?
+Hodí se pro copywritery, marketéry, obchodníky i uchazeče o práci, kteří potřebují upravit AI texty do přirozené češtiny pro SEO, sociální sítě, e-maily nebo PR. Stačí se zaregistrovat na webu a vyzkoušet humanizaci zdarma.
+Kategorie

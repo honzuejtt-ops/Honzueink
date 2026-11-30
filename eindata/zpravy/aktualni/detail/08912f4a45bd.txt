@@ -1,0 +1,17 @@
+Slax 2026.12 je venku. Je to 499 MiB velký živý Linux založený na Debianu 13, který si můžete spustit z USB. V tomto vydání přibyly pojmenované stavy. Když si systém nastavíte podle sebe, můžete si tuhle konfiguraci uložit a později se k ní vrátit.
+Slax můžete spustit na kompatibilním počítači bez instalace. Při startu se rozhodnete, jestli chcete pokračovat se změnami uloženými na USB, nebo začít v čistém prostředí. Je tu i režim, který celý systém zkopíruje do RAM. Po naběhnutí můžete médium vyjmout.
+O okna se stará Fluxbox. V základu je Chromium, správce souborů PCManFM, textový editor, terminál, správce sítě i nástroj na práci s oddíly. V nabídce stačí začít psát název aplikace. Malá šipka u ikony znamená, že Slax program při prvním spuštění stáhne a nainstaluje. K dispozici je také apt s balíčky Debianu. Kdo si chce připravit vlastní variantu, může k systému přidat moduly .sb do adresáře slax/modules a načíst je při dalším startu.
+V nabídce je i Slax Assistant. Můžete se mu svěřit třeba se svými problémy. Umí zkontrolovat stav systému a pomoct s konkrétními kroky. Spouští se z nabídky a vyžaduje připojení k internetu a přihlášení.
+Představte si, že máte na USB připravený systém pro práci a chcete vyzkoušet jinou sadu balíčků. Otevřete Saved states a uložte si funkční sestavu pod názvem. Po experimentu se k ní můžete vrátit. Když potřebujete jen jeden soubor, otevřete uložený stav ve správci souborů a soubor si zkopírujete.
+Slax uchovává čtyři poslední automatické stavy. Pojmenované stavy zůstávají nastálo, dokud je sami nesmažete. Nová ikona Slax Status v panelu ukazuje, kde systém běží, kam zapisuje změny a kolik místa zbývá. Pokud disk potřebuje kontrolu, Slax může nastartovat do RAM a provést vás opravou.
+Ve správci souborů i v systémových dialozích Otevřít a Uložit teď vidíte dostupné disky ve stejném postranním panelu. Odtud je jedním kliknutím připojíte nebo odpojíte. Správce souborů umí otevřít také obsah ISO obrazu.
+Čtyři pracovní plochy se hodí, když chcete mít prohlížeč bokem od rozdělané práce. Kombinace Alt + F3 otevře přehled všech ploch. Okno můžete přetáhnout mezi plochami v přehledu nebo v malé mapce vedle hodin. Přepínání ploch je animované a kliknutí na hodiny otevře větší kalendář se zvýrazněným dneškem.
+Stáhněte si Slax 2026.12. Pro první vyzkoušení stačí obraz zapsat na USB nebo ho spustit ve virtuálním stroji. Na kompatibilních počítačích funguje i UEFI Secure Boot. Grafický instalátor pro Windows a Linux umí připravit USB nebo přidat Slax vedle existujícího systému. Nově může jako zdroj použít přímo běžící Slax, i když je zrovna v RAM. Před zápisem ukáže, co na disku změní.
+Jestli vás zajímá, jak se systém vešel do 499 MiB, při sestavování tohoto vydání jsem změnil pořadí fragmentů při kompresi SquashFS. Jen u základního systémového modulu mi to ušetřilo zhruba tři procenta.
+Pokud přecházíte z listopadového vydání, nejdřív si zazálohujte soubory a uložené změny. Slax dokáže převzít poslední vybranou číslovanou relaci na disku do nové historie, ostatní nechá beze změny. Podrobnosti jsou v návodu k bootování a přípravě USB a další změny v přehledu vydání 2026.12.
+Tomáš je autorem několika více či méně známých projektů jak z oblasti operačních systémů, tak internetu. V současnosti samozvaný expert na Linux, Bash, PHP a MySQL.
+Přečteno 47 461×
+Přečteno 27 571×
+Přečteno 22 522×
+Přečteno 21 382×
+Přečteno 15 587×

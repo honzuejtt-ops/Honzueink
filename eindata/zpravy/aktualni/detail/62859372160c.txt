@@ -1,0 +1,24 @@
+Podvržený web banky, který se prohlížeči jeví jako pravý. Nebo falešná aktualizace, která projde kontrolou digitálního podpisu. I to by mohlo usnadnit prolomení šifrování RSA‑2048.
+„Slyšel jsem to od několika lidí,“ napsal Musk na síti X. Reagoval na příspěvek vývojáře Franze Bruckhoffa, který mluvil o neověřených zprávách, že se to podařilo jedné z předních laboratoří AI. Musk své zdroje ani konkrétní firmu nejmenoval.
+O možném průlomu se mezi odborníky mluvilo už před Muskovým příspěvkem. Vědecký časopis Nature ve čtvrtek zařadil RSA mezi možné cíle údajných objevů a uvedl, že se mu tyto zprávy nepodařilo potvrdit.
+I’ve heard this from a few people
+— Elon Musk (@elonmusk) November 29, 2026
+Banky mají obavy
+Britský deník The Guardian o víkendu popsal, jaké důsledky by podobný objev mohl mít pro banky, vlády a zpravodajské služby.
+Na možné prolomení šifrování používaného ve finančním sektoru se novinář zeptal i guvernéra britské centrální banky Andrewa Baileyho. Podle něj mají ze schopností nové generace modelů AI obavy i jejich vývojáři.
+Bailey neupřesnil, co přesně tyto modely dokážou. Vyzval ale k tomu, aby je firmy důkladněji testovaly před zveřejněním i po něm.
+Co je RSA‑2048?
+- K čemu slouží: RSA je metoda používaná k šifrování a digitálním podpisům. Podpis může například potvrdit, že aktualizace skutečně pochází od výrobce.
+- Co znamená číslo 2048: Udává délku velkého čísla, které je součástí veřejného klíče. U běžného klíče RSA vznikne vynásobením dvou velkých prvočísel. Najít z výsledku původní prvočísla je výpočetně velmi náročné.
+- Co už AI pomohla zvládnout: Steve Weis s pomocí modelu Claude rozložil 896bitové testovací číslo. Výpočet trval deset dní. Veřejně ověřitelný důkaz o prolomení 2048bitového klíče zatím chybí.
+Pozornost přitáhl také vznik skupiny Cryptography Incident Review Group. Sdružuje 21 odborníků včetně Dana Boneha ze Stanfordovy univerzity a Matthewa Greena z Univerzity Johnse Hopkinse. Má posuzovat nové poznatky v kryptoanalýze a radit, jak případné slabiny zveřejnit a informovat zasažené organizace.
+Na webu zatím uvádí, že první stanovisko teprve vyjde. Žádný konkrétní algoritmus tam nejmenuje.
+Teoretický informatik Scott Aaronson v pátek na svém blogu uvedl, že má konkrétní informace o chystaném významném výsledku v teoretické kryptoanalýze. Podle něj tento výsledek bezprostředně neohrožuje žádný z dnes nasazených kryptografických systémů. K dalším zprávám, podle nichž už mohly být některé systémy skutečně prolomeny, nemá konkrétní informace, na jejichž základě by se dalo jednat.
+Co by prolomení znamenalo v praxi?
+Bezpečnost RSA stojí mimo jiné na tom, že dvě velká prvočísla lze snadno vynásobit, ale zpětně je z výsledku najít je při dostatečné velikosti klíče mimořádně náročné. Kdyby někdo našel spolehlivý a dostatečně rychlý způsob, jak takový výpočet zvládnout u běžně vytvořených 2048bitových klíčů, mohl by z veřejného klíče odvodit odpovídající soukromý klíč.
+RSA slouží také k digitálním podpisům. Pokud banka používá certifikát s klíčem RSA‑2048, získání soukromého klíče by mohlo útočníkovi umožnit vydávat se při zachycení spojení za její web.
+U softwaru podepisovaného pomocí RSA‑2048 by mohl napodobit podpis výrobce. Dříve zachycená komunikace by mohla být ohrožena například u starších spojení, kde RSA chránilo klíče pro šifrování přenosu. U TLS 1.3 s jednorázovou výměnou klíčů by samotný soukromý klíč k certifikátu k přečtení dříve zachyceného provozu nestačil.
+Důkaz chybí
+Umělá inteligence už při podobném výpočtu prokazatelně pomohla. Steve Weis z Anthropic v září zveřejnil rozklad 896bitového testovacího čísla RSA‑896 na prvočinitele. Model Claude pomohl přizpůsobit existující nástroj pro běh na grafických čipech a řídit výpočet, který trval deset dní.
+Podle Weise práce zásadně nezrychlila samotnou metodu a bezpečnost nasazených klíčů RSA‑2048 tím nebyla dotčena.
+Navzdory obavám ale zatím stále ještě chybí ověřitelný důkaz, že je možné prolomit běžný 2048bitový klíč. Pro posouzení dopadu je navíc klíčové vědět také to, kolik času a výpočetního výkonu by takový postup vyžadoval.

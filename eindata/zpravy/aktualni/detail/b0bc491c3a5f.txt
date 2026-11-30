@@ -1,0 +1,17 @@
+Layerling AI
+Bezplatný online CAD editor pro návrh 3D tisknutelných krytů elektroniky, konzolí a distančních dílů, s exportem do STL nebo 3MF.
+O nástroji
+Layerling AI je online CAD nástroj fungující přímo v prohlížeči, který nabízí dva režimy práce: AI Studio pro generování krytů elektroniky z textového popisu a manuální CAD Editor pro vlastní díly jako konzole, adaptéry nebo distanční prvky. V AI Studio stačí popsat rozměry v milimetrech, typ víka a umístění kabelového výstupu – model lze následně doladit v náhledu před exportem. Nabízí hotové ukázky jako nízkoprofilový box na projekt (80 × 55 × 25 mm) nebo kryt senzoru s kabelovým otvorem (65 × 46 × 24 mm). Manuální CAD Editor umožňuje skládat díly z jednoduchých těles a umisťovat válcové nástroje pro otvory na šrouby, s kontrolou v pohledu shora a zboku. Hotové modely lze exportovat jako STL nebo 3MF pro import do slicovacího software před 3D tiskem. Projekty se ukládají v prohlížeči, přihlášením lze projekt uchovat i pro pokračování na jiném zařízení. Podle často kladených otázek na webu jsou oba editory – AI Studio i CAD Editor – plně zdarma, včetně ukládání projektů a exportu souborů. Rozhraní je v angličtině, dostupnost API ani otevřený zdrojový kód nejsou v dostupných podkladech zmíněny jako veřejně nabízené (zdrojový kód editoru je zmíněn jen jako ke stažení v ZIP balíčku).
+Klíčové vlastnosti
+- AI Studio generuje kryty z textového popisu
+- manuální CAD editor pro konzole a distanční díly
+- válcové nástroje pro otvory na šrouby
+- náhled sestavy i rozloženého modelu
+Časté dotazy
+Co Layerling AI umí?
+Umožňuje navrhnout 3D tisknutelný kryt elektroniky pomocí AI Studio (stačí popsat rozměry, typ víka a výstup kabelu), nebo ručně poskládat vlastní díl jako konzoli či distanční prvek v CAD Editoru. Hotový model lze exportovat jako STL nebo 3MF pro slicer.
+Kolik Layerling AI stojí?
+Nástroj je zcela zdarma, včetně AI Studio i manuálního CAD Editoru, ukládání projektů a exportu souborů.
+Pro koho je Layerling AI a jak začít?
+Hodí se pro každého, kdo potřebuje navrhnout kryt elektroniky nebo jednoduchý díl pro 3D tisk – stačí otevřít editor v prohlížeči, popsat požadovaný model nebo poskládat díl ručně a projekt uložit buď lokálně, nebo po přihlášení pro pokračování na jiném zařízení.
+Kategorie

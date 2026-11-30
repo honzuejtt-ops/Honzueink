@@ -1,0 +1,17 @@
+MAGI-2 API
+API pro generování 1080p videí s 25 fps a synchronizovaným zvukem, pro vývojáře a tvůrce obsahu.
+O nástroji
+MAGI-2 API je nezávislá API platforma poskytující REST přístup k modelu MAGI-2 od Sand.ai. Umožňuje generovat 4 až 30 sekund videa v rozlišení 1080p při 25 fps, včetně synchronizované řeči a foley zvuků v jednom průchodu. Vstupem mohou být textové prompty, první a poslední snímek, nebo až 20 referenčních obrázků. Cena generování je stanovena paušálně na 0,088 USD za sekundu výstupu, přičemž referenční vstupy nejsou účtovány navíc a neúspěšné úlohy jsou vráceny formou kreditu. Platforma nabízí API dokumentaci a galerii ukázkových výstupů s prompty od tvůrců, například akční scény s FPV dronem, dialogové scény nebo módní lookbooky. Nástroj je určen především vývojářům a technickým uživatelům, kteří chtějí integrovat generování videa a zvuku do vlastních aplikací přes REST API. Bezplatná verze není v důkazech uvedena.
+Klíčové vlastnosti
+- Rozlišení 1080p při 25 fps
+- Délka výstupu 4 až 30 sekund
+- Synchronizovaná řeč a foley zvuky v jednom průchodu
+- Vstup přes text, první/poslední snímek nebo až 20 referencí
+Časté dotazy
+Co MAGI-2 API přesně umí?
+Generuje 4 až 30 sekund videa v 1080p při 25 fps se synchronizovanou řečí a foley zvuky v jednom průchodu. Jako vstup lze použít text, první a poslední snímek nebo až 20 referenčních obrázků.
+Kolik stojí generování videa?
+Cena je paušálně 0,088 USD za sekundu výstupu, referenční vstupy se neúčtují navíc a neúspěšné úlohy jsou vráceny formou kreditu.
+Pro koho je nástroj určený a jak začít?
+Je určen vývojářům a tvůrcům obsahu, kteří chtějí integrovat generování videa a zvuku do vlastních aplikací přes REST API – stačí získat API klíč a projít dokumentaci.
+Kategorie

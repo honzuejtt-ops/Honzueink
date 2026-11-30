@@ -1,0 +1,17 @@
+EasyVideoAI
+Nástroj promění vaši fotku do krátkého AI videa podle šablony – tanec, meme nebo vánoční motiv – podle počtu kreditů.
+O nástroji
+EasyVideoAI nabízí přes 100 video šablon a fotoefektů, do kterých uživatel nahraje jednu až tři fotografie a vytvoří tak personalizované video nebo 2K fotografii. Šablony zahrnují taneční trendy, memy, domácí mazlíčky nebo vánoční motivy (např. „Santa Nice List“), přičemž u každé šablony je uveden počet potřebných fotek a délka výsledného videa (obvykle 10–35 sekund). Před samotným generováním nástroj zobrazí přesnou cenu v kreditech – 2K fotografie stojí 100 kreditů, cena videa se liší podle délky a rozlišení. Kredity se dokupují od 0,50 USD, balíčky začínají na 10 USD. Bezplatná verze není uvedena, přihlášení probíhá přes Google nebo e-mail. Novinkou je model MAGI-2, který dokáže z portrétní fotografie vytvořit pětisekundové mluvící video. Rozhraní je v angličtině a o API ani open-source řešení se důkaz nezmiňuje.
+Klíčové vlastnosti
+- Přes 100 video šablon a fotoefektů
+- Generování z 1–3 nahraných fotografií
+- Přesná cena v kreditech před generováním
+- 2K fotografie nebo video 10–35 sekund
+Časté dotazy
+Co nástroj umí vytvořit?
+Z jedné až tří nahraných fotografií vytvoří personalizované video podle šablony (tanec, mem, vánoční motiv) nebo 2K fotografii. Novinkou je model MAGI-2, který z portrétu vytvoří pětisekundové mluvící video.
+Kolik to stojí?
+Platí se kredity – 2K fotografie stojí 100 kreditů, cena videa závisí na délce a rozlišení a zobrazí se před generováním. Kredity se dokupují od 0,50 USD, balíčky začínají na 10 USD.
+Jak začít nástroj používat?
+Stačí se přihlásit přes Google nebo e-mail, vybrat jednu z více než 100 šablon, nahrát požadovaný počet fotek podle šablony a zkontrolovat cenu v kreditech před generováním.
+Kategorie

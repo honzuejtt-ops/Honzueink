@@ -1,0 +1,17 @@
+MakeImg
+Generátor obrázků z textového zadání nebo referenční fotky s výběrem z více AI modelů, včetně úprav výsledného obrázku v rámci pracovního prostoru.
+O nástroji
+MakeImg je nástroj na tvorbu obrázků z textového promptu (text to image) i na úpravu nahrané fotky podle zadaného stylu nebo pozadí (image to image). Uživatel si vybere jeden z nabízených modelů – Nano Banana 2.1, GPT Image 2.5, Seedream 5.0 Lite, FLUX.2 Pro, Imagen 4 nebo Ideogram V3 – nastaví poměr stran a výsledek dál upravuje přímo v rámci stejného pracovního prostoru. Nástroj je určen například na tvorbu produktových fotek, kampaňových vizuálů, portrétů nebo obrázků vycházejících z referenční fotky. Podle typu zadání se doporučuje jiný model, např. GPT Image pro detailní scény a úpravy, Ideogram pro obrázky s textem a typografií nebo FLUX pro fotografické scény a práci se světlem. Placená varianta Pro Annual vychází na 14,50 $ měsíčně a zahrnuje 400 kreditů měsíčně; informace o bezplatné verzi nejsou v podkladech uvedeny. Dostupnost API ani otevřeného zdrojového kódu nebyla zjištěna, rozhraní je v angličtině.
+Klíčové vlastnosti
+- Výběr z více AI modelů (Nano Banana, GPT Image, FLUX.2 Pro aj.)
+- Text to Image i Image to Image z referenční fotky
+- Úpravy výsledného obrázku přímo v pracovním prostoru
+- Nastavení poměru stran výstupu
+Časté dotazy
+Co přesně MakeImg umí vytvořit?
+Generuje obrázky z textového popisu nebo upraví nahranou fotku podle zadaného stylu či pozadí, například produktové fotky, kampaňové vizuály nebo portréty. Uživatel si vybere model (Nano Banana, GPT Image, FLUX.2 Pro a další) podle typu výsledku.
+Kolik MakeImg stojí?
+Placený plán Pro Annual vychází na 14,50 $ měsíčně a zahrnuje 400 kreditů měsíčně. Informace o bezplatné verzi nejsou v podkladech uvedeny.
+Pro koho je MakeImg vhodný a jak se začíná?
+Hodí se pro tvorbu produktových fotek, kampaní, portrétů i obrázků z referenční fotky. Stačí napsat prompt nebo nahrát fotku, vybrat model a poměr stran a výsledek dál upravovat v pracovním prostoru.
+Kategorie

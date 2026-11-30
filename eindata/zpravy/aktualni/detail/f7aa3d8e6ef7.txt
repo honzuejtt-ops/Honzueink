@@ -1,0 +1,17 @@
+Open AI Image
+Generátor a editor obrázků z textového promptu i referenční fotky, postavený na modelech GPT Image 2.6 a dalších.
+O nástroji
+Open AI Image je online nástroj pro tvorbu a úpravu obrázků z promptu nebo nahrané reference – lze například proměnit fotku produktu v reklamu, doplnit plakát vlastním titulkem nebo upravit jeden detail na fotografii. Kromě vlastního modelu GPT Image 2.6 nabízí i další generátory jako MiniMax H3 Image, Seedream 5.5, Nano Banana 2.1 nebo starší GPT Image 2.5 a GPT Image 2, a dále video modely (Seedance, Kling, Veo). Bez registrace lze zdarma vyzkoušet GPT Image 2.5 v omezeném nastavení (rozlišení 1K, poměr stran 1:1, bez referenčních obrázků); po registraci uživatel získá 5 kreditů zdarma. Placené tarify fungují na kreditech: Lite stojí 14,9 USD měsíčně (aktuálně se slevou za 13 USD) a obsahuje 300 kreditů měsíčně, přibližně 300 obrázků nebo 42 videí v modelu Wan 3.0. Pro vyšší tarif Pro za 29 USD měsíčně (se slevou za 14,5 USD) nabízí 600 kreditů měsíčně, čtyři souběžné generování, rychlejší frontu a nižší cenu za video. Export bez vodoznaku a komerční použití jsou součástí obou placených plánů, API ani open-source řešení uvedeny nejsou.
+Klíčové vlastnosti
+- Generování i úprava obrázků z promptu nebo reference
+- Výběr z více modelů: GPT Image 2.6, MiniMax H3, Seedream 5.5, Nano Banana 2.1
+- Editace detailu na nahrané fotografii
+- Generování videí z obrázkových referencí (Seedance, Kling, Veo)
+Časté dotazy
+Co přesně Open AI Image umí?
+Vytváří a upravuje obrázky z textového promptu nebo nahrané referenční fotky – например promění fotku produktu v reklamu, doplní plakát titulkem nebo upraví jeden detail na snímku. Kromě vlastního GPT Image 2.6 nabízí i další modely jako MiniMax H3 Image, Seedream 5.5 či Nano Banana 2.1 a navíc video generátory.
+Kolik to stojí?
+Bez registrace lze zdarma zkusit omezenou verzi GPT Image 2.5, po registraci uživatel dostane 5 kreditů zdarma. Placené tarify jsou kreditové: Lite za 14,9 USD/měsíc (300 kreditů) a Pro za 29 USD/měsíc (600 kreditů, 4 souběžná generování).
+Pro koho je nástroj a jak začít?
+Hodí se pro tvorbu reklam, plakátů a úprav produktových fotek bez grafika. Stačí se zaregistrovat zdarma, vyzkoušet základní generování a podle potřeby přejít na placený kreditový tarif s komerčním využitím a exportem bez vodoznaku.
+Kategorie

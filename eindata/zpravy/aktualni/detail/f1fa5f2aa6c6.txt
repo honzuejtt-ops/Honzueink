@@ -1,0 +1,17 @@
+Pageree
+Pageree je AI nástroj pro tvorbu landing pages přes ChatGPT, Claude, Cursor či Codex, který stránku publikuje a posílá leady do e-mailu.
+O nástroji
+Pageree se připojuje k AI asistentům jako ChatGPT, Claude, Cursor nebo Codex a umožňuje jim naplánovat, vytvořit a publikovat landing page, osobní stránku, inzerát na nemovitost či jinou nabídkovou stránku. Asistent podle zadání navrhne strukturu stránky, texty i formulář, po schválení náhledu stránku publikuje na hostovanou URL, případně je možné připojit vlastní doménu. Součástí nástroje je formulář pro sběr poptávek s ochranou proti spamu a validací, přičemž odeslání nemá na žádném tarifu limit. Příchozí poptávky lze směrovat do e-mailu, na webhook nebo do CRM. Pageree také nabízí pravidla pro odmítnutí nevyhovujících kontaktů (např. jednorázové schránky, neplatné domény nebo vybrané země) – odmítnuté poptávky se neztrácí, 30 dní čekají ve složce Invalid a lze je jedním kliknutím uvolnit. Nástroj dále poskytuje analytiku návštěvnosti a chování po sekcích, na jejímž základě asistent navrhuje další úpravy stránky. Podle dostupných informací je používání zdarma až do 3 stránek bez nutnosti zadávat platební kartu, podrobnosti o placených tarifech nejsou v dostupných podkladech uvedeny.
+Klíčové vlastnosti
+- Publikace stránky na hostovanou URL i vlastní doménu
+- Formulář pro poptávky s ochranou proti spamu a validací
+- Žádný limit počtu odeslání formuláře na žádném tarifu
+- Pravidla pro odmítání nevyhovujících kontaktů s 30denní úschovou
+Časté dotazy
+Co Pageree umí?
+Propojí se s AI asistentem (ChatGPT, Claude, Cursor, Codex), podle zadání navrhne strukturu a texty landing page, po schválení ji publikuje a příchozí poptávky z formuláře posílá do e-mailu, na webhook nebo do CRM.
+Kolik Pageree stojí?
+Používání je zdarma až do 3 stránek bez nutnosti zadávat platební kartu, podrobnosti o placených tarifech nejsou v dostupných podkladech uvedeny.
+Pro koho je Pageree a jak začít?
+Hodí se pro tvorbu osobních stránek, nabídkových stránek, inzerátů na nemovitosti či stránek malých firem – stačí zadat brief svému AI asistentovi (např. ChatGPT nebo Claude), který stránku naplánuje a po schválení publikuje.
+Kategorie

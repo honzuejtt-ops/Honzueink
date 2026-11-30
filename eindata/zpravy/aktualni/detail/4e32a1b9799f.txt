@@ -1,0 +1,17 @@
+Dance Generator
+AI generátor tanečních videí, který z nahrané fotky a vybrané taneční šablony nebo vlastního pohybového videa vytvoří animovaný taneční klip.
+O nástroji
+Dance Generator je online nástroj, který kombinuje fotografii postavy s pohybovou referencí a vytváří z nich nové taneční video. Uživatel si buď vybere hotovou taneční šablonu (např. Pop Dance, Stage Choreography nebo skupinové tance), která už obsahuje připravenou scénu a definuje role pro jednotlivé fotky, nebo nahraje vlastní video s pohybem a doplní potřebné fotografie. Výsledkem je nová interpretace pohybu – tvář, oblečení, pozadí i časování se mohou oproti originálu měnit. Proces probíhá ve třech krocích: nahrání referencí (fotky a případně vlastní motion video), kontrola nastavení modelu (v důkazu zmíněn model „Seedance 2.0“ s volbami rozlišení 480p, délky 10 s, poměru stran a zvuku) a následné generování s náhledem výsledku v sekci „My creations“. Nástroj doporučuje pro celotělové tance fotku se zřetelně viditelnýma rukama a nohama a radí procházet referenční video od začátku do konce bez rušivých zásahů. Placené tarify fungují jak formou měsíčního/ročního předplatného, tak jednorázového nákupu kreditů – podle důkazu například tarif „Starter“ za 22,90 $ měsíčně nebo 218,90 $ ročně (10 080 kreditů), umožňující až 1 680 obrázků a 560 videí s podporou modelů jako GPT Image, Nano Banana Pro či Genjutsu, včetně stahování bez vodoznaku. Bezplatná varianta ani API v důkazu nejsou doloženy.
+Klíčové vlastnosti
+- Tance podle fotky a pohybové reference
+- Hotové šablony jako Pop Dance či Stage Choreography
+- Nahrání vlastního motion videa
+- Model Seedance 2.0 s volbou rozlišení a délky
+Časté dotazy
+Co přesně Dance Generator umí?
+Z nahrané fotky postavy a vybrané taneční šablony nebo vlastního pohybového videa vytvoří nové taneční video – tvář, oblečení i pozadí se mohou oproti originálu změnit.
+Kolik Dance Generator stojí?
+Nástroj je placený, např. tarif Starter vyjde na 22,90 $ měsíčně nebo 218,90 $ ročně za 10 080 kreditů (až 1 680 obrázků nebo 560 videí), bezplatná verze není doložena.
+Jak se začíná a pro koho je nástroj vhodný?
+Stačí nahrát fotku a pohybovou referenci (nebo zvolit hotovou šablonu), zkontrolovat nastavení modelu a vygenerovat video – vhodné pro tvorbu zábavných tanečních klipů z vlastních fotek.
+Kategorie

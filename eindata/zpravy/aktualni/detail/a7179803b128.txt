@@ -1,0 +1,17 @@
+Reigniter
+Reigniter je AI platforma pro vytvoření webové či mobilní aplikace z promptu, tvorbu AI videoreklam a jejich automatickou publikaci přes AI agenty.
+O nástroji
+Reigniter spojuje tři kroky do jednoho nástroje: postavení aplikace nebo webu z promptu, vytvoření brandované AI videoreklamy a následné publikování reklamy na sociální sítě pomocí AI agentů, kteří čekají na schválení uživatele. Vše běží v rámci jednoho plánu, bez nutnosti kombinovat samostatné nástroje na vývoj, video a marketing. Podle webu platforma nově podporuje modely ByteDance Seedance (video) a Seedream (obrázky). Nástroj nabízí start zdarma („Free to start“), placený tarif začíná na 29 dolarech, přesné limity verze zdarma ani detaily placeného plánu nejsou v dostupných informacích uvedeny. Dostupnost API ani open-source řešení nejsou podle dostupných informací zmíněny. Nástroj je v angličtině, informace o české lokalizaci nejsou k dispozici.
+Klíčové vlastnosti
+- Tvorba webové nebo mobilní aplikace z textového promptu
+- Generování brandovaných AI videoreklam
+- Automatická publikace reklam na sociální sítě přes AI agenty
+- Schvalovací krok před zveřejněním obsahu agenty
+Časté dotazy
+Co přesně Reigniter umí?
+Reigniter spojuje tři kroky do jednoho nástroje: postaví aplikaci nebo web z promptu, vytvoří brandovanou AI videoreklamu a poté ji pomocí AI agentů publikuje na sociální sítě po schválení uživatelem.
+Kolik Reigniter stojí?
+Nástroj nabízí start zdarma („Free to start“), placený tarif pak začíná na 29 dolarech. Přesné limity zdarma verze ani detaily placeného plánu web neuvádí.
+Pro koho je Reigniter určený a jak začít?
+Hodí se pro tvůrce, značky a marketéry, kteří chtějí bez kombinování více nástrojů postavit aplikaci, natočit reklamu a rovnou ji publikovat. Stačí začít zdarma přes tlačítko „Start free“ na webu.
+Kategorie

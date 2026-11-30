@@ -1,0 +1,17 @@
+Vozelle
+Vozelle je mobilní aplikace, která mění hlas v reálném čase a umožňuje odeslat upravenou hlasovou zprávu přímo v aplikacích jako WhatsApp, Instagram či Discord.
+O nástroji
+Vozelle je aplikace pro Android a iOS, která pomocí AI mění hlas uživatele a umožňuje poslat výsledek jako hlasovou zprávu přímo v podporovaných chatovacích aplikacích (WhatsApp, Instagram, X, Facebook, Snapchat, Telegram, Discord, TikTok, WA Business). Na Androidu funguje přes plovoucí widget, který dává rychlý přístup k hlasovým efektům přímo v cizích aplikacích, na iPhonu a iPadu lze klip nahrát, aplikovat efekt, zkontrolovat náhled a výsledek uložit nebo sdílet. Nabízí různé hlasové styly – například přechod mezi mužským a ženským hlasem, hlas celebrity, anime postavy nebo karikaturní efekt. U iOS verze probíhá zpracování hlasu lokálně v zařízení a nahrávky se nikam na servery neposílají. Podle webu je vyzkoušení všech AI hlasů a nahrávka v délce až 5 minut (oproti obvyklé 1 minutě u „tradičních“ aplikací) součástí placené verze Pro, zatímco rozsah funkcí dostupných zdarma web konkrétně neupřesňuje. Noví uživatelé mohou získat 7 dní Vozelle Pro zdarma jako uvítací nabídku; po jejím uplynutí jsou k dispozici placené plány 4,99 $ na týden, 9,99 $ na měsíc nebo 59,99 $ na rok. Aplikaci vyvíjí firma Gbyte, založená v roce 2021. Jde o nástroj určený jednotlivým mobilním uživatelům, nikoli pro firemní týmy či desktopové zpracování zvuku. Informace o API či otevřeném zdrojovém kódu web neuvádí.
+Klíčové vlastnosti
+- Odeslání upraveného hlasu jako hlasové zprávy přímo v chatu
+- Funguje ve WhatsApp, Instagram, Discord, TikTok a dalších
+- Plovoucí widget pro rychlý přístup na Androidu
+- Nahrávka až 5 minut u verze Pro
+Časté dotazy
+Co Vozelle umí?
+Vozelle mění hlas uživatele pomocí AI a umožňuje výsledek odeslat jako skutečnou hlasovou zprávu přímo v aplikacích jako WhatsApp, Instagram, Discord nebo TikTok, bez nutnosti exportovat a ručně nahrávat soubor.
+Kolik Vozelle stojí?
+Noví uživatelé získají 7 dní Vozelle Pro zdarma, poté jsou k dispozici placené plány za 4,99 $ týdně, 9,99 $ měsíčně nebo 59,99 $ ročně. Verze Pro nabízí nahrávky až 5 minut a přístup ke všem hlasům.
+Pro koho je Vozelle určená a jak začít?
+Je určená jednotlivým uživatelům mobilů (Android i iOS), kteří chtějí bavit přátele nebo posílat hlasové zprávy jiným hlasem v běžných chatovacích aplikacích. Stačí stáhnout aplikaci z Google Play nebo App Store a vyzkoušet 7denní Pro zdarma.
+Kategorie

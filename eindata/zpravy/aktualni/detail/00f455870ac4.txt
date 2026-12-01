@@ -1,0 +1,17 @@
+ClawdTime
+ClawdTime je agent pro Mac, který ovládá aplikace a prohlížeč podle zadaného úkolu a zavolá vám přes FaceTime, když potřebuje rozhodnutí.
+O nástroji
+ClawdTime je computer-use agent pro macOS (Apple silicon, macOS 14 a novější), který na základě textového nebo hlasového zadání samostatně ovládá aplikace a webový prohlížeč na Macu – otevírá programy, kliká, píše a čte obsah obrazovky. Zvládá i dlouhotrvající nebo naplánované úkoly a dokáže spolupracovat s kódovacími agenty Claude Code a Codex, včetně zobrazení jejich relací a odpovídání na jejich žádosti o oprávnění. Pokud úkol vyžaduje rozhodnutí uživatele, například potvrzení platby nebo přihlášení, aplikace zavolá na telefon přes FaceTime; nezvednutý hovor se nikdy nepočítá jako souhlas. Před platbami nebo trvalým mazáním dat si ClawdTime vždy vyžádá potvrzení, hesla zadává pouze uživatel přímo na Macu a snímky obrazovky se posílají výhradně zvolenému poskytovateli modelu (např. OpenAI, Anthropic, Google Gemini, Mistral, Groq nebo OpenRouter), aniž by se ukládaly na disk. Instalace probíhá stažením aplikace pro Mac nebo jedním příkazem v Terminálu (curl), poté následuje nastavení pomocí „clawdtime onboard“ a zadání klíče od zvoleného poskytovatele modelu. Samotná aplikace je zdarma ke stažení a použití, platí se pouze za využití zvoleného AI modelu u jeho poskytovatele; telefonní hovory jsou zatím ve fázi preview a do budoucna se počítá s placenými plány pro tuto funkci.
+Klíčové vlastnosti
+- Ovládá aplikace a prohlížeč podle zadaného úkolu
+- Volá přes FaceTime, když potřeba rozhodnutí uživatele
+- Plánuje a spouští úkoly v daný čas
+- Spolupracuje s Claude Code a Codex a řeší jejich žádosti o oprávnění
+Časté dotazy
+Co přesně ClawdTime umí?
+Je to agent pro Mac, který podle textového nebo hlasového zadání ovládá aplikace a prohlížeč – otevírá programy, kliká, píše a čte obsah obrazovky. Když úkol vyžaduje vaše rozhodnutí, například potvrzení platby, zavolá vám přes FaceTime.
+Kolik ClawdTime stojí?
+Samotná aplikace je zdarma ke stažení a použití, platí se pouze za využití zvoleného AI modelu u jeho poskytovatele (např. OpenAI, Anthropic). Telefonní hovory jsou zatím ve fázi preview zdarma, do budoucna se počítá s placenými plány.
+Jak začít a pro koho je nástroj vhodný?
+Stačí mít Mac s Apple silicon a macOS 14+, stáhnout aplikaci nebo spustit instalační příkaz v Terminálu a zadat klíč od zvoleného poskytovatele modelu. Vhodné je pro uživatele Macu, kteří chtějí automatizovat úkoly v aplikacích i pro vývojáře pracující s Claude Code a Codex.
+Kategorie

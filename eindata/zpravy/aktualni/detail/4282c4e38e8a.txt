@@ -1,0 +1,17 @@
+Stream Dock
+Stream Dock je fyzický ovládací panel s LCD klávesami od MiraBoxu pro streamery a tvůrce obsahu, propojený se softwarem a pluginovým tržištěm.
+O nástroji
+Stream Dock je hardwarový ovládací panel (control deck), který existuje v několika modelech – Mini, 293, 293S, 293V3, N1, N3, M3, N4, N4 Pro a XL. Modely se liší počtem LCD kláves (6 až 32), fyzických tlačítek, knoflíků a přítomností dotykového touch baru; model 293 má navíc CNC kovovou přední desku a nastavitelný stojánek s 15 přizpůsobitelnými klávesami. Klávesy lze přiřadit ikonám a akcím pro streamování, OBS, ovládání hudby, webu i produktivní zkratky. Doprovodný software nabízí plugin store s více než stovkou pluginů, software umí detekovat scény, média a zvukové zdroje a je ke stažení pro Windows i macOS. Software navíc podporuje propojení s aplikacemi a AI nástroji přes MCP (Model Context Protocol), ale vyžaduje vlastní hardware Stream Dock a není prodáván samostatně. Ceny hardwaru se dle oficiálního e-shopu pohybují zhruba od 59 USD (model 293S) do 159,99 USD (model XL). Informace o bezplatné verzi softwaru ani o otevřeném zdrojovém kódu produktu nejsou v dostupných podkladech uvedeny.
+Klíčové vlastnosti
+- LCD klávesy přiřaditelné akcím a ikonám (6 až 32 dle modelu)
+- Plugin store s více než stovkou pluginů
+- Detekce scén, médií a zvukových zdrojů v OBS
+- Software pro Windows i macOS
+Časté dotazy
+Co přesně Stream Dock umí?
+Je to fyzický ovládací panel s LCD klávesami, kterým lze ovládat streamování, OBS scény, hudbu, web nebo spouštět produktivní zkratky. Doprovodný software nabízí plugin store s více než stovkou pluginů a dokáže detekovat scény, média i zvukové zdroje.
+Kolik Stream Dock stojí?
+Jde o placený hardware, ceny se dle oficiálního e-shopu pohybují zhruba od 59 USD za model 293S do 159,99 USD za model XL.
+Pro koho je Stream Dock vhodný a jak začít?
+Je určen streamerům a tvůrcům obsahu, kteří chtějí rychlý fyzický přístup k ovládání OBS, hudby či zkratek. Stačí zakoupit některý z modelů (Mini, 293, N1, N3, M3, N4, N4 Pro, XL) a nainstalovat doprovodný software pro Windows nebo macOS.
+Kategorie

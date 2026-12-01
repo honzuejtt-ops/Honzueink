@@ -1,0 +1,17 @@
+Questry AI
+AI SDR pro nizozemské B2B firmy: vyhledá firmy a rozhodovatele, napíše a odešle e-maily a domluví schůzku, platí se jen za rezervovanou schůzku.
+O nástroji
+Questry AI je nizozemský nástroj typu AI SDR (sales development representative), který automatizuje první fázi B2B outboundu. Nástroj najde firmy odpovídající zadanému ideálnímu zákazníkovi, dohledá jméno a e-mail rozhodovatele v každé firmě, napíše personalizovaný první e-mail a následně automaticky odesílá follow-upy, dokud někdo neodpoví nebo se sekvence neukončí. Po odpovědi tým Questry AI odpoví a navrhne termín schůzky, kterou zapíše do kalendáře zákazníka. Model „no cure, no pay“ znamená, že se platí pouze za skutečně domluvenou a potvrzenou schůzku s osobou z cílové skupiny a na vybrané pozici; cena za schůzku se liší podle oboru a je předem pevně dohodnuta ve smlouvě. Jednorázový vstupní poplatek činí 100 €, bez měsíčního předplatného nebo minimální doby trvání – spolupráci lze zrušit vždy ke konci měsíce. Pokud se domluvená schůzka neuskuteční a do 30 dnů se nepodaří najít náhradní termín, zákazník dostane další schůzku zdarma. Nástroj pracuje s vlastními odesílacími doménami oddělenými od firemní domény zákazníka, které nastavuje a spravuje Questry AI včetně SPF, DKIM a DMARC a 14denního zahřívání schránek; první e-maily jsou odesílány od 15. dne spolupráce. Nástroj vytvořili Luuk van de Ven a Mats Driessen v Amsterdamu, dostupnost API ani open-source řešení nejsou v dostupných informacích uvedeny a česká lokalizace chybí.
+Klíčové vlastnosti
+- vyhledá firmy podle zadaného ideálního zákazníka
+- dohledá jméno a e-mail rozhodovatele ve firmě
+- napíše personalizovaný první e-mail pro každou firmu
+- automaticky odesílá follow-upy do odpovědi
+Časté dotazy
+Co přesně Questry AI dělá za mě?
+Najde firmy odpovídající vašemu ideálnímu zákazníkovi, dohledá rozhodovatele a jeho e-mail, napíše personalizovaný e-mail, odesílá follow-upy a jakmile někdo odpoví a domluví schůzku, zapíše ji do vašeho kalendáře.
+Kolik Questry AI stojí?
+Platí se model „no cure, no pay“ – pouze za skutečně domluvenou a potvrzenou schůzku, cena za schůzku se liší podle oboru a je pevně dohodnutá předem ve smlouvě. K tomu je jednorázový vstupní poplatek 100 €, bez měsíčního předplatného a bez minimální doby trvání.
+Jak dlouho trvá, než začnou chodit první e-maily, a jak spolupráci ukončím?
+Odesílací domény se 14 dní zahřívají, první e-maily jdou od 15. dne spolupráce. Smlouvu lze kdykoliv zrušit ke konci měsíce, bez minimální doby trvání.
+Kategorie

@@ -1,0 +1,17 @@
+微伴 Wechatai
+Nástroj propojí vlastní AI modely (DeepSeek, Claude, GPT) nebo existující agenty s WeChatem, takže lze chatovat i generovat obrázky přímo v této aplikaci.
+O nástroji
+微伴 Wechatai umožňuje napojit vlastní API klíč k modelům jako DeepSeek, Claude, GPT, Kimi nebo Qwen a používat je přímo v chatu WeChat. Po naskenování QR kódu přes WeChat ClawBot lze v jednom účtu přepínat mezi modely, generovat obrázky podle textového popisu nebo propojit existující agenty Muse, Hermes a OpenClaw, kteří zpracují zadaný úkol a vrátí výsledek zpět do konverzace. Placený tarif Plus (za 9,9 ¥ měsíčně nebo 88 ¥ ročně) navíc odemkne cloudového asistenta nazvaného Xiǎowēi, který zpracovává soubory a generuje dokumenty, podporuje vstup obrázků i souborů, nabízí 1000 kreditů denně a až 10 připojení WeChatu. Bezplatná verze dává 100 kreditů denně, jedno připojení WeChatu a jednu konfiguraci pluginu, ale nepodporuje vstup obrázků ani souborů. Poplatky za samotné volání API modelů si uživatel hradí zvlášť u jejich poskytovatelů; klíče API jsou podle popisu šifrovaně uloženy na serveru a nepřenáší se do prohlížeče. Nástroj je open source pod licencí MIT a kód je dostupný na GitHubu (moutsea/wechatai), rozhraní je čínské.
+Klíčové vlastnosti
+- Napojení vlastního API klíče (DeepSeek, Claude, GPT, Kimi, Qwen)
+- Přepínání mezi modely v jednom WeChat účtu
+- Generování obrázků z textového popisu
+- Propojení s existujícími agenty Muse, Hermes, OpenClaw
+Časté dotazy
+Co nástroj umí?
+Propojí vlastní AI modely (DeepSeek, Claude, GPT, Kimi, Qwen) nebo existující agenty Muse, Hermes a OpenClaw přímo s WeChatem, takže lze chatovat i generovat obrázky v rámci jedné konverzace.
+Kolik to stojí?
+Základní verze je zdarma s 100 kredity denně, placený tarif Plus stojí 9,9 ¥ měsíčně nebo 88 ¥ ročně a nabízí 1000 kreditů denně, 10 WeChat připojení a cloudového asistenta Xiǎowēi. Poplatky za samotné volání API modelů si uživatel hradí zvlášť u jejich poskytovatelů.
+Jak začít a pro koho je nástroj určený?
+Stačí nakonfigurovat vlastní API klíč k modelu, naskenovat QR kód přes WeChat ClawBot a začít chatovat – vhodné pro uživatele WeChatu, kteří chtějí mít AI modely přímo ve své konverzaci.
+Kategorie

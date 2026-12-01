@@ -1,0 +1,17 @@
+CodeI Lab
+CodeI Lab je třetí‑stranová brána ke GPT API pro Codex, Claude Code a další kódovací agenty, s kreditem za zlomek oficiální ceny.
+O nástroji
+CodeI Lab nabízí přístup ke GPT modelům (řady GPT‑6 a GPT‑5.6) přes jedno API, kompatibilní s protokoly OpenAI i Anthropic. Stačí tak buď změnit base URL u OpenAI SDK, nebo nasměrovat klienta mluvícího Anthropic Messages API na endpoint CodeI Lab – oba protokoly sdílejí stejné účtování a kredit. Nástroj se jedním příkazem (curl setup.sh) nakonfiguruje pro Claude Code, Codex CLI nebo OpenCode, a stejnou base URL lze použít i v Cursoru, Continue, VS Code nebo JetBrains. Ceny jsou podle webu nastaveny jako zlomek oficiálních sazeb za token: například vstup u gpt-6.1-terra stojí 1 USD a výstup 5 USD za milion tokenů, u gpt-6-astra je to 10 a 50 USD za milion tokenů. Nabízené plány jsou Trial za 3 USD (jednorázově, 30 USD kreditu, platnost 7 dní), Plus za 9,90 USD měsíčně (100 USD kreditu), Pro za 39,90 USD měsíčně (500 USD kreditu) a Ultra za 99,90 USD měsíčně (1 500 USD kreditu), přičemž nové účty mohou získat 30% slevu na první platbu. Bezplatná varianta podle dostupných informací není k dispozici – nejlevnější vstupní možností je zmíněný jednorázový Trial plán za 3 USD. Rozhraní webu je v angličtině, o open-source charakteru nástroje důkazy nic neuvádějí.
+Klíčové vlastnosti
+- Jedno API pro GPT-6 i GPT-5.6 modely
+- Kompatibilní s OpenAI i Anthropic protokolem
+- Jednopříkazové nastavení pro Claude Code, Codex CLI, OpenCode
+- Funguje i v Cursoru, Continue, VS Code, JetBrains
+Časté dotazy
+Co CodeI Lab vlastně nabízí?
+Je to třetí-stranová brána k GPT modelům (řady GPT-6 a GPT-5.6) pro kódovací agenty jako Claude Code, Codex CLI nebo OpenCode, dostupná přes jedno API kompatibilní s OpenAI i Anthropic protokolem.
+Kolik to stojí?
+Nejlevnější je jednorázový Trial za 3 USD (30 USD kreditu na 7 dní), dále měsíční plány Plus za 9,90 USD (100 USD kreditu), Pro za 39,90 USD (500 USD kreditu) a Ultra za 99,90 USD (1 500 USD kreditu); nové účty mohou získat 30% slevu na první platbu.
+Jak začít nástroj používat?
+Stačí spustit jeden příkaz (curl setup.sh), který nakonfiguruje Claude Code, Codex CLI nebo OpenCode, případně jen změnit base URL u existujícího OpenAI SDK či Anthropic klienta.
+Kategorie

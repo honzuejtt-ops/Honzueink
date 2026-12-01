@@ -1,0 +1,17 @@
+KimiSeek
+Jednotné API pro čínské AI modely DeepSeek, GLM, Qwen a Kimi s jedním API klíčem a fakturací v CNY – určeno pro vývojáře.
+O nástroji
+KimiSeek je API brána, která umožňuje přistupovat k předním čínským jazykovým modelům – DeepSeek V4 Pro, GLM-5.3 Flash, Qwen4 Max či Kimi K3 – pomocí jediného API klíče místo samostatných účtů a zůstatků pro každého poskytovatele. Rozhraní je kompatibilní s OpenAI, Anthropic Messages, Responses a Gemini endpointy (Gemini pouze textově), takže vývojáři mohou měnit modely bez přepisování integrace. Platforma nabízí transparentní účtování v čínských jüanech s přehledem sazeb za vstupní, cachovaný a výstupní tokeny pro jednotlivé modely, včetně rozdílných cen podle špičky a mimošpičkového provozu. Sledování spotřeby je dostupné podle dne, modelu a API klíče, autentizace je zajištěna hashováním a šifrovaným úložištěm klíčů s možností revokace. Neplatí se žádný měsíční ani platformní poplatek, kredit podle uvedených informací nevyprší. Nástroj momentálně nabízí 30% bonus při prvním dobití kreditu. Bezplatná verze není uvedena.
+Klíčové vlastnosti
+- Jeden API klíč pro DeepSeek, GLM, Qwen i Kimi
+- Kompatibilní s OpenAI, Anthropic i Gemini rozhraním
+- Fakturace v CNY s přehledem cen za model
+- Sledování spotřeby podle dne, modelu a klíče
+Časté dotazy
+Co KimiSeek umí?
+Jde o jednotnou API bránu k čínským jazykovým modelům DeepSeek, GLM, Qwen a Kimi, kterou lze používat přes jediný API klíč kompatibilní s OpenAI, Anthropic i Gemini rozhraním.
+Kolik KimiSeek stojí?
+Platí se pouze za skutečně využité tokeny podle sazeb jednotlivých modelů v CNY, bez měsíčního či platformního poplatku; při prvním dobití je bonus 30 % kreditu navíc.
+Pro koho je KimiSeek určen a jak začít?
+Nástroj je určen vývojářům, kteří chtějí přepínat mezi čínskými AI modely bez přepisování integrace – stačí založit účet, vygenerovat API klíč a napojit ho na existující OpenAI-kompatibilní kód.
+Kategorie

@@ -1,0 +1,17 @@
+Koinote
+Osobní znalostní knihovna v Markdownu, kterou mohou přes MCP bezpečně prohledávat, číst a upravovat i AI agenti.
+O nástroji
+Koinote je osobní znalostní knihovna dokumentů s podporou psaní v Markdownu – obsah se automaticky ukládá a zobrazuje v živém náhledu. Dokumenty lze organizovat do složek, vyhledávat podle názvu i obsahu a spravovat jejich verze; uživatelé s doživotním členstvím mohou navíc zapnout plnou historii verzí, přičemž bezpečnostní snímek poslední verze se uchovává i při jejím vypnutí. Nástroj umožňuje propojení s AI agenty přes protokol MCP – kompatibilní agenti jako Codex, Claude Code, OpenCode nebo OpenClaw mohou v rámci udělených práv prohledávat, číst a upravovat dokumenty pomocí tokenů s nastavitelnou platností a možností kdykoliv je odvolat. Každá úprava kontroluje revizi dokumentu, takže nedochází k tichému přepsání konfliktních změn. Volitelně lze využít i vestavěného AI asistenta pro psaní a organizaci, který funguje na bázi kreditů podle využití. Základní verze zahrnuje editaci, synchronizaci, hostování obrázků, export do formátů Markdown, HTML, DOCX a PDF a sdílení dokumentů pomocí odkazů jen pro čtení. Funkce MCP a vestavěný AI asistent jsou dostupné pouze s doživotním členstvím; k dispozici je také desktopová aplikace s podporou lokální práce a plně lokálním šifrovaným režimem, zatímco online agenti, cloudová synchronizace a publikování vyžadují cloudový režim.
+Klíčové vlastnosti
+- Živý Markdown náhled s automatickým ukládáním
+- Prohledávání a úpravy dokumentů přes MCP agenty
+- Tokeny pro přístup s platností a možností odvolání
+- Kontrola revizí proti tichému přepsání změn
+Časté dotazy
+Co Koinote umí?
+Jde o osobní znalostní knihovnu v Markdownu s automatickým ukládáním, živým náhledem, organizací do složek a vyhledáváním. Přes protokol MCP mohou dokumenty bezpečně prohledávat, číst a upravovat i AI agenti jako Codex nebo Claude Code.
+Kolik Koinote stojí?
+Základní verze s editací, synchronizací, hostováním obrázků a exporty je zdarma. Funkce MCP, vestavěný AI asistent a plná historie verzí vyžadují doživotní členství.
+Pro koho je Koinote a jak začít?
+Hodí se pro ty, kdo chtějí propojit psaní poznámek s AI agenty v rámci svého pracovního postupu. Stačí si vytvořit účet, začít psát a případně stáhnout desktopovou aplikaci pro lokální práci.
+Kategorie

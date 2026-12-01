@@ -1,0 +1,17 @@
+AI in IDE
+API brána pro přístup k modelům Claude, GPT, Gemini, Grok a DeepSeek, určená pro vývojáře, kteří ji napojí na vlastní editor či CLI.
+O nástroji
+AI in IDE je nezávislá API brána třetí strany, která prodává přístup k modelům Claude, GPT, Gemini, Grok a DeepSeek formou kvóty. Nástroj sám o sobě neupravuje kód ani neslouží jako editor – uživatel si do klientů jako Claude Code, Cursor nebo VS Code nastaví base URL a API klíč podle návodů na webu, a veškerou editaci a agentní funkce zajišťuje už zvolený klient. Služba nabízí předplatné s měsíční kvótou (např. tarif Lite za 12,99 $/měsíc se 125 $ kvóty, tarif Pro za 69,99 $/měsíc s 625 $ kvóty) i jednorázové dobití kreditu v rozmezí 62,5–2500 $. Jednotlivé API klíče jsou rozdělené do kanálů podle modelu (např. AWSQ a CCMAX pro Claude, Codex pro GPT, vlastní kanály pro Gemini, Grok a DeepSeek), přičemž každý kanál určuje protokol a dostupné modely a účet si lze nastavit, zda se nejdříve čerpá kvóta z předplatného, nebo z dobitého kreditu.
+Klíčové vlastnosti
+- API brána pro Claude, GPT, Gemini, Grok a DeepSeek
+- kanály podle modelu (AWSQ, CCMAX, Codex aj.)
+- nastavitelné pořadí čerpání kvóty a kreditu
+- jednorázové dobití kreditu 62,5–2500 $
+Časté dotazy
+Co přesně AI in IDE dělá?
+Je to API brána třetí strany, která prodává přístup k modelům Claude, GPT, Gemini, Grok a DeepSeek formou kvóty. Samotné úpravy kódu ani agentní funkce nezajišťuje – to dělá klient, který si k bráně připojíte (např. Claude Code, Cursor nebo VS Code).
+Kolik to stojí?
+Nabízí tarify s měsíční kvótou, např. Lite za 12,99 $/měsíc se 125 $ kvóty nebo Pro za 69,99 $/měsíc s 625 $ kvóty, a dále jednorázové dobití kreditu v rozmezí 62,5–2500 $.
+Pro koho je nástroj a jak začít?
+Je určen vývojářům, kteří chtějí v editoru či CLI používat API jednotlivých modelů. Stačí si koupit předplatné nebo dobít kredit, vytvořit API klíč pro odpovídající kanál (podle modelu) a zadat base URL a klíč do svého klienta podle návodu na webu.
+Kategorie

@@ -1,0 +1,17 @@
+Macswarm
+Cloudové macOS prostředí pro AI kódovací agenty Claude Code a Codex s Xcode a iOS simulátory, účtované za Pod-hodinu.
+O nástroji
+Macswarm poskytuje cloudová macOS prostředí (Pody) běžící na Apple silicon, určená pro AI kódovací agenty jako Claude Code a Codex. Každý Pod obsahuje nejnovější Xcode, iOS simulátory a nástroj XcodeBuildMCP, takže agent může sestavit aplikaci, spustit ji v simulátoru, projít obrazovky, číst logy a pořizovat screenshoty, které následně přiloží k pull requestu. Jeden Pod patří jednomu vývojáři a sdílejí ho jeho agenti ve více git worktree, přičemž build fronta typicky zvládá 2 až 3 aktivní agenty současně. Účtování probíhá podle Pod-hodin, měřeno po sekundách, bez poplatků za jednotlivé agenty. Pod je automaticky zrušen deset minut po skončení poslední relace a tento čas se také účtuje. Nástroj nabízí 3 Pod-hodiny zdarma po registraci, dále placený tarif Pro od 99 dolarů měsíčně s sazbou 0,40 dolaru za extra Pod-hodinu. Servery běží v EU (Nizozemsko) nebo v USA a podporuje napojení přes Claude Team/Enterprise prostředí nebo OpenAI Agents API webhook.
+Klíčové vlastnosti
+- Cloudové macOS Pody na Apple silicon s nejnovějším Xcode
+- Předinstalované iOS simulátory a nástroj XcodeBuildMCP
+- Build fronta zvládá 2–3 současně aktivní agenty
+- Automatické smazání Podu 10 minut po poslední relaci
+Časté dotazy
+Co přesně Macswarm umožňuje AI agentům dělat?
+Agent (Claude Code nebo Codex) může v cloudovém macOS Podu sestavit iOS aplikaci, spustit ji v simulátoru, projít obrazovky, číst logy a pořídit screenshoty, které pak přiloží k pull requestu.
+Kolik Macswarm stojí?
+Po registraci jsou k dispozici 3 Pod-hodiny zdarma, poté placený tarif Pro od 99 dolarů měsíčně se sazbou 0,40 dolaru za každou další Pod-hodinu, účtovanou po sekundách.
+Jak se s Macswarm začíná a pro koho je určený?
+Je určený pro vývojáře používající AI kódovací agenty Claude Code nebo Codex – stačí napojit prostředí přes Claude Team/Enterprise klíč nebo OpenAI Agents API webhook a spustit relaci z nástrojů, které už používáte.
+Kategorie

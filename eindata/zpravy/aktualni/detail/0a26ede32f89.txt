@@ -1,0 +1,17 @@
+TodoNote
+TodoNote je webová aplikace spojující úkoly a poznámky na jedné nástěnce – každý úkol lze otevřít a psát do něj jako do stránky.
+O nástroji
+TodoNote funguje jako nástěnka úkolů rozdělená do sloupců (Dnes, Zítra, Příští týden, Příštích 30/90 dní), kam uživatel přidává jednotlivé to-dos – ať jde o telefonát klientovi, prostudování tématu nebo nápad k promyšlení. Do každého úkolu lze psát přímo: zapisovat poznámky, vkládat odkazy a ukládat výpisky, takže se k rozpracované práci lze kdykoli vrátit tam, kde uživatel skončil. Zvláštností aplikace je propojení úkolů s poznámkami přes tagy: když je úkol označen štítkem (např. „Product“ nebo „Customer research“), objeví se i v samostatném zobrazení poznámek daného tagu. Osobní znalostní báze tak průběžně vzniká z běžné práce na úkolech bez nutnosti vést si poznámky zvlášť. Nástěnka dále nabízí organizaci do projektů a oblastí (Areas), archiv, přehled dokončených úkolů a koš. Z dokladů vyplývá, že existuje bezplatná varianta („Start for free“) a je k dispozici i aplikace ke stažení. Rozhraní je v angličtině, o API ani open source zdroji nejsou žádné zmínky.
+Klíčové vlastnosti
+- Nástěnka úkolů rozdělená do sloupců podle termínu
+- Psaní poznámek, odkazů a výpisků přímo do úkolu
+- Propojení úkolů s poznámkami pomocí tagů
+- Organizace do projektů a oblastí (Areas)
+Časté dotazy
+Co TodoNote umí?
+Spojuje úkoly a poznámky na jedné nástěnce – úkoly jsou rozdělené do sloupců podle termínu (Dnes, Zítra, Příští týden…) a do každého úkolu lze psát jako do stránky, vkládat odkazy i poznámky.
+Kolik TodoNote stojí?
+Aplikace nabízí bezplatnou variantu („Start for free“), podrobný ceník placených funkcí ale z dostupných podkladů nevyplývá.
+Pro koho je TodoNote a jak začít?
+Hodí se pro každého, kdo chce sledovat úkoly i poznámky na jednom místě – stačí kliknout na „Start for free“ na webu nebo stáhnout aplikaci.
+Kategorie

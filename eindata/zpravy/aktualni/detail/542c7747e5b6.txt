@@ -1,0 +1,19 @@
+Kessler
+Hudební přehrávač a správce hudební knihovny napsaný v jazyce Rust. Kromě přehrávání lokálních hudebních souborů ve formátech MP3, AAC, FLAC, OGG, WAV nebo AIFF nabízí také internetová rádia, podcasty a synchronizaci hudby s klasickými přehrávači Apple iPod až do generace 5.5G. Podporuje bezeztrátové přehrávání bez mezer mezi skladbami, ekvalizér, správu playlistů, automatické doplňování metadat a zobrazování textů písní.
+Zajímavostí je důraz na ovládání klávesnicí – prakticky všechny funkce mají vlastní klávesové zkratky, takže aplikaci lze používat bez myši. Nechybí ani integrace Last.fm, více než 50 barevných schémat a podpora tmavého režimu.
+github.com/radiorauschen/kessler, 1.5.429
+WinGit
+Desktopový klient pro správu verzovacích systémů Git, který se snaží zpřístupnit běžné operace bez nutnosti používat příkazový řádek. Nabízí přehledné grafické zobrazení historie projektu včetně větví a slučování, porovnávání změn v souborech vedle sebe se zvýrazněním rozdílů a správu připravovaných změn před vytvořením commitu.
+Umožňuje také vytvářet a slučovat větve, provádět operace commit, push a pull nebo spravovat více repozitářů z jednoho okna. Nechybí světlý a tmavý motiv, vyhledávání v rozdílech ani vícejazyčné rozhraní včetně češtiny. Aplikace je dostupná pro Linux a Windows, verze pro macOS je zatím plánována.
+wgit.cz, 0.4.2
+Pabaru
+PAper BAckup in RUst je multiplatformní nástroj pro zálohování souborů a celých adresářů na obyčejný papír. Data převádí do husté mřížky teček, kterou lze vytisknout a později obnovit pomocí naskenovaného dokumentu. Aplikace nabízí grafické rozhraní i příkazový řádek a podporuje Windows, macOS a Linux.
+Využívá vlastní otevřený formát s kompresí Zstandard, kontrolními součty BLAKE3, volitelným šifrováním a dvojúrovňovou opravou chyb, která umožňuje obnovit data i z poškozených nebo neúplných skenů. Zajímavostí je automatické rozpoznávání otočení a zrcadlení stránek, takže při obnově nezáleží ani na jejich pořadí.
+Zálohy lze ukládat jako PDF nebo PNG a následně obnovovat z běžných obrazových formátů. Projekt klade důraz také na soukromí, proto na vytištěných stránkách nejsou uvedeny původní názvy souborů ani jejich absolutní cesty.
+github.com/j3corre/pabaru, 0.3.2
+Klacks
+Systém pro plánování směn a organizaci pracovních týmů, určený především menším firmám, nemocnicím, pečovatelským službám a dalším provozům s nepravidelnou pracovní dobou. Umožňuje automaticky sestavovat pracovní rozvrhy podle dostupnosti zaměstnanců, jejich kvalifikace a zákonných požadavků na odpočinek. Součástí je plánování tras pro mobilní pracovníky, správa svátků a pracovních pravidel podle jednotlivých zemí či regionů.
+Zajímavostí je integrovaný AI asistent Klacksy, se kterým lze komunikovat běžným jazykem, a zadávat mu například změny směn nebo kontrolu dostupnosti zaměstnanců. Podporuje cloudové jazykové modely i lokální AI a umožňuje nastavit úroveň jeho oprávnění. Lze jej provozovat na vlastním serveru prostřednictvím Dockeru a využívá databázi PostgreSQL.
+klacks-software.ch, 1.0.86
+Blbinka
+Jako kluci jsme zvonili sousedům na zvonky a utekli. Dnes mají děti umělou inteligenci.

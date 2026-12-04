@@ -1,0 +1,16 @@
+Vyšetřování nezávislé neziskové londýnské organizace The Bureau of Investigative Journalism (TBIJ) odhalilo smyšlené případy, neexistující právní předpisy i svědecké výpovědi vytvořené pomocí chatbotů.
+Problémy se přitom netýkaly pouze lidí, kteří se před soudem zastupovali sami, ale také zkušených právníků, policistů nebo státních zástupců, upozorňuje server The Guardian.
+Jedním z nejvýraznějších případů byl spor u vrchního soudu mezi dvěma daňovými právníky, v němž soudce kritizoval „nepřijatelné“ využití generativní AI. Předložené právní argumenty obsahovaly odkazy na neexistující soudní rozhodnutí.
+V jiném řízení týkajícím se sporu dvou nigerijských ropných společností v hodnotě 21 milionů dolarů (468 milionů korun) advokát argumentoval rozsudkem, který si umělá inteligence zcela vymyslela. Soudce následně varoval před nebezpečím spoléhání se na výstupy AI bez jejich důkladného ověření.
+Dojemnější výpovědi pod taktovkou AI
+Zvláštní pozornost vzbudil případ těžkého ublížení na zdraví. Týkal se muže z Derbyshire, který se po násilném vniknutí do domu dostal do konfliktu s matkou svých dětí a dalšími osobami. Vyhrožoval jim kuchyňským nožem a při následném útěku ublížil policistovi.
+Policista vyšetřující případ podle zjištění využil AI asistenta od Microsoftu k přípravě osobního prohlášení oběti. Vložil do něj přepis výslechů matky dětí a požádal jej o vytvoření co nejdojemnější výpovědi, která by pomohla ovlivnit výši trestu.
+Pachatel nakonec za své jednání dostal čtyřletý trest odnětí svobody, proti němuž se následně odvolal. Odvolací soud jeho žádost zamítl, zároveň ale kritizoval postup policisty, který byl následně odvolán ze služby.
+Ztráta schopnosti ověřovat informace
+Na rostoucí počet podobných případů upozorňují také představitelé britské právnické profese. Nekontrolované používání generativní AI může soudní řízení paradoxně ještě více zatěžovat.
+„Místo tří stránek od právníka založených na lidském úsudku dostanete 60 stránek nesouvislého textu od umělé inteligence,“ upozornil Brett Dixon, prezident sdružení právníků Law Society.
+„Nebezpečí nespočívá pouze v tom, že stroj dá nesprávnou odpověď. Větším dlouhodobým nebezpečím je, že lidé postupně ztratí schopnost rozpoznat, zda stroj dal nesprávnou odpověď,“ znějí další připomínky od nejvyššího soudu.
+Problémy se objevují i u zkušených právníků
+Zneužití nebo nesprávné využití AI se neomezuje pouze na osoby bez právního vzdělání. V jednom z případů zjistil zkušený insolvenční soudce Mark Mullen, že mladší advokát při právní rešerši využil chatbota, od něhož následně převzal smyšlenou citaci údajného zákona.
+Soudce při prověřování případu prozkoumal také záznamy komunikace s chatbotem. Zjistil, že nástroj vytvořil zcela nesmyslnou informaci. Ve svém rozhodnutí proto varoval, že umělá inteligence může být naprosto nespolehlivá.
+Podobné pochybení se objevilo také u britské státní prokuratury. Jeden z jejích právníků citoval fiktivní právní precedens, který vytvořila umělá inteligence. Případ znovu otevřel otázku, zda právní instituce dostatečně kontrolují používání těchto nástrojů při přípravě soudních podání.

@@ -1,0 +1,14 @@
+Kdo si pořídil nový notebook nebo mobil jen se zdířkou USB-C, často brzy zjistí, že starší flash disky, myš, klávesnice nebo další příslušenství se širokou koncovkou USB-A do nich nepasují. Sada dvou redukcí Sitecom z Actionu nabízí řešení za pár desítek korun, jenže u některých zapojení má svá pravidla.
+Co sada zvládne a kde narazí
+Obě redukce v balení pracují podle specifikací se standardem USB 3.2 Gen 1 (až 5 Gb/s), tedy s maximální přenosovou rychlostí známou ze staršího označení USB 3.0. V praxi ale rychlost vždy omezí nejpomalejší článek – třeba starší flash disk, kabel nebo pomalejší port.
+- USB-C na USB-A: Připojí flash disk, myš, klávesnici či jiné příslušenství s klasickým USB-A k notebooku s USB-C nebo k mobilu, pokud telefon podporuje funkci USB OTG.
+- USB-A na USB-C: Umožní zapojit novější příslušenství s USB-C do staršího počítače nebo nabíječky se širokým portem USB-A.
+- Hlavní omezení: Redukce nepřenesou obraz na externí monitor a maximální nabíjecí výkon končí u 15 W – notebook přes ně tedy rychle nedobijete.
+Pozor na mobil i na směr zapojení
+U notebooku redukce fungují hned po zapojení. U mobilu s Androidem záleží na podpoře USB OTG (u novějších modelů bývá běžná, ověřit se dá v nastavení, u výrobce nebo přes aplikaci USB OTG Checker). Pokud telefon připojený flash disk nenačte, bývá častou příčinou souborový systém – například Xiaomi uvádí jako první podmínku jediný oddíl ve formátu FAT32 (přeformátování ale smaže všechna data, proto je nejdřív zálohujte). Před vytažením disku navíc vždy použijte volbu Vysunout.
+U redukce se zdířkou USB-C platí přísné pravidlo: používejte ji jen jedním směrem a nikdy nedávejte stejnou redukci na oba konce kabelu. Propojili byste tak dva porty USB-A proti sobě, což specifikace USB-C nepovoluje jako potenciálně nebezpečné.
+Srovnání s Alzou a Datartem: rozdíl je znát
+V běžných e-shopech se redukce obvykle prodávají po jednom kusu a vycházejí výrazně dráž:
+Kdo by si chtěl v e-shopu pořídit dvojici redukcí pro oba směry, zaplatí řádově stovky korun – například kombinace vybraných kusů na Alze vyšla při srovnání na 298 Kč a v Datartu stojí obě varianty FIXED po 199 Kč za kus. Sada Sitecom z Actionu tak za 68,30 Kč vychází jako levná alternativa, navíc s 36měsíční zárukou uváděnou výrobcem (dostupnost se ale může lišit podle konkrétní prodejny).
+Vyplatí se?
+Jako levná rezerva do tašky k mobilu i notebooku na běžné příslušenství a přenos dat dává velký smysl – v prodejnách Action bývá v regálu s multimédii. Pokud ale potřebujete připojit monitor, rychle nabíjet notebook nebo teprve kupujete nový disk, vyplatí se zvolit rovnou jiné řešení.

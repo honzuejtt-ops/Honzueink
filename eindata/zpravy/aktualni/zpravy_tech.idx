@@ -1,1 +1,1 @@
-|T|Žádné zprávy|D||P|Nebyly nalezeny.|X|Zkuste to později.|E|
+|T|Kritická díra v linuxovém jádře: útočník na dálku obejde firewall. Rizikem jsou servery i NASy|D|05.12.2026 08:00|P|Přes dvacet let má linuxové jádro chybu, která umožňuje podvrhnout komunikaci prostřednictvím IPv6. Opravu zatím implementoval jen Red Hat, do Ubuntu ...|M|Cnews|L|1645|X|35f3244ac031|E|

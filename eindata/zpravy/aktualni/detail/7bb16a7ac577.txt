@@ -1,0 +1,24 @@
+Ojetinu prověříte zdarma, státní web ukáže kilometry z českých STK
+Kdo vybírá ojeté auto, uvidí na webu ministerstva dopravy stavy tachometru zapsané při technických prohlídkách. Stačí mu k tomu sedmnáctimístný kód vozu, kterému se říká VIN. Služba je bezplatná a přihlašovat se k ní nemusí.
+Redakce Deníku si hledání v lednu 2022 vyzkoušela a od zadání adresy po výsledek jí to nezabralo víc než dvě minuty. Kupující si tak ještě před cestou za prodávajícím může v klidu doma ověřit, jestli kilometry mezi jednotlivými prohlídkami jen přibývaly.
+Sedmnáct znaků a opsaný obrázek
+Na adrese kontrolatachometru.cz se do políčka vepíše VIN, které má 17 znaků, a pod ním se opíše kód z obrázku. Po potvrzení se objeví zaznamenané stavy počítadla ujetých kilometrů. Ministerstvo dopravy stránky spustilo začátkem ledna 2015.
+Původně ukazovaly jen kilometry. Koncem roku 2021 ministerstvo oznámilo, že přidá i údaje z protokolu technické kontroly, hlavně nalezené závady, informovala tehdy ČTK.
+Co výpis prozradí a co už ne
+Čísla na webu zapsali technici na stanicích technické kontroly a na stanicích měření emisí. Jde tedy o historii, ne o dnešní stav. Sám web upozorňuje, že údaje nemusí odpovídat tomu, kolik má auto najeto právě teď. Při spuštění šlo dohledat údaje od roku 2008.
+Mezi záznamy jsou navíc přirozené mezery. Nové osobní auto jede na první technickou prohlídku po čtyřech letech od registrace a potom pravidelně co dva roky. Poslední zápis tak může být klidně dva roky starý a za tu dobu auto mohlo ujet pořádný kus cesty.
+Výpis pochází z prohlídek na českých stanicích. Co se s autem dělo dřív v cizině, z něj nevyčtete. V reportáži ČT24 v roce 2018 zaznělo, že u dovezeného vozu nepomůže ani kontrola na STK, pokud s tachometrem někdo manipuloval v zahraničí.
+💡 Zajímavost: Když redakce Deníku web zkoušela na autě starém 16 let, ukázal záznamy až do roku 2009, kdy vůz jel na svou úplně první technickou prohlídku.
+Když kilometry ubudou, ptejte se na protokol
+Stav tachometru se podle zákona o provozu vozidel měnit nesmí. Jedinou výjimkou je oprava nebo výměna počítadla. Kdo takovou opravu udělá, vystaví o ní protokol. Provozovatel auta ho pak předá stanici technické kontroly při nejbližší evidenční kontrole, tedy při úředním ověření údajů o voze. V protokolu je mimo jiné stav kilometrů před zásahem i po něm, datum a důvod opravy. Tato povinnost platí od října 2018.
+Když tedy číslo ve výpisu po tomto datu klesne, nemusí jít hned o podvod. Tachometr se mohl měnit a o tom má existovat papír. Stačí se na něj prodávajícího slušně zeptat. U staršího poklesu takový doklad existovat nemusí. Naopak ani čísla, která jen rostou, nejsou zárukou.
+Na poklesy si dávají pozor i samotné stanice. Od října 2018 porovnávají stav kilometrů s předchozí prohlídkou, a pokud je nový nižší, chtějí doklad o výměně tachometru, popsala tehdy ČT24. Za nedovolenou změnu stavu tachometru může člověk podle zákona dostat pokutu až 500 000 korun.
+S výpisem k prodávajícímu
+Nejjednodušší je požádat o VIN hned při první domluvě, ještě než se vydáte auto prohlédnout. Na webu pak projdete, jestli kilometry od prohlídky k prohlídce jen rostou. Když ano, máte v ruce další kousek jistoty, že čísla na tachometru sedí s historií auta.
+Pokud některý údaj po říjnu 2018 klesne, poproste o protokol o opravě nebo výměně počítadla, ve kterém musí být vidět stav před zásahem i po něm. U vozu dovezeného ze zahraničí počítejte s tím, že výpis začíná až prvními prohlídkami v Česku.
+Ověřeno z:
+- Ministerstvo dopravy – web Kontrola tachometru (stav k 1. 12. 2026)
+- Zákon č. 56/2001 Sb., o podmínkách provozu vozidel (znění pro rok 2026)
+- Český rozhlas Vysočina – spuštění databáze (2. 1. 2015)
+- Deník – test webu (9. 1. 2022)
+- ČT24 – kontrola stočených tachometrů na STK (1. 10. 2018)

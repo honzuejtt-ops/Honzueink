@@ -1,0 +1,55 @@
+Koncem listopadu 2026 jsem na Bazoši koupil použitý 5G router. Jakmile dorazil, připojil jsem se přes SSH, abych zjistil, co na něm běží, a všiml si, že už je připojený do cizí sítě Tailscale. Byl nastavený jako exit node, do sítě propagoval moji domácí LAN (192.168.1.0/24) jako subnet route a měl vypnutou expiraci klíče. Název uzlu v daném tailnetu zněl telstra-black- následovaný mým příjmením.
+Co se dozvíte v článku
+Uzel vznikl 25. listopadu ve 13:59 českého času, tedy v den, kdy jsem prodejci poprvé napsal přes Bazoš, ještě celý den předtím, než jsme se vůbec domluvili na koupi.
+Níže shrnuji, na co jsem narazil (včetně root shellu bez hesla na všech rozhraních) a jak si router zkontrolovat, pokud jste podobný kus koupili. V druhém díle popisuji, jak jsem z něj všechno smazal a naportoval na desku linuxové jádro 6.12 s OpenWrt 25.12. Původní anglickou verzi s kompletními výpisy najdete na blog.euhe.eu.
+Hardware a nákup
+Telstra 5G Modem 2 (Arcadyan AW1000 Ultra) je australský operátorský router se SoC MediaTek T750 (MT6890), 5G modemem Fibocom FG360, dvěma Wi-Fi 6 kartami MT7915, 2,5G WAN, 4portovým switchem a 16 GB eMMC. Po Evropě se přeprodává jako „odblokovaný“ 5G router s upraveným OpenWrt 19.07.7 (Linux 4.19.190), rootem na SSH a doladěním pro lokálního operátora (v mém případě O2 Connect).
+Na inzerát jsem odpověděl 25. listopadu (formulář Bazoše předá prodejci jméno a e-mail). Další den jsme se domluvili na černé verzi „V2“ za 160 eur (asi 4 000 Kč) plus 500 Kč za úpravu pro O2 Connect a blíž nevysvětlené „záložní řešení“. Zpětně z jeho e-mailu z 26. listopadu (16:37) zaujme tahle věta (přeloženo ze slovenštiny):
+
+Na vyžádání můžu nastavit prakticky cokoliv dalšího, protože router podporuje instalaci různých OpenWrt balíčků, od blokování reklam až po vlastní VPN běžící přímo na routeru.
+Podle časových razítek na routeru na něm v tu chvíli VPN do jeho sítě běžela už 27 hodin. Balík dorazil 30. listopadu.
+První kontrola: Tailscale na moje jméno
+Na každém OpenWrt nejdřív udělám kompletní read-only zálohu všech 52 eMMC oddílů přes dd s ověřením SHA-256 a pak procházím běžící služby. Večer jsem si vytáhl výstup z tailscale status --json  a tailscale debug prefs (e-mail a DNS sufix jsou záměrně odstraněné):
+BackendState:         Running
+CurrentTailnet.Name:  [gmailová adresa]
+Self.HostName:        5G_modem_Gen2
+Self.DNSName:         telstra-black-[moje příjmení].tail[xxxxxx].ts.net.
+Self.TailscaleIPs[0]: 100.88.10.118
+Self.Online:          True
+Self.Created:         2026-11-25T12:59:03.571039145Z   (13:59:03 CET)
+Self.AllowedIPs:      100.88.10.118/32, 192.168.1.0/24, 0.0.0.0/0, ::/0
+Self.ExitNodeOption:  True
+Self.KeyExpiry:       None
+AutoUpdate:           Check: true, Apply: true
+Tohle nebylo žádné zapomenuté testovací přihlášení:
+- Výchozí hostname je 5G_modem_Gen2. Někdo musel v administračním rozhraní Tailscale ručně napsat telstra-black-[moje příjmení].
+- AdvertiseRoutes: 192.168.1.0/24 zpřístupňuje celou moji domácí LAN komukoli v tom tailnetu.
+- 0.0.0.0/0, ::/0 se schváleným ExitNodeOption: True dělá z routeru exit node, takže cizí provoz může odcházet přes moji SIM a mobilní IP.
+- KeyExpiry: None vypíná výchozí 180denní expiraci a AutoUpdate klienta tiše udržuje funkčního.
+Časová razítka v overlayi rekonstruují 25. listopad po minutách: ve 13:49 vznikl nový SSH host klíč, ve 13:53 se do /usr/bin/tailscale zapsala UPX binárka Tailscale 1.98.2, ve 13:54 se povolila po bootu (S80tailscale) a ve 13:59 se uzel připojil do tailnetu. 27. listopadu v 07:43 ještě u prodejce obnovil mapu relayů před odesláním.
+Nebyl to jen můj kus
+V tom samém tailnetu bylo sedm dalších zařízení. Vedle běžných telefonů a PC tam byly tři další online routery, všechny jako exit node: telstra,openwrt a testra-black-[jiné příjmení] (hostname 5G_modem_Gen2, vytvořeno 7. listopadu 2026). Překlep testra znovu potvrzuje ruční zadání.
+Když jsem se prodejce zeptal, co tam Tailscale s mým příjmením dělá, odepsal: „Cože? Jaký Tailscale?? Zaprvé to není můj e-mail a zadruhé když někomu píšete, tak se nejdřív pozdraví ;-) V tom DNS jméně vidím [moje příjmení], ale ne celé jméno. Hlavně ať vám to dál funguje.“ Po poslání přesného časového razítka z 25. listopadu 13:59 už neodepsal.
+Jestli někdo přístup reálně použil, z lokálních logů nepoznám. Počítadla firewallu pokrývala jen 44 minut od posledního restartu a ukázala nulu na ts-forward, historii zná jen vlastník tailnetu. Jednoznačné ale je, co konfigurace dovolovala.
+Co dalšího bylo ve firmwaru
+Offline analýza zálohy ukázala, že problém nebyl jen v prodejcově Tailscale. Přeprodávané kusy běží na silně upraveném obrazu Fibocom/Arcadyan a nelze rozlišit, co přidal konkrétní prodejce a co autor „odblokovaného“ základu.
+Root bez hesla na portu 23: /etc/init.d/telnetd je zapnutý přímo v read-only SquashFS a spouští telnetd -F -l /bin/ash na :::23 (všechna rozhraní). Kdokoliv na Wi-Fi tak má okamžitě roota. Navíc první pravidlo v INPUT (-A ts-input -i tailscale0 -j ACCEPT) pouští veškerý provoz z Tailscale, takže kdokoliv v tom tailnetu mohl spustit telnet 100.88.10.118 a dostat root shell bez hesla. Na všech rozhraních naslouchaly i atcid (17171),modem_webapi (10240) a testovací agenti wfa_dut (8000, 8080).
+Upravené jádro s boot-loop kontrolou a DRM: porovnání jádra z 20. dubna 2026 proti čistému Fibocomu odhalilo dva zámky. Hned po připojení rootfs jádro kontroluje existenci /bin/modem_status; když chybí, zacyklí se v nekonečném restartu (čisté OpenWrt tak nenabootuje). K tomu ověřuje RSA aktivaci v proinfo  svázanou se sériovým číslem čipu a bez ní router po zhruba 5 minutách restartuje. Jaderný spyware jsem nenašel, jde o DRM přeprodávaného firmwaru. Čtyři binárky v uživatelském prostoru (modem_status, modem_webapi, tailscaled, xray) jsou zabalené packerem  HNXYWIFI.
+Háčky pro vzdálené skripty a balast: skript /etc/init.d/arc_antenna_switch obsahoval konfiguraci pro hodinové stahování a spouštění back.sh z veřejného githubového repozitáře HNXYWIFI/test4 (v mém buildu neaktivní, ale připravené). V read-only obrazu bylo navíc zapečeno OpenClash, PassWall/PassWall2, SSR-Plus, xray, hysteria, kcptun, Tailscale (takže přežije i tovární reset),3ginfo-lite s webovým přepisem IMEI, přeposílání SMS a  adbd.
+Nebezpečné tovární skripty a falešný secure boot: /sbin/firstboot_full maže IMEI a RF kalibraci, tovární sysupgrade přepisuje bootloadery mezi A/B sloty a všechny podepsané obrazy používají veřejné testovací SDK klíče MediaTeku (boot ROM má stejně  sbc_en = 0).
+Jak si router zkontrolovat
+Ještě ten večer jsem uložil a zahashoval důkazy, vypnul Tailscale i telnet a rozhodl se původní firmware kompletně nahradit vlastním portem linuxového jádra 6.12 s OpenWrt 25.12 (kód je v dpusta/telstra-5g-modem-2).
+Pokud jste si Telstra 5G Modem 2 (nebo jiný odblokovaný kus) koupili z druhé ruky, připojte se přes SSH a zkontrolujte:
+# Tailscale a další tunely
+tailscale status 2>/dev/null; ls -la /etc/tailscale /overlay/upper/etc/tailscale 2>/dev/null
+ps w | grep -E '[t]ailscale|[z]erotier|[w]ireguard|[f]rp|[x]ray'
+# Root telnet bez hesla na portu 23 a SSH klíče
+netstat -tlnp | grep -E ':23 '
+ls -la /etc/rc.d/ | grep -i telnet
+cat /etc/dropbear/authorized_keys 2>/dev/null
+Pokud najdete cizí Tailscale, uložte si výstupy a služby vypněte:
+tailscale logout
+/etc/init.d/tailscale stop; /etc/init.d/tailscale disable
+/etc/init.d/telnetd stop;   /etc/init.d/telnetd disable
+passwd
+To ale jen zavře známé dveře, skutečným řešením je kompletně vyměnit firmware. Před jakýmkoli flashováním si přečtěte FINDINGS.md, protože pro tohle zařízení neexistuje ověřená obnova přes USB. Jak celý port na linuxové jádro 6.12 a OpenWrt 25.12 probíhal, popíšu v druhém článku.

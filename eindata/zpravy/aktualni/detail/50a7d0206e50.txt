@@ -1,0 +1,49 @@
+Zdeněk Bruna pracuje deset let jako technický ředitel sdružení CZ.NIC a je zodpovědný zejména za provoz a rozvoj registru doménových jmen a moje ID. CZ.NIC se v poslední době intenzivně zabývá technickou částí přechodu služeb státu pod jednotnou doménu gov.cz.
+Proč by vlastně všechny služby státu měly přejít pod jednotnou doménu?
+Cílů je celá řada. Jedním z těch hlavních je zvýšení bezpečnosti provozu státních domén. Pro laickou veřejnost bude důležitá rozeznatelnost státních webů od těch nestátních. Pak jsou tu i procesní věci. Zřídit novou doménu pod gov.cz je jistě procesně jednodušší a přehlednější, než tomu bylo dřív, když se registrovaly domény všude možně.
+Dalším možným důvodem jsou úspory, protože budovat robustní DNS infrastrukturu určitě není v silách každého úřadu.
+Co se mění pro běžného občana a proč by to pro něj mělo být důležité?
+Nejznámějším příkladem je zřejmě prodej dálničních známek. Velká část občanů se potkala s tím, že minimálně navštívila falešné stránky s prodejem dálničních známek. V lepším případě dostali známku s příplatkem, v horším nedostali žádnou a jenom zaplatili. Web edalnice.gov.cz je určitě dobrý příklad toho, kdy to občanovi pomůže.
+Samozřejmě pokud vůbec ví, že doména gov.cz existuje. To si myslím, že je ještě slabší část celého příběhu. Myslím si, že by stát měl do marketingu gov.cz ještě trochu investovat, aby se povědomí u opravdu laických uživatelů ještě zvýšilo.
+Rozhovor si můžete pustit i jako podcast přímo zde:
+Pro koho je přesně nová doména určena?
+Budu citovat a možná nešikovně: Gov.cz je určen primárně pro ústřední orgány státní správy a jejich podřízené organizace. Pak jsou tam nějaké další detaily, které umožňují, aby tam byly i další organizace a nebo naopak negativně vymezují, že by tam být neměly. Běžný občan asi ministerstvo rozliší, to je možná ten správní úřad. Ale co třeba obce? Ty jsou dobrým příkladem toho, co by se na gov.cz migrovat nemělo. Ale pro občana to může být matoucí, protože pro něj to je také stát.
+U obcí je vlastně stejná situace. Každá obec si divoce registrovala různé domény na různých doménách prvního řádu. Někdo má EU, někdo CZ, někdo něco úplně jiného. Nestálo by to taky za řešení?
+Já sám mám ve své obci doménu v COM, protože CZ je obsazený někým komerčním.
+Takže možná to je námět na další podobný projekt?
+Určitě ano. Asi by nebylo vhodné míchat to do gov.cz, to už by byl velký zmatek, ale samozřejmě domén druhého řádu, které by se na to daly použít, je celá řada.
+Jednotná doména tedy pro občana znamená, že je skutečně třeba na webu ministerstva?
+Přesně tak. Je to obrana proti phishingu, spoofingu a podobným nekalým praktikám, které se reálně vyskytují a budou se vyskytovat dál. Měla by ale poklesnout jejich účinnost nebo možná i množství, protože se budou hůř dělat.
+Kolik domén už pod gov.cz v současné chvíli je?
+Seznam je uzavřený a není veřejný, stejně jako u domény CZ. Řádově se bavíme o pěti stovkách domén, které jsou pod gov.cz. Za poslední rok jich přibyla asi stovka. Je to živý organismus, přibývají nové domény.
+Kolik by jich mělo být po dokončení nějaké fáze?
+To je podle mě hrozně těžká otázka, protože v pravidlech je řada doporučení třeba pro organizace, které nejsou podřízené ústředním orgánům státu a vládě. Protože je to vládní nařízení, které dosáhne na ministerstva a jejich podřízený organizace. Těm je možné něco nařídit a pak se to stane. Nejsou ale dořešené podřízené organizace, které často používají domény druhého řádu.
+Jsou tu třeba organizace jako Kancelář prezidenta republiky nebo BIS. Ty jsou tak trochu bokem a přechod je jim doporučen. Jestli tohle doporučení vyslyší, bude záležet na tom, jakým způsobem bude vnímaný celý projekt a jak na ně bude DIA tlačit nebo komunikovat navenek. Vede se třeba i diskuse o nemocnicích, ale jen fakultních, kde má stát možnost jim do toho mluvit.
+Jak se domény v gov.cz registrují?
+Nefunguje to jako v registru CZ – kdo dřív přijde, ten má doménu. Třeba o doménu covid.gov.cz se před lety zajímala dvě ministerstva: zdravotnictví a vnitra. Tohle musel někdo rozsoudit, protože vznikl konflikt. DIA si proto po zkušenostech vymínila, že se v registru pro gov.cz domény neregistrují přímo, ale formou žádosti a jejího schvalování. Pravidla jsou hodně obecná a musí tam být člověk z DIA, který žádosti řeší a posuzuje.
+Na začátku se doména gov.cz udržovala ručně v zónových souborech a před rokem vznikl nový registr. Můžeš ho nějak popsat?
+Před dvěma lety jsme převzali doménu gov.cz, dali ji na anycast a poté jsme museli ručně editovat zónové soubory. To nikdo nechce dělat a je to náchylné na chybu – zaplaťpánbůh se žádná nestala. Na druhou stranu to byl další motor pro vývojáře, protože kromě termínu ve smlouvě s DIA, nás tlačili naši správci, aby už konečně portál běžel.
+Dnes je to tak, že systémem jdou žádosti o zřízení nové domény nebo třeba pozastavení stávající domény. Kromě toho ale můžou v systému přímo správci z jednotlivých úřadů svoje domény spravovat. Existuje takzvaný systém CAAIS, tedy Centrální autentizační a autorizační informační systém. To je jeden ze systémů, o který se naše řešení opírá. Přes něj se přihlašují uživatelé a získáváme z něj informace, odkud jsou. Víme pak, jaká práva daný uživatel má a jestli se může třeba jen dívat, nebo provádět změny.
+Můžu si to představit jako rozhraní běžného doménového hostingu?
+To také pro nás bylo i vzorem, vymýšlet kolo nedává smysl. Na druhou stranu pro nás bylo trochu obtížné definovat uživatelský standard pro správu domén. Čerpali jsme opravdu z rozhraní několika registrátorů a snažili jsme se najít nejlepší průnik. Jádrem systému je Fred a věci, co s tím souvisejí. Je za ním dvacet let vývoje, který je posbíraný ze zkušeností s provozem registru.
+DIA tedy řeší obsah domén a procesní věci a vy se staráte o techniku?
+Přesně tak. My provozujeme kromě DNS infrastruktury i infrastrukturu registru, která běží ve třech lokalitách. V podstatě je to oddělená kopie toho, co máme pro doménu CZ. Je o něco menší, ale je dostatečně robustní, ztrojená, zálohovaná a monitorovaná.
+Samotné autoritativní servery, jsou ty samé, které šíří i zónu CZ?
+Je to stejný anycast. Bylo by velmi drahé budovat takovouhle infrastrukturu pro další doménu. Nakonec gov.cz není první doménou, kterou dáváme na svůj CZ anycast. Infrastrukturu máme strašně předimenzovanou. Máme obrovskou výkonovou rezervu a podobných domén se nám tam vejde hodně.
+Mělo by tedy platit, že pokud běží doména CZ, tak je dostupná i gov.cz?
+Přesně tak. Stavělo se to na stejnou úroveň důležitosti.
+Jaké jsou další prvky zabezpečení domény gov.cz?
+Když se registruje nová doména, tak má ve výchozím stavu naše nameservery, náš DNSSEC, zapnuli jsme public suffix list, HSTS preload list a podobně. Stejně tak je zakázáno odesílání pošty, které se dá ale dodatečně zapnout. Tyhle věci jsou udělané paušálně pro prostor gov.cz a tím se zamezuje tomu, že si to ministerstva dělají různě a každé zvlášť se lopotně snaží u svého poskytovatele podobného stavu docílit.
+Co se stane, když udělá správce domény nějakou chybu?
+Jsou tam nadstandardní mechanismy ochranný proti tomu, aby se chyba publikovala do zóny. První ochrana je už ve frontendu, kde jsou základní syntaktické kontroly. Pak jsou tam složitější mechanismy kontroly proti publikování závadné zóny. Pracujeme na tom, aby se správce přímo v portálu dozvěděl, že poslední akce skončila chybou.
+Jak je po přechodu zajištěna kontinuita a správa původní domény?
+Úřady by měly ještě deset let původní domény udržovat, byť by sloužily jen k přesměrování na nové domény pod gov.cz. Ale realita je samozřejmě asi někdy trošku smutnější, protože to prostě někdo nezvládne, nedodrží, zapomene, může se stát asi ledasco. Takže je to na úřadech, aby domény ještě držely.
+Existuje nějaká metrika, kterou měříte úspěšnost celého projektu?
+Úplně základní bylo dodat systém, který dokážou uživatelé používat. To měříme a na měsíční bázi se reportuje počet uživatelů, kteří se přihlásili a kteří dělali nějakou editaci DNS. Čísla víceméně trvale rostou.
+Dalším ukazatelem by mohl být třeba rostoucí provoz na gov.cz. Díval jsem se dnes ráno a za poslední rok je provoz zhruba dvojnásobný. Proti CZ je sice pořád malý, ale nemůžeme říct, že jsme během roku zdvojnásobili provoz v CZ. Doména gov.cz nabývá na významu a daří se překlápět provoz.
+Je ještě něco významného, co není dořešené a je v plánu to řešit?
+Máme ještě rozpracovaný jeden balík změn, který zahrne nástroj nabízející přehled o stávajících DNS záznamech. DIA má snahu ovlivňovat to, jakým způsobem spravují ústřední orgány státu svoje domény a záznamy. Bude se snažit tlačit na standardy a zvýšení zabezpečení starších záznamů, které vznikly ještě před gov.cz a portálem.
+Kolik lidí v CZ.NIC na projektu pracuje?
+Dedikovaný tým na to nemáme. Když si ale zhruba v polovině roku DIA objednala další rozšíření, tak jsme na to jednotky vývojářů vrhli. O běžný provoz a třeba aktualizace se stará tým lidí, který pracuje i na doméně CZ. Ten tým jsme díky tomuhle projektu o něco zvětšili, ale nejde o dedikované lidi.
+Děkuji za rozhovor a ať se daří nejenom s doménou gov cz.
+Děkuji za pozvání.

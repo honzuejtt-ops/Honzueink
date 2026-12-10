@@ -1,0 +1,12 @@
+V druhém prosincovém týdnu vyšla další verze Slaxu očíslovaná 2026.13. Největší novinkou je možnost si při prvním spuštění vybrat češtinu nebo jeden z dalších 36 jazyků. Volba nastaví jazyk plochy, nabídky aplikací a programů. K češtině se rovnou nastaví české rozložení klávesnice, stejně tak pro ostatní jazykové varianty.
+Když na české klávesnici zadáte háček a potom písmeno c, vznikne č. U čínštiny, japonštiny a korejštiny také počítač nejprve zpracuje několik stisků kláves dohromady. Vstupní metoda si pamatuje, co máte rozepsané, a do textu vloží až hotový výsledek.
+Při psaní čínsky můžete zadat výslovnost i latinkou. Tomuto přepisu se říká pinyin. Napíšete třeba ni a z nabídky vyberete znak 你, který znamená „ty“. Více znaků může mít stejnou výslovnost, takže nabídka, která se zobrazuje při psaní jako plovoucí okno, pomůže vybrat ten, který se hodí do věty.
+V japonštině můžete také začít latinkou. Když napíšete nihon, nejdřív vznikne にほん, zápis výslovnosti v hiraganě, což je způsob psaní „výslovností“ pomocí malého setu japonských výslovnostních znaků (slabik). Z nabídky pak je možné vybrat 日本, tedy Japonsko zapsané pomocí kandži.
+V korejštině se jednotlivá písmena skládají rovnou do slabik hangulu. Z písmen ㅎ, ㅏ a ㄴ tak vznikne 한. Ta tři písmena jsou ve výsledném bloku pořád vidět.
+Do Slaxu jsem přidal vlastní vstupní metodu pro X11. Pinyin funguje pro zjednodušené i tradiční znaky. Pro tradiční čínštinu je tu také tchajwanský zhuyin. Čínské a japonské návrhy bere z kompaktních slovníků, které jsou přímo v obrazu systému. Korejské slabiky skládá knihovna libhangul. Hotový text se předá aplikaci přes rozhraní XIM. Vstup můžete přepnout ikonou klávesnice v panelu i na české ploše.
+Tomáš je autorem několika více či méně známých projektů jak z oblasti operačních systémů, tak internetu. V současnosti samozvaný expert na Linux, Bash, PHP a MySQL.
+Přečteno 48 018×
+Přečteno 27 682×
+Přečteno 22 600×
+Přečteno 21 547×
+Přečteno 15 659×

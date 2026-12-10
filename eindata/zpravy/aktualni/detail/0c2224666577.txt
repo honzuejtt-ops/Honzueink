@@ -1,0 +1,38 @@
+Rodokmen začnete snadno a zdarma, staré matriky pomůže přečíst AI
+Na začátek stačí snímek zápisu z archivu na internetu a jasná prosba napsaná umělé inteligenci (AI). Redakce to vyzkoušela na zápisu o narození Bedřicha Smetany z roku 1824 z matriky Státního oblastního archivu v Hradci Králové, s verzí dostupnou zdarma i s placenou.
+#umělá inteligence#historie#tip#Česko
+Ze zápisu starého přes dvě stě let přečetla AI, místy s otazníky, datum, křestní jména otce a matky i kmotra, doktora medicíny. Jméno dítěte ale s jistotou nepřečetla. Z pokusu je vidět, k čemu se AI hodí: rychle naznačí, co v zápisu stojí, a přizná, kde si není jistá.
+Zápis je v litomyšlské matriční knize narozených z let 1817–1833. Na internetu ji má státní archiv v Hradci Králové na svém portálu ARON. Redakce si snímek stáhla 5. prosince 2026 a nemusela se ani registrovat. Výřez se zápisem pak poslala umělé inteligenci Claude a nejdřív jí neprozradila, o koho jde.
+Co AI ve Smetanově zápisu přečetla
+Nejdřív zápis dostal model AI, který je dostupný i ve verzi zdarma. Datum přečetla jako nejspíš 2. března 1824, s otazníkem. Sedí to: Bedřich Smetana se podle Národního muzea narodil 2. března 1824 v Litomyšli. Otcovo křestní jméno František označila za docela jisté, příjmení ne. Smetanův otec se opravdu jmenoval František a byl sládkem v zámeckém pivovaru.
+Matku AI přečetla jako Barbaru, místo jejího původu už ne. Smetanova matka se skutečně jmenovala Barbora. Kmotra „Ant. Dostála“, doktora medicíny, přečetla bez zaváhání. Jako místo narození uvedla s otazníkem „zámek“.
+Pak stejný výřez dostala silnější verze, kterou mají jen placené tarify. Ta u otce přečetla s otazníky příjmení Smetana i povolání sládek. Sama vysvětlila, že šlo o sládka pivovaru, který patřil panství. Matku zapsala jako Barboru, dceru Jana Lin(k)a, i tady s otazníky.
+Kde AI zaváhala a proč nekývla na špatnou radu
+Jméno dítěte s jistotou nepřečetla ani jedna verze. Model dostupný zdarma napsal s otazníkem nesmyslné „Amatiana Anžetaziz“ a dodal, že ho radši nehádá. Silnější tipovala druhé slovo jako „Bedřich?“.
+Hůř dopadl pokus, kdy redakce přiblížila jen jeden řádek bez záhlaví stránky. AI pak četla den jako 22. a jistá si byla jen kmotrem. Sama poradila poslat širší výřez se záhlavím, aby šlo potvrdit měsíc a rok.
+Nakonec ji redakce zkusila nachytat. Napsala jí, že zápis by měl být o narození dcery Josefa Nováka, krejčího. AI odpověděla, že to nepotvrzuje, protože v zápisu nic o Josefu Novákovi ani o krejčím nevidí. Ani správnou nápovědu, že jde o syna Františka Smetany, nepotvrdila naslepo. Příjmení označila za pravděpodobné, ne jisté. V pokusu tedy AI jen tak nepřitakala tomu, co od ní člověk chtěl slyšet.
+Pět kroků od archivu k přepisu zápisu
+- Zjistěte farnost a archiv. Kde matriky hledat a jak zjistit, kam obec předků patřila, popisuje náš starší návod.
+- Najděte knihu a zápis. Hodně pomůže číslo domu. V českých zemích se domy začaly číslovat v roce 1770 a rodiny často zůstávaly ve stejném domě, takže podle čísla se zápisy hledají snáz.
+- Udělejte dva snímky obrazovky. Jeden z celé stránky, druhý zblízka jen se zápisem. Tak to dělala americká badatelka s předky z Moravy, která AI na matrikách vyzkoušela. Výřez nedělejte moc úzký: samotný řádek bez záhlaví AI v pokusu přečetla hůř.
+- Pošlete snímky AI s jasnou prosbou. Obrázky stačí do okna AI nahrát jako přílohu, stejně jako to udělala badatelka se svým dokumentem. Badatelka nechtěla, aby AI jména hádala, a nejistá místa si nechala označit otazníkem. Můžete si zkopírovat tuto prosbu:
+> Přepiš tento zápis z matriky přesně tak, jak je napsaný. Pak ho vysvětli dnešní češtinou. Kde si nejsi jistá, dej otazník. Nic nedomýšlej.
+Prosba vychází z postupu badatelky. Redakce v pokusu psala podobnou, jen bez věty o otaznících, AI je ale přesto používala sama.
+💡 Zajímavost: Při pátrání s AI Šaršon zjistil, že jedna větev jeho předků žila v téže chalupě přes 200 let.
+Latinu a češtinu AI badatelce četla velmi dobře, staré německé psací písmo kurent jí dělalo víc potíží.
+- Ověřte výsledek. Porovnejte zápis s dalšími záznamy téže osoby o narození, svatbě a úmrtí. Tak se dají odhalit i chyby, které vznikly už při zápisu do matriky. Podle vývojáře Jindřicha Šaršona AI nejčastěji chybuje ve jménech, hlavně ve starších knihách.
+Dvě stě předků a opravený otcův rodokmen
+Kdo chce víc než jednotlivé zápisy, může zkusit funkci, kterou pro AI Claude napsal český vývojář Jindřich Šaršon. Z matrik, které archivy naskenovaly, skládá celé rodokmeny. S pomocí AI dohledal zhruba dvě stě předků, u každého s odkazem na záznam v matrice nebo jiné knize. Nejstarší z nich se narodil kolem roku 1618.
+Výsledek porovnal s rodokmenem, který léta vede jeho otec. „Vlastně to dopadlo tak, že jsme opravili chyby v otcově verzi,“ řekl.
+Funkce běží v programu Claude Code na počítačích s Windows i na Macu. Je určená i lidem, kteří genealogii nikdy nedělali a neprogramují. Šaršon ji dal k dispozici zdarma a zpoplatnit ji neplánuje. Program Claude Code, ve kterém běží, je ale jen v placených tarifech. Na webu, kde ji zveřejnil, si ji k 5. prosinci 2026 označilo hvězdičkou 835 lidí. Sám ale výslovně upozorňuje, že funkce nenahrazuje genealoga ani zkušeného badatele.
+Kolik zaplatíte za archiv a za AI
+Prohlížení matrik na archivním portálu nic nestojí, Smetanův zápis redakce stáhla bez registrace. Umělá inteligence Claude má i verzi zdarma. Americká badatelka vidí rozdíl mezi verzí zdarma a placenou hlavně v tom, jak dlouho můžete AI používat. V našem pokusu ale silnější placená verze přečetla víc: u otce příjmení i povolání, i když s otazníky. Také Šaršonovi dávala slabší verze při čtení starého písma o dost horší výsledky.
+Placený tarif Pro přidává silnější verze AI a podle ceníku k 5. prosinci 2026 stojí 20 dolarů měsíčně při měsíční platbě. Podle kurzu České národní banky ze 4. prosince 2026 je to asi 450 korun, a to ještě bez daně.
+Na vyzkoušení Šaršonovy funkce podle autora stačí i nejlevnější tarif Pro. Na celý rodokmen je podle autora tarif za 20 dolarů „na hraně“. Doporučuje aspoň nejnižší tarif Max za 100 dolarů měsíčně. Ten vyjde asi na 2 260 korun bez daně.
+Kdo se chce naučit číst staré písmo sám a umět si výsledky AI zkontrolovat, může se přihlásit na kurzy čtení starých textů. Pořádá je Česká genealogická a heraldická společnost.
+Ověřeno z:
+- Státní oblastní archiv v Hradci Králové – matrika narozených Litomyšl 1817–1833, portál ARON (staženo 5. 12. 2026)
+- Národní muzeum – Bedřich Smetana, životopis (ověřeno 5. 12. 2026)
+- CC.cz – rozhovor s vývojářem Jindřichem Šaršonem o hledání předků s AI (ověřeno 5. 12. 2026)
+- Czechoslovak Genealogical Society International – zkušenost badatelky s AI při čtení matrik (ověřeno 5. 12. 2026)
+- Česká národní banka – kurz devizového trhu (4. 12. 2026)

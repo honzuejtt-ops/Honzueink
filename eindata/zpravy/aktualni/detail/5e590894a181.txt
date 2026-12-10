@@ -1,0 +1,24 @@
+Vnitro o útoku informovalo krátce před šestou hodinou večer. Podle resortu si situace vyžádala mimořádná bezpečnostní opatření. „Na odstranění hrozby a bezpečném obnovení provozu intenzivně pracujeme,“ uvedlo ministerstvo.
+Ministerstvo zatím neupřesnilo, kdy útok začal, které systémy odpojilo ani kdy budou služby opět dostupné. Z oznámení také není jasné, zda se omezení dotklo provozních systémů policie a hasičů. Další informace bude podle svého vyjádření zveřejňovat na oficiálních profilech na sociálních sítích.
+Základní činnosti Policie ČR nejsou výpadkem dotčeny. „Chceme ujistit, že linka 158 je plně funkční. Situací se nadále zabýváme,“ uvedli policisté na síti X . „Mohu potvrdit, že útok neměl žádný dopad na dostupnost ani funkčnost tísňových linek 112 a 150 a jejich provoz nebyl nijak omezen,“ informovala Novinky mluvčí hasičů Klára Ochmanová.
+Národní úřad pro kybernetickou a informační bezpečnost (NÚKIB) o útoku na weby ministerstva vnitra ví a při řešení incidentu s resortem spolupracuje. ČTK to řekl mluvčí úřadu. Dodal, že NÚKIB se ze zákona k probíhajícím incidentům nevyjadřuje.
+Z důvodu probíhajícího útoku byla přijata mimořádná bezpečnostní opatření, která si vyžádala dočasné odpojení systémů a omezení dostupnosti služeb Ministerstva vnitra.
+Na odstranĕní hrozby a bezpečném obnovení provozu intenzivnĕ pracujeme.
+Informace budeme postupně… pic.twitter.com/PZJWOwKENk
+— Ministerstvo vnitra (@vnitro) December 10, 2026
+Finanční správa varovala před občasnými výpadky
+Finanční správa informovala o útoku už krátce před půl třetí odpoledne. Uvedla, že terčem byly všechny její weby a že k nim z preventivních důvodů omezila přístup.
+„Situace je aktuálně vyřešena, nicméně stále může v důsledku dokončování prací docházet k občasným výpadkům,“ uvedla Finanční správa.
+Ministerstvo vnitra ani Finanční správa zatím neupřesnily, o jaký typ útoku šlo. Nedostupnost webové služby je často důsledkem DDoS útoků. Při něm útočníci zahltí web velkým množstvím požadavků z mnoha zařízení najednou, takže se na něj běžní návštěvníci nedostanou.
+Odpojení systémů ministerstva vnitra se dotklo i dalších služeb státu. Podle Digitální a informační agentury jsou nedostupné Portál občana, Portál veřejné správy a eDoklady.
+🚨 Weby finanční správy mohou být dočasně nedostupné
+V důsledku kybernetického útoku na všechny weby finanční správy byla z preventivních důvodů omezena jejich přístupnost.
+Situace je aktuálně vyřešena, nicméně stále může v důsledku dokončování prací docházet k občasným… pic.twitter.com/mgRtbln6gJ
+— Finanční správa ČR (@financnisprava) December 10, 2026
+Nejde o první útok
+Nejde přitom o ojedinělý útok, hackeři se zaměřují na Českou republiku pravidelně. Při podobném výpadku webů vnitra a policie v červenci 2025 potvrdil DDoS útok mluvčí Policie ČR Jozef Bocán.
+Na konci listopadu čelil kybernetickému útoku také Portál občana. Digitální a informační agentura tehdy preventivně odstavila i Portál veřejné správy a eDoklady. Všechny tři služby obnovily provoz 1. prosince.
+Vnitro už ve středu oznámilo, že kvůli nově zveřejněným bezpečnostním zranitelnostem preventivně odstavilo svůj portál formulářů. Specialisté podle resortu prověřují jeho infrastrukturu. Případnou souvislost této odstávky se čtvrtečním útokem ministerstvo v prvním vyjádření neupřesnilo.
+Rozdíl mezi DoS a DDoS útokem
+Distributed Denial of Service (DDoS) jsou útoky, které mají vždy stejný scénář. Stovky tisíc počítačů – v některých případech i miliony – začnou přistupovat v jeden okamžik na konkrétní server. Ten zpravidla nezvládne tak vysoké množství požadavků zpracovat a spadne. Pro běžné uživatele se pak takto napadená webová stránka tváří jako nedostupná.
+Ve srovnání s tím útoky Denial of Service (DoS) pocházejí z jediného systému, který se snaží konkrétní internetovou službu ochromit. Výsledek je nicméně stejný, v případě úspěšného útoku je služba pro běžné uživatele nedostupná.

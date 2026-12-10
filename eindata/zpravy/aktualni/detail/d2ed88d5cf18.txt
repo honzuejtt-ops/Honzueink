@@ -1,0 +1,5 @@
+Český startup BottleCap AI, za kterým stojí Tomáš Mikolov a Jaroslav Beck a který vyhrál letošní Křišťálovou Lupu v kategorii AI projekt, vydává už šestý upravený model umělé inteligence, jehož cílem je zredukovat nároky původní verze. Češi opět publikují vylepšenou verzi modelu Qwen od čínské společnosti Alibaba, tentokrát jde o Qwen4. Iterace od BottleCapu se jmenuje ThinkingCap-Qwen4-35B-A3B.
+BottleCap AI slibuje nižší náklady na provoz asi o 25 procent. Cena za tisíc úloh v testech vychází na 36,21 násti 28,14 dolaru. Jedna akce AI agenta potřebuje o 25,9 procenta méně výstupních tokenů. Obecně se dá ve výstupních tokenech dostat až na více než 47 procent původního Qwena 4 35B. Přesnost je přitom podobná, a sice 1,25pp.
+ThinkingCap: Qwen4-35B-A3B je k dispozici zdarma, stahovat můžete na Hugging Face a také jako GGUF. BottleCap AI nabízí placenou verzi s podporou a lepšími parametry.
+Předchozí mode ThinkingCap pro Qwen 3.8 27b zaznamenal důležitý milník, v rámci GGUF má přes dva miliony stažení.
+BottleCap AI nabízí kromě několika verzí Qwena také upravené modely Gemma od Google DeepMindu a Nemotron od Nvidie.

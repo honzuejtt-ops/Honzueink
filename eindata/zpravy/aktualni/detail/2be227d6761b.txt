@@ -1,0 +1,17 @@
+HobCrew
+Čeští AI pomocníci („Hobíci“) pro každodenní úkoly – odpovědi na e-maily, vyúčtování nebo plánování víkendu, bez nutnosti účtu na vyzkoušení.
+O nástroji
+HobCrew je služba AI asistentů, kterým lze zadávat úkoly v češtině – od napsání odpovědi na e-mail, přes orientaci ve vyúčtování, až po naplánování víkendu. Na webu je k dispozici demo s ukázkovými zadáními (např. e-maily, angličtina, vyúčtování, jídlo) i demo přímo v aplikaci, obojí funguje bez založení účtu. Aplikace HobCrew jsou dostupné pro Android (Google Play), iPhone (App Store) a Mac (instalátor .dmg na GitHubu). Po založení posádky si uživatel pojmenuje svůj tým Hobíků, připojí k němu vlastní AI a poté zadává úkoly jednotlivým pomocníkům nebo více Hobíkům najednou, kteří si práci rozdělí – ukázky zahrnují redakci, marketing nebo péči o zákazníky. Posádka Hobíků běží na soukromém serveru vyhrazeném jen danému uživateli, přičemž servery i jazykové modely jsou provozovány v Evropské unii a data se pravidelně zálohují. Po ukončení posádky má uživatel 30 dní na stažení souborů, konverzací i nastavení. HobCrew Box lze zdarma nainstalovat na vlastní server, zdrojový kód je dostupný na GitHubu; ceny placených variant start od 5 USD.
+Klíčové vlastnosti
+- Zadávání úkolů v češtině běžným jazykem
+- Více Hobíků si rozdělí práci na větší úkol
+- Vlastní soukromý server vyhrazený jen pro uživatele
+- Servery i jazykové modely provozované v EU
+Časté dotazy
+Co HobCrew umí?
+Hobíci jsou AI pomocníci, kterým v češtině zadáte úkoly jako napsání odpovědi na e-mail, zorientování se ve vyúčtování nebo naplánování víkendu. Na větší úkoly se může spojit více Hobíků a rozdělit si práci, například v redakci nebo marketingu.
+Kolik HobCrew stojí?
+HobCrew Box lze zdarma nainstalovat na vlastní server se zdrojovým kódem z GitHubu, placené varianty začínají od 5 USD. Aplikace pro Android, iPhone a Mac jsou zdarma ke stažení.
+Jak začít s HobCrew?
+Stačí se přihlásit e-mailem, pojmenovat svou posádku a v nastavení připojit vlastní AI. Poté se posádka propojí s aplikací pro iPhone, Android nebo Mac a lze zadat první úkol konkrétnímu Hobíkovi – vyzkoušet lze i demo bez založení účtu.
+Kategorie

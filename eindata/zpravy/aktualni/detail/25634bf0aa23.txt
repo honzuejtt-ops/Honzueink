@@ -1,0 +1,17 @@
+FreeAIGenerator
+Generátor AI obrázků a editor MP4 videí v prohlížeči – bez registrace lze vytvořit jeden obrázek za 30 dní.
+O nástroji
+FreeAIGenerator.ai umožňuje vygenerovat AI obrázek z textového promptu přímo v prohlížeči, a to i bez registrace – zdarma je k dispozici jeden obrázek na prohlížeč každých 30 dní. Kromě generování z textu nabízí i úpravu existujících obrázků (image to image / edit) s nahráním souboru JPEG, PNG nebo WebP do velikosti 10 MiB, a dále ořezání (trim) MP4 videa přímo v prohlížeči, včetně exportu se zvukem i bez něj. Po ověření e-mailu nástroj nabízí zkušební variantu s 30 kredity na 7 dní pro vybrané modely, bez automatického obnovování předplatného. Pro přístup k dalším modelům a generování videa (např. historicky zmiňované modely Wan 2.6 nebo Wan 2.2 pro text-to-video a image-to-video) je nutné se přihlásit a zvolit měsíční nebo roční placený plán, jehož cena se zobrazí před platbou. Generování AI videa nemusí být vždy dostupné – dostupnost modelů je potřeba ověřit přímo v aplikaci.
+Klíčové vlastnosti
+- Generování AI obrázku z textového promptu bez registrace
+- Úprava existujících obrázků (image to image / edit) do 10 MiB
+- Ořezání (trim) MP4 videa přímo v prohlížeči se zvukem i bez něj
+- Zkušební verze s 30 kredity na 7 dní po ověření e-mailu
+Časté dotazy
+Co nástroj umí?
+Vygeneruje AI obrázek z textového promptu, umí upravit nahraný obrázek (JPEG, PNG nebo WebP do 10 MiB) a oříznout MP4 video přímo v prohlížeči se zvukem i bez něj.
+Kolik to stojí?
+Jeden obrázek za 30 dní je zdarma bez registrace, po ověření e-mailu lze získat 30 kreditů na 7 dní zdarma, další modely a generování videa vyžadují měsíční nebo roční placený plán, jehož cena se zobrazí před platbou.
+Jak mohu začít?
+Stačí napsat prompt a vygenerovat obrázek bez nutnosti registrace; pro přístup k dalším modelům a video generování je potřeba se přihlásit a zvolit placený plán.
+Kategorie

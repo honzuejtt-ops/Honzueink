@@ -1,0 +1,17 @@
+PopFestive
+AI generátor vánočních fotek a videí z jedné fotografie – vytvoří vánoční profilovku, certifikát od Santy nebo portrét mazlíčka.
+O nástroji
+PopFestive mění jednu nahranou fotografii na vánoční obrázek nebo video pomocí AI efektů. Stačí nahrát jasný portrét s jedním viditelným obličejem a vybrat efekt – Christmas PFP se stylem Santa hat, anime nebo 3D kreslená grafika, certifikát Santa Nice List, video „baby riding reindeer“ nebo vánoční portrét domácího mazlíčka. U efektu Christmas pets lze nahrát dvě fotky, aby na jednom portrétu byli dva mazlíčci společně. Výsledky lze volit v různé kvalitě a formátu (např. model Nano Banana 2 ve 2K rozlišení v poměru 1:1), přičemž každá volba stojí určitý počet kreditů – základní Christmas PFP vyjde na 4 kredity, náročnější video „Baby riding reindeer“ ve verzi Signature Ultra na 68 kreditů. Kredity se nakupují samostatně, ceník začíná na 9,99 USD, žádné předplatné není potřeba a nepovedené generování se neúčtuje. Nástroj je určen pro vytváření vánočních fotek rodiny, dětí nebo domácích mazlíčků a výsledky jsou připravené ke sdílení s blízkými – nabízí čtvercový formát pro profilovky i svislý formát pro portréty, certifikáty a videa. Rozhraní je v angličtině, API ani open source varianta nejsou u nástroje uvedeny.
+Klíčové vlastnosti
+- Christmas PFP ve stylu Santa hat, anime nebo 3D kreslená grafika
+- Certifikát Santa Nice List s vlastním jménem
+- Video „Baby riding reindeer“ ve verzi Signature Ultra
+- Portrét domácího mazlíčka až ze dvou fotek
+Časté dotazy
+Co přesně PopFestive vytvoří z mé fotky?
+Z jedné nahrané fotografie vygeneruje vánoční profilovku (Christmas PFP), certifikát Santa Nice List, video „baby riding reindeer“ nebo vánoční portrét domácího mazlíčka, u kterého lze nahrát i dvě fotky pro dva mazlíčky na jednom obrázku.
+Kolik PopFestive stojí?
+Platí se kredity bez nutnosti předplatného, ceník kreditů začíná na 9,99 USD. Základní Christmas PFP stojí 4 kredity, náročnější video Baby riding reindeer ve verzi Signature Ultra 68 kreditů, a nepovedené generování se neúčtuje.
+Jak začít a pro koho je nástroj určený?
+Stačí nahrát jasný portrét s jedním viditelným obličejem, vybrat efekt a kvalitu výstupu – nástroj je vhodný pro rychlé vytvoření vánočních fotek rodiny, dětí nebo mazlíčků ke sdílení s blízkými.
+Kategorie

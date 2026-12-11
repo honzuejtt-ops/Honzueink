@@ -1,0 +1,17 @@
+Loopixel
+Generátor pixelových sprite sheetů z libovolného obrázku – animace ve 4 směrech za minutu, bez předplatného.
+O nástroji
+Loopixel převádí nahraný obrázek (malovanou postavu, 3D render nebo fotku) na průhledný pixelový sprite sheet připravený ke smyčkování. Nejprve během asi 12 sekund vytvoří pixelovou verzi obrázku ke kontrole, poté do minuty vygeneruje animaci v jedné akci nebo ve všech 4 směrech chůze za stejnou cenu. Výstupem je PNG sprite sheet, průhledné GIF a ZIP se všemi velikostmi rámečků (32, 48, 64, 96 a 128 px). Nástroj funguje na principu jednorázového nákupu kreditů, které nevyprší – žádné měsíční předplatné. Balíček Try stojí 2,99 $ za 3 kredity, Indie 9,99 $ za 20 kreditů a Studio 24,99 $ za 60 kreditů, přičemž 1 kredit pokrývá jednu animaci (i čtyřsměrnou). Nové účty po přihlášení přes Google mají k dispozici 2 bezplatné náhledy s vodoznakem, stažení souborů ale vyžaduje zakoupený kredit. Komerční využití je součástí každého balíčku a k dispozici jsou návody pro Godot, Unity, GameMaker, Aseprite a RPG Maker, včetně open-source importérů pro Godot a RPG Maker.
+Klíčové vlastnosti
+- Sprite sheet ve 4 směrech za 1 kredit
+- Náhled pixelové verze obrázku do 12 sekund
+- Export PNG, průhledné GIF a ZIP se všemi velikostmi
+- Kredity bez expirace, žádné předplatné
+Časté dotazy
+Co Loopixel umí vytvořit?
+Z nahraného obrázku (malby, 3D renderu i fotky) vygeneruje průhledný pixelový sprite sheet připravený ke smyčkování, buď v jedné akci, nebo ve všech 4 směrech chůze za stejnou cenu.
+Kolik to stojí?
+Platí se jednorázově za kredity, které nevyprší: balíček Try 2,99 $ za 3 kredity, Indie 9,99 $ za 20 kreditů a Studio 24,99 $ za 60 kreditů, přičemž 1 kredit pokryje i čtyřsměrnou animaci.
+Jak začít a co je zdarma?
+Po přihlášení přes Google získáte 2 bezplatné náhledy animace s vodoznakem; stažení hotových souborů (PNG, GIF, ZIP) už vyžaduje zakoupený kredit.
+Kategorie

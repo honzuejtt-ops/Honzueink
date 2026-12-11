@@ -1,0 +1,17 @@
+VibeeOne
+Vibee vytvoří web s online objednávkou a administrací pro podnikatele, a to rozhovorem s AI asistentem bez programování.
+O nástroji
+Vibee je nástroj, který postaví firemní web i administraci na základě popisu podnikání v rozhovoru s AI asistentem, například v ChatGPT nebo Claude. Nevyžaduje žádné programování ani instalaci – stačí běžnými slovy popsat, čím se živíte a jak probíhá objednávání, a první verze webu je hotová během pár minut. Výsledkem je web s online rezervací či objednávkovým formulářem a administrace, kde se spravují zakázky, zákazníci, přehledy tržeb i faktury s QR platbou. Web lze provozovat na adrese od Vibee nebo na vlastní doméně, podporuje více jazyků s přepínáním jedním kliknutím a je připravený pro vyhledávače jako Google nebo Seznam. Data jsou uložena na serverech v Německu, k dispozici je historie změn s možností vrácení předchozí verze a export dat kdykoli. Součástí je i oficiální plugin pro ChatGPT s instalací na jeden klik. Základní verze je zdarma – zahrnuje až 500 záznamů (např. rezervací) na web, 100 MB úložiště, až 500 zákazníků s vlastním přihlášením a až 3 weby s administrací na účet. Bez předplatného a poplatků za zákazníky; doplňkově si lze dokoupit vlastní doménu, více místa nebo e-mailové kredity pro zasílání zpráv zákazníkům.
+Klíčové vlastnosti
+- Tvorba webu rozhovorem s AI asistentem bez programování
+- Online rezervace, objednávky nebo poptávkový formulář
+- Administrace zakázek, zákazníků a tržeb
+- Faktury a doklady v PDF s QR platbou
+Časté dotazy
+Co Vibee přesně umí vytvořit?
+Na základě popisu podnikání v rozhovoru s AI asistentem (např. ChatGPT nebo Claude) postaví firemní web s online objednávkou či rezervací a administraci pro správu zakázek, zákazníků, tržeb a faktur s QR platbou.
+Kolik Vibee stojí?
+Základní verze je zdarma bez předplatného a poplatků za zákazníky, zahrnuje až 500 záznamů a 100 MB úložiště na web. Doplňkově si lze dokoupit vlastní doménu, více úložiště nebo e-mailové kredity.
+Jak s Vibee začít a pro koho je určené?
+Je určené podnikatelům bez technických znalostí – stačí asistentovi běžnými slovy popsat, čím se živíte a jak probíhá objednávání, a první verze webu je hotová během pár minut.
+Kategorie

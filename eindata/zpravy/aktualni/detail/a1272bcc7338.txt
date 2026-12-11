@@ -1,0 +1,17 @@
+Majster.ai
+Majster.ai vytvoří z nadiktovaného nebo napsaného popisu zakázky cenovou nabídku s rozpočtem, marží a harmonogramem – pro řemeslníky v Česku a na Slovensku.
+O nástroji
+Majster.ai je nástroj určený řemeslníkům a malým stavebním firmám v Česku a na Slovensku, kteří potřebují rychle připravit cenovou nabídku pro klienta. Stačí zakázku nadiktovat nebo napsat česky či slovensky, případně přidat fotku stávajícího stavu – AI do 15 až 30 sekund vygeneruje rozpis nákladů na materiál a práci, marži, přirážku a harmonogram prací. Hotovou nabídku lze upravit a odeslat klientovi odkazem, například přes WhatsApp nebo e-mail. Nástroj si pamatuje uživatelovu hodinovou sazbu, ceník materiálu i výchozí přirážku, takže další nabídky z nich automaticky vychází bez opětovného zadávání. Klient pak vidí čistou nabídku bez nákladů a marže, s vizualizací, celkovou cenou včetně DPH a rozpisem harmonogramu podle jednotlivých fází (např. příprava, demontáž, montáž, předání). Vyzkoušení je možné bez registrace, po založení účtu je k dispozici 30 kreditů zdarma bez nutnosti zadávat platební kartu. Podle webu stojí placený provoz 300 Kč, API ani open source řešení nejsou zmíněny.
+Klíčové vlastnosti
+- Vygeneruje nabídku z diktovaného nebo psaného popisu do 30 sekund
+- Rozpad nákladů na materiál a práci s marží a přirážkou
+- Harmonogram prací podle fází (příprava, demontáž, montáž, předání)
+- Pamatuje si hodinovou sazbu, ceník materiálu a výchozí přirážku
+Časté dotazy
+Co přesně Majster.ai umí?
+Z nadiktovaného nebo napsaného popisu zakázky vygeneruje cenovou nabídku s rozpisem nákladů na materiál a práci, marží, přirážkou a harmonogramem prací. Nabídku lze upravit a odeslat klientovi odkazem.
+Kolik Majster.ai stojí?
+Po registraci je k dispozici 30 kreditů zdarma bez nutnosti zadávat platební kartu, placený provoz pak vychází na 300 Kč.
+Pro koho je nástroj určený a jak začít?
+Je určen řemeslníkům a malým stavebním firmám v Česku a na Slovensku. Vyzkoušet jej lze bez registrace přímo na webu, pro uložení a odeslání nabídky je pak potřeba založit účet.
+Kategorie

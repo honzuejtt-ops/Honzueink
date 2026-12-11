@@ -1,0 +1,17 @@
+BrickGPT
+BrickGPT promění fotku hotového modelu ze stavebnice na vizuální návod po krocích a krátké video sestavení.
+O nástroji
+BrickGPT je placený online nástroj, který z jedné fotografie hotového modelu ze stavebnic (např. LEGO) vytvoří pomocí AI vizuální „steps board“ (tabuli s kroky sestavení) a krátké video zobrazující proces skládání z pohledu zepředu. Výstup je určen hlavně pro tvůrce obsahu, prezentace produktů a sdílení na sociálních sítích – nejde o přesný stavební manuál s parts listem ani CAD soubory, skryté spoje a přesné počty dílů nejsou ověřeny. Služba funguje na měsíčním předplatném přes Stripe, bez bezplatné varianty. Nejlevnější tarif Starter stojí 12 USD/měsíc a nabízí 6 kompletních generování (board + video) pro jednoho uživatele, tarif Pro za 29 USD/měsíc přináší 16 generování a prioritní podporu, nejdražší Team za 79 USD/měsíc poskytuje 45 generování měsíčně a týmové funkce včetně sdíleného procesu kontroly. Rozhraní je v angličtině s možností přepnutí do dalších jazyků, API ani open source varianta nejsou zmíněny.
+Klíčové vlastnosti
+- Vizuální steps board z jedné fotky modelu
+- Krátké video sestavení z pohledu zepředu
+- Generování přes AI bez CAD souborů
+- Určeno pro tvůrce obsahu a prezentace produktů
+Časté dotazy
+Co přesně BrickGPT vytvoří z fotky modelu?
+Z jedné fotografie hotového modelu ze stavebnice vygeneruje vizuální tabuli s kroky sestavení (steps board) a krátké video zobrazující skládání z pohledu zepředu. Nejde o přesný stavební manuál – neobsahuje parts list ani CAD soubory a skryté spoje nejsou ověřeny.
+Kolik BrickGPT stojí a je k dispozici zdarma?
+Nástroj je pouze placený, bez bezplatné varianty. Nejlevnější Starter stojí 12 USD/měsíc za 6 generování, Pro 29 USD/měsíc za 16 generování, Team 79 USD/měsíc za 45 generování s týmovými funkcemi.
+Pro koho je BrickGPT určen a jak se začíná?
+Je určen hlavně tvůrcům obsahu, pro prezentace produktů a sdílení na sociálních sítích. Stačí nahrát jasnou fotku hotového modelu, vybrat placený tarip a AI vygeneruje steps board a video.
+Kategorie

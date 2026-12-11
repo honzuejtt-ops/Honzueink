@@ -1,0 +1,17 @@
+Flux3Max.io
+Online generátor videí z textu, fotografie nebo klíčových snímků, postavený na modelu FLUX 3 Max se zvukem v 720p či 1080p.
+O nástroji
+Flux3Max.io je nezávislý nástroj postavený na modelu FLUX 3 Max od Black Forest Labs a fal, uvedeném v říjnu 2026. Umožňuje vytvořit video se zvukem z textového popisu scény, z fotografie (jako prvního snímku, volitelně i posledního), nebo pomocí režimu klíčových snímků, kde lze na časovou osu umístit až 10 snímků při 24 snímcích za sekundu. Videa mají délku 5 až 20 sekund, rozlišení 720p nebo 1080p a podporu více poměrů stran (16:9, 9:16, 1:1, 4:3, 3:4, 21:9, 2:1). Podle benchmarku fal dokáže Flux3Max.io vygenerovat desetisekundový klip v 720p přibližně za 12 sekund, přičemž delší nebo vícesnímkové klipy trvají déle – dvacetisekundové video trvalo v testu 100 sekund. Na žebříčku Artificial Analysis pro text-to-video dosahuje skóre srovnatelného s modely Seedance 2.5 a MiniMax H3, u image-to-video je však pozadu. Platí se za sekundu vygenerovaného videa a cena se zobrazí ještě před spuštěním generování; za registraci přes Google účet uživatel získá 60 kreditů zdarma, případně dalších až 120 za check-iny. Generování jednoho videa stojí řádově ve stovkách kreditů (např. 180 kreditů), bezplatná neomezená verze k dispozici není.
+Klíčové vlastnosti
+- Text, fotografie nebo až 10 klíčových snímků jako vstup
+- Video se zvukem v délce 5 až 20 sekund
+- Rozlišení 720p nebo 1080p, 24 snímků za sekundu
+- Poměry stran 16:9, 9:16, 1:1, 4:3, 3:4, 21:9, 2:1
+Časté dotazy
+Co Flux3Max.io umí vygenerovat?
+Vytvoří video se zvukem z textového popisu scény, z fotografie jako prvního (volitelně i posledního) snímku, nebo z až 10 klíčových snímků umístěných na časovou osu. Výsledná videa mají délku 5 až 20 sekund v rozlišení 720p nebo 1080p.
+Kolik stojí vygenerování videa?
+Platí se kredity za sekundu videa, přičemž cena se zobrazí ještě před spuštěním generování – jedno video vyjde řádově na stovky kreditů (např. 180 kreditů za 5 s klip v 720p). Neomezená bezplatná verze neexistuje.
+Jak mohu začít a získat kredity zdarma?
+Stačí se přihlásit přes Google účet a uživatel získá 60 kreditů zdarma, případně až dalších 120 kreditů za pravidelné check-iny.
+Kategorie

@@ -1,0 +1,17 @@
+TokLab
+TokLab je jednotné API pro AI modely na generování obrázků, videí, textu a zvuku, které účtuje jen úspěšné požadavky.
+O nástroji
+TokLab nabízí jedno API rozhraní pro přístup k desítkám AI modelů od různých poskytovatelů – mimo jiné Google, OpenAI, Anthropic, ByteDance, MiniMax, DeepSeek, Kimi, Meta či Kuaishou. Katalog zahrnuje 22 modelů pro video (např. Seedance 2.5, Veo 3.1, Kling 4.0), 18 modelů pro obrázky (GPT Image 2.5, Nano Banana, Seedream), 44 jazykových modelů (Claude Opus 5.5, GPT-6.2 Sol, Gemini 4 Neon, DeepSeek V4.1 Flash) a model Whisper-1 pro přepis zvuku. Hlavní odlišností je způsob účtování: cenu je vidět ještě před odesláním požadavku a za neúspěšné volání (timeout, zamítnutý prompt, prázdný výstup) se neplatí nic. Kredity po dobití nemají expiraci a nevyžaduje se žádné předplatné – platí se formou dobíjení kreditu v USD kartou, PayPalem nebo kryptoměnou. TokLab je kompatibilní s formáty OpenAI, Anthropic a Gemini, takže přechod na jiný model v rámci platformy obvykle znamená jen změnu jednoho pole, nikoli novou integraci SDK. Služba je určena primárně vývojářům a firmám, které AI modely volají programaticky přes API, nikoliv koncovým uživatelům přes webové rozhraní.
+Klíčové vlastnosti
+- Katalog 22 video, 18 obrázkových, 44 jazykových a 1 audio modelu
+- Účtování jen za úspěšné požadavky, neúspěšné zdarma
+- Cena viditelná před odesláním každého požadavku
+- Kompatibilita s formáty OpenAI, Anthropic a Gemini
+Časté dotazy
+Co TokLab umí?
+Nabízí jedno API pro desítky AI modelů na generování obrázků, videí, textu a přepis zvuku od poskytovatelů jako Google, OpenAI, Anthropic nebo DeepSeek, přičemž cenu každého modelu vidíte předem.
+Kolik TokLab stojí?
+Žádné předplatné – platí se dobíjením kreditu v USD, například Seedance 2.5 vyjde na 0,1028 $ za sekundu videa nebo GPT Image 2.5 na 0,00448 $ za obrázek. Neúspěšné požadavky jsou zdarma.
+Pro koho je TokLab a jak začít?
+Je určen vývojářům a firmám, které AI modely volají programaticky přes API. Stačí se přihlásit přes Google, dobít kredit, vytvořit API klíč a nasměrovat klienta na base URL TokLab.
+Kategorie

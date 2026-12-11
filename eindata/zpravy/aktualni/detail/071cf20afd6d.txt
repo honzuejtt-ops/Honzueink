@@ -1,0 +1,17 @@
+Clipping AI
+AI nástroj, který z dlouhých videí (podcasty, rozhovory, přednášky) automaticky vystřihne klipy pro TikTok, Reels a YouTube Shorts bez vodoznaku.
+O nástroji
+Clipping AI zpracovává video přímo v prohlížeči na zařízení uživatele – stačí vložit odkaz na YouTube video nebo nahrát lokální soubor (MP4, MOV, WebM, MKV) o délce až 60 minut zdarma. Nástroj přepíše mluvené slovo s přesným časováním, pomocí AI editoru vybere nejsilnější momenty s hookem a pointou, ořízne je na hranicích vět a seřadí podle skóre 0–100 i s navrženým titulkem. Výsledné klipy se automaticky přeformátují na svislý poměr 9:16 se sledováním aktivního mluvčího, podporují rozdělenou obrazovku pro dva mluvčí i herní režim s rozpoznáním webkamery v rohu. K dispozici je šest stylů animovaných titulků po slovech (Bold, Box, Glow, Karaoke, Clean, Pop), odstranění ticha a výplňových slov, zvýraznění hlasitosti podcastového zvuku a export do 1080p MP4 bez vodoznaku, včetně souborů .srt a XML timeline pro Premiere či DaVinci. Bezplatná verze nabízí 3 videa měsíčně bez vodoznaku, placený tarif Pro stojí 9,90 USD měsíčně a rozšiřuje limity na videa dlouhá až 4 hodiny, 20 klipů z YouTube odkazů měsíčně a vlastní branding (logo, fonty, barvy). Video zůstává po celou dobu zpracování na zařízení uživatele, na server se odesílá pouze zvuk pro přepis, který je poté smazán.
+Klíčové vlastnosti
+- Automatické vystřižení nejsilnějších momentů se skóre 0–100
+- Přeformátování na 9:16 se sledováním aktivního mluvčího
+- Rozdělená obrazovka pro dva mluvčí a herní režim s webkamerou
+- Šest stylů animovaných titulků po slovech
+Časté dotazy
+Co Clipping AI přesně umí?
+Z dlouhého videa (podcast, rozhovor, přednáška) automaticky vybere nejsilnější momenty s hookem a pointou, ořízne je na hranicích vět, přeformátuje na svislý poměr 9:16 se sledováním mluvčího a přidá animované titulky po slovech. Exportuje hotové klipy v 1080p bez vodoznaku včetně .srt a XML timeline pro Premiere či DaVinci.
+Kolik Clipping AI stojí?
+Zdarma lze zpracovat 3 videa měsíčně (až 60 minut) bez vodoznaku a bez nutnosti karty. Placený tarif Pro za 9,90 USD měsíčně nabízí videa až 4 hodiny dlouhá, 20 klipů z YouTube odkazů měsíčně a vlastní branding.
+Jak začít a je to bezpečné pro moje video?
+Stačí vložit odkaz na YouTube video nebo nahrát lokální soubor (MP4, MOV, WebM, MKV) – vše se zpracovává přímo v prohlížeči na vašem zařízení, na server jde pouze zvuk pro přepis, který se poté smaže. Video samotné tedy nikdy neopouští počítač uživatele.
+Kategorie

@@ -1,0 +1,17 @@
+APISea
+Jednotné API rozhraní pro přístup k 260+ AI modelům (GPT, Claude, Gemini, DeepSeek, Veo, Kling aj.) přes jeden klíč, určené pro vývojáře.
+O nástroji
+APISea je API gateway, který umožňuje volat přes 260 AI modelů od 25 vývojářů (OpenAI, Anthropic, Google, DeepSeek, ByteDance, Kuaishou, Alibaba a další) pomocí jediného API klíče a jednoho OpenAI-kompatibilního endpointu. Podporuje čtyři modality – chat a text (125 modelů), generování obrázků (64 modelů), video (65 modelů) a zvuk/hudbu (10 modelů), přičemž stačí změnit base URL a název modelu, aniž by bylo nutné přepisovat stávající kód využívající OpenAI, Anthropic nebo Google SDK, LangChain, LlamaIndex či Vercel AI SDK. Platba funguje na principu pay-as-you-go bez měsíčního předplatného, přičemž zákazník platí pouze za úspěšně dokončené požadavky – neúspěšné nebo odmítnuté požadavky se neúčtují. Minimální vklad je 50 USD a ceny jsou podle uvedených údajů v průměru asi o 16 % nižší než oficiální ceníkové ceny jednotlivých poskytovatelů modelů. Rozhraní podporuje streamování (SSE), volání nástrojů, strukturovaný JSON výstup i asynchronní úlohy pro generování obrázků a videa. Nástroj je určen především vývojářům a týmům, kteří chtějí spravovat více AI poskytovatelů přes jeden účet a fakturaci místo samostatných smluv s každým z nich. Bezplatná verze není uvedena, API přístup je centrálním prvkem produktu a nástroj je kompatibilní s běžnými vývojářskými nástroji jako Cursor nebo Cline.
+Klíčové vlastnosti
+- Jeden API klíč pro 260+ modelů od 25 vývojářů
+- OpenAI-kompatibilní endpoint pro chat, obrázky, video i zvuk
+- Platba jen za úspěšně dokončené požadavky
+- Streamování SSE, volání nástrojů a strukturovaný JSON výstup
+Časté dotazy
+Co přesně APISea umožňuje?
+Je to API gateway, přes který jedním klíčem a jedním endpointem zavoláte přes 260 AI modelů (GPT, Claude, Gemini, DeepSeek, Veo, Kling, Suno a další) pro chat, generování obrázků, videa i zvuku.
+Kolik APISea stojí?
+Platí se pay-as-you-go bez měsíčního předplatného, účtují se jen úspěšně dokončené požadavky; minimální vklad je 50 USD a ceny jsou v průměru asi o 16 % nižší než ceníkové ceny poskytovatelů.
+Pro koho je APISea určena a jak začít?
+Je určena vývojářům a týmům, kteří chtějí spravovat více AI poskytovatelů přes jeden účet a fakturaci. Stačí se zaregistrovat, nabít kredit, vytvořit API klíč a změnit base URL ve stávajícím kódu využívajícím OpenAI, Anthropic nebo Google SDK.
+Kategorie

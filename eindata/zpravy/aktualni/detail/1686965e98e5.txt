@@ -1,0 +1,17 @@
+OpenGen
+API a MCP brána pro porovnání cen generování obrázků, videa a zvuku napříč poskytovateli jako BytePlus, Gemini, OpenAI či Replicate.
+O nástroji
+OpenGen je open-source API a MCP nástroj, který vývojářům a AI agentům pomáhá najít nejlevnější a nejspolehlivější trasu pro generování obrázků, videa a zvuku. Porovnává oficiální přímé API poskytovatelů (BytePlus, Google Gemini, OpenAI, Black Forest Labs, Alibaba Cloud, MiniMax, Kling AI, xAI) i agregátory jako fal, Replicate, Runway nebo Pika, a to podle zveřejněných cen, pozorované latence a spolehlivosti. Podporuje přes 71 modelů, například Seedance 2.5, Nano Banana 2.1 nebo MiniMax H3. Fungování je čistě pay-as-you-go bez předplatného, měsíčních minim nebo poplatků za místa – ceny začínají například na 0,01 USD za sekundu videa u MiniMax H3 nebo 0,0336 USD za obrázek u Nano Banana 2.1. Uživatelé mohou procházet modely a dělat odhady nákladů bez přihlášení přes /mcp/readonly nebo REST, při generování pak dobíjejí předplacený kredit v USD nebo připojí vlastní API klíče poskytovatelů (BYOK) s nulovým poplatkem platformy na přímých trasách.
+Klíčové vlastnosti
+- Porovnání cen přes 71 modelů napříč poskytovateli
+- 0% přirážka na přímé trasy k poskytovatelům
+- Měření latence a spolehlivosti jednotlivých tras
+- Bezplatný odhad nákladů bez přihlášení přes MCP nebo REST
+Časté dotazy
+Co přesně OpenGen umí?
+Jde o open-source API a MCP bránu, která porovnává ceny, rychlost a spolehlivost generování obrázků, videa a zvuku napříč přímými API poskytovatelů (BytePlus, Gemini, OpenAI, BFL, MiniMax, Kling AI, xAI) a agregátory (fal, Replicate, Runway, Pika) pro více než 71 modelů.
+Kolik OpenGen stojí?
+Platí se čistě pay-as-you-go bez předplatného a minim – například video od 0,01 USD za sekundu u MiniMax H3 nebo obrázek od 0,0336 USD u Nano Banana 2.1. Generování funguje přes předplacený kredit v USD nebo vlastní API klíče (BYOK) s 0% přirážkou na přímých trasách.
+Pro koho je OpenGen a jak začít?
+Je určen vývojářům a AI agentům, kteří potřebují automaticky volit nejlevnější a nejspolehlivější trasu pro generování médií. Modely a odhady cen lze procházet bez přihlášení přes /mcp/readonly nebo REST, ke generování je pak potřeba nastavit kredit nebo vlastní klíče poskytovatelů.
+Kategorie

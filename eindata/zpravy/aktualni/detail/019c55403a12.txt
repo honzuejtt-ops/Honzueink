@@ -1,0 +1,17 @@
+MakeMeme
+Nástroj promění jednu fotku ve vaši verzi aktuálně virálního AI video trendu z TikToku nebo Reels, bez psaní promptů a bez editace.
+O nástroji
+MakeMeme je AI generátor videí zaměřený na virální meme formáty z TikToku, Instagram Reels a X. Uživatel vybere jeden z 265 dostupných trendů (tance, hudební klipy, filmové scény, proměny, sportovní momenty, skeče nebo vánoční speciály), nahraje jednu jasnou fotku sebe, přítele, miminka nebo mazlíčka a během několika minut získá vlastní verzi klipu se stejnými pohyby, scénou i zvukem. Výstupem je HD MP4 video bez vodoznaku, s originálním zvukem daného trendu. Ceny jednotlivých videí jsou uvedeny u každého trendu a začínají na 0,99 USD, konkrétní klipy pak stojí podle délky a náročnosti i přes 10 USD. Podle webu se soukromé fotky po 7 dnech mažou a nejsou používány k trénování modelů; pokud se generování videa nezdaří, kredity se vrací automaticky. Bezplatná varianta není uvedena, nástroj funguje na principu placení za jednotlivá videa formou kreditů. Rozhraní je v angličtině, API ani open-source řešení zmíněny nejsou.
+Klíčové vlastnosti
+- 265 virálních trendů z TikToku a Reels
+- stačí jedna fotka, žádné psaní promptů
+- HD MP4 výstup bez vodoznaku
+- originální zvuk daného trendu v klipu
+Časté dotazy
+Co přesně MakeMeme umí?
+Z jedné nahrané fotky vytvoří vaši verzi vybraného virálního trendu z TikToku, Reels nebo X – se stejnými pohyby, scénou i zvukem, jako HD MP4 bez vodoznaku.
+Kolik MakeMeme stojí?
+Platí se za jednotlivá videa formou kreditů, ceny začínají na 0,99 USD a u náročnějších nebo delších klipů přesahují 10 USD; konkrétní cena je uvedená u každého trendu.
+Jak se s MakeMeme začíná?
+Vyberete jeden z 265 trendů, nahrajete jednu jasnou fotku sebe, přítele, miminka nebo mazlíčka a během pár minut stáhnete hotové video bez vodoznaku.
+Kategorie

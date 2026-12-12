@@ -1,0 +1,17 @@
+Crochet Grids
+Bezplatný nástroj pro tvorbu háčkovaných grafů z fotek nebo textu, s exportem do PDF a PNG bez vodoznaku.
+O nástroji
+Crochet Grids je webová aplikace pro tvorbu háčkovaných vzorů typu Tapestry, C2C (diagonální) a Filet (síťové). Uživatel může nahrát fotku, zadat text nebo malovat vzor pixel po pixelu – výsledný graf lze exportovat jako vícestránkové PDF nebo PNG bez vodoznaku, a to zcela zdarma a bez nutnosti registrace. Veškeré zpracování probíhá přímo v prohlížeči (Canvas a IndexedDB) – fotky se nikdy neodesílají na server, zůstávají pouze v zařízení uživatele. Nástroj umí generovat psaný popis řádků podle amerických nebo britských háčkařských zkratek a u Filet vzorů počítá přesný počet zakládacích oček (3×počet sloupců+1). Součástí je také sledovač postupu (Make Mode) pro odškrtávání řádků přímo na mobilu, včetně výpočtu diagonál pro obdélníkové C2C deky. Rozpracované projekty se automaticky ukládají lokálně v prohlížeči a lze je kdykoliv exportovat jako zálohu ve formátu .json.
+Klíčové vlastnosti
+- Tvorba vzorů z fotky, textu nebo pixel po pixelu
+- Export do vícestránkového PDF a PNG bez vodoznaku
+- Zpracování fotek přímo v prohlížeči bez odesílání na server
+- Psaný popis řádků v amerických i britských zkratkách
+Časté dotazy
+Co přesně Crochet Grids umí vytvořit?
+Z nahrané fotky, zadaného textu nebo ručně malovaného vzoru vygeneruje háčkovaný graf typu Tapestry, C2C (diagonální) nebo Filet (síťový), včetně psaného popisu řádků a výpočtu zakládacích oček.
+Kolik Crochet Grids stojí?
+Nástroj je zcela zdarma, bez placených verzí, vodoznaků a bez nutnosti registrace.
+Jak začít a jsou moje fotky v bezpečí?
+Stačí otevřít web, nahrát fotku nebo napsat text – vše se zpracovává přímo v prohlížeči (Canvas a IndexedDB), fotky se nikdy neposílají na server a rozpracované projekty se ukládají automaticky lokálně.
+Kategorie

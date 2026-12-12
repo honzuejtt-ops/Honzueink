@@ -1,0 +1,29 @@
+Kdo nahlížel do vašeho lékového záznamu, ukáže aplikace eRecept
+V aplikaci eRecept si za pár minut ověříte, kdo všechno nahlédl do vašich léků, připomíná VZP. Kdo nechce, může nahlížení zdravotníků do svých léků omezit.
+#zdraví#léky#senioři#technologie
+Přihlaste se do webové nebo mobilní aplikace eRecept a otevřete svůj lékový záznam. V historii přístupů uvidíte, kteří zdravotníci do záznamu nahlédli.
+Co v záznamu najdete
+Základem je seznam všech léků na recept, které vám lékaři předepsali a lékárny vydaly, a to za posledních pět let. Hodí se mít ho po ruce, když si nevzpomenete na název léku, který jste brali.
+Pro zvědavce je zajímavější historie přístupů. Právo vidět, kdo s vašimi údaji pracoval, dává pacientovi přímo zákon o léčivech.
+Rodiče mají v aplikaci přístup i k záznamům svých nezletilých dětí.
+Kdo smí nahlížet a proč
+Do záznamu se nepodívá kdokoli. Smějí do něj jen oprávnění zdravotníci, kteří vám poskytují zdravotní služby. Jsou to lékaři, lékárníci a klinicští farmaceuti.
+Toto oprávnění plyne ze zákona a je zapnuté automaticky. O souhlas vás tedy nikdo zvlášť nežádá. Lékárník se do záznamu podívá například při výdeji léku nebo při konzultaci.
+Smysl to má hlavně pro vaši bezpečnost. Údaje ze záznamu pomáhají zdravotníkům odhalit léky, které se navzájem nesnášejí, nebo léky, které by vám kvůli jiné nemoci či léčbě nesedly.
+Jak nahlížení omezit
+Kdo si nepřeje, aby mu zdravotníci do záznamu nahlíželi, může v aplikaci vyslovit nesouhlas. Na výběr jsou tři cesty.
+První je plošný zákaz. Pak do záznamu nesmí nahlížet žádný lékař, lékárník ani klinický farmaceut.
+💡 Zajímavost: V lékovém záznamu nejsou jen léky. Najdete tam i údaje o očkování: jakou očkovací látku vám podali a kdy.
+Druhá cesta je zákaz jen pro jednu skupinu. Nesouhlas jde podle portálu veřejné správy vyjádřit třeba jen vůči lékařům, nebo jen vůči lékárníkům.
+Třetí cesta je výjimka z plošného zákazu. Nejdřív musíte zakázat nahlížení všem lékařům, případně všem lékárníkům. Pak můžete povolit konkrétního lékaře či lékárníka, ale jen z těch, kteří vám už předepsali nebo vydali lék na elektronický recept, a jen ve webové aplikaci.
+Rozhodnutí přitom neplatí navždy. Nesouhlas můžete vyslovit kdykoli a kdykoli ho zase odvolat. Jde to i opakovaně.
+K nastavení v aplikaci potřebujete přístup ke státnímu přihlašování NIA. Kdo ho nemá, může vyplnit formulář a poslat ho do datové schránky Státního ústavu pro kontrolu léčiv. Za dítě rozhoduje jeho zákonný zástupce, tedy rodič.
+Než zákaz zapnete
+Plošný nesouhlas platí opravdu pro všechny, upozorňuje VZP. Do záznamu pak nenahlédne ani zdravotník, který by z přehledu poznal, že se nový lék nehodí k tomu, co už berete.
+Na druhé straně jde o vaše údaje a rozhodnutí je jen na vás. Kdo váhá, má po ruce mezistupně: zakázat nahlížení jen jedné skupině zdravotníků, nebo svému lékaři či lékárníkovi povolit výjimku z plošného zákazu. A když názor změníte, nastavení jde kdykoli vrátit.
+Než cokoli měníte, otevřete nejdřív historii přístupů. Uvidíte, kdo do záznamu skutečně nahlížel, a podle toho se rozhodnete.
+Ověřeno z:
+- VZP – Otázka týdne: Přístup do lékového záznamu (14. 9. 2026)
+- Zákon č. 378/2007 Sb., o léčivech – § 81d a 81e
+- Portál veřejné správy – Vyjádření souhlasu/nesouhlasu s nahlížením na lékový záznam
+- SÚKL – Uživatelská příručka: nastavení a správa souhlasů pro lékový záznam pacienta

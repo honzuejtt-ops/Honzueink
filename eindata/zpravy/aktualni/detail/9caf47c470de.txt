@@ -1,0 +1,17 @@
+Clone the Video
+Nástroj, který vloží vaši fotku do videotrendu – vyberete šablonu, nahrajete snímek a vygenerujete krátké video s hudbou.
+O nástroji
+Clone the Video nabízí přes 20 předpřipravených video šablon podle populárních trendů (tanečky, meme scénky, duety) – stačí vybrat šablonu, nahrát jednu až tři fotografie podle pokynů dané šablony a nástroj vygeneruje krátké video, ve kterém vystupujete vy. Výsledná videa mají typicky 9–15 sekund, formát 9:16 nebo 16:9, a obsahují zvuk odpovídající danému trendu. Plná verze videa bez vodoznaku stojí od 9,99 USD za klip. U některých šablon je k dispozici bezplatný pětisekundový náhled s vodoznakem, dostupný po přihlášení přes Google a omezený na jedno využití na osobu. Nahrané fotografie (JPG, PNG, WEBP do 10 MB) jsou podle uvedených pravidel soukromí uchovávány 30 dní, vygenerované klipy pak 90 dní; nástroj vyžaduje, aby fotografie zobrazovaly pouze dospělé osoby, které s použitím souhlasily. Nástroj funguje přes webové rozhraní v angličtině, informace o API ani open-source variantě nejsou k dispozici. Česká lokalizace není uvedena.
+Klíčové vlastnosti
+- Přes 20 šablon podle populárních video trendů
+- Nahrání 1–3 fotek podle pokynů šablony
+- Výstup 9–15 s ve formátu 9:16 nebo 16:9
+- Video se zvukem odpovídajícím danému trendu
+Časté dotazy
+Co nástroj umí?
+Vyberete si jednu z přes 20 video šablon podle trendů (tanečky, meme scénky, duety), nahrajete 1–3 vlastní fotky a nástroj vygeneruje krátké video 9–15 sekund s hudbou, ve kterém vystupujete vy.
+Kolik to stojí?
+Plné video bez vodoznaku stojí od 9,99 USD za klip. U některých šablon lze po přihlášení přes Google jednou zdarma vyzkoušet 5sekundový náhled s vodoznakem.
+Jak začít a pro koho je nástroj určený?
+Stačí si vybrat šablonu, nahrát požadovaný počet fotografií (JPG, PNG nebo WEBP do 10 MB) a potvrdit, že na fotkách jsou pouze dospělí se souhlasem k použití. Vhodné pro kohokoliv, kdo chce rychle udělat vtipné nebo trendy video ze své fotky.
+Kategorie

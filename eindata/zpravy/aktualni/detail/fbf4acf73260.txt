@@ -1,0 +1,17 @@
+LoRA AI
+Nástroj pro trénování vlastních LoRA modelů a generování AI obrázků a videí přímo v prohlížeči, bez nutnosti GPU.
+O nástroji
+LoRA AI umožňuje natrénovat vlastní LoRA model – „paměťovou kartu“ pro konkrétní postavu, produkt nebo výtvarný styl – nahráním 4 až 30 obrázků (nebo 3–10 MP4 klipů pro video). Trénink i generování probíhají v cloudu přímo v prohlížeči, takže není potřeba GPU, Python ani instalace ComfyUI. Podporovány jsou modely Krea 2, FLUX.1 Dev, FLUX.2 Dev, Qwen Image, Z-Image Turbo pro obrázky a Wan 2.2 i LTX-2 19B pro video; k dispozici jsou také přímo generující modely MOSS a Anima. Cena tréninku se odvíjí od zvoleného modelu v kreditech: Krea 2 stojí 100 kreditů za trénink, FLUX.1/Qwen Image 167 kreditů, Z-Image Turbo 209 kreditů, LTX-2 19B 584 kreditů, Wan 2.2 I2V 1 667 kreditů a FLUX.2 Dev 2 134 kreditů. Generování obrázků začíná od 10 kreditů za snímek. Placený měsíční plán Starter za 29,90 USD obsahuje 1 000 kreditů, což podle webu stačí na natrénování jednoho Krea 2 LoRA a vygenerování 90 obrázků s ním; bezplatná varianta není v důkazech uvedena.
+Klíčové vlastnosti
+- Trénink vlastní LoRA ze 4–30 obrázků nebo 3–10 video klipů
+- Vše běží v prohlížeči bez GPU, Pythonu či ComfyUI
+- Podpora modelů Krea 2, FLUX.1/2, Qwen Image, Z-Image Turbo, Wan 2.2, LTX-2
+- Přímo generující modely MOSS a Anima bez tréninku
+Časté dotazy
+Co LoRA AI vlastně umí?
+Umožňuje natrénovat vlastní LoRA model („paměťovou kartu“) pro konkrétní postavu, produkt nebo styl nahráním 4–30 obrázků nebo video klipů a následně s ním generovat nové obrázky či videa – vše v prohlížeči bez GPU.
+Kolik to stojí?
+Platí se kredity – trénink stojí od 100 kreditů (Krea 2) po 2 134 kreditů (FLUX.2 Dev), generování obrázků od 10 kreditů. Plán Starter za 29,90 USD měsíčně obsahuje 1 000 kreditů.
+Pro koho je nástroj a jak začít?
+Je určen pro tvůrce, kteří chtějí konzistentní postavu, produkt nebo styl bez vlastní GPU – stačí nahrát obrázky, kliknout na „Train“ a poté použít trigger word v promptu pro generování.
+Kategorie

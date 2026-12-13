@@ -1,0 +1,17 @@
+AI Face Swap Video
+Online nástroj pro výměnu obličeje ve videu – nahrajete krátký klip a fotku, výsledek je hotový přibližně za minutu.
+O nástroji
+AI Face Swap Video umožňuje vložit vaši tvář do krátkého videoklipu. Stačí nahrát klip (MP4, MOV nebo WebM, max. 30 sekund a 100 MB) a jednu jasnou, čelně pořízenou fotografii (JPG, PNG nebo WebP, do 10 MB), potvrdit souhlas se zpracováním a za přibližně minutu je hotový výsledek v režimu „Full swap“ (tvář, vlasy i outfit, 540p). Existuje i režim „Face only“, který mění pouze obličej při zachování vlasů, oblečení a pohybu, v rozlišení 720p, ale pracuje jen s klipy do 10 sekund a generování trvá okolo pěti minut. Po registraci (přes Google nebo e-mail) získá uživatel 20 kreditů platných 30 dní, což pokryje jeden pětisekundový Full swap v 540p. Bez platby se výsledek přehrává s viditelným vodoznakem, po první platbě se stahuje jako čisté MP4 bez vodoznaku, a to i u dříve vytvořených videí. Dostupné jsou kreditové balíčky bez expirace: Starter za 9,90 USD (přibližně 15 full swapů), Creator za 19,90 USD (přibližně 35 full swapů) a Pro za 49,90 USD (přibližně 100 full swapů); předplatné není nutné. Nahrané soubory a bezplatné výsledky se automaticky mažou po 24 hodinách, placené výsledky po 7 dnech, a podle uvedených informací se na nich neprovádí trénování modelu. Nástroj podporuje práci na telefonu i počítači přímo v prohlížeči bez nutnosti instalace aplikace, zvládá najednou vyměnit obličej jedné osobě v klipu a vyžaduje souhlas se zobrazením dané tváře – impersonace a deepfake zneužití jsou podle pravidel zakázány.
+Klíčové vlastnosti
+- Full swap mění tvář, vlasy i outfit v 540p
+- Face only mění pouze obličej v 720p při zachování pozadí
+- Výsledek hotový přibližně za minutu u Full swapu
+- Funguje v prohlížeči na mobilu i počítači bez instalace
+Časté dotazy
+Co nástroj umí?
+Vloží vaši tvář do krátkého videoklipu – nahrajete klip a jasnou čelní fotku a za přibližně minutu dostanete výsledek v režimu „Full swap“ (tvář, vlasy i outfit, 540p). Režim „Face only“ mění jen obličej v 720p, ale jen u klipů do 10 sekund.
+Kolik to stojí?
+Po registraci dostanete 20 kreditů zdarma (stačí na jeden 5sekundový Full swap v 540p), poté se kupují kreditové balíčky bez expirace: Starter 9,90 USD (~15 full swapů), Creator 19,90 USD (~35) a Pro 49,90 USD (~100).
+Jak začít a pro koho je to vhodné?
+Stačí se zaregistrovat přes Google nebo e-mail, nahrát krátké video a jednu čelní fotku a potvrdit souhlas se zpracováním – vhodné pro zábavné swapy s tanečními klipy, vlogy či travel videi, bez nutnosti instalace aplikace.
+Kategorie

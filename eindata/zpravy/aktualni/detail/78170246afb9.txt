@@ -1,0 +1,17 @@
+Qwen SVG
+Qwen SVG generuje obrázky, animace, text i zvuk jako editovatelný SVG kód z textového zadání nebo fotografie.
+O nástroji
+Qwen SVG je výzkumný model týmu Qwen, který popisuje scénu pomocí kódu – od obrysů objektů po časování pohybu. Umí vytvořit ilustrace, písmo i animace jako SVG, kde jednotlivé části (cesty, CSS keyframes pro pohyb, textové elementy pro editovatelné písmo) lze samostatně upravovat. Podle ukázek na webu zvládá i převod fotografie na vektorovou grafiku a ukládání zvuku přímo do SVG souboru. Generování je podle webu aktuálně dočasně nedostupné a nákupy jsou uzavřené, ceny jsou označené jako orientační. Plánované měsíční tarify jsou Starter za 8,99 $ (30 kreditů), Studio za 22,90 $ (125 kreditů) a Volume za 49,90 $ (300 kreditů), k dispozici mají být i jednorázové balíčky kreditů. Bezplatně lze bez kreditů prohlížet SVG kód, porovnávat originální fotografie s vektorovou verzí a převádět SVG do PNG. Veřejné API není dostupné, zmiňovaný je pouze výzkumný článek a sada ukázkových SVG souborů od týmu Qwen.
+Klíčové vlastnosti
+- Generuje SVG z textu nebo fotografie
+- Animace pomocí CSS keyframes pro pohyb
+- Editovatelné textové elementy pro písmo
+- Ukládá zvuk přímo do SVG souboru
+Časté dotazy
+Co přesně Qwen SVG umí vytvořit?
+Z textového zadání nebo fotografie vytvoří editovatelný SVG kód – ilustrace, animace s CSS keyframes, editovatelné písmo i zvuk uložený přímo v souboru.
+Kolik Qwen SVG stojí?
+Plánované měsíční tarify jsou Starter za 8,99 $ (30 kreditů), Studio za 22,90 $ (125 kreditů) a Volume za 49,90 $ (300 kreditů), ceny jsou ale zatím jen orientační.
+Můžu Qwen SVG hned vyzkoušet?
+Generování a nákupy jsou aktuálně uzavřené, zdarma lze zatím jen prohlížet SVG kód ukázek, porovnávat fotky s vektorovou verzí a převádět SVG do PNG.
+Kategorie

@@ -1,0 +1,17 @@
+ImageToLayer
+Nástroj rozdělí plochý obrázek pomocí AI na jednotlivé rastrové vrstvy, které lze v náhledu přesouvat, skrývat a exportovat.
+O nástroji
+ImageToLayer je webová aplikace, která z nahraného obrázku (PNG, JPG nebo WebP do 10 MB) vytvoří samostatné vrstvy pomocí AI modelu. Uživatel buď popíše jeden konkrétní prvek k oddělení (např. hlavní postavu, produkt, logo nebo nadpis), nebo zvolí rozdělení na všechny vrstvy najednou. Výsledné vrstvy lze v interaktivním náhledu vybírat, skrývat nebo přetahovat pro kontrolu, co model doplnil na pozadí. Export je možný jako jednotlivý PNG soubor, ZIP se všemi vrstvami, nebo jako vrstvený PSD dokument pro další práci v grafickém editoru. Text se exportuje jako pixely, nikoliv jako editovatelný typ, a výstupní rozlišení odpovídá vygenerovanému plátnu (aktuálně 1K), nikoliv nutně původním rozměrům nahraného obrázku. Názvy generovaných vrstev jsou zatím obecné (např. „Layer 1“). Podle dostupných informací je první rozdělení po registraci zdarma, další separace stojí kredity (až 20 kreditů za pár, 16 na placeném Premium tarifu), což odpovídá modelu freemium. Aplikace nabízí hotové ukázkové příklady (plakáty, bannery, produktová grafika) pro vyzkoušení funkce bez vlastního obrázku.
+Klíčové vlastnosti
+- Rozdělení jednoho popsaného prvku nebo všech vrstev najednou
+- Interaktivní náhled s přesouváním a skrýváním vrstev
+- Export jako PNG, ZIP nebo vrstvený PSD soubor
+- Podpora PNG, JPG a WebP do 10 MB
+Časté dotazy
+Co nástroj ImageToLayer přesně umí?
+Z nahraného plochého obrázku pomocí AI vytvoří samostatné rastrové vrstvy – buď jeden popsaný prvek (postavu, produkt, logo), nebo rozdělí celý obrázek na všechny vrstvy najednou. Vrstvy lze v náhledu přesouvat, skrývat a exportovat jako PNG, ZIP nebo PSD.
+Kolik ImageToLayer stojí?
+První rozdělení po registraci je zdarma, další separace stojí kredity – až 20 kreditů za pár, na placeném tarifu Premium 16 kreditů.
+Pro koho je ImageToLayer vhodný a jak začít?
+Hodí se pro grafiky a tvůrce, kteří potřebují upravit plochý plakát, banner nebo produktovou grafiku na jednotlivé vrstvy. Stačí nahrát obrázek do 10 MB, popsat prvek k oddělení nebo zvolit rozdělení na všechny vrstvy a výsledek stáhnout.
+Kategorie

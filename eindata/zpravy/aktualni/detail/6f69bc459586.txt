@@ -1,0 +1,17 @@
+Muart API
+Jednotné HTTP API pro generování obrázků, videí a zvuku z modelů jako GPT Image 2, Veo 3.1, Seedance či ElevenLabs – pro vývojáře a AI agenty.
+O nástroji
+Muart API spojuje generativní modely obrázků, videa a zvuku od více poskytovatelů (Google, ByteDance, OpenAI, ElevenLabs, Alibaba, Kling, Suno a dalších) do jednoho HTTP rozhraní. Požadavek se posílá jako JSON na endpoint POST /v1/generations, kde se zadává model, režim a prompt, a odpověď obsahuje ID úlohy pro sledování stavu, výsledku a ceny. Chybné parametry (např. nepodporovaná velikost nebo délka) se odmítnou ještě před spuštěním úlohy, takže se neúčtují. Ceny jsou nastaveny podle konkrétního modelu a jednotky – například Seedance 2.5 od 0,1343 USD za sekundu videa, GPT Image 2 od 0,0415 USD za obrázek nebo ElevenLabs V4 od 0,12 USD za 1000 znaků řeči. Při selhání generování se podle uvedených informací neúčtuje nic ($0 za neúspěšné pokusy). Po registraci je k dispozici 10 kreditů zdarma bez nutnosti zadávat platební kartu, kredity podle uvedeného nemají expiraci. Nástroj lze napojit i na AI agenty a kódovací asistenty (zmíněna kompatibilita s nástroji jako Claude, Cursor nebo Codex) pomocí jednoduchého skill souboru. Rozhraní je v angličtině a je určeno primárně vývojářům, kteří chtějí do vlastních aplikací nebo agentů přidat generování médií bez nutnosti spravovat účty u jednotlivých poskytovatelů modelů.
+Klíčové vlastnosti
+- Jednotné HTTP API pro obrázky, video i zvuk
+- Modely od Google, ByteDance, OpenAI, ElevenLabs a dalších
+- Validace parametrů před spuštěním úlohy
+- Žádný poplatek za neúspěšné generování
+Časté dotazy
+Co přesně Muart API umí?
+Jde o jedno HTTP API, přes které lze generovat obrázky, videa i zvuk z modelů jako GPT Image 2, Veo 3.1, Seedance, ElevenLabs či Suno – stačí poslat JSON požadavek s modelem, režimem a promptem na endpoint POST /v1/generations.
+Kolik Muart API stojí?
+Ceny se liší podle modelu a jednotky, např. Seedance 2.5 od 0,1343 USD za sekundu videa, GPT Image 2 od 0,0415 USD za obrázek nebo ElevenLabs V4 od 0,12 USD za 1000 znaků. Za neúspěšné generování se neúčtuje nic.
+Pro koho je nástroj určen a jak začít?
+Je určen vývojářům a tvůrcům AI agentů, kteří chtějí přidat generování médií do vlastních aplikací bez správy účtů u jednotlivých poskytovatelů. Po registraci získáte 10 kreditů zdarma bez nutnosti zadávat platební kartu.
+Kategorie

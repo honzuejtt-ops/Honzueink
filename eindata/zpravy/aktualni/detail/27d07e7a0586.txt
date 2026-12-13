@@ -1,0 +1,17 @@
+BlockYouTestMe
+Nástroj pro tvorbu kvízů „jak dobře mě znáš“ ke sdílení s přáteli pomocí jediného odkazu, bez registrace.
+O nástroji
+BlockYouTestMe umožňuje vytvořit vlastní kvíz o sobě – uživatel napíše otázky (např. oblíbené jídlo, nejpoužívanější emoji) a u každé odpovědi nastaví bodovou hodnotu. Celý kvíz je zakódovaný přímo do sdíleného odkazu, takže se nic neukládá na server ani nevyžaduje vytvoření účtu. Odkaz lze poslat přes WhatsApp, iMessage nebo Discord a přátelé v něm po vyplnění okamžitě uvidí své skóre. Kromě tvorby vlastního kvízu nabízí web i sadu předpřipravených testů, například „Do You REALLY Know Your Best Friend?“ nebo „Would Your Friends Block You?“, které lze hrát ihned bez úprav. Vyplnění vlastního testu zabere podle webu zhruba dvě minuty, samotné hraní kolem třiceti sekund. Služba je popsána jako bezplatná a nevyžaduje sign-up ani e-mail. Rozhraní stránky je v angličtině, informace o API, open source nebo placeném tarifu nejsou v dostupných podkladech uvedeny.
+Klíčové vlastnosti
+- Kvíz zakódovaný přímo do sdíleného odkazu
+- Žádná registrace ani e-mail
+- Nastavení bodové hodnoty u každé odpovědi
+- Sdílení přes WhatsApp, iMessage nebo Discord
+Časté dotazy
+Co nástroj BlockYouTestMe umí?
+Umožňuje vytvořit vlastní kvíz „jak dobře mě znáš“ s otázkami a bodovanými odpověďmi, který se celý zakóduje do jednoho sdíleného odkazu. Přátelé po otevření odkazu test vyplní a okamžitě vidí své skóre.
+Kolik BlockYouTestMe stojí?
+Nástroj je zcela zdarma, bez nutnosti registrace nebo zadávání e-mailu.
+Pro koho je nástroj a jak s ním začít?
+Je určen komukoliv, kdo chce otestovat přátele nebo si zahrát hotový kvíz – stačí napsat otázky a nastavit body, nebo rovnou spustit některý z předpřipravených testů jako „Would Your Friends Block You?“.
+Kategorie

@@ -1,0 +1,17 @@
+Pipeyield
+AI analytik Google Ads uvnitř Claude, který ukazuje odhadovanou měsíční útratu za vyhledávání, jež lze vyloučit.
+O nástroji
+Pipeyield je nástroj propojený s Claude, který umožňuje dotazovat se na účet Google Ads – na útratu, kampaně, klíčová slova i vyhledávací dotazy. Na základě dat z účtu navrhuje vyhledávání, která by bylo možné vyloučit, a u každého zobrazí odpovídající útratu za posledních 30 dní. Peněžní údaje se podle poskytovatele počítají pevným výpočtem v kódu, nikoli pomocí AI, zatímco samotné popisky vyhledávání vytváří AI model od Anthropicu. Nástroj nepřidává do účtu Google Ads žádná nová vyloučení ani nemění reklamy, nabídky či rozpočty sám – navržené změny musí uživatel provést ručně. Kromě vyloučení dokáže upozornit také na kampaně omezené rozpočtem, chybějící nebo nefunkční sledování konverzí a na zamítnuté reklamy, které jsou přitom aktivní. K dispozici je 14denní zkušební verze zdarma bez nutnosti zadávat platební kartu, po které lze ponechat napojený jeden účet Google Ads s 300 bezplatnými operacemi měsíčně. Placené tarify stojí 79 dolarů měsíčně za jeden účet nebo 149 dolarů měsíčně za až deset účtů, obě ceny zahrnují daň a lze je kdykoli zrušit.
+Klíčové vlastnosti
+- Odpovídá v Claude na dotazy o útratě, kampaních a klíčových slovech
+- Navrhuje vyhledávání k vyloučení s útratou za 30 dní
+- Upozorňuje na kampaně omezené rozpočtem
+- Detekuje chybějící nebo nefunkční sledování konverzí
+Časté dotazy
+Co Pipeyield přesně dělá?
+Propojí se s Claude a vaším účtem Google Ads, odpovídá na dotazy o útratě, kampaních a klíčových slovech a navrhuje vyhledávání, která by šlo vyloučit, včetně jejich útraty za posledních 30 dní. Sám ale do účtu žádné vyloučení nepřidává ani nemění reklamy, nabídky či rozpočty – to musí udělat uživatel ručně.
+Kolik Pipeyield stojí?
+K dispozici je 14denní zkušební verze zdarma bez karty, po níž lze ponechat jeden účet s 300 bezplatnými operacemi měsíčně. Placené tarify jsou 79 dolarů měsíčně za jeden účet nebo 149 dolarů měsíčně za až deset účtů, obě ceny s daní.
+Pro koho je nástroj určen a jak začít?
+Je určen pro každého, kdo spravuje Google Search reklamy a chce je analyzovat přes Claude. Stačí se přihlásit přes Google účet v Claude nebo přímo na webu a propojit Google Ads účet.
+Kategorie

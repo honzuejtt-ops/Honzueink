@@ -1,0 +1,17 @@
+Stencil Maker
+Online nástroj, který z fotky nebo loga vytvoří v prohlížeči šablonu (stencil) připravenou k vyřezání, bez nutnosti registrace.
+O nástroji
+Stencil Maker umožňuje nahrát fotku, logo nebo kresbu (PNG, JPG, WebP či SVG, max. 20 MB) a v prohlížeči z ní vytvořit šablonu pro ruční či strojové vyřezávání. Lokální studio funguje offline bez uploadu dat na server a nabízí nastavení prahu kontrastu, automatické přemostění (auto-bridge) plovoucích ostrůvků ve tvaru, úpravu okrajů, zrcadlení pro potisk na kůži a výběr materiálu či stroje (ruční řez, Cricut, Silhouette, laser nebo tisk na papír). Výstupem lze exportovat řezací SVG, DXF, PNG nebo tiskovou PDF šablonu v měřítku 1:1 pro formáty US Letter či A4, včetně automatického rozdělení na více stran. Vedle lokálního bezplatného režimu nabízí nástroj i AI režim pro náročnější fotografie, který funguje na principu kreditů (1–2 kredity za generování) a vyžaduje přihlášení. Rozhraní je v angličtině, podpora češtiny není uvedena. Z důkazů nevyplývá, že by šlo o otevřený software, ani není dostupné API.
+Klíčové vlastnosti
+- Export do SVG, DXF, PNG nebo 1:1 tiskové PDF
+- Automatické přemostění (auto-bridge) plovoucích ostrůvků tvaru
+- Zrcadlení šablony pro potisk na kůži
+- Nastavení prahu kontrastu a úprava okrajů (2–37,5 mm)
+Časté dotazy
+Co nástroj přesně umí?
+Z nahrané fotky, loga nebo kresby (PNG, JPG, WebP, SVG, max. 20 MB) vytvoří přímo v prohlížeči šablonu na vyřezání, kterou lze stáhnout jako SVG, DXF, PNG nebo tiskové PDF v měřítku 1:1 pro US Letter či A4.
+Kolik to stojí?
+Lokální studio je zdarma a funguje offline bez uploadu dat na server. Náročnější fotografie lze zpracovat v AI režimu, který vyžaduje přihlášení a stojí 1–2 kredity za generování.
+Pro koho je nástroj vhodný a jak začít?
+Hodí se pro kutily, kteří chtějí vyřezat šablonu ručně, strojem (Cricut, Silhouette) nebo laserem – stačí bez registrace nahrát obrázek do prohlížeče a nastavit parametry řezu.
+Kategorie

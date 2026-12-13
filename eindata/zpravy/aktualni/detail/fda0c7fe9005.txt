@@ -1,0 +1,17 @@
+spravs.com
+Online nástroj pro test stick driftu u ovladačů PS5, Xbox, Switch a PC přímo v prohlížeči bez stahování.
+O nástroji
+Spravs.com je bezplatný webový nástroj pro testování analogových páček ovladačů přímo v prohlížeči. Funguje přes W3C Gamepad API bez nutnosti instalace či registrace – stačí připojit ovladač přes USB nebo Bluetooth a nástroj zobrazí živé souřadnice os X/Y, procento vycentrování v klidové poloze, velikost deadzone a chybu kruhovitosti (circularity error) při otáčení páčkou. Nástroj podporuje ovladače PS5 DualSense, PS4 DualShock 4, Xbox Series X/S, Xbox Wireless, Switch Pro i obecné XInput gamepady. Stránka obsahuje podrobný návod, jak test provést (probuzení API stiskem tlačítka, ponechání páček v klidu, rotace do všech stran) a tabulku referenčních hodnot pro zdravé, softwarově řešitelné a hardwarově poškozené stavy páček u potenciometrických i Hall-Effect/TMR snímačů. Součástí je i vysvětlení rozdílu mezi opotřebením potenciometrické dráhy a únavou centrovací pružiny, včetně popisu chování při drátovém USB versus bezdrátovém Bluetooth připojení. Snímkování probíhá typicky s frekvencí 60 až 120 Hz podle obnovovací frekvence displeje, testováno v prohlížečích Chrome, Edge, Brave, Opera, Firefox a Safari.
+Klíčové vlastnosti
+- Živé souřadnice os X/Y přes W3C Gamepad API
+- Měření procenta vycentrování páčky v klidu
+- Výpočet chyby kruhovitosti (circularity error) při rotaci
+- Nastavitelná vnitřní deadzone pomocí posuvníku
+Časté dotazy
+Co přesně nástroj Spravs.com umí?
+Po připojení ovladače přes USB nebo Bluetooth zobrazí živé souřadnice páček, procento vycentrování v klidu, velikost deadzone a chybu kruhovitosti při otáčení – tedy odhalí stick drift a jeho příčinu.
+Kolik stojí použití nástroje?
+Nástroj je zdarma, bez stahování, instalace či registrace – stačí otevřít stránku v prohlížeči a připojit ovladač.
+Jak test spustím a pro koho je určený?
+Stačí připojit ovladač (PS5, PS4, Xbox, Switch Pro nebo XInput), stisknout libovolné tlačítko pro probuzení API, nechat páčky pět sekund v klidu a poté jimi otočit do všech stran – vhodné pro každého, kdo chce ověřit opotřebení páček.
+Kategorie

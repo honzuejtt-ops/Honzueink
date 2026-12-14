@@ -1,250 +1,46 @@
-|T|VibePico|D|13.12.2026 07:23|P|Generátor rodinných fotek z jednotlivých snímků – nahrajte foto každé osoby či mazlíčka a AI je spojí do společného portrétu.|M|EJAJ|X|VibePico
-Generátor rodinných fotek z jednotlivých snímků – nahrajte foto každé osoby či mazlíčka a AI je spojí do společného portrétu.
-O nástroji
-VibePico je AI nástroj, který z oddělených fotek jednotlivých lidí a domácích mazlíčků vytvoří jeden společný rodinný portrét. Stačí nahrát jednu fotku na osobu (ve formátu JPG, PNG, WebP nebo HEIC), vybrat scénu z nabídky šablon – například Cozy Christmas, Golden-hour beach, Autumn park nebo retro styl 90s yearbook – a zvolit poměr stran snímku. Nástroj zvládne až 8 osob a 3 zvířata na jednom výsledném snímku z až 10 referenčních fotografií. Po registraci získáte 10 kreditů, za které lze vygenerovat jednu rozlišení 1K fotku s viditelným vodoznakem zdarma. Jedna sada fotek stojí 10 kreditů. Nahrané fotografie zůstávají připravené v prohlížeči uživatele a nahrané kopie se mažou po 24 hodinách; vyžaduje se potvrzení, že má uživatel svolení k použití fotografií, včetně souhlasu zákonného zástupce v případě dětí.
-Klíčové vlastnosti
-- Spojí jednotlivé fotky až 8 lidí a 3 zvířat
-- 16 scénických šablon (Vánoce, pláž, retro, 3D kreslené)
-- Volitelný poměr stran výsledného snímku
-- Podpora JPG, PNG, WebP i HEIC
-Časté dotazy
-Co VibePico přesně umí?
-Z jednotlivých fotek osob a mazlíčků vytvoří jeden společný rodinný portrét podle zvolené scény, např. vánoční nebo plážové.
-Kolik VibePico stojí?
-Po registraci dostanete 10 kreditů na jednu watermarkovanou fotku v 1K zdarma, jedna sada fotek pak stojí 10 kreditů.
-Jak začít a pro koho je nástroj určený?
-Stačí se zaregistrovat, nahrát jednu fotku na osobu či zvíře, vybrat šablonu scény a poměr stran – vhodné pro rodiny, které chtějí společný portrét bez nutnosti společného focení.
-Kategorie|E||T|Muart API|D|13.12.2026 07:23|P|Jednotné HTTP API pro generování obrázků, videí a zvuku z modelů jako GPT Image 2, Veo 3.1, Seedance či ElevenLabs – pro vývojáře a AI agenty.|M|EJAJ|X|Muart API
-Jednotné HTTP API pro generování obrázků, videí a zvuku z modelů jako GPT Image 2, Veo 3.1, Seedance či ElevenLabs – pro vývojáře a AI agenty.
-O nástroji
-Muart API spojuje generativní modely obrázků, videa a zvuku od více poskytovatelů (Google, ByteDance, OpenAI, ElevenLabs, Alibaba, Kling, Suno a dalších) do jednoho HTTP rozhraní. Požadavek se posílá jako JSON na endpoint POST /v1/generations, kde se zadává model, režim a prompt, a odpověď obsahuje ID úlohy pro sledování stavu, výsledku a ceny. Chybné parametry (např. nepodporovaná velikost nebo délka) se odmítnou ještě před spuštěním úlohy, takže se neúčtují. Ceny jsou nastaveny podle konkrétního modelu a jednotky – například Seedance 2.5 od 0,1343 USD za sekundu videa, GPT Image 2 od 0,0415 USD za obrázek nebo ElevenLabs V4 od 0,12 USD za 1000 znaků řeči. Při selhání generování se podle uvedených informací neúčtuje nic ($0 za neúspěšné pokusy). Po registraci je k dispozici 10 kreditů zdarma bez nutnosti zadávat platební kartu, kredity podle uvedeného nemají expiraci. Nástroj lze napojit i na AI agenty a kódovací asistenty (zmíněna kompatibilita s nástroji jako Claude, Cursor nebo Codex) pomocí jednoduchého skill souboru. Rozhraní je v angličtině a je určeno primárně vývojářům, kteří chtějí do vlastních aplikací nebo agentů přidat generování médií bez nutnosti spravovat účty u jednotlivých poskytovatelů modelů.
-Klíčové vlastnosti
-- Jednotné HTTP API pro obrázky, video i zvuk
-- Modely od Google, ByteDance, OpenAI, ElevenLabs a dalších
-- Validace parametrů před spuštěním úlohy
-- Žádný poplatek za neúspěšné generování
-Časté dotazy
-Co přesně Muart API umí?
-Jde o jedno HTTP API, přes které lze generovat obrázky, videa i zvuk z modelů jako GPT Image 2, Veo 3.1, Seedance, ElevenLabs či Suno – stačí poslat JSON požadavek s modelem, režimem a promptem na endpoint POST /v1/generations.
-Kolik Muart API stojí?
-Ceny se liší podle modelu a jednotky, např. Seedance 2.5 od 0,1343 USD za sekundu videa, GPT Image 2 od 0,0415 USD za obrázek nebo ElevenLabs V4 od 0,12 USD za 1000 znaků. Za neúspěšné generování se neúčtuje nic.
-Pro koho je nástroj určen a jak začít?
-Je určen vývojářům a tvůrcům AI agentů, kteří chtějí přidat generování médií do vlastních aplikací bez správy účtů u jednotlivých poskytovatelů. Po registraci získáte 10 kreditů zdarma bez nutnosti zadávat platební kartu.
-Kategorie|E||T|Qwen SVG|D|13.12.2026 07:23|P|Qwen SVG generuje obrázky, animace, text i zvuk jako editovatelný SVG kód z textového zadání nebo fotografie.|M|EJAJ|X|Qwen SVG
-Qwen SVG generuje obrázky, animace, text i zvuk jako editovatelný SVG kód z textového zadání nebo fotografie.
-O nástroji
-Qwen SVG je výzkumný model týmu Qwen, který popisuje scénu pomocí kódu – od obrysů objektů po časování pohybu. Umí vytvořit ilustrace, písmo i animace jako SVG, kde jednotlivé části (cesty, CSS keyframes pro pohyb, textové elementy pro editovatelné písmo) lze samostatně upravovat. Podle ukázek na webu zvládá i převod fotografie na vektorovou grafiku a ukládání zvuku přímo do SVG souboru. Generování je podle webu aktuálně dočasně nedostupné a nákupy jsou uzavřené, ceny jsou označené jako orientační. Plánované měsíční tarify jsou Starter za 8,99 $ (30 kreditů), Studio za 22,90 $ (125 kreditů) a Volume za 49,90 $ (300 kreditů), k dispozici mají být i jednorázové balíčky kreditů. Bezplatně lze bez kreditů prohlížet SVG kód, porovnávat originální fotografie s vektorovou verzí a převádět SVG do PNG. Veřejné API není dostupné, zmiňovaný je pouze výzkumný článek a sada ukázkových SVG souborů od týmu Qwen.
-Klíčové vlastnosti
-- Generuje SVG z textu nebo fotografie
-- Animace pomocí CSS keyframes pro pohyb
-- Editovatelné textové elementy pro písmo
-- Ukládá zvuk přímo do SVG souboru
-Časté dotazy
-Co přesně Qwen SVG umí vytvořit?
-Z textového zadání nebo fotografie vytvoří editovatelný SVG kód – ilustrace, animace s CSS keyframes, editovatelné písmo i zvuk uložený přímo v souboru.
-Kolik Qwen SVG stojí?
-Plánované měsíční tarify jsou Starter za 8,99 $ (30 kreditů), Studio za 22,90 $ (125 kreditů) a Volume za 49,90 $ (300 kreditů), ceny jsou ale zatím jen orientační.
-Můžu Qwen SVG hned vyzkoušet?
-Generování a nákupy jsou aktuálně uzavřené, zdarma lze zatím jen prohlížet SVG kód ukázek, porovnávat fotky s vektorovou verzí a převádět SVG do PNG.
-Kategorie|E||T|MenuForma|D|13.12.2026 07:23|P|MenuForma vytvoří digitální QR menu pro restauraci z PDF, fotky nebo webu a umožní online objednávky k odběru i rozvozu.|M|EJAJ|X|MenuForma
-MenuForma vytvoří digitální QR menu pro restauraci z PDF, fotky nebo webu a umožní online objednávky k odběru i rozvozu.
-O nástroji
-MenuForma je nástroj pro restaurace, který z PDF, fotografie nebo odkazu na web během pár minut vytvoří editovatelné digitální menu s QR kódem. Hosté pak mohou menu procházet a podle nastaveného plánu zadávat objednávky k stolu, na vyzvednutí, s sebou nebo s rozvozem přímo přes vygenerovaný QR kód bez nutnosti instalovat aplikaci. Nástroj nabízí automatický překlad menu do více než 70 jazyků pro zahraniční hosty a zobrazení informací o alergenech v souladu s požadavky EU na značení menu. Součástí je také sběr Google recenzí po dokončení objednávky, sledování návštěvnosti menu a oblíbenosti jednotlivých jídel pomocí analytiky a notifikace o nových objednávkách v reálném čase na počítači, tabletu i mobilu. K dispozici je plán „Free Forever“, který zahrnuje základní černobílé QR kódy pro tisk na stolní kartičky, obaly na jídlo s sebou nebo web restaurace. Přihlášení je možné rychle přes Google účet, placené tarify ani konkrétní ceny vyšších úrovní však z dostupných informací nevyplývají.
-Klíčové vlastnosti
-- Vytvoření menu z PDF, fotky nebo webu
-- QR kód pro objednávky bez instalace aplikace
-- Automatický překlad menu do 70+ jazyků
-- Zobrazení alergenů dle požadavků EU
-Časté dotazy
-Co MenuForma umí?
-Z PDF, fotografie nebo webu vytvoří editovatelné digitální menu s QR kódem, přes které mohou hosté procházet nabídku a zadávat objednávky k stolu, na vyzvednutí nebo s rozvozem bez nutnosti instalovat aplikaci. Navíc nabízí automatický překlad do 70+ jazyků, zobrazení alergenů a sběr Google recenzí.
-Kolik MenuForma stojí?
-K dispozici je plán „Free Forever“ se základními černobílými QR kódy pro tisk na stolní kartičky, obaly s sebou nebo web restaurace. Ceny placených tarifů s rozšířenými funkcemi nejsou z dostupných informací uvedené.
-Pro koho je MenuForma vhodná a jak začít?
-Je určená restauracím, které chtějí rychle digitalizovat menu a nabídnout hostům objednávky přes QR kód. Stačí se přihlásit přes Google účet a menu lze vytvořit během pár minut nahráním PDF, fotky nebo odkazu na web.
-Kategorie|E||T|ImageToLayer|D|13.12.2026 07:23|P|Nástroj rozdělí plochý obrázek pomocí AI na jednotlivé rastrové vrstvy, které lze v náhledu přesouvat, skrývat a exportovat.|M|EJAJ|X|ImageToLayer
-Nástroj rozdělí plochý obrázek pomocí AI na jednotlivé rastrové vrstvy, které lze v náhledu přesouvat, skrývat a exportovat.
-O nástroji
-ImageToLayer je webová aplikace, která z nahraného obrázku (PNG, JPG nebo WebP do 10 MB) vytvoří samostatné vrstvy pomocí AI modelu. Uživatel buď popíše jeden konkrétní prvek k oddělení (např. hlavní postavu, produkt, logo nebo nadpis), nebo zvolí rozdělení na všechny vrstvy najednou. Výsledné vrstvy lze v interaktivním náhledu vybírat, skrývat nebo přetahovat pro kontrolu, co model doplnil na pozadí. Export je možný jako jednotlivý PNG soubor, ZIP se všemi vrstvami, nebo jako vrstvený PSD dokument pro další práci v grafickém editoru. Text se exportuje jako pixely, nikoliv jako editovatelný typ, a výstupní rozlišení odpovídá vygenerovanému plátnu (aktuálně 1K), nikoliv nutně původním rozměrům nahraného obrázku. Názvy generovaných vrstev jsou zatím obecné (např. „Layer 1“). Podle dostupných informací je první rozdělení po registraci zdarma, další separace stojí kredity (až 20 kreditů za pár, 16 na placeném Premium tarifu), což odpovídá modelu freemium. Aplikace nabízí hotové ukázkové příklady (plakáty, bannery, produktová grafika) pro vyzkoušení funkce bez vlastního obrázku.
-Klíčové vlastnosti
-- Rozdělení jednoho popsaného prvku nebo všech vrstev najednou
-- Interaktivní náhled s přesouváním a skrýváním vrstev
-- Export jako PNG, ZIP nebo vrstvený PSD soubor
-- Podpora PNG, JPG a WebP do 10 MB
-Časté dotazy
-Co nástroj ImageToLayer přesně umí?
-Z nahraného plochého obrázku pomocí AI vytvoří samostatné rastrové vrstvy – buď jeden popsaný prvek (postavu, produkt, logo), nebo rozdělí celý obrázek na všechny vrstvy najednou. Vrstvy lze v náhledu přesouvat, skrývat a exportovat jako PNG, ZIP nebo PSD.
-Kolik ImageToLayer stojí?
-První rozdělení po registraci je zdarma, další separace stojí kredity – až 20 kreditů za pár, na placeném tarifu Premium 16 kreditů.
-Pro koho je ImageToLayer vhodný a jak začít?
-Hodí se pro grafiky a tvůrce, kteří potřebují upravit plochý plakát, banner nebo produktovou grafiku na jednotlivé vrstvy. Stačí nahrát obrázek do 10 MB, popsat prvek k oddělení nebo zvolit rozdělení na všechny vrstvy a výsledek stáhnout.
-Kategorie|E||T|BlockYouTestMe|D|13.12.2026 07:23|P|Nástroj pro tvorbu kvízů „jak dobře mě znáš“ ke sdílení s přáteli pomocí jediného odkazu, bez registrace.|M|EJAJ|X|BlockYouTestMe
-Nástroj pro tvorbu kvízů „jak dobře mě znáš“ ke sdílení s přáteli pomocí jediného odkazu, bez registrace.
-O nástroji
-BlockYouTestMe umožňuje vytvořit vlastní kvíz o sobě – uživatel napíše otázky (např. oblíbené jídlo, nejpoužívanější emoji) a u každé odpovědi nastaví bodovou hodnotu. Celý kvíz je zakódovaný přímo do sdíleného odkazu, takže se nic neukládá na server ani nevyžaduje vytvoření účtu. Odkaz lze poslat přes WhatsApp, iMessage nebo Discord a přátelé v něm po vyplnění okamžitě uvidí své skóre. Kromě tvorby vlastního kvízu nabízí web i sadu předpřipravených testů, například „Do You REALLY Know Your Best Friend?“ nebo „Would Your Friends Block You?“, které lze hrát ihned bez úprav. Vyplnění vlastního testu zabere podle webu zhruba dvě minuty, samotné hraní kolem třiceti sekund. Služba je popsána jako bezplatná a nevyžaduje sign-up ani e-mail. Rozhraní stránky je v angličtině, informace o API, open source nebo placeném tarifu nejsou v dostupných podkladech uvedeny.
-Klíčové vlastnosti
-- Kvíz zakódovaný přímo do sdíleného odkazu
-- Žádná registrace ani e-mail
-- Nastavení bodové hodnoty u každé odpovědi
-- Sdílení přes WhatsApp, iMessage nebo Discord
-Časté dotazy
-Co nástroj BlockYouTestMe umí?
-Umožňuje vytvořit vlastní kvíz „jak dobře mě znáš“ s otázkami a bodovanými odpověďmi, který se celý zakóduje do jednoho sdíleného odkazu. Přátelé po otevření odkazu test vyplní a okamžitě vidí své skóre.
-Kolik BlockYouTestMe stojí?
-Nástroj je zcela zdarma, bez nutnosti registrace nebo zadávání e-mailu.
-Pro koho je nástroj a jak s ním začít?
-Je určen komukoliv, kdo chce otestovat přátele nebo si zahrát hotový kvíz – stačí napsat otázky a nastavit body, nebo rovnou spustit některý z předpřipravených testů jako „Would Your Friends Block You?“.
-Kategorie|E||T|spravs.com|D|13.12.2026 07:23|P|Online nástroj pro test stick driftu u ovladačů PS5, Xbox, Switch a PC přímo v prohlížeči bez stahování.|M|EJAJ|X|spravs.com
-Online nástroj pro test stick driftu u ovladačů PS5, Xbox, Switch a PC přímo v prohlížeči bez stahování.
-O nástroji
-Spravs.com je bezplatný webový nástroj pro testování analogových páček ovladačů přímo v prohlížeči. Funguje přes W3C Gamepad API bez nutnosti instalace či registrace – stačí připojit ovladač přes USB nebo Bluetooth a nástroj zobrazí živé souřadnice os X/Y, procento vycentrování v klidové poloze, velikost deadzone a chybu kruhovitosti (circularity error) při otáčení páčkou. Nástroj podporuje ovladače PS5 DualSense, PS4 DualShock 4, Xbox Series X/S, Xbox Wireless, Switch Pro i obecné XInput gamepady. Stránka obsahuje podrobný návod, jak test provést (probuzení API stiskem tlačítka, ponechání páček v klidu, rotace do všech stran) a tabulku referenčních hodnot pro zdravé, softwarově řešitelné a hardwarově poškozené stavy páček u potenciometrických i Hall-Effect/TMR snímačů. Součástí je i vysvětlení rozdílu mezi opotřebením potenciometrické dráhy a únavou centrovací pružiny, včetně popisu chování při drátovém USB versus bezdrátovém Bluetooth připojení. Snímkování probíhá typicky s frekvencí 60 až 120 Hz podle obnovovací frekvence displeje, testováno v prohlížečích Chrome, Edge, Brave, Opera, Firefox a Safari.
-Klíčové vlastnosti
-- Živé souřadnice os X/Y přes W3C Gamepad API
-- Měření procenta vycentrování páčky v klidu
-- Výpočet chyby kruhovitosti (circularity error) při rotaci
-- Nastavitelná vnitřní deadzone pomocí posuvníku
-Časté dotazy
-Co přesně nástroj Spravs.com umí?
-Po připojení ovladače přes USB nebo Bluetooth zobrazí živé souřadnice páček, procento vycentrování v klidu, velikost deadzone a chybu kruhovitosti při otáčení – tedy odhalí stick drift a jeho příčinu.
-Kolik stojí použití nástroje?
-Nástroj je zdarma, bez stahování, instalace či registrace – stačí otevřít stránku v prohlížeči a připojit ovladač.
-Jak test spustím a pro koho je určený?
-Stačí připojit ovladač (PS5, PS4, Xbox, Switch Pro nebo XInput), stisknout libovolné tlačítko pro probuzení API, nechat páčky pět sekund v klidu a poté jimi otočit do všech stran – vhodné pro každého, kdo chce ověřit opotřebení páček.
-Kategorie|E||T|PayPerVideo|D|13.12.2026 07:23|P|Generátor AI videí bez předplatného – zaplatíte jen za každé vytvořené video pomocí modelů Veo 3.1, Runway, Kling nebo Grok.|M|EJAJ|X|PayPerVideo
-Generátor AI videí bez předplatného – zaplatíte jen za každé vytvořené video pomocí modelů Veo 3.1, Runway, Kling nebo Grok.
-O nástroji
-PayPerVideo je nástroj pro tvorbu cinematických AI videí, u kterého neplatíte měsíční předplatné ani si nemusíte zakládat účet. Scénu popíšete textem nebo vycházíte z nahraného obrázku či videa, vyberete model (Google Veo 3.1, Runway, Kling, Grok od xAI, Seedance nebo Vidu) a délku videa, a platbu provedete přes PayPal přímo u pokladny. Ceny jsou uvedeny v USD a odvíjejí se od délky videa: jednotlivé video v délce 5 sekund vyjde na 2,90 USD, 8sekundové (pouze model Veo) na 3,50 USD, 10sekundové na 3,90 USD a 15sekundové na 5,90 USD. K dispozici jsou i balíčky videí za zvýhodněnou cenu, například 5 videí po 5 sekundách za 12,90 USD nebo 20 videí po 15 sekundách za 79,90 USD. Kupující balíčků dostávají po emailu redemption kódy a hotové video si po zaplacení stáhnou přímo z webu. Nástroj nabízí i specializovaná řešení – generátor AI UGC videí pro sociální sítě typu TikTok nebo Facebook Ads, tvorbu produktových videí pro e-shopy nebo krátkých vysvětlujících videí. Dostupné rozlišení a zvuková stopa se liší podle zvoleného modelu, a finální cenu je potřeba vždy zkontrolovat před dokončením platby.
-Klíčové vlastnosti
-- Výběr z modelů Veo 3.1, Runway, Kling, Grok, Seedance, Vidu
-- Generování z textu, obrázku nebo videa
-- Platba přes PayPal bez nutnosti účtu
-- Balíčky videí se zvýhodněnou cenou a redemption kódy
-Časté dotazy
-Co PayPerVideo umí vytvořit?
-Generuje cinematická AI videa ze zadaného textu, obrázku nebo videa pomocí modelů Veo 3.1, Runway, Kling, Grok, Seedance nebo Vidu, včetně specializovaných UGC, produktových nebo vysvětlujících videí.
-Kolik stojí vytvoření videa?
-Platí se jen za jednotlivá videa bez předplatného – 5sekundové video stojí 2,90 USD, 10sekundové 3,90 USD a 15sekundové 5,90 USD, k dispozici jsou i zvýhodněné balíčky, například 20 videí po 15 sekundách za 79,90 USD.
-Jak začít nástroj používat?
-Stačí vybrat vstup (text, obrázek nebo video), zvolit model a délku videa, popsat scénu a zaplatit přes PayPal u pokladny – registrace ani účet nejsou potřeba, hotové video se stáhne hned po zaplacení.
-Kategorie|E||T|AI Face Swap Video|D|13.12.2026 07:22|P|Online nástroj pro výměnu obličeje ve videu – nahrajete krátký klip a fotku, výsledek je hotový přibližně za minutu.|M|EJAJ|X|AI Face Swap Video
-Online nástroj pro výměnu obličeje ve videu – nahrajete krátký klip a fotku, výsledek je hotový přibližně za minutu.
-O nástroji
-AI Face Swap Video umožňuje vložit vaši tvář do krátkého videoklipu. Stačí nahrát klip (MP4, MOV nebo WebM, max. 30 sekund a 100 MB) a jednu jasnou, čelně pořízenou fotografii (JPG, PNG nebo WebP, do 10 MB), potvrdit souhlas se zpracováním a za přibližně minutu je hotový výsledek v režimu „Full swap“ (tvář, vlasy i outfit, 540p). Existuje i režim „Face only“, který mění pouze obličej při zachování vlasů, oblečení a pohybu, v rozlišení 720p, ale pracuje jen s klipy do 10 sekund a generování trvá okolo pěti minut. Po registraci (přes Google nebo e-mail) získá uživatel 20 kreditů platných 30 dní, což pokryje jeden pětisekundový Full swap v 540p. Bez platby se výsledek přehrává s viditelným vodoznakem, po první platbě se stahuje jako čisté MP4 bez vodoznaku, a to i u dříve vytvořených videí. Dostupné jsou kreditové balíčky bez expirace: Starter za 9,90 USD (přibližně 15 full swapů), Creator za 19,90 USD (přibližně 35 full swapů) a Pro za 49,90 USD (přibližně 100 full swapů); předplatné není nutné. Nahrané soubory a bezplatné výsledky se automaticky mažou po 24 hodinách, placené výsledky po 7 dnech, a podle uvedených informací se na nich neprovádí trénování modelu. Nástroj podporuje práci na telefonu i počítači přímo v prohlížeči bez nutnosti instalace aplikace, zvládá najednou vyměnit obličej jedné osobě v klipu a vyžaduje souhlas se zobrazením dané tváře – impersonace a deepfake zneužití jsou podle pravidel zakázány.
-Klíčové vlastnosti
-- Full swap mění tvář, vlasy i outfit v 540p
-- Face only mění pouze obličej v 720p při zachování pozadí
-- Výsledek hotový přibližně za minutu u Full swapu
-- Funguje v prohlížeči na mobilu i počítači bez instalace
-Časté dotazy
-Co nástroj umí?
-Vloží vaši tvář do krátkého videoklipu – nahrajete klip a jasnou čelní fotku a za přibližně minutu dostanete výsledek v režimu „Full swap“ (tvář, vlasy i outfit, 540p). Režim „Face only“ mění jen obličej v 720p, ale jen u klipů do 10 sekund.
-Kolik to stojí?
-Po registraci dostanete 20 kreditů zdarma (stačí na jeden 5sekundový Full swap v 540p), poté se kupují kreditové balíčky bez expirace: Starter 9,90 USD (~15 full swapů), Creator 19,90 USD (~35) a Pro 49,90 USD (~100).
-Jak začít a pro koho je to vhodné?
-Stačí se zaregistrovat přes Google nebo e-mail, nahrát krátké video a jednu čelní fotku a potvrdit souhlas se zpracováním – vhodné pro zábavné swapy s tanečními klipy, vlogy či travel videi, bez nutnosti instalace aplikace.
-Kategorie|E||T|Pipeyield|D|13.12.2026 07:22|P|AI analytik Google Ads uvnitř Claude, který ukazuje odhadovanou měsíční útratu za vyhledávání, jež lze vyloučit.|M|EJAJ|X|Pipeyield
-AI analytik Google Ads uvnitř Claude, který ukazuje odhadovanou měsíční útratu za vyhledávání, jež lze vyloučit.
-O nástroji
-Pipeyield je nástroj propojený s Claude, který umožňuje dotazovat se na účet Google Ads – na útratu, kampaně, klíčová slova i vyhledávací dotazy. Na základě dat z účtu navrhuje vyhledávání, která by bylo možné vyloučit, a u každého zobrazí odpovídající útratu za posledních 30 dní. Peněžní údaje se podle poskytovatele počítají pevným výpočtem v kódu, nikoli pomocí AI, zatímco samotné popisky vyhledávání vytváří AI model od Anthropicu. Nástroj nepřidává do účtu Google Ads žádná nová vyloučení ani nemění reklamy, nabídky či rozpočty sám – navržené změny musí uživatel provést ručně. Kromě vyloučení dokáže upozornit také na kampaně omezené rozpočtem, chybějící nebo nefunkční sledování konverzí a na zamítnuté reklamy, které jsou přitom aktivní. K dispozici je 14denní zkušební verze zdarma bez nutnosti zadávat platební kartu, po které lze ponechat napojený jeden účet Google Ads s 300 bezplatnými operacemi měsíčně. Placené tarify stojí 79 dolarů měsíčně za jeden účet nebo 149 dolarů měsíčně za až deset účtů, obě ceny zahrnují daň a lze je kdykoli zrušit.
-Klíčové vlastnosti
-- Odpovídá v Claude na dotazy o útratě, kampaních a klíčových slovech
-- Navrhuje vyhledávání k vyloučení s útratou za 30 dní
-- Upozorňuje na kampaně omezené rozpočtem
-- Detekuje chybějící nebo nefunkční sledování konverzí
-Časté dotazy
-Co Pipeyield přesně dělá?
-Propojí se s Claude a vaším účtem Google Ads, odpovídá na dotazy o útratě, kampaních a klíčových slovech a navrhuje vyhledávání, která by šlo vyloučit, včetně jejich útraty za posledních 30 dní. Sám ale do účtu žádné vyloučení nepřidává ani nemění reklamy, nabídky či rozpočty – to musí udělat uživatel ručně.
-Kolik Pipeyield stojí?
-K dispozici je 14denní zkušební verze zdarma bez karty, po níž lze ponechat jeden účet s 300 bezplatnými operacemi měsíčně. Placené tarify jsou 79 dolarů měsíčně za jeden účet nebo 149 dolarů měsíčně za až deset účtů, obě ceny s daní.
-Pro koho je nástroj určen a jak začít?
-Je určen pro každého, kdo spravuje Google Search reklamy a chce je analyzovat přes Claude. Stačí se přihlásit přes Google účet v Claude nebo přímo na webu a propojit Google Ads účet.
-Kategorie|E||T|CV Objective|D|13.12.2026 07:22|P|AI nástroj pro tvorbu životopisu formou chatu, kontrolu souladu s ATS systémy a generování průvodního dopisu podle pracovní nabídky.|M|EJAJ|X|CV Objective
-AI nástroj pro tvorbu životopisu formou chatu, kontrolu souladu s ATS systémy a generování průvodního dopisu podle pracovní nabídky.
-O nástroji
-CV Objective vytváří životopis na základě skutečných zkušeností uživatele, které sbírá formou krátkého chatu místo klasických formulářů. Pokud nějaký detail chybí, nástroj se na něj doptá, nevymýšlí si fiktivní praxi ani výsledky – každou sekci lze dále upravovat. Vytvořený životopis lze porovnat s konkrétním popisem pracovní pozice a nástroj ukáže chybějící klíčová slova, slabé sekce a rizika formátování pro průchod ATS systémem. Součástí je i generátor průvodního dopisu, který vychází z uloženého životopisu a zadané pracovní nabídky, přičemž tón textu lze před exportem upravit. K dispozici je šest šablon životopisu (např. Clean Professional, Navy Header, Traditional Serif) ke stažení zdarma ve Wordu nebo PDF, a knihovna více než 140 příkladů životopisů podle konkrétních pozic. Založení účtu nevyžaduje platební kartu a zahrnuje zdarma dvě stažení životopisu ve formátu PDF. Placené jsou až export do DOCX, neomezený počet stažení a ukládání více verzí. Nástroj umí také importovat existující životopis a doplnit z něj údaje do nového draftu.
-Klíčové vlastnosti
-- Tvorba životopisu formou chatu místo formulářů
-- Kontrola souladu s konkrétní pracovní nabídkou (ATS)
-- Generátor průvodního dopisu s volitelným tónem
-- Import existujícího životopisu pro doplnění údajů
-Časté dotazy
-Co přesně CV Objective umí?
-Vytvoří životopis na základě chatu o vaší skutečné praxi, porovná ho s konkrétní pracovní nabídkou a upozorní na chybějící klíčová slova, slabé sekce i rizika formátování pro ATS. Umí také vygenerovat odpovídající průvodní dopis.
-Kolik CV Objective stojí?
-Založení účtu je zdarma bez nutnosti platební karty a zahrnuje dvě stažení životopisu ve formátu PDF. Export do DOCX, neomezený počet stažení a ukládání více verzí jsou placené funkce.
-Jak začít a pro koho je nástroj vhodný?
-Stačí v chatu popsat svou pracovní zkušenost nebo nahrát starý životopis, nástroj z toho vytvoří první draft, který lze dál upravovat a otestovat proti konkrétní nabídce práce. Vhodné pro kohokoliv, kdo si chce tvořit životopis z reálných faktů bez vymýšlení zkušeností.
-Kategorie|E||T|Stencil Maker|D|13.12.2026 07:22|P|Online nástroj, který z fotky nebo loga vytvoří v prohlížeči šablonu (stencil) připravenou k vyřezání, bez nutnosti registrace.|M|EJAJ|X|Stencil Maker
-Online nástroj, který z fotky nebo loga vytvoří v prohlížeči šablonu (stencil) připravenou k vyřezání, bez nutnosti registrace.
-O nástroji
-Stencil Maker umožňuje nahrát fotku, logo nebo kresbu (PNG, JPG, WebP či SVG, max. 20 MB) a v prohlížeči z ní vytvořit šablonu pro ruční či strojové vyřezávání. Lokální studio funguje offline bez uploadu dat na server a nabízí nastavení prahu kontrastu, automatické přemostění (auto-bridge) plovoucích ostrůvků ve tvaru, úpravu okrajů, zrcadlení pro potisk na kůži a výběr materiálu či stroje (ruční řez, Cricut, Silhouette, laser nebo tisk na papír). Výstupem lze exportovat řezací SVG, DXF, PNG nebo tiskovou PDF šablonu v měřítku 1:1 pro formáty US Letter či A4, včetně automatického rozdělení na více stran. Vedle lokálního bezplatného režimu nabízí nástroj i AI režim pro náročnější fotografie, který funguje na principu kreditů (1–2 kredity za generování) a vyžaduje přihlášení. Rozhraní je v angličtině, podpora češtiny není uvedena. Z důkazů nevyplývá, že by šlo o otevřený software, ani není dostupné API.
-Klíčové vlastnosti
-- Export do SVG, DXF, PNG nebo 1:1 tiskové PDF
-- Automatické přemostění (auto-bridge) plovoucích ostrůvků tvaru
-- Zrcadlení šablony pro potisk na kůži
-- Nastavení prahu kontrastu a úprava okrajů (2–37,5 mm)
-Časté dotazy
-Co nástroj přesně umí?
-Z nahrané fotky, loga nebo kresby (PNG, JPG, WebP, SVG, max. 20 MB) vytvoří přímo v prohlížeči šablonu na vyřezání, kterou lze stáhnout jako SVG, DXF, PNG nebo tiskové PDF v měřítku 1:1 pro US Letter či A4.
-Kolik to stojí?
-Lokální studio je zdarma a funguje offline bez uploadu dat na server. Náročnější fotografie lze zpracovat v AI režimu, který vyžaduje přihlášení a stojí 1–2 kredity za generování.
-Pro koho je nástroj vhodný a jak začít?
-Hodí se pro kutily, kteří chtějí vyřezat šablonu ručně, strojem (Cricut, Silhouette) nebo laserem – stačí bez registrace nahrát obrázek do prohlížeče a nastavit parametry řezu.
-Kategorie|E||T|AI Baby Generator|D|13.12.2026 07:22|P|Nástroj, který z fotek matky a otce vygeneruje umělecký portrét budoucího dítěte ve věku novorozence, 1 roku nebo 3 let.|M|EJAJ|X|AI Baby Generator
-Nástroj, který z fotek matky a otce vygeneruje umělecký portrét budoucího dítěte ve věku novorozence, 1 roku nebo 3 let.
-O nástroji
-AI Baby Generator umožňuje nahrát fotografii matky a otce a vytvořit z nich portrét „budoucího“ dítěte ve studiovém stylu. Lze zvolit pohlaví (chlapec/dívka), věkovou fázi (novorozenec, 1 rok, 3 roky), míru podobnosti k jednomu z rodičů, výraz a styl snímku (studiové denní světlo, teplý analogový film nebo černobílá). Výstup je dostupný ve 2K nebo 3K HD rozlišení ve formátu PNG bez vodoznaku. Nahrané fotky jsou podle autorů mazány automatickým čištěním do 24 hodin a nepoužívají se k trénování AI modelů ani k veřejnému zobrazení. Nový uživatel získává 1 uvítací kredit při prvním přihlášení (omezeno proti zneužití), další generování stojí 1 kredit za 2K a 2 kredity za 3K kvalitu, přičemž balíčky kreditů lze dokoupit od 5 dolarů. Kolem hlavního nástroje je k dispozici dalších osm souvisejících studií, například generátor jmen pro miminka, predikce barvy očí nebo kalkulačka termínu porodu.
-Klíčové vlastnosti
-- Portrét dítěte ve věku novorozence, 1 roku nebo 3 let
-- Výběr pohlaví a míry podobnosti k rodiči
-- Volba výrazu a stylu snímku (studiové světlo, analog, černobílá)
-- Výstup v 2K nebo 3K PNG bez vodoznaku
-Časté dotazy
-Co přesně AI Baby Generator vytvoří?
-Z nahrané fotky matky a otce vygeneruje umělecký studiový portrét jejich budoucího dítěte ve věku novorozence, 1 roku nebo 3 let, s možností volby pohlaví, podobnosti, výrazu a stylu snímku.
-Kolik to stojí?
-Nový uživatel dostane 1 uvítací kredit zdarma, další generování stojí 1 kredit za 2K nebo 2 kredity za 3K kvalitu a balíčky kreditů lze dokoupit od 5 dolarů.
-Jsou nahrané fotky v bezpečí?
-Podle autorů se fotky mažou automatickým čištěním do 24 hodin, nepoužívají se k trénování AI modelů ani se veřejně nezobrazují.
-Kategorie|E||T|Perla|D|13.12.2026 07:22|P|AI recepce odpovídá klientům 24/7 na telefonu, Instagramu i webu a rovnou jim domlouvá termín návštěvy.|M|EJAJ|X|Perla
-AI recepce odpovídá klientům 24/7 na telefonu, Instagramu i webu a rovnou jim domlouvá termín návštěvy.
-O nástroji
-Perla funguje jako AI recepční pro firmy, které objednávají zákazníky na konkrétní termín – například autoservisy, zubní ordinace, kliniky, kosmetické salony, barbershopy nebo stěhovací firmy. Odpovídá na hovory i zprávy během pár sekund, a to na více kanálech zároveň: telefonicky, přes Instagram Direct, Telegram i widget na webu. Klientům sděluje ceny a otevírací dobu a zároveň je rovnou objednává, zatímco se firma věnuje jiné práci. Nástroj nabízí 30 dní zkušebního provozu zdarma bez nutnosti zadávat platební kartu, nastavení slibuje do 24 hodin. Placené tarify pak začínají od 1 790 Kč měsíčně. Rozhraní je dostupné v češtině, což odpovídá cílení na český a středoevropský trh – mimo jiné i díky dalším jazykovým mutacím jako slovenština, ukrajinština nebo polština.
-Klíčové vlastnosti
-- Odpovídá na hovory i zprávy do pár sekund
-- Rovnou domlouvá termín návštěvy
-- Funguje na telefonu, Instagramu, Telegramu i webu
-- Sděluje ceny a otevírací dobu klientům
-Časté dotazy
-Co Perla konkrétně umí?
-Perla jako AI recepční odpovídá klientům na hovory i zprávy na telefonu, Instagramu, Telegramu i webu, sděluje jim ceny a otevírací dobu a rovnou je objednává na konkrétní termín.
-Kolik Perla stojí?
-K dispozici je 30denní zkušební provoz zdarma bez nutnosti zadat platební kartu, placené tarify pak začínají od 1 790 Kč měsíčně.
-Pro koho je Perla vhodná a jak začít?
-Hodí se pro firmy, které objednávají zákazníky na konkrétní termín, například autoservisy, zubní ordinace, kliniky, kosmetické salony, barbershopy nebo stěhovací firmy. Stačí si ji vyzkoušet zdarma, nastavení zajistí tým do 24 hodin.
-Kategorie|E||T|Servery G.Skillu napadeny, podvržený software šířil malware|D|13.12.2026 07:00|P|Není to zdaleka poprvé, co se na stránkách se stažením běžného softwaru objevil podvržený malware. Poslední obětí takového útoku se stala společnost G...|M|SvětHW|X|Není to zdaleka poprvé, co se na stránkách se stažením běžného softwaru objevil podvržený malware. Poslední obětí takového útoku se stala společnost G.Skill.
-Oficiální webové stránky výrobců hardwaru a software obvykle považujeme za důvěryhodné, nicméně i ty mohou být zneužity k šíření malwaru. Právě takový incident potvrdila společnost G.Skill, u které došlo k neoprávněné změně odkazů pro stahování softwaru. Útočníci přesměrovali uživatele na doménu gskill[.]cfd, která vypadala velmi podobně jako ta originální, přičemž tu nabízeli instalační soubory maskované jako legitimní aplikace společnosti. Problém byl odhalen začátkem prosince 2026, kdy uživatelé začali na Redditu hlásit podezřelé chování aplikací a některé z nich zachytil i adblocker uBlock Origin.
-Útok se zaměřil na ovládání RGB podsvícení u řad pamětí Trident Z, Trident Z5 a Ripjaws M5, konkrétně šlo o utilitu Trident Z Lighting Control. Zatímco oficiální verze měla mít 7,5 MB, stahovaný balíček z falešné domény měl přibližně 105 MB. Analýzy odhalily, že malware zneužívá digitálně podepsaný spustitelný soubor legitimní aplikace Twake Desktop pro synchronizaci souborů v cloudu. Útočníci neupravili samotný EXE soubor, ale změnili JavaScripty v archivech zdrojů tohoto programu, takže důvěryhodný nezávadný program spustil škodlivý kód.
-Malware zhruba každé 3 minuty kontroloval nové instrukce od útočníků, což jim umožňuje vzdáleně spouštět kód nebo stahovat další malware. Balíček nainstaloval i skutečnou RGB aplikaci, takže uživatel neměl žádný důvod mít podezření, že byl jeho systém napaden.
-V případě, že někdo stahoval software z webu G.Skill od 30. listopadu do 5. prosince 2026, doporučuje se instalátory neotevírat. Pokud už došlo k instalaci, je nutné počítač považovat jej za napadený a tak s ním také nakládat. Doporučuje se tedy provést čistou reinstalaci Windows. Samozřejmostí je změna všech hesel k citlivým účtům, kterou je nutné provést z jiného, bezpečného zařízení. Samotný útok byl proveden z domény registrované v Maďarsku. Připomeňme ještě, že podobný problém s podvržením instalačních souborů zaznamenaly letos i utility CPU-Z a HWMonitor.|E||T|Nvidia navrhuje top-level adresář pro AI agenty, BcacheFS kompletně v Rustu|D|13.12.2026 00:00|P|Intel ohlásil otevřený formát komprese textur TSNC, týden v KDE nejen o animacích pro dlaždice, vývojová verze Wine 12.0-rc2 opravuje tři desítky chyb...|M|Root|X|Týden v KDE: nejen animace pro dlaždice
-Lepší výběr časové zóny a animace pro dlaždicové uspořádání, to jsou dvě novinky, které tento týden z projektu KDE Nate Graham a John Veness vypichují.
-Jinými slovy, tento týden dali vývojáři důraz hlavně na vizuální stránku a uživatelské rozhraní, zejména co se chystané Plasmy 6.9 týče. Nechybí ani obvyklá várka výkonnostních vylepšení a oprav chyb.
-Nálepky s poznámkami (widget Sticky Note) už umožňují výběr barvy pozadí, bookmark plugin KRunneru nově podporuje vyhledávání skrze tyto uložené položky webových prohlížečů běžících v podobě Flatpaku, v Monitoru systému lze vyhledávat procesy skrze jejich PID. To vše míří do Plasmy 6.9.
-Plasma 6.8.5 dostává vylepšení pro konfigurace widgetů Monitoru systému, vyskakovací okénko, se kterým lze načít preset, má nyní vhodnější velikost. Dále zde tvůrci upravili widget sítí, nyní zobrazující WireGuard VPN dřív, než jsou aktivována jiná síťová rozhraní – k VPN s tak lze připojit dřív, než je přistoupeno na internet.
-Plasma 6.9 dále přinese již zmíněný lépe vypadající dialog pro časové zóny, dále upravené animované přechody, když je okno umístěno jako dlaždice, nebo se do jiné dlaždic přesouvá. Automatické nastavení jasu s KWin je nyní zapnuté ve výchozím nastavení pro obrazovky, které jsou zabudovány (třeba displeje notebooků). Má-li uživatel nastaveno, že po přihlášení se má aktivovat Bluetooth, systém se automaticky propojí se všemi uloženými Bluetooth zařízeními, která byla použita před posledním odhlášením. Kontextová nabídka na ploše obsahuje i položky “Copy Location” a “Duplicate Here”, stejně s Dolphinem. Widget schránky nově ukazuje malou tečku, když zrovna obsahuje nějaké heslo či jinou citlivou informaci. Dialog výběru místa nově obsahuje i vyhledávací pole.
-Opraveno je několik chyb, jedna oprava ještě míří do Plasmy 6.6.8, Plasma 6.8.5 dostává devět dalších oprav (mimo jiné je opět řešen KWin), plus několik úprav vedoucích k efektivnějšímu běhu. Plasma 6.9 je na tom podobně, řešen je mimo jiné Discover, již zmíněná kopírovací schránka už také nebude trpět lagováním, když je její historie plná obrázků. Filtr pro vady vnímání barev pak už nesnižuje celkový výkon. KWin v této verzi pak dostává podporu Wayland protokolu Presentation Time v3.
-Přepis Bcachefs o Rustu je dokončen
-Nejaderný souborový systém Bcachefs Kenta Overstreeta je nyní 100% napsán v Rustu. Konverze z C je dokončena, přičemž jde o jednu z ohlášených novinek verze Bcachefs 1.40. Tvůrce mimo jiné konstatuje, že důsledkem je i významné vylepšení v portovatelnosti kódu, kde oproti předchozímu chaosu C hlaviček je nyní příslušná vrstva výrazně příjemnější na obsluhu. Jinak tu jsou některá vylepšení v oblasti on-disk format, mazání, nová volba „journal_replicas“, méně závislostí pro sestavení atd.
-Intel ohlásil otevřený formát komprese textur TSNC
-Celým názvem Texture Set Neural Compression, zkráceně TSNC je nový formát pro kompresi textur, který jak již z názvu vyplývá, využívá strojové učení. Cílem TSNC pochopitelně je snížení datové zátěže ( době, kdy hry zabírají i víc než 200 GB na SSD, logické) a spotřeby VRAM a přenosové kapacity ke GPU.
-Intel tvrdí, že dosahovaná komprese je až 18×, oproti původním nekomprimovaným texturám. Příslušné SDK zahrnuje API pro kompresi a dekompresi, HLSL API a CLI nástroje pro kódování či dekódování TSNC. K dispozici je také GUI nástroj, TSNC Editor.
-TSNC je aktuálně k dispozici pro Windows 11 a grafické karty podporující Direct3D 12. Intel logicky cílí na své karty řady Battlemage, ale většina funkcionality je dostupná i pro Alchemist, případně grafické karty s GPU AMD či NVidia. Projekt je hostován na GitHubu pod MIT licencí.
-Sasha Levin [Nvidia] navrhuje top-level adresář pro AI agenty
-Sasha Levin z Nvidie poslal do jádra požadavek na začlenění nového adresáře agents/ pro AI agenty. Požadavek šel přímo Liusovi, v kopii pak více než dvěma desítkám velkých jmen mezi správci částí projektu jádra Linux. V požadavku žádá o zřízení nového top-level adresáře, kde by se koordinovaly věci AI agentů.
-Rovnou dodává, že mnohým vývojářům to není po chuti a tuto věc by raději strčili do adresáře s dokumentací či nástroji, nicméně podle něj se tam typově nehodí, mimo jiné kvůli použití markdownu. Vymyšleno to má v principu dobře. Co na to Linus, uvidíme.
-Vývojová verze Wine 12.0-rc2
-Blížíme se k vydání Wine 12.0, pročež aktuální vývojová verze neobsahuje žádné novinky, jen solidní množství 29 uzavřených hlášení o chybách. Hra Street Fighter X Mega Man si na svou opravu počkala téměř 14 let, řešeny jsou i chyby v běhu Adobe Photoshopu CC, Need for Speed: Hot Pursuit 2, Tex Murphy: Overseer, plants vs zombies fusion , Microsoft Word 2016, nemožnost sestavit Wine na Fedoře 45 a další.
-Godot 4.8 s řadou vylepšení
-Herní engine Godot má venku novou verzi 4.8. S ní přichází přechod na hlavní obrazovky v podobě doků (2D, 3D, skriptování atd.). U nových projektů se hra bude spouštět uvnitř editoru, nikoli jako samostatné okno, upraveny jsou některé panely do přehlednější podoby, pro výběr barev je výchozím modelem HSV.
-Podporováno je streamování textur pro úsporu VRAM (v rámci Forward+ a Mobile projektů), vylepšen je systém osvětlení a stínů, jádro editoru je o něco úspornější z hlediska spotřeby RAM při běhu. Přibyla nová třída Trail3D či podpora OpenXR Spatial Container. Pro plynulé křivky je tu nový typ interpolace, která zabrání přestřelování hodnot. Výrazně zrychlují oba fyzikální systémy (Godot 2D i Bolt 3D).
-Vyžadováno je SDK .NET 10 s podporou C# 14 (.NET 8 z Godotu 4.7 je nyní EoL).|E|
+|T|Postřehy z bezpečnosti: průmyslové řídicí systémy pod palbou|D|14.12.2026 00:00|P|V aktuálním díle Postřehů se podíváme na vzdáleného příbuzného Stuxnetu, na kritickou chybu v platformě TeamViewer, na krvácející IIS2Bleed a NemesIIS...|M|Root|X|Malware Turntag zasáhl stovky PLC
+Společnost Dragos odhalila nový malware nazvaný Turntag. Tento malware cílí na průmyslové řídicí systémy (ICS) a útočník ho využil ke kompromitaci stovek PLC společnosti Rockwell Automation. Turntag je prý desátým případem malwaru zaměřeného na tuto oblast po kouscích jako Stuxnet, Havex, BlackEnergy 3, Industroyer (CrashOverride), Triton (Trisis), Pipedream (Incontroller), Industroyer2, Fuxnet a FrostyGoop.
+Kampaň skupiny Struvite, která má za útokem stát, cílila na více než dva tisíce PLC Rockwell vystavených do internetu. V první vlně útoků šlo o 1 800 řídicích jednotek řady MikroLogix. Tyto útoky proběhly již v červenci a cílem byly společnosti ve vodohospodářském sektoru. Výsledkem bylo přepnutí některých zařízení do manuálního režimu, ale také třeba doporučení k převaření vody před jejím použitím. V druhé vlně útoků byly cílem řídicí jednotky CompactLogix, opět ve vodárenských zařízeních, čistírnách odpadních vod, ale také v ropném a plynárenském průmyslu.
+Hlavním doporučením společnosti Dragos je odpojit PLC od internetu a omezit zařízení, která do nich mohou zapisovat. Vystavování řídicích prvků do internetu není zkrátka dobrý nápad, jak ukázaly i nedávné útoky na chladicí zařízení a krevní banky.
+TeamViewer opravuje kritickou chybu a vyzývá k okamžité aktualizaci
+Společnost TeamViewer vydala bezpečnostní aktualizace pro všechny podporované platformy, které odstraňují kritický řetězec zranitelností CVE-2026-125690 (bulletin TV-2026-1017, skóre CVSS 10.0). Útočník jej mohl zneužít ke spuštění kódu na zasažených zařízeních přes síť. Zranitelnost nahlásil výzkumník prostřednictvím programu odměn za nalezené chyby v pátek 4. prosince večer. Společnost vydala opravy v pondělí ráno. Nic nenasvědčuje tomu, že by zranitelnost byla zneužita při útocích nebo že by byla známa před zveřejněním bezpečnostního bulletinu. Technické podrobnosti společnost zveřejní později, až budou mít uživatelé dost času na aktualizaci.
+Jako dočasné opatření přidal TeamViewer ochranu na své servery. Zařízení se zranitelnými verzemi nyní přijímají připojení pouze od partnerů, kteří se k nim připojili již dříve. Společnost zdůrazňuje, že toto opatření aktualizaci nenahrazuje, a důrazně všem doporučuje okamžitě nainstalovat nejnovější verzi. Správci by měli vyhledat všechna zařízení s klientem TeamViewer, včetně zapomenutých notebooků a nepoužívaných serverů, nainstalovat na ně opravenou verzi a sledovat bezpečnostní bulletin v Centru důvěryhodnosti společnosti.
+Nový díl série 2bleed
+Tentokrát se zdrojem krvácení stal webový server Microsoftu IIS. Zranitelnost označená CVE-2026-145705 IIS2Bleed dostala hodnocení 7,5 a umožňuje útočníkům vzdálené spuštění kódu. Microsoft opravu zařadil do balíku bezpečnostních oprav, který obsahuje dalších rekordních 1 329 bezpečnostních záplat.
+Chyba je způsobena tím, jak ovladač HTTP.sys sestavuje odpovědi na požadavky na více bajtových úseků jednoho souboru přes protokoly HTTP/2 nebo HTTP/3. Pokud jeden z požadovaných rozsahů nelze obsloužit, ovladač jej zahodí, ale ponechá původní počet částí odpovědi. V důsledku toho se do odpovědi přidá část načtená z paměti za koncem souboru.
+Zasažená oblast paměti patří pracovnímu procesu, který obsluhuje webové aplikace. Bezpečnostním výzkumníkům, kteří zranitelnost objevili, se z ní podařilo přečíst obsah souboru web.config. Konfigurační soubor mimo jiné obsahuje machineKey  – prvek definující kryptografické klíče pro šifrování a ověřování integrity dat. Se znalostí hodnot machineKey může útočník podvrhnout payload (například ve ViewState), který je zašifrovaný a podepsaný klíčem, kterému server důvěřuje. Při následné deserializaci dat pak dojde ke spuštění škodlivého kódu.
+Pro úspěšný útok musí být splněno několik podmínek, podle výzkumníků však jde o výchozí nastavení: musí být povolen protokol HTTP/2 nebo HTTP/3, zapnuté zkracování názvů souborů podle konvence 8.3, vypnutá volba runAllManagedModulesForAllRequests a prvek machineKey zapsaný v konfiguračním souboru  web.config.
+Seznam postižených verzí je zveřejněn v bezpečnostním bulletinu Microsoftu a evidován pod záznamem na cve.org. Výzkumníci dodávají, že zranitelné jsou pravděpodobně i starší verze Windows (např. Windows Server 2016), které v oficiální tabulce chybí – každé sestavení (build) ovladače HTTP.sys, které prověřili, tuto chybu obsahovalo a u ostatních systémů jsou ohroženy všechny instalace s nižším číslem sestavení, než uvádějí opravené verze z 8. prosince 2026.
+Kritická zranitelnost „NemesIIS“ v ASP.NET pod aktivním útokem
+Microsoft během pravidelného úterního záplatování opravil kritickou chybu CVE-2026-142748 (CVSS 9,8) v rozhraní ASP.NET, které je součástí .NET Frameworku. Zranitelnost spočívá v chybě při běhové kompilaci kódu a umožňuje neautentizovanému útočníkovi spustit libovolný vzdálený kód (RCE) uvnitř procesu webového serveru IIS pouhým odesláním speciálně upraveného požadavku.
+NÚKIB varuje, že v reálném prostředí již probíhají masivní automatizované útoky, při nichž útočníci přidávají výjimky do Microsoft Defenderu a stahují škodlivý kód. Správcům se doporučuje okamžité nasazení prosincových aktualizací .NET Frameworku a důsledná kontrola serveru, zda zde již nedošlo ke kompromitaci.
+Za síťovou bezpečností na CSNOG 2027
+Řadu bezpečnostních témat nabídne komunitní setkání českých a slovenských správců sítí CSNOG 2027, které se uskuteční 20. a 21. ledna ve Zlíně. Na programu jsou například zkušenosti s obranou proti multiterabitovým DDoS útokům, zodpovědné nahlašování zranitelností, využití AI při detekci síťových hrozeb nebo analýza invaze asijského hazardu do domény .CZ.
+Chybět nebudou ani přednášky věnované zabezpečení směrování BGP, automatizaci systému Suricata či přípravě na přechod k postkvantové kryptografii. Kompletní program a registraci najdete na webu csnog.eu.
+Ransomware Emperador používá k vypnutí antivirů podepsaný nástroj SystemKiller
+Výzkumníci zmapovali relativně novou ransomwarovou skupinu Emperador, která při svých útocích nasazuje vlastní nástroj nazvaný SystemKiller. Tento nástroj je ze skupiny BYOVD – Bring your own vulnerable driver a je nebezpečný především tím, že nese platný digitální podpis společnosti Microsoft, což mu pomáhá obejít základní obranné mechanismy operačního systému.
+Po spuštění dokáže SystemKiller cíleně ukončit a vyřadit z provozu bezpečnostní produkty od 30 různých dodavatelů, čímž útočníkům uvolní cestu k nerušenému zašifrování souborů v napadené síti. Momentálně jsou známy nejméně tři útoky, při kterých skupina Emperador tento nástroj použila. Nedávno se obětí útočné kampaně stala například společnost Nestlé.
+Veřejná konzultace ke společným šablonám pro hlášení incidentů podle NIS2
+Evropská komise zveřejnila návrh prováděcího aktu ke společným šablonám pro hlášení kybernetických incidentů a zahájila k němu čtyřtýdenní veřejnou konzultaci. Návrh vychází ze šablon schválených NIS Cooperation Group a jeho cílem je sjednotit způsob hlášení incidentů podle směrnice NIS2 a přispět k harmonizovanému přístupu napříč Evropskou unií.
+Účelem veřejné konzultace je získat názory a zkušenosti odborné i širší veřejnosti k navrhovaným společným šablonám. Zapojení do konzultace může napomoci identifikovat existující mezery a přispět k jejich praktickému a jednotnému nastavení napříč Evropskou unií.
+Veřejná konzultace je otevřena široké odborné i laické veřejnosti do 22. prosince 2026.
+Co se děje s vašimi daty v AI chatbotech?
+Výzkumníci ze společnosti Cybernews analyzovali zásady ochrany osobních údajů 17 populárních digitálních asistentů s umělou inteligencí a zjistili, že většina z nich trénuje AI modely na základě uživatelských vstupů, přičemž většina z nich neuvádí, co se stane s konverzací poté, co ji smažete.
+Žádná ze zkoumaných dodavatelů AI asistentů výslovně neuvádí, že netrénuje svá data na základě uživatelských vstupů. Pět asistentů (Arena, Overchat AI, MiniMax, Monica a Poe) se k této otázce vůbec nevyjadřuje.
+Nejbezpečnějším přístupem je tedy předpokládat, že cokoli napíšete, může zůstat u dané společnosti, a dobře si rozmyslet rizika sdílení hesel, identifikačních čísel, lékařských záznamů, údajů o klientech nebo důvěrných pracovních dokumentů.
+Ve zkratce
+O seriálu
+Tento seriál vychází střídavě za pomoci pracovníků Národního bezpečnostního týmu CSIRT.CZ provozovaného sdružením CZ.NIC a bezpečnostního týmu CESNET-CERTS sdružení CESNET, bezpečnostního týmu CDT-CERT provozovaného společností ČD - Telematika a bezpečnostních specialistů Jana Kopřivy ze společnosti Nettles Consulting a Moniky Kutějové ze sdružení TheCyberValkyries. Více o seriálu…|E||T|Raspberry Pi OS aktualizuje denně, Portable Markdown je alternativa k PDF|D|14.12.2026 00:00|P|Nadace Raspberry Pi mění způsob vydávání své distribuce na každodenní aktualizace. Nový projekt Portable Markdown (PMD) představuje alternativní formá...|M|Root|X|Raspberry Pi OS přechází na každodenní aktualizace
+Nadace Raspberry Pi mění způsob vydávání své linuxové distribuce Raspberry Pi OS. Nově budou instalační obrazy na oficiálních stránkách aktualizovány každý den, aby již při instalaci obsahovaly nejnovější bezpečnostní opravy a záplaty. Další změnou je odstranění prohlížečů Chromium a Firefox ze standardního instalačního obrazu.
+Uživatel si nyní vybere a nainstaluje jeden z nich až při prvním spuštění systému, případně může používat počítač zcela bez webového prohlížeče. Pokud se pokusí otevřít webový odkaz bez nainstalovaného prohlížeče, systém nabídne jeho instalaci. Nové změny mají především zmenšit prostor pro bezpečnostní útoky a zajistit, aby nově instalované systémy nebyly zranitelné kvůli zastaralým balíčkům.
+Portable Markdown nabízí otevřenou alternativu k PDF
+Nový projekt Portable Markdown (PMD) představuje alternativní formát pro sdílení a tisk dokumentů, který kombinuje jednoduchost Markdownu s pevně definovaným vzhledem klasických dokumentů. Soubory s příponou .pdm obsahují vedle samotného textu také informace o formátování, rozložení stránek, fontech a obrázcích.
+Cílem je vytvořit přenositelný dokument v podobě jednoho textového souboru, který lze snadno upravovat, zpracovávat programově i převádět do podoby vhodné pro tisk. Formát je zatím ve verzi návrhu 0.1 a jeho vývoj doprovází referenční implementace v jazyce Rust. Projekt tak nabízí zajímavou cestu k otevřenějšímu a lépe strojově zpracovatelnému sdílení dokumentů jako alternativu k PDF.
+Vyšlo prostředí IceWM 4.2
+Vyšla nová verze IceWM 4.2, nenáročného správce oken pro X11, který se zaměřuje na rychlost, jednoduchost a nízkou spotřebu systémových prostředků. Aktualizace přináší přepracované ikony ve vyšším rozlišení, podporu přetahování položek (drag-and-drop) na posuvnících seznamu oken a lepší správu oken podle vlastnosti  WM_WINDOW_ROLE.
+Opravena byla také chyba způsobující únik paměti při práci s SVG obrázky v kombinaci knihoven imlib2 a librsvg. Nechybí další opravy, úpravy časovačů, vylepšení logování a aktualizace několika jazykových překladů. IceWM zůstává zajímavou volbou pro minimalistické desktopové prostředí, starší počítače a systémy s omezenými hardwarovými prostředky.
+Librem 5 v2 dostane procesor RISC-V K3
+Společnost Purism oznámila významnou hardwarovou změnu připravovaného smartphonu Librem 5 v2. Původně plánovaný osmijádrový procesor SpacemiT K1 nahradí výkonnější SpacemiT K3 s podporou architektonického profilu RISC-V RVA23. Nový čip nabídne osm jader, z nichž budou při provozu na baterii aktivní pouze čtyři kvůli úspoře energie, zatímco při připojení k dokovací stanici bude možné využít všechna.
+Telefon poběží na linuxové distribuci PureOS a nabídne možnost používat jej také jako stolní počítač. Zachová si 5,7palcový displej i hardwarové přepínače pro deaktivaci vybraných komponent. Cena zůstává na 1599 dolarech (36 tisíc korun). Crowdfundingová kampaň pokračuje do února 2027, dodání zařízení se očekává na jaře 2028.
+Nově vydáno
+Andy Williams oznámil vydání FyshOS 0.1, první stabilní verze této odlehčené a pro začátečníky přívětivé desktopové distribuce Linuxu, která obsahuje vlastní pracovní prostředí s názvem „Tyde“. Byla vydána verze MiniOS 6.0.0, nové vydání odlehčené linuxové distribuce založené na Debianu. Calam Arch Installer, distribuce založená na Arch Linuxu, která byla vytvořena za účelem usnadnění instalace systému Arch Linux na pevný disk vyšla ve verzi 2026–12. Marco M. Mariani oznámil vydání významné aktualizace systému MODICIA O.S. 7.3.6, distribuce založené na Debianu, určené pro milovníky multimédií.|E|

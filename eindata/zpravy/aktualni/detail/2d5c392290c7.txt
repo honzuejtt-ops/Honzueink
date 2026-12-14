@@ -1,0 +1,17 @@
+HappyWan API
+REST API pro generování až 45s videí pomocí modelu HappyWan s podporou 70 multimodálních referencí a zvuku ve 30+ jazycích.
+O nástroji
+HappyWan API umožňuje vývojářům generovat souvislá videa v délce 2 až 45 sekund v rozlišení 1080P přímo z backendu. Model HappyWan od Alibaba ATH podporuje až 70 multimodálních referencí, kontrolu první a poslední snímku, cílenou úpravu a prodloužení videa a synchronizovaný zvuk ve více než 30 jazycích. Cena začíná na 0,0353 USD za sekundu vygenerovaného videa, k dispozici jsou varianty modelu happywan a happywan-prime. Nástroj nabízí playground pro vyzkoušení i přímé API připojení přes API klíč, bezplatná verze není uvedena. Rozhraní je v angličtině, dokumentace zahrnuje ceník a odkaz na živý Wan Space na Hugging Face. Nástroj je určen pro vývojáře a tvůrce, kteří chtějí integrovat generování videa do vlastních aplikací.
+Klíčové vlastnosti
+- Generování videí v délce 2 až 45 sekund v 1080P
+- Podpora až 70 multimodálních referencí
+- Kontrola prvního a posledního snímku
+- Cílená úprava a prodloužení existujícího videa
+Časté dotazy
+Co HappyWan API umí?
+Jde o REST API pro generování souvislých videí v délce 2 až 45 sekund v rozlišení 1080P, s podporou až 70 multimodálních referencí, kontroly prvního a posledního snímku, úpravy a prodloužení videa a synchronizovaného zvuku ve více než 30 jazycích.
+Kolik HappyWan API stojí?
+Cena začíná na 0,0353 USD za sekundu vygenerovaného videa, k dispozici jsou dvě varianty modelu – happywan a happywan-prime.
+Pro koho je nástroj určený a jak začít?
+Je určen vývojářům a tvůrcům, kteří chtějí integrovat generování videa do vlastních aplikací – stačí si vyžádat API klíč a připojit se přes API, nebo vyzkoušet nástroj v playgroundu.
+Kategorie

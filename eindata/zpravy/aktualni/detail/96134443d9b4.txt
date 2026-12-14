@@ -1,0 +1,17 @@
+MixVoice
+MixVoice je online nástroj pro klonování hlasu pomocí AI, který z krátké ukázky vytvoří hlasový klon a převede text na řeč ve 646 jazycích.
+O nástroji
+MixVoice umožňuje naklonovat lidský hlas z pětisekundové ukázky a následně generovat řeč z libovolného textu. Nástroj podporuje 646 jazyků a nabízí přednastavené hlasové profily pro různé účely – od vypravěče na YouTube přes podcastového moderátora až po meditační průvodce či zprávařského moderátora. Vyzkoušení je možné bez registrace formou náhledu přímo v prohlížeči, bezplatná varianta však zahrnuje pouze omezené množství (500 sekund STT, maximálně 200 znaků anglického textu na náhled) a nižší kvalitu podobnosti hlasu (70,5 %). Pro publikování vlastního klonovaného hlasu je nutný placený tarif Lite za 4,95 USD měsíčně s 1 milionem znaků a komerční licencí, případně roční plán za 2,45 USD měsíčně se slevou 51 %. Služba nabízí API pro integraci do vlastních aplikací a je dostupná v anglickém jazykovém rozhraní. Kromě klonování hlasu MixVoice uvádí i funkce pro text-to-speech a další zpracování zvuku v rámci stejného účtu.
+Klíčové vlastnosti
+- Klonování hlasu z pětisekundové zvukové ukázky
+- Text-to-speech generování ve 646 jazycích
+- Přednastavené hlasové profily (vypravěč, podcast, meditace, zprávy)
+- Náhled bez registrace přímo v prohlížeči
+Časté dotazy
+Co MixVoice umí?
+Z krátké pětisekundové ukázky vytvoří AI klon hlasu a následně jím přečte libovolný text ve 646 jazycích. K dispozici jsou i přednastavené hlasové profily pro YouTube, podcasty, reklamy nebo meditace.
+Kolik MixVoice stojí?
+Bezplatná verze nabízí jen omezený náhled (500 sekund STT, max. 200 znaků textu, podobnost hlasu 70,5 %). Pro publikování vlastního klonovaného hlasu je nutný tarif Lite za 4,95 USD měsíčně (1 milion znaků), nebo roční plán za 2,45 USD měsíčně se slevou 51 %.
+Pro koho je MixVoice vhodný a jak začít?
+Hodí se pro tvůrce obsahu, YouTubery, podcastery i firmy, které potřebují hlasové komentáře nebo reklamy. Stačí na webu vyzkoušet náhled bez registrace, pro plné publikování je pak nutné založit účet a zvolit placený tarif.
+Kategorie

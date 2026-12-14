@@ -1,0 +1,17 @@
+ImageUpscale
+AI nástroj pro zvětšení fotek 2× nebo 4× přímo v prohlížeči, bez nutnosti instalace.
+O nástroji
+ImageUpscale je AI upscaler obrázků, který zvětší nahraný soubor ve formátu JPG, PNG nebo WebP o 2× nebo 4×. Místo pouhého natažení pixelů nástroj dopočítává detaily, hrany, texturu a text tak, aby výsledek nepůsobil rozmazaně. Výstup je možné stáhnout jako PNG a při dostatečně velkém zdrojovém souboru lze dosáhnout rozlišení až 4K, 8K nebo dokonce 16K (maximálně 15 360 px). Celý proces probíhá v cloudu, takže není potřeba žádná instalace ani výkonná grafická karta – stačí moderní webový prohlížeč. Nahrané soubory jsou uloženy v soukromém úložišti s časově omezenými odkazy ke stažení. Nové účty získávají 30 kreditů zdarma po registraci e-mailem, bez nutnosti zadávat platební kartu a bez vodoznaku na výsledném obrázku. Pro první zvětšení obrázku je nutné se přihlásit. Po vyčerpání bezplatných kreditů nástroj vyžaduje placený tarif, jehož konkrétní cena ale v dostupných informacích uvedena není.
+Klíčové vlastnosti
+- Zvětšení obrázku 2× nebo 4× v prohlížeči
+- Rekonstrukce hran, textury a textu místo rozmazání
+- Podpora formátů JPG, PNG a WebP do 10 MB
+- Výstup až do rozlišení 4K, 8K nebo 16K (max. 15 360 px)
+Časté dotazy
+Co ImageUpscale umí?
+Zvětší nahranou fotku ve formátu JPG, PNG nebo WebP o 2× nebo 4× a při zvětšování dopočítává detaily, hrany a texturu, takže výsledek nepůsobí rozmazaně. Při dostatečně velkém zdroji lze dosáhnout rozlišení až 16K.
+Kolik ImageUpscale stojí?
+Po registraci e-mailem získáte 30 kreditů zdarma bez nutnosti zadávat kartu a bez vodoznaku. Po jejich vyčerpání je potřeba platený tarif, jehož konkrétní cena ale není uvedena.
+Jak začít nástroj používat?
+Stačí nahrát obrázek do prohlížeče, zaregistrovat se e-mailem pro získání 30 kreditů zdarma a poté vybrat velikost zvětšení – celý proces trvá přibližně 1 až 2 minuty.
+Kategorie

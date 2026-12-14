@@ -1,0 +1,17 @@
+Wan-Animate
+Nástroj pro AI nahrazení či animaci postav ve videu – stačí nahrát obrázek postavy a referenční video.
+O nástroji
+Wan-Animate umožňuje nahradit postavu ve videu vlastním charakterem nebo přenést pohyb a mimiku z referenčního videa na nahraný obrázek postavy. K dispozici jsou dva modely – Wan Animate pro nahrazení postavy a přenos pohybu ve 480p/720p a model H3 pro nahrazení osoby ve vyšším rozlišení 768p/1080p. Zdrojové video může mít délku 1–30 sekund (u Wan Animate), respektive 5–15 sekund u H3, obrázek postavy lze nahrát ve formátu JPG, PNG nebo WebP do 10 MB a video ve formátu MP4 či MOV do 100 MB. Generování funguje na kreditovém systému, kdy je potřebný počet kreditů zobrazen ještě před zahájením zpracování – Wan Animate účtuje přibližně 2–4 kredity za sekundu podle zvoleného rozlišení, H3 pak 10 až 15 kreditů za sekundu. Nové účty dostávají 15 kreditů zdarma, což stačí na jedno pětisekundové video v rozlišení 480p, další generování je už placené. Pokud zpracování selže, rezervované kredity se automaticky vrátí zpět na účet. Součástí nástroje je také náhled nahraného zdrojového videa před generováním a historie vytvořených videí v sekci „My creations“, kde lze sledovat průběh zpracování a stahovat hotové výsledky.
+Klíčové vlastnosti
+- Nahrazení postavy ve videu vlastním charakterem
+- Přenos pohybu a mimiky z referenčního videa
+- Model H3 pro rozlišení až 1080p
+- Náhled zdrojového videa před generováním
+Časté dotazy
+Co přesně Wan-Animate umí?
+Nahraje obrázek postavy a referenční video a nástroj buď přenese pohyb a mimiku z videa na postavu, nebo postavou nahradí člověka ve videu. K dispozici je model Wan Animate pro 480p/720p a model H3 pro nahrazení osoby ve vyšším rozlišení 768p/1080p.
+Kolik Wan-Animate stojí?
+Funguje na kreditech – Wan Animate účtuje 2 kredity/s ve 480p nebo 4 kredity/s ve 720p, model H3 pak 10–15 kreditů za sekundu. Nové účty dostanou 15 kreditů zdarma, což stačí na jedno pětisekundové video ve 480p.
+Pro koho je nástroj vhodný a jak začít?
+Hodí se pro tvůrce videí, kteří chtějí jednoduše animovat nebo nahradit postavu bez pokročilé editace. Stačí se přihlásit, nahrát obrázek postavy a video (JPG/PNG/WebP do 10 MB, MP4/MOV do 100 MB), vybrat model a rozlišení a spustit generování.
+Kategorie

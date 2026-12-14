@@ -1,0 +1,17 @@
+MerchReel AI
+Generátor produktových fotek pomocí AI z textového popisu nebo referenčního snímku pro e-shopy a reklamní kampaně.
+O nástroji
+MerchReel AI vytváří produktové fotografie na základě textového zadání nebo nahraného referenčního snímku produktu. Nástroj umí generovat studiové snímky s čistým pozadím, lifestylové scény v běžném prostředí i sezónní kampaňové kompozice s doplňkovými prvky jako květiny nebo textury. Podporované formáty nahrávaných obrázků jsou JPG, PNG, WebP, HEIC nebo BMP, výsledkem je vždy nový snímek, nikoli pixelově přesná úprava originálu. Využití najde především u produktových galerií pro obchody a tržiště (např. Shopify, Amazon, Etsy), na detailních stránkách produktů i v kampaních na sociálních sítích, kde lze nastavit poměr stran podle místa použití. Uživatel může upravovat styl, poměr stran a kvalitu obrázku a před publikováním je doporučeno zkontrolovat shodu tvaru, barvy, materiálu, popisků a log s reálným produktem. Podle uvedené ceny na stránce stojí služba 19,99 USD měsíčně (se zmíněnou slevou 50 %), bezplatná verze není uvedena. Rozhraní API ani informace o open-source řešení nejsou v dostupných podkladech zmíněny, stránka je v angličtině bez české lokalizace.
+Klíčové vlastnosti
+- Generování z textového popisu nebo referenčního snímku
+- Studiové, lifestylové i sezónní kampaňové scény
+- Podpora formátů JPG, PNG, WebP, HEIC a BMP
+- Nastavitelný poměr stran podle místa použití
+Časté dotazy
+Co MerchReel AI umí vytvořit?
+Generuje produktové fotografie z textového popisu nebo nahraného referenčního snímku – studiové záběry s čistým pozadím, lifestylové scény i sezónní kampaňové kompozice s doplňkovými prvky.
+Kolik MerchReel AI stojí?
+Služba stojí 19,99 USD měsíčně (aktuálně se slevou 50 %), bezplatná verze není k dispozici.
+Pro koho je nástroj určen a jak začít?
+Hodí se pro e-shopy a tržiště jako Shopify, Amazon nebo Etsy i pro reklamní kampaně na sociálních sítích – stačí nahrát fotku produktu nebo napsat popis a vygenerovat obrázek.
+Kategorie

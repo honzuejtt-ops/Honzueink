@@ -1,0 +1,18 @@
+SolidCraft
+Parametrický 3D CAD systém určený především pro strojírenské navrhování a konstrukci mechanických součástí. Nabízí tvorbu 2D náčrtů s geometrickými vazbami a kótami, modelování pomocí operací jako vysunutí, rotace, tažení, zaoblení nebo tvorba závitů a otvorů. Podporuje také sestavy s definováním vazeb mezi komponentami, simulaci pohybu, kontrolu kolizí a výpočet hmotnostních vlastností.
+Nechybí modul pro plechové díly včetně rozvinů, tvorba 2D technických výkresů s kótami a exportem do PDF či DXF. Pracuje s formáty STEP, IGES, STL, 3MF a OBJ a umožňuje také přípravu modelů pro 3D tisk. Zajímavostí je integrovaný MCP server, který dovoluje ovládat CAD prostřednictvím AI asistentů, například vytvářet konstrukční prvky nebo měřit geometrii. Je dostupný pro Linux, Windows a macOS, případně jej lze používat přímo ve webovém prohlížeči.
+solidcraft.io, 0.63.0
+GTasks
+Jednoduchý správce úkolů pro Linux, vytvořený s využitím GTK4 a Libadwaita, který umožňuje pohodlně spravovat úkoly služby Google Tasks přímo z desktopového prostředí GNOME. Synchronizace probíhá prostřednictvím oficiálního Google Tasks API a účty se připojují přes GNOME Online Accounts.
+Aplikaci lze ale používat také zcela samostatně, bez účtu Google, protože podporuje vytváření a správu lokálních seznamů úkolů. Nabízí rozdělování úkolů do seznamů, podúkoly, termíny, poznámky a možnost zobrazovat či skrývat dokončené položky. Nepodporuje však opakované úkoly, přílohy ani hvězdičkové označování a úpravy cloudových úkolů vyžadují připojení k internetu.
+github.com/rafatosta/gtasks, 0.1.1
+TideMail
+E-mailový klient pro příkazovou řádku, který nabízí přehledné textové rozhraní (TUI) připomínající klasické desktopové poštovní aplikace. Je napsaný v jazyce Go a umožňuje spravovat více e-mailových účtů současně, včetně Gmailu, Yahoo, iCloudu, Outlooku a libovolných serverů IMAP. Nabízí sjednocenou doručenou poštu, štítky, vyhledávání, odložení zpráv, koncepty, přílohy i plánované odesílání e-mailů.
+Přestože běží v terminálu, podporuje také desktopová upozornění, ovládání myší a zobrazování obrázků přímo v terminálu, pokud to použitý emulátor umožňuje. Nechybí kontrola pravopisu, různé vzhledové motivy ani volitelné funkce umělé inteligence pro shrnování zpráv, třídění pošty a kontrolu gramatiky.
+mylivelab.com/tide/tidemail, 1.12.0
+OpenMouse
+Nástroj pro konfiguraci herních myší, který nově nabízí nativní podporu Linuxu a představuje alternativu k proprietárnímu softwaru výrobců periferií. Podporuje 276 modelů myší od 43 značek, mezi které patří Logitech, Razer, Corsair, SteelSeries, Keychron nebo Glorious. Umožňuje nastavovat citlivost DPI, frekvenci snímání, vzdálenost odpojení senzoru, mapování tlačítek, makra, profily i RGB podsvícení, samozřejmě podle možností konkrétního zařízení.
+Aplikace je napsaná v jazyce Rust a nabízí také sledování stavu baterie, automatické přepínání herních profilů a vlastní editor vzhledů Theme Studio. Projekt se postupně rozšiřuje také o konfiguraci herních klávesnic.
+github.com/OpenMouse-Project/Desktop, 1.8.0
+Blbinka
+Po zákazu vlastního jídla a pití a kouření v restauracích přichází další omezení.

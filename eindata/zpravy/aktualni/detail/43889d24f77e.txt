@@ -1,0 +1,7 @@
+Český operátor O2 pokračuje v rozšiřování plnohodnotné sítě 5G, kterou marketingově označuje jako 5G+. V listopadu jí dostal k 99,6 procenta populace Česka a nyní jí pokryl i všechny stanice pražského metra.
+5G+ v případě O2 znamená standalone síť 5G (5G SA), která využívá samostatné jádro 5G a nikoliv základy LTE/4G. Vodafone a T-Mobile zatím běží na non-standalone 5G, kdy bezdrátová část sítě (RAN) funguje na 5G, core je ale původní. O přechodu na nové jádro O2 jsme v minulosti psali.
+5G+ od O2 je nově k dispozici ve všech stanicích metra na linkách A, B a C. Operátor do modernizace investoval miliony korun. Anténa pro pokrytí nástupiště s odbočovači na stanici Muzeum je vidět na obrázku. O2 používá antény MIMO 4x4 a modulaci 256 QAM.
+O2 konkrétně rozšířilo využívané frekvenční pásmo 1 800 MHz pro 5G z původních 10 na 25 MHz. Díky tomu je možné dostat kvalitnější konektivitu k většímu počtu uživatelů na jednom místě.
+“Při měření v metru dosahovala mobilní síť v režimu 5G SA průměrné rychlosti 163 Mb/s při stahování dat (download) a 19 Mb/s při jejich odesílání (upload),” shrnul operátor.
+Pro využití 5G+ je potřeba kompatibilní telefon a moderní SIM karta. To, zda vaše vybavení splňuje požadavky, lze zjistit zadáním kódu 105#, případně v aplikaci Moje O2.
+Přechod na standalone 5G dává O2 možnosti rychlejší odezvy sítě, vyšších rychlostí a prostor pro další rozvoj služeb. V některých případech bude možné se dostat na rychlosti až v řádech gigabitů za sekundu.

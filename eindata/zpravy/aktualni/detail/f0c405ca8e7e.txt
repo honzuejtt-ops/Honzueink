@@ -1,0 +1,18 @@
+RemoveObject
+AI odstraní z fotky lidi, text, vodoznaky nebo jiné objekty podle slovního popisu, bez ručního označování. Výstup až ve 2K.
+O nástroji
+RemoveObject je webový nástroj na odstraňování nežádoucích objektů z fotek. Nahrajete obrázek (JPG, PNG, WebP nebo HEIC) a anglicky napíšete, co má zmizet, například osobu vlevo nebo vodoznak. Ruční maskování není potřeba a výsledek můžete dál upravovat nebo se vrátit k historii úprav. Vedle hlavního nástroje web nabízí odstranění vodoznaků, lidí, textu a pozadí a také AI generátor obrázků s modely jako Nano Banana 2 nebo Seedream 5.5. Hodí se třeba pro fotky nemovitostí, produktů nebo sociální sítě. Po registraci dostanete 30 kreditů zdarma na tři standardní úpravy, s vodoznakem, rozlišením do 1080p a bez komerční licence. Placené balíčky kreditů začínají na 7,90 $ za 350 kreditů, platí 365 dní a odemknou 4K, stažení bez vodoznaku a komerční užití.
+Klíčové vlastnosti
+- odstranění objektu podle slovního popisu
+- odstranění vodoznaků, textu a lidí
+- odstranění pozadí do průhledného PNG
+- podpora formátu HEIC
+- historie úprav a další doladění
+Časté dotazy
+Co RemoveObject umí?
+Podle slovního popisu odstraní z fotky lidi, text, vodoznaky nebo jiné objekty a umí i odstranit pozadí.
+Kolik RemoveObject stojí?
+Po registraci dostanete 30 kreditů zdarma na tři úpravy s vodoznakem. Placené balíčky začínají na 7,90 $ za 350 kreditů s platností 365 dní.
+Pro koho je a jak začít?
+Pro realitní makléře, e-shopy i běžné uživatele. Založíte bezplatný účet, nahrajete fotku a napíšete, co odstranit.
+Kategorie

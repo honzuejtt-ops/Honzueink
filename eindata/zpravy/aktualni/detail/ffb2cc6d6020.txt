@@ -1,0 +1,19 @@
+Lansy Notetaker
+Aplikace na zápisy z porad, která nahrává hovory přímo z počítače bez bota a vytahuje rozhodnutí, čísla, úkoly i odpovědné osoby.
+O nástroji
+Lansy Notetaker nahrává zvuk hovoru přímo ve vašem počítači, takže se do schůzky nepřipojuje žádný bot a ostatní účastníci nic neinstalují. Funguje se Zoomem, Google Meet, Microsoft Teams, Slackem, Webexem i telefonními aplikacemi, osobní schůzky nahrajete telefonem a nahrát lze i starší záznamy. Z každého hovoru vznikne zpráva se shrnutím, úkoly s odpovědnou osobou a termínem a klíčovými čísly s odkazem na místo v nahrávce. Na schůzky se můžete ptát asistenta Lansy nebo je připojit ke Claude či ChatGPT, zprávy jdou exportovat do Notionu, Google Docs, Slacku, HubSpotu, PDF nebo e-mailu. Přepis zvládá přes 99 jazyků včetně míchání jazyků v jedné větě. Aplikace je pro macOS, Windows, iOS a Android. Zdarma je až 100 schůzek, 50 hned a dalších 50 za kroky v aplikaci, a 10 dotazů na asistenta, bez platební karty. Tarif Pro pro jednotlivce nabízí neomezené nahrávání a dotazy za 39 měsíčně v měně podle zvoleného regionu, týmové tarify jsou na domluvu.
+Klíčové vlastnosti
+- Nahrávání hovorů bez připojeného bota
+- Úkoly s odpovědnou osobou a termínem
+- Odpovědi s citací a odkazem na nahrávku
+- Napojení na Claude a ChatGPT přes MCP
+- Export do Notionu, Slacku a HubSpotu
+- Přepis více než 99 jazyků
+Časté dotazy
+Co Lansy Notetaker umí?
+Nahraje hovor z počítače bez bota a udělá z něj zprávu s rozhodnutími, čísly a úkoly. Na schůzky se pak můžete ptát a dostanete citaci z hovoru.
+Kolik Lansy Notetaker stojí?
+Zdarma je až 100 schůzek a 10 dotazů na asistenta bez platební karty. Tarif Pro s neomezeným nahráváním stojí 39 měsíčně, měna se řídí regionem.
+Jak s Lansy Notetaker začít?
+Vytvořte si bezplatný účet a stáhněte aplikaci pro macOS, Windows, iOS nebo Android. Účastníky hovoru předem upozorněte, že nahráváte.
+Kategorie

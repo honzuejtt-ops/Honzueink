@@ -1,0 +1,19 @@
+DevBeacon
+Aplikace pro Mac, která ve výřezu displeje nebo liště ukazuje, co dělají vaši AI agenti pro programování a kdy čekají na vás.
+O nástroji
+DevBeacon je aplikace pro macOS, která sleduje AI agenty pro programování, například Claude Code, Codex, Antigravity, Grok Build, Pi nebo Mistral Vibe. Ve výřezu displeje nebo v horní liště Macu ukazuje, který agent pracuje, kdo skončil a kdo potřebuje vaši odpověď. V detailu relace vidíte aktivní nástroj, změněné soubory v Gitu a můžete se vrátit do editoru. Command Center nabízí denní přehled agentů, časovou osu dne, upozornění na konflikty v Gitu a odhad, kdy dojde limit používání. Žádosti o schválení příkazů mají nastavitelný časový limit a nezodpovězené se zamítnou. K aplikaci existuje i doprovodná aplikace pro iPhone s widgety. Aplikace vyžaduje macOS 26 nebo novější. Zkušební verze běží 14 dní bez účtu a bez platebních údajů, potom stojí osobní licence pro všechny vaše Macy jednorázově 24,99 € přes Gumroad.
+Klíčové vlastnosti
+- Stav agentů ve výřezu nebo liště Macu
+- Podpora Claude Code, Codex, Antigravity a dalších
+- Přehled změněných souborů v Gitu
+- Nastavitelný časový limit schvalování příkazů
+- Denní přehled a časová osa relací
+- Doprovodná aplikace pro iPhone s widgety
+Časté dotazy
+Co DevBeacon umí?
+Ukazuje na Macu stav AI agentů pro programování, upozorní, když potřebují vaši odpověď, a umožní zkontrolovat změny v Gitu.
+Kolik DevBeacon stojí?
+Prvních 14 dní je zdarma bez účtu. Pak stojí osobní licence jednorázově 24,99 €.
+Pro koho je DevBeacon?
+Pro vývojáře, kteří na Macu s macOS 26 nebo novějším pracují s více AI agenty najednou. Stačí aplikaci stáhnout z webu autora.
+Kategorie

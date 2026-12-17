@@ -1,0 +1,19 @@
+Utilomat Přepis nahrávky
+Bezplatný český nástroj, který v prohlížeči přepíše nahrávku nebo video do 10 minut na text s časy a titulky SRT, bez registrace.
+O nástroji
+Přepis nahrávky do textu je jeden z nástrojů českého webu Utilomat. Vyberete soubor do 10 minut, zvolíte jazyk a otevřený model Whisper od OpenAI ho přepíše přímo ve vašem prohlížeči. Nahrávka nikam neodchází, po síti se jednou stáhne jen samotný model, rychlý má zhruba 86 MB a přesnější kolem 259 MB. Výsledkem je text rozdělený na úseky s časy, na které stačí klepnout a nahrávka se pustí od daného místa. Text zkopírujete nebo stáhnete jako TXT a titulky jako SRT pro YouTube nebo přehrávač VLC. Zvládne i hlasové zprávy ve formátu OPUS a OGG a zvukovou stopu videí MP4, MOV a WebM. Nástroj je zdarma a nechce účet ani e-mail. Pro češtinu web doporučuje přesnější model, protože rychlý častěji plete jména, koncovky a interpunkci. Mluvčí nerozlišuje a delší nahrávky je potřeba nejdřív rozdělit.
+Klíčové vlastnosti
+- Přepis modelem Whisper přímo v prohlížeči
+- Nahrávka neopouští vaše zařízení
+- Klikací časy pro přehrání úseku
+- Stažení textu TXT a titulků SRT
+- Rychlý a přesnější model pro češtinu
+- Podpora hlasových zpráv OPUS a OGG
+Časté dotazy
+Co tento nástroj umí?
+Přepíše nahrávku nebo video do 10 minut na text s časy a vytvoří titulky SRT. Vše proběhne ve vašem prohlížeči.
+Kolik přepis stojí?
+Nic, nástroj je zdarma a nechce účet ani e-mail. Jediné omezení je délka nahrávky nejvýš 10 minut.
+Jak dosáhnout dobrého přepisu češtiny?
+Zvolte češtinu a přesnější model, který se jednou stáhne a počítá zhruba třikrát déle. Text po přepisu vždy zkontrolujte, hlavně jména.
+Kategorie

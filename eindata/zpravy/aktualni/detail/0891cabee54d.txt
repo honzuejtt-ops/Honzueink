@@ -1,0 +1,19 @@
+Organ
+Tým AI agentů, kteří za vás řeší strategii, marketing, provoz i vývoj firmy, přičemž hotovou práci kontroluje samostatný agent.
+O nástroji
+Organ je platforma s AI agenty rozdělenými do firemních oddělení, jako jsou strategie, marketing, provoz, produkt nebo výzkum a vývoj. Začínáte rozhovorem s agentkou Maya, která pomůže nastavit firmu a propojí jednotlivá oddělení. Agenti si pak stanovují cíle, rozdělují úkoly a připravují obsah. Hotovou práci před předáním zkontroluje samostatný agent podle zadání a ve výchozím nastavení čeká na vaše schválení, pokud si nenastavíte automatické pravidlo. Agenti si ukládají, co se naučili, do verzované paměti a lze je propojit s GitHubem, GitLabem, Linearem nebo vzdálenými MCP servery. Útratu můžete hlídat limity a práci zastavit z přehledu. Tarify stojí 39 $, 99 $ nebo 299 $ měsíčně a obsahují měsíční kredit na běh agentů a tokeny modelu. Můžete použít i vlastní klíč k modelu. Noví zákazníci mají sedmidenní zkušební dobu s kreditem 10 $.
+Klíčové vlastnosti
+- Agenti rozdělení do firemních oddělení
+- Samostatný agent kontroluje hotovou práci
+- Schvalování výstupů před jejich použitím
+- Verzovaná paměť každého agenta
+- Napojení na GitHub, GitLab a Linear
+- Možnost použít vlastní klíč k modelu
+Časté dotazy
+Co Organ umí?
+Provozuje tým AI agentů pro strategii, marketing, provoz, produkt a vývoj, kteří si rozdělují úkoly a připravují výstupy. Výsledky před předáním kontroluje samostatný agent a čekají na vaše schválení.
+Kolik Organ stojí?
+Tarif Solo stojí 39 $, Operator 99 $ a Studio 299 $ měsíčně, každý s měsíčním kreditem na využití. Noví zákazníci mají sedmidenní zkušební dobu s kreditem 10 $.
+Pro koho je Organ a jak začít?
+Hodí se pro zakladatele a malé firmy, které chtějí rutinní práci svěřit agentům. Po registraci začnete rozhovorem s agentkou Maya, která pomůže firmu nastavit.
+Kategorie

@@ -1,0 +1,19 @@
+vstupenky.online MCP
+MCP server, který propojí ChatGPT nebo jiného AI asistenta s vaším účtem pořadatele na vstupenky.online a ukáže prodej a objednávky.
+O nástroji
+MCP připojení služby vstupenky.online je určené pořadatelům akcí, kteří na této české platformě prodávají vstupenky. Přes ChatGPT plugin, konektor v Make nebo vlastní MCP klienta s adresou mcp.vstupenky.online a ověřením OAuth můžete AI asistenta nechat odpovídat na dotazy k prodeji, objednávkám, formulářům, vstupenkám a kapacitám vybraných akcí. Přístup se uděluje po přihlášení na vstupenky.online, kde vyberete konkrétní akci nebo pořadatele a potvrdíte oprávnění. Plugin v ChatGPT jen čte a z objednávek nepředává jména kupujících, kontakty ani odpovědi z formulářů. Úpravy formulářů, třeba nastavení povinných polí nebo časování prodeje, jsou možné jen s výslovným oprávněním k zápisu. Vlastní MCP klient potřebuje předem registrované ID klienta od správce integrace. Návod i rozhraní jsou česky a služba nabízí i automaticky generovanou referenci API a OpenAPI. Akci na platformě založíte zdarma, cenu služby pro pořadatele si podle webu domlouváte individuálně.
+Klíčové vlastnosti
+- Připojení přes plugin v ChatGPT
+- Konektor pro automatizace v Make
+- Vzdálený MCP server s ověřením OAuth
+- Přehled prodeje, objednávek a kapacit akcí
+- Osobní údaje kupujících se nepředávají
+- Úpravy formulářů jen s oprávněním k zápisu
+Časté dotazy
+Co MCP připojení vstupenky.online umí?
+Umožní AI asistentovi číst přehled prodeje, objednávky, formuláře a kapacity vybraných akcí a s oprávněním i upravit formuláře.
+Kolik to stojí?
+Akci na vstupenky.online založíte zdarma a cenu služby pro pořadatele si domlouváte individuálně podle typu akce.
+Pro koho je a jak začít?
+Pro pořadatele s účtem na vstupenky.online. V ChatGPT přidáte plugin vstupenky.online, přihlásíte se a vyberete akce, ke kterým má asistent přístup.
+Kategorie

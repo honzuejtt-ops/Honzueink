@@ -1,4 +1,522 @@
-|T|Portace linuxového jádra a OpenWrt na napadený 5G router|D|17.12.2026 00:00|P|Po nálezu Tailscale backdooru, root telnetu a opatchovaného jádra v Telstra 5G Modem 2 jsem vyhodil všechno nad bootloaderem a naportoval celou platfo...|M|Root|X|V předchozím článku jsem popsal, že můj bazarový Telstra 5G Modem 2 dorazil v cizím tailnetu, s otevřeným rootovským telnetem a zamčeným jádrem. Jen vypnout Tailscale nestačilo. Nahradil jsem tedy všechno nad bootloaderem: dnes na routeru běží OpenWrt 25.12.6 na vlastním jádru Linux 6.12.118 (tainted=0, nula varování při bootu) s funkčním Ethernetem, 5G (IPv4 + IPv6), oběma Wi-Fi 6 rádii, tepelnou ochranou, LEDkami i tlačítky.
+|T|vstupenky.online MCP|D|17.12.2026 10:21|P|MCP server, který propojí ChatGPT nebo jiného AI asistenta s vaším účtem pořadatele na vstupenky.online a ukáže prodej a objednávky.|M|EJAJ|X|vstupenky.online MCP
+MCP server, který propojí ChatGPT nebo jiného AI asistenta s vaším účtem pořadatele na vstupenky.online a ukáže prodej a objednávky.
+O nástroji
+MCP připojení služby vstupenky.online je určené pořadatelům akcí, kteří na této české platformě prodávají vstupenky. Přes ChatGPT plugin, konektor v Make nebo vlastní MCP klienta s adresou mcp.vstupenky.online a ověřením OAuth můžete AI asistenta nechat odpovídat na dotazy k prodeji, objednávkám, formulářům, vstupenkám a kapacitám vybraných akcí. Přístup se uděluje po přihlášení na vstupenky.online, kde vyberete konkrétní akci nebo pořadatele a potvrdíte oprávnění. Plugin v ChatGPT jen čte a z objednávek nepředává jména kupujících, kontakty ani odpovědi z formulářů. Úpravy formulářů, třeba nastavení povinných polí nebo časování prodeje, jsou možné jen s výslovným oprávněním k zápisu. Vlastní MCP klient potřebuje předem registrované ID klienta od správce integrace. Návod i rozhraní jsou česky a služba nabízí i automaticky generovanou referenci API a OpenAPI. Akci na platformě založíte zdarma, cenu služby pro pořadatele si podle webu domlouváte individuálně.
+Klíčové vlastnosti
+- Připojení přes plugin v ChatGPT
+- Konektor pro automatizace v Make
+- Vzdálený MCP server s ověřením OAuth
+- Přehled prodeje, objednávek a kapacit akcí
+- Osobní údaje kupujících se nepředávají
+- Úpravy formulářů jen s oprávněním k zápisu
+Časté dotazy
+Co MCP připojení vstupenky.online umí?
+Umožní AI asistentovi číst přehled prodeje, objednávky, formuláře a kapacity vybraných akcí a s oprávněním i upravit formuláře.
+Kolik to stojí?
+Akci na vstupenky.online založíte zdarma a cenu služby pro pořadatele si domlouváte individuálně podle typu akce.
+Pro koho je a jak začít?
+Pro pořadatele s účtem na vstupenky.online. V ChatGPT přidáte plugin vstupenky.online, přihlásíte se a vyberete akce, ke kterým má asistent přístup.
+Kategorie|E||T|Thoth|D|17.12.2026 10:21|P|Český AI průvodce astrologií a tarotem: rozhovor s AI, výklad karet, natální horoskop a deník s reflexí, většina funkcí zdarma.|M|EJAJ|X|Thoth
+Český AI průvodce astrologií a tarotem: rozhovor s AI, výklad karet, natální horoskop a deník s reflexí, většina funkcí zdarma.
+O nástroji
+Thoth.cz je česká webová aplikace v beta verzi, která spojuje astrologii, tarot a konverzaci s AI průvodcem jménem Thoth. Můžete mu položit otázku a probrat svou situaci textem nebo zkušebně i hlasem, odpovědi si lze nechat číst nahlas. Když zadáte údaje o narození, pracuje s nimi konkrétně. V sekci astrologie spočítá natální mapu podle data, času a místa narození a ukáže výhled tranzitů na dny, týdny i měsíce. Tarot nabízí výklad jedné, dvou nebo tří karet z Rider-Waite-Smith sady a každý den kartu dne. Kouzelný deník je soukromý zápisník, ke kterému Thoth vrací krátkou reflexi a při dalších zápisech na ni navazuje. Podle podmínek používání zůstává zdarma vše, co na webu najdete bez placení, některé funkce jako deník nebo kalendář období vyžadují přihlášení. Jedinou placenou věcí je Velký horoskop osobnosti, delší osobní výklad natální mapy, jehož cena je uvedená u nabídky. Rozhraní je česky a k dispozici je i v dalších pěti jazycích.
+Klíčové vlastnosti
+- Rozhovor s AI průvodcem textem i hlasem
+- Natální mapa podle data a místa narození
+- Výhled tranzitů na dny a měsíce
+- Výklad jedné až tří tarotových karet
+- Deník s krátkou reflexí od AI
+- Rozhraní v češtině a pěti dalších jazycích
+Časté dotazy
+Co Thoth umí?
+Vede s vámi rozhovor o vaší situaci, spočítá natální horoskop a tranzity, vyloží tarotové karty a nabízí deník, ke kterému vrací krátkou reflexi.
+Kolik Thoth stojí?
+Funkce na webu jsou zdarma, některé po přihlášení. Placený je jen Velký horoskop osobnosti, delší osobní výklad, jehož cena je uvedená u nabídky.
+Pro koho je a jak začít?
+Pro zájemce o astrologii a tarot, kteří chtějí výklad v češtině. Stačí otevřít web, položit otázku nebo zadat údaje o narození, pro deník se přihlaste.
+Kategorie|E||T|Utilomat Přepis nahrávky|D|17.12.2026 10:21|P|Bezplatný český nástroj, který v prohlížeči přepíše nahrávku nebo video do 10 minut na text s časy a titulky SRT, bez registrace.|M|EJAJ|X|Utilomat Přepis nahrávky
+Bezplatný český nástroj, který v prohlížeči přepíše nahrávku nebo video do 10 minut na text s časy a titulky SRT, bez registrace.
+O nástroji
+Přepis nahrávky do textu je jeden z nástrojů českého webu Utilomat. Vyberete soubor do 10 minut, zvolíte jazyk a otevřený model Whisper od OpenAI ho přepíše přímo ve vašem prohlížeči. Nahrávka nikam neodchází, po síti se jednou stáhne jen samotný model, rychlý má zhruba 86 MB a přesnější kolem 259 MB. Výsledkem je text rozdělený na úseky s časy, na které stačí klepnout a nahrávka se pustí od daného místa. Text zkopírujete nebo stáhnete jako TXT a titulky jako SRT pro YouTube nebo přehrávač VLC. Zvládne i hlasové zprávy ve formátu OPUS a OGG a zvukovou stopu videí MP4, MOV a WebM. Nástroj je zdarma a nechce účet ani e-mail. Pro češtinu web doporučuje přesnější model, protože rychlý častěji plete jména, koncovky a interpunkci. Mluvčí nerozlišuje a delší nahrávky je potřeba nejdřív rozdělit.
+Klíčové vlastnosti
+- Přepis modelem Whisper přímo v prohlížeči
+- Nahrávka neopouští vaše zařízení
+- Klikací časy pro přehrání úseku
+- Stažení textu TXT a titulků SRT
+- Rychlý a přesnější model pro češtinu
+- Podpora hlasových zpráv OPUS a OGG
+Časté dotazy
+Co tento nástroj umí?
+Přepíše nahrávku nebo video do 10 minut na text s časy a vytvoří titulky SRT. Vše proběhne ve vašem prohlížeči.
+Kolik přepis stojí?
+Nic, nástroj je zdarma a nechce účet ani e-mail. Jediné omezení je délka nahrávky nejvýš 10 minut.
+Jak dosáhnout dobrého přepisu češtiny?
+Zvolte češtinu a přesnější model, který se jednou stáhne a počítá zhruba třikrát déle. Text po přepisu vždy zkontrolujte, hlavně jména.
+Kategorie|E||T|FacelessReels.tv|D|17.12.2026 10:21|P|AI generátor svislých videí bez tváře pro YouTube Shorts, TikTok a Reels: navrhne kanál podle tématu a vytvoří scénář, hlas i titulky.|M|EJAJ|X|FacelessReels.tv
+AI generátor svislých videí bez tváře pro YouTube Shorts, TikTok a Reels: navrhne kanál podle tématu a vytvoří scénář, hlas i titulky.
+O nástroji
+FacelessReels.tv vytváří hotová krátká videa, ve kterých nevystupuje žádná osoba. Zvolíte téma kanálu, například dějiny, mytologii, strašidelné příběhy, kreslené záhady nebo panáčkové scénky, agent navrhne plán i cenu a po schválení dodá video ve formátu 9:16 nebo 16:9 dlouhé 30 až 90 sekund se scénářem, scénami, namluveným komentářem a titulky. Nabízí 10 tematických stylů. Některé se skládají z AI obrázků nebo klipů, jiné se kreslí snímek po snímku, aby postavy a texty zůstaly stejné po celé video. Součástí je i Faceless Radar, týdenní žebříček nových kanálů bez tváře na YouTube podle zhlédnutí, a režim Autopilot. Plánování je zdarma, za videa se platí kredity podle stylu a délky, nejjednodušší video stojí 150 kreditů. Měsíční tarify začínají na 19,9 $ za 2 100 kreditů, jednotlivé video lze koupit od 4,9 $. Ceny podle webu zahrnují daň.
+Klíčové vlastnosti
+- Plán kanálu podle zvoleného tématu
+- Video se scénářem, hlasem a titulky
+- Formáty 9:16 i 16:9
+- Deset stylů od obrázků po animaci
+- Žebříček kanálů Faceless Radar
+- Cena videa známá před potvrzením
+Časté dotazy
+Co FacelessReels.tv umí?
+Navrhne kanál bez tváře podle tématu a vytvoří hotové krátké video se scénářem, obrazem, namluveným komentářem a titulky.
+Kolik FacelessReels.tv stojí?
+Plánování je zdarma, videa se platí kredity. Tarify začínají na 19,9 $ měsíčně za 2 100 kreditů, jedno video koupíte od 4,9 $.
+Pro koho je a jak začít?
+Pro tvůrce, kteří chtějí provozovat kanál na Shorts, TikToku nebo Instagramu bez natáčení. Na webu zvolíte téma a schválíte navržený plán.
+Kategorie|E||T|Neon Blue|D|17.12.2026 10:21|P|Platforma pro simulace chování zákazníků: firmy na AI publiku postaveném z vlastních dat otestují ceny, produkty i kampaně předem.|M|EJAJ|X|Neon Blue
+Platforma pro simulace chování zákazníků: firmy na AI publiku postaveném z vlastních dat otestují ceny, produkty i kampaně předem.
+O nástroji
+Neon Blue staví simulace lidského chování, na kterých si firmy ověří rozhodnutí dřív, než do nich vloží čas a peníze. Sestavíte simulované publikum, postavíte ho do konkrétní situace a sledujete, jak by pravděpodobně reagovalo. Typické využití je cenotvorba, vývoj produktu, kreativa a sdělení, vstup na nový trh, priorizace funkcí nebo udržení zákazníků. Podklady pro simulované publikum mohou být záznamy z CRM, nákupy, tikety podpory, dřívější průzkumy, recenze, fóra, sociální sítě i data o trhu a konkurenci. K dispozici jsou tři metody: dotazníky pro test konceptů a sdělení, AI rozhovory s přizpůsobivými otázkami a sdílením obrazovky a simulované experimenty, při kterých AI agenti procházejí web nebo kreativu a ukazují, co by uživatelé klikli, porovnali nebo přehlédli. Spolehlivost simulací lze ověřit validačními studiemi se skutečnými zákazníky. Ceník na webu není, přístup se domlouvá přes ukázku s týmem.
+Klíčové vlastnosti
+- Simulované publikum z dat vašich zákazníků
+- Dotazníky pro test konceptů a sdělení
+- AI rozhovory s přizpůsobivými otázkami
+- Simulované experimenty agentů na webu
+- Validační studie se skutečnými zákazníky
+Časté dotazy
+Co Neon Blue umí?
+Vytváří simulované publikum z vašich zákaznických dat a testuje na něm ceny, produkty, kreativu nebo uživatelské rozhraní ještě před spuštěním.
+Kolik Neon Blue stojí?
+Ceník na webu uveden není. Cena se domlouvá individuálně po objednání ukázky.
+Pro koho je určený?
+Pro produktové, marketingové a výzkumné týmy firem, které chtějí rozhodovat na základě dat. Začnete objednáním ukázky přes kontaktní formulář.
+Kategorie|E||T|FragCut|D|17.12.2026 10:21|P|FragCut z vašeho streamu nebo VOD sám najde nejlepší herní momenty a udělá z nich svislé klipy pro TikTok a YouTube Shorts.|M|EJAJ|X|FragCut
+FragCut z vašeho streamu nebo VOD sám najde nejlepší herní momenty a udělá z nich svislé klipy pro TikTok a YouTube Shorts.
+O nástroji
+FragCut je nástroj pro streamery, hlavně hráče stříleček. Připojíte kanál na Twitchi, Kicku nebo YouTube, případně vložíte odkaz na záznam či nahrajete celé VOD, a AI v něm vyhledá zajímavé momenty. Z nich připraví klipy včetně svislého formátu 9:16 pro TikTok a YouTube Shorts, kam je jde jedním kliknutím rovnou publikovat. Web uvádí podporu her jako Valorant, CS2, Overwatch 2, Apex Legends, Fortnite, League of Legends nebo Call of Duty: Warzone. K dispozici je 11 stylů vypálených titulků, 6 rozvržení, tvorba sestřihů ze 2 až 20 klipů a výroba emotů pro Twitch. Výstup je ve Full HD bez vodoznaku a klipy se uchovávají 90 dní. Bezplatný tarif ani zkušební verzi FragCut nemá. Tarif Creator stojí 24,99 $ měsíčně (při ročním placení 14,99 $ měsíčně) a zahrnuje 40 hodin streamu, Pro stojí 69,99 $ měsíčně se 120 hodinami. Placené tarify kryje sedmidenní záruka vrácení peněz, zdarma bez registrace jsou jen doplňkové nástroje jako stahovač klipů z Twitche.
+Klíčové vlastnosti
+- Import streamů z Twitche, Kicku a YouTube
+- Automatické hledání herních momentů ve VOD
+- Svislé klipy 9:16 pro TikTok a Shorts
+- 11 stylů titulků a 6 rozvržení
+- Publikování na YouTube Shorts a TikTok jedním klikem
+- Sestřihy ze 2 až 20 klipů
+Časté dotazy
+Co FragCut umí?
+Projde záznam vašeho streamu, najde zajímavé herní momenty a připraví z nich krátké klipy včetně svislého formátu s titulky, které jde rovnou publikovat na TikTok a YouTube Shorts.
+Kolik FragCut stojí?
+Tarif Creator stojí 24,99 $ měsíčně nebo 14,99 $ měsíčně při ročním placení, Pro stojí 69,99 $ měsíčně. Bezplatný tarif ani zkušební verze nejsou, placené tarify mají sedmidenní záruku vrácení peněz.
+Pro koho je FragCut určený?
+Pro streamery na Twitchi, Kicku a YouTube, kteří chtějí z dlouhých streamů dostat krátká videa na sociální sítě bez ruční práce ve střihu. Nejvíc míří na hráče stříleček jako Valorant nebo CS2.
+Kategorie|E||T|DevBeacon|D|17.12.2026 10:21|P|Aplikace pro Mac, která ve výřezu displeje nebo liště ukazuje, co dělají vaši AI agenti pro programování a kdy čekají na vás.|M|EJAJ|X|DevBeacon
+Aplikace pro Mac, která ve výřezu displeje nebo liště ukazuje, co dělají vaši AI agenti pro programování a kdy čekají na vás.
+O nástroji
+DevBeacon je aplikace pro macOS, která sleduje AI agenty pro programování, například Claude Code, Codex, Antigravity, Grok Build, Pi nebo Mistral Vibe. Ve výřezu displeje nebo v horní liště Macu ukazuje, který agent pracuje, kdo skončil a kdo potřebuje vaši odpověď. V detailu relace vidíte aktivní nástroj, změněné soubory v Gitu a můžete se vrátit do editoru. Command Center nabízí denní přehled agentů, časovou osu dne, upozornění na konflikty v Gitu a odhad, kdy dojde limit používání. Žádosti o schválení příkazů mají nastavitelný časový limit a nezodpovězené se zamítnou. K aplikaci existuje i doprovodná aplikace pro iPhone s widgety. Aplikace vyžaduje macOS 26 nebo novější. Zkušební verze běží 14 dní bez účtu a bez platebních údajů, potom stojí osobní licence pro všechny vaše Macy jednorázově 24,99 € přes Gumroad.
+Klíčové vlastnosti
+- Stav agentů ve výřezu nebo liště Macu
+- Podpora Claude Code, Codex, Antigravity a dalších
+- Přehled změněných souborů v Gitu
+- Nastavitelný časový limit schvalování příkazů
+- Denní přehled a časová osa relací
+- Doprovodná aplikace pro iPhone s widgety
+Časté dotazy
+Co DevBeacon umí?
+Ukazuje na Macu stav AI agentů pro programování, upozorní, když potřebují vaši odpověď, a umožní zkontrolovat změny v Gitu.
+Kolik DevBeacon stojí?
+Prvních 14 dní je zdarma bez účtu. Pak stojí osobní licence jednorázově 24,99 €.
+Pro koho je DevBeacon?
+Pro vývojáře, kteří na Macu s macOS 26 nebo novějším pracují s více AI agenty najednou. Stačí aplikaci stáhnout z webu autora.
+Kategorie|E||T|Revenue Scout|D|17.12.2026 10:21|P|AI agent pro obchodníky a zakladatele, který na sociálních sítích hledá veřejné příspěvky lidí poptávajících to, co nabízíte.|M|EJAJ|X|Revenue Scout
+AI agent pro obchodníky a zakladatele, který na sociálních sítích hledá veřejné příspěvky lidí poptávajících to, co nabízíte.
+O nástroji
+Revenue Scout je AI asistent pro vyhledávání obchodních příležitostí. Agent Scout prochází veřejné příspěvky na sedmi platformách (Reddit, LinkedIn, X, Facebook, Instagram, TikTok a YouTube) a hledá lidi, kteří se ptají po službě nebo produktu, jaký nabízíte. U každého leadu vidíte původní příspěvek a vysvětlení, proč se hodí. Na požádání připraví návrh odpovědi vaším stylem, kterou si upravíte a zveřejníte ze svého účtu. Podle vašich reakcí a hodnocení leadů upravuje, kde hledá dál. K dispozici jsou propojení se Slackem a HubSpotem, týmová spolupráce a přístup pro agenty přes MCP, takže Scout lze používat i z Claude nebo Codexu. Nový zákazník dostane jednorázově 2 000 kreditů zdarma bez platební karty. Placené tarify začínají na 49 $ měsíčně (Starter, 6 000 kreditů), dále Growth za 99 $, Scale za 199 $, Pro za 399 $ a Agency za 899 $ měsíčně. Všechny tarify obsahují všechny funkce a platformy.
+Klíčové vlastnosti
+- Hledání poptávek na sedmi sociálních sítích
+- Vysvětlení, proč lead odpovídá nabídce
+- Návrhy odpovědí vaším stylem
+- Propojení se Slackem a HubSpotem
+- Přístup pro agenty přes MCP
+- Týmová spolupráce ve všech tarifech
+Časté dotazy
+Co Revenue Scout umí?
+Prohledává veřejné příspěvky na Redditu, LinkedInu, X, Facebooku, Instagramu, TikToku a YouTube a vybírá lidi, kteří hledají to, co nabízíte. Umí připravit i návrh odpovědi.
+Kolik Revenue Scout stojí?
+Na začátek dostanete jednorázově 2 000 kreditů zdarma bez karty. Placené tarify začínají na 49 $ měsíčně za 6 000 kreditů.
+Pro koho je Revenue Scout?
+Pro zakladatele, obchodní týmy a agentury, které hledají zákazníky na sociálních sítích. Začnete registrací na webu.
+Kategorie|E||T|RemovePhotos|D|17.12.2026 10:21|P|Online editor, který automaticky odstraní pozadí z fotky, smaže nechtěné objekty, zvětší obrázek a obnoví staré snímky.|M|EJAJ|X|RemovePhotos
+Online editor, který automaticky odstraní pozadí z fotky, smaže nechtěné objekty, zvětší obrázek a obnoví staré snímky.
+O nástroji
+RemovePhotos je webová sada nástrojů na úpravu fotografií pomocí AI. Hlavní funkcí je automatické odstranění pozadí: nahrajete fotku osoby, produktu nebo zvířete a stáhnete průhledné PNG, případně pozadí rovnou nahradíte barvou nebo novou scénou. Podporuje formáty JPG, PNG, WebP, HEIC, AVIF, BMP, TIFF i GIF. Další nástroje zvládnou odstranění nechtěných objektů a vodoznaků, zvětšení obrázku, obnovu a kolorování starých fotek, rozšíření obrazu, rozmazání pozadí, bílé pozadí pro produktové fotky, rozpoznání textu z obrázku a úpravu fotky zadáním pokynu v chatu. Zdarma můžete odeslat 3 úlohy denně a bez účtu stáhnout menší PNG. Pro stojí 5 $ týdně, 9 $ měsíčně nebo 59 $ ročně a přidává export v HD bez vodoznaku, dávkové zpracování a neomezený počet úloh.
+Klíčové vlastnosti
+- Automatické odstranění pozadí do PNG
+- Mazání nechtěných objektů a vodoznaků
+- Zvětšení obrázku bez ztráty kvality
+- Obnova a kolorování starých fotek
+- Úprava fotky zadáním pokynu v chatu
+- Dávkové zpracování v tarifu Pro
+Časté dotazy
+Co RemovePhotos umí?
+Odstraní pozadí z fotky, smaže objekty a vodoznaky, zvětší obrázek, obnoví staré snímky a nabízí i další úpravy fotografií.
+Kolik stojí?
+Zdarma jsou 3 úlohy denně a stažení menšího PNG. Pro stojí 5 $ týdně, 9 $ měsíčně nebo 59 $ ročně.
+Pro koho je a jak začít?
+Pro majitele e-shopů, tvůrce obsahu i běžné uživatele. Na webu nahrajete fotku a výsledek stáhnete, pro základní použití účet není nutný.
+Kategorie|E||T|TalenCat CV Maker|D|17.12.2026 10:21|P|Online editor životopisů s AI přepisem textu, šablonami, živým náhledem a analýzou životopisu pro uchazeče o práci.|M|EJAJ|X|TalenCat CV Maker
+Online editor životopisů s AI přepisem textu, šablonami, živým náhledem a analýzou životopisu pro uchazeče o práci.
+O nástroji
+TalenCat CV Maker je webový nástroj pro tvorbu životopisu. Vyplníte profil, pracovní zkušenosti, vzdělání a dovednosti a v živém náhledu hned vidíte výsledný dokument. Vzhled upravíte výběrem šablony, písma, barev a hustoty řádkování. AI funkce pomáhají s obsahem: stručné poznámky přepíše do srozumitelných formulací, umí vygenerovat a analyzovat životopis, přeložit ho, připravit vás na pohovor a poradit s kariérním plánem. K dispozici je i kontrola skóre pro systémy ATS, kterými firmy třídí uchazeče. Hotový životopis exportujete, nebo ho necháte hostovat online. Bezplatná verze bez platební karty dovoluje 2 životopisy, export jednou denně a každou AI funkci 5krát měsíčně (překlad jednou). Tarif Plus odemyká neomezené používání za 4,90 $ měsíčně, při čtvrtletní platbě 3,99 $ a při roční 3,33 $ měsíčně.
+Klíčové vlastnosti
+- Editor s živým náhledem životopisu
+- AI přepis poznámek do profesních formulací
+- Kontrola skóre pro systémy ATS
+- Volba šablony, písma, barev a řádkování
+- Import existujících životopisů a export
+- Asistent pro přípravu na pohovor
+Časté dotazy
+Co TalenCat CV Maker umí?
+Pomůže sestavit a upravit životopis v editoru s živým náhledem, AI přepíše formulace a zkontroluje, jak životopis obstojí v systémech ATS.
+Kolik TalenCat stojí?
+Základ je zdarma bez karty: 2 životopisy, export jednou denně a AI funkce 5krát měsíčně. Plus stojí 4,90 $ měsíčně, levnější je při čtvrtletní (3,99 $) nebo roční platbě (3,33 $ měsíčně).
+Pro koho je určený?
+Pro uchazeče o práci, kteří chtějí rychle připravit přehledný životopis. Rozhraní je anglicky, německy, japonsky a čínsky.
+Kategorie|E||T|Chytrý trenér|D|17.12.2026 10:21|P|Česká fitness aplikace s AI trenérem, která propojuje jídelníček, tréninky, váhu a pohyb a radí podle vašich skutečných dat.|M|EJAJ|X|Chytrý trenér
+Česká fitness aplikace s AI trenérem, která propojuje jídelníček, tréninky, váhu a pohyb a radí podle vašich skutečných dat.
+O nástroji
+Chytrý trenér je česká aplikace pro iPhone, Android i web, která na jednom místě vede jídelníček, tréninkový deník, pohyb a tělesnou kompozici. Jídlo zapíšete textem nebo vyfotíte talíř a AI trenér odhadne kalorie i makra, ukáže, kolik ještě můžete dnes sníst, a navrhne jídlo na zbývající makra. Tréninkový deník počítá objem, odhad 1RM a hlídá osobní rekordy, u cviků jsou instruktážní videa v češtině. AI trenér v chatu vidí všechna vaše data včetně poznámek z tréninků, umí sestavit tréninkový plán na míru, týdenní report i návrh jídla. Aplikace se napojí na Apple Health, takže do energetické bilance propíše kroky a spálené kalorie i data z chytré váhy. Na webu si můžete bez registrace prohlédnout demo s ukázkovými daty. Základ je zdarma navždy a zahrnuje neomezené zapisování a přehledy, dotazů na trenéra je 10 denně. Tarif Bez limitu odemkne neomezené dotazy a přednostní odezvu za 149 Kč měsíčně nebo 990 Kč ročně, vyzkoušet ho lze 14 dní. Aplikace upozorňuje, že nenahrazuje lékaře.
+Klíčové vlastnosti
+- Odhad kalorií a maker z fotky jídla
+- Tréninkový deník s odhadem 1RM a rekordy
+- AI trenér v chatu nad vašimi daty
+- Tréninkové plány na míru cíli
+- Napojení na Apple Health a chytrou váhu
+- Instruktážní videa ke cvikům v češtině
+Časté dotazy
+Co Chytrý trenér umí?
+Propojí jídelníček, tréninky, pohyb a váhu a AI trenér vám podle těchto dat radí, odhadne kalorie z fotky jídla a sestaví tréninkový plán.
+Kolik Chytrý trenér stojí?
+Základ je zdarma s 10 dotazy na trenéra denně. Tarif Bez limitu stojí 149 Kč měsíčně nebo 990 Kč ročně a dá se 14 dní vyzkoušet.
+Pro koho je a jak začít?
+Pro každého, kdo chce zhubnout, přibrat nebo zlepšit formu. Stáhněte si aplikaci z App Store nebo Google Play, případně si nejdřív projděte webové demo bez registrace.
+Kategorie|E||T|GenComment|D|17.12.2026 10:21|P|Generátor obrázků komentářů a chatů ve vzhledu TikToku, Instagramu nebo iMessage pro memy, storyboardy a videa, s AI návrhy textu.|M|EJAJ|X|GenComment
+Generátor obrázků komentářů a chatů ve vzhledu TikToku, Instagramu nebo iMessage pro memy, storyboardy a videa, s AI návrhy textu.
+O nástroji
+GenComment vytváří realistické obrázky komentářů, odpovědí a zpráv ve vzhledu TikToku, Instagramu, Facebooku, YouTube, iMessage, WhatsAppu nebo Discordu. Nastavíte uživatelské jméno, text, počet lajků, čas, ověřovací odznak, připnutí i odpověď tvůrce a stáhnete obrázek PNG s průhledným pozadím, který vložíte do videa. Text komentáře můžete napsat sami, nebo ho nechat navrhnout AI. Obrázky se podle webu tvoří přímo v prohlížeči a nikam se neodesílají. Nástroj má i šablony odpovědí, hromadný import komentářů a návod na vložení do CapCutu. Web uvádí, že je určený pro parodie, memy a kreativní použití a zakazuje vydávat se za skutečné lidi. Vytváření a stahování obrázků v běžné kvalitě je zdarma bez vodoznaku, zdarma je i 5 AI návrhů denně. Pro za 7,99 $ měsíčně (5,99 $ při roční platbě) přidává export v HD, hromadné generování z CSV a 1 000 AI návrhů měsíčně.
+Klíčové vlastnosti
+- Komentáře ve vzhledu TikToku a Instagramu
+- Falešné chaty pro iMessage a WhatsApp
+- AI návrh textu komentáře
+- Export PNG s průhledným pozadím
+- Hromadné generování z CSV v Pro
+- Obrázky bez vodoznaku i zdarma
+Časté dotazy
+Co GenComment umí?
+Vytváří obrázky komentářů, odpovědí a zpráv ve vzhledu sociálních sítí a chatovacích aplikací, text může navrhnout AI.
+Kolik stojí?
+Tvorba a export obrázků v běžné kvalitě jsou zdarma včetně 5 AI návrhů denně. Pro stojí 7,99 $ měsíčně, ročně 5,99 $ měsíčně.
+Pro koho je a jak začít?
+Pro tvůrce krátkých videí, memů a storyboardů. Otevřete generátor na webu, vyplníte komentář a stáhnete PNG, účet není nutný.
+Kategorie|E||T|Organ|D|17.12.2026 10:21|P|Tým AI agentů, kteří za vás řeší strategii, marketing, provoz i vývoj firmy, přičemž hotovou práci kontroluje samostatný agent.|M|EJAJ|X|Organ
+Tým AI agentů, kteří za vás řeší strategii, marketing, provoz i vývoj firmy, přičemž hotovou práci kontroluje samostatný agent.
+O nástroji
+Organ je platforma s AI agenty rozdělenými do firemních oddělení, jako jsou strategie, marketing, provoz, produkt nebo výzkum a vývoj. Začínáte rozhovorem s agentkou Maya, která pomůže nastavit firmu a propojí jednotlivá oddělení. Agenti si pak stanovují cíle, rozdělují úkoly a připravují obsah. Hotovou práci před předáním zkontroluje samostatný agent podle zadání a ve výchozím nastavení čeká na vaše schválení, pokud si nenastavíte automatické pravidlo. Agenti si ukládají, co se naučili, do verzované paměti a lze je propojit s GitHubem, GitLabem, Linearem nebo vzdálenými MCP servery. Útratu můžete hlídat limity a práci zastavit z přehledu. Tarify stojí 39 $, 99 $ nebo 299 $ měsíčně a obsahují měsíční kredit na běh agentů a tokeny modelu. Můžete použít i vlastní klíč k modelu. Noví zákazníci mají sedmidenní zkušební dobu s kreditem 10 $.
+Klíčové vlastnosti
+- Agenti rozdělení do firemních oddělení
+- Samostatný agent kontroluje hotovou práci
+- Schvalování výstupů před jejich použitím
+- Verzovaná paměť každého agenta
+- Napojení na GitHub, GitLab a Linear
+- Možnost použít vlastní klíč k modelu
+Časté dotazy
+Co Organ umí?
+Provozuje tým AI agentů pro strategii, marketing, provoz, produkt a vývoj, kteří si rozdělují úkoly a připravují výstupy. Výsledky před předáním kontroluje samostatný agent a čekají na vaše schválení.
+Kolik Organ stojí?
+Tarif Solo stojí 39 $, Operator 99 $ a Studio 299 $ měsíčně, každý s měsíčním kreditem na využití. Noví zákazníci mají sedmidenní zkušební dobu s kreditem 10 $.
+Pro koho je Organ a jak začít?
+Hodí se pro zakladatele a malé firmy, které chtějí rutinní práci svěřit agentům. Po registraci začnete rozhovorem s agentkou Maya, která pomůže firmu nastavit.
+Kategorie|E||T|Lansy Notetaker|D|17.12.2026 10:21|P|Aplikace na zápisy z porad, která nahrává hovory přímo z počítače bez bota a vytahuje rozhodnutí, čísla, úkoly i odpovědné osoby.|M|EJAJ|X|Lansy Notetaker
+Aplikace na zápisy z porad, která nahrává hovory přímo z počítače bez bota a vytahuje rozhodnutí, čísla, úkoly i odpovědné osoby.
+O nástroji
+Lansy Notetaker nahrává zvuk hovoru přímo ve vašem počítači, takže se do schůzky nepřipojuje žádný bot a ostatní účastníci nic neinstalují. Funguje se Zoomem, Google Meet, Microsoft Teams, Slackem, Webexem i telefonními aplikacemi, osobní schůzky nahrajete telefonem a nahrát lze i starší záznamy. Z každého hovoru vznikne zpráva se shrnutím, úkoly s odpovědnou osobou a termínem a klíčovými čísly s odkazem na místo v nahrávce. Na schůzky se můžete ptát asistenta Lansy nebo je připojit ke Claude či ChatGPT, zprávy jdou exportovat do Notionu, Google Docs, Slacku, HubSpotu, PDF nebo e-mailu. Přepis zvládá přes 99 jazyků včetně míchání jazyků v jedné větě. Aplikace je pro macOS, Windows, iOS a Android. Zdarma je až 100 schůzek, 50 hned a dalších 50 za kroky v aplikaci, a 10 dotazů na asistenta, bez platební karty. Tarif Pro pro jednotlivce nabízí neomezené nahrávání a dotazy za 39 měsíčně v měně podle zvoleného regionu, týmové tarify jsou na domluvu.
+Klíčové vlastnosti
+- Nahrávání hovorů bez připojeného bota
+- Úkoly s odpovědnou osobou a termínem
+- Odpovědi s citací a odkazem na nahrávku
+- Napojení na Claude a ChatGPT přes MCP
+- Export do Notionu, Slacku a HubSpotu
+- Přepis více než 99 jazyků
+Časté dotazy
+Co Lansy Notetaker umí?
+Nahraje hovor z počítače bez bota a udělá z něj zprávu s rozhodnutími, čísly a úkoly. Na schůzky se pak můžete ptát a dostanete citaci z hovoru.
+Kolik Lansy Notetaker stojí?
+Zdarma je až 100 schůzek a 10 dotazů na asistenta bez platební karty. Tarif Pro s neomezeným nahráváním stojí 39 měsíčně, měna se řídí regionem.
+Jak s Lansy Notetaker začít?
+Vytvořte si bezplatný účet a stáhněte aplikaci pro macOS, Windows, iOS nebo Android. Účastníky hovoru předem upozorněte, že nahráváte.
+Kategorie|E||T|SciDrawer AI|D|17.12.2026 10:21|P|AI nástroj pro vědce, který z popisu, náčrtu nebo vzorového obrázku vytvoří schémata, mechanismy a grafické abstrakty pro publikace.|M|EJAJ|X|SciDrawer AI
+AI nástroj pro vědce, který z popisu, náčrtu nebo vzorového obrázku vytvoří schémata, mechanismy a grafické abstrakty pro publikace.
+O nástroji
+SciDrawer AI vytváří vědecké ilustrace do článků, na konference a do prezentací. Stačí popsat mechanismus nebo výsledek jednou větou, vyfotit náčrt z tabule, nebo nahrát obrázek, jehož styl chcete napodobit, a nástroj připraví schéma s popisky, šipkami a jednotným vzhledem. Knihovna šablon má 9 kategorií, mezi nimi signální dráhy, laboratorní vybavení, mikroskopické struktury a grafické abstrakty. Obrázky exportujete v rozlišení 1K, 2K nebo 4K a z hotového rukopisu nebo PDF lze vytvořit i plakát ve formátu A0. Popisky umí v angličtině a čínštině. Nástroj je placený. Starter stojí 9 $ měsíčně (612 kreditů), Pro 23 $ (1 564 kreditů) a Lab 48 $ (3 264 kreditů) se sdíleným týmovým prostorem a dávkovým generováním. Jeden vyvážený obrázek v 1K spotřebuje 17 kreditů, k dispozici je i platba podle spotřeby a roční předplatné.
+Klíčové vlastnosti
+- Schéma z textového popisu výzkumu
+- Překreslení ručního náčrtu do čistého diagramu
+- Napodobení stylu vzorového obrázku
+- Knihovna šablon v 9 kategoriích
+- Export v rozlišení až 4K
+- Plakát A0 z rukopisu nebo PDF
+Časté dotazy
+Co SciDrawer AI umí?
+Z popisu, náčrtu nebo vzorového obrázku vytvoří vědecké schéma, mechanismus, grafický abstrakt nebo konferenční plakát.
+Kolik SciDrawer AI stojí?
+Tarify začínají na 9 $ měsíčně za 612 kreditů, Pro stojí 23 $ a Lab 48 $. Jeden obrázek v 1K spotřebuje 17 kreditů.
+Pro koho je a jak začít?
+Pro výzkumníky, doktorandy a laboratoře, kteří potřebují obrázky do publikací. Zaregistrujete se na webu a zadáte popis požadovaného obrázku.
+Kategorie|E||T|ScribeAny|D|17.12.2026 10:21|P|Online přepis audia, videa a odkazů z YouTube či TikToku na text s časy, s AI shrnutím, překladem a exportem titulků SRT a VTT.|M|EJAJ|X|ScribeAny
+Online přepis audia, videa a odkazů z YouTube či TikToku na text s časy, s AI shrnutím, překladem a exportem titulků SRT a VTT.
+O nástroji
+ScribeAny převádí řeč z nahrávek a videí na upravitelný text s časovými značkami. Přijímá soubory MP3, M4A, WAV, OGG, MKV a WEBM do 500 MB, videa MP4 a MOV do 5 GB a veřejné odkazy z YouTube, TikToku, Instagramu, X a Facebooku. Jeden soubor smí mít až 3 hodiny a najednou lze zpracovat až 10 souborů. Jazyk řeči rozpozná automaticky z více než 99 jazyků. K přepisu přidá zdarma AI shrnutí s klíčovými body a překlad do jednoho ze 100 jazyků. Text upravíte přímo v editoru, včetně hromadného nahrazení jmen mluvčích, a stáhnete jako TXT, DOCX, PDF, SRT, VTT nebo CSV. Platí se kredity podle délky: do 10 minut 1 kredit, 10 až 30 minut 2 kredity, 30 minut až 3 hodiny 3 kredity. Nový účet dostane 1 kredit zdarma bez platební karty. Jednorázové balíčky začínají na 5 $, předplatné Plus dává 100 kreditů měsíčně.
+Klíčové vlastnosti
+- Přepis souborů do 3 hodin a 5 GB
+- Přepis veřejných odkazů z YouTube a TikToku
+- Automatické rozpoznání více než 99 jazyků
+- AI shrnutí a překlad do 100 jazyků
+- Export do TXT, DOCX, PDF, SRT, VTT a CSV
+- Dávkové zpracování až 10 souborů
+Časté dotazy
+Co ScribeAny umí?
+Přepíše audio, video nebo veřejný odkaz na text s časy, přidá AI shrnutí a překlad. Výsledek stáhnete i jako titulky SRT nebo VTT.
+Kolik ScribeAny stojí?
+Nahrávka do 10 minut stojí 1 kredit, do 30 minut 2 a do 3 hodin 3 kredity. Nový účet dostane 1 kredit zdarma, balíčky začínají na 5 $.
+Jak se ScribeAny začít?
+Nahrajte soubor nebo vložte odkaz na video a přihlaste se e-mailem nebo účtem Google. Ukázkový přepis si můžete vyzkoušet i bez registrace.
+Kategorie|E||T|UMEVO|D|17.12.2026 10:21|P|AI diktafony UMEVO nahrají schůzky i telefonáty a v aplikaci z nich udělají přepis ve více než 140 jazycích se shrnutím.|M|EJAJ|X|UMEVO
+AI diktafony UMEVO nahrají schůzky i telefonáty a v aplikaci z nich udělají přepis ve více než 140 jazycích se shrnutím.
+O nástroji
+UMEVO vyrábí magnetické AI diktafony, které se připnou na telefon nebo položí na stůl, a k nim aplikaci a webové rozhraní pro zpracování nahrávek. Zařízení má režim pro osobní schůzky a samostatný režim pro telefonní hovory, které se přepínají jedním tlačítkem. Aplikace přepisuje nahrávky ve více než 140 jazycích, rozlišuje mluvčí a vytváří shrnutí, myšlenkové mapy a překlad. Nad přepisem se můžete i doptat AI. Model Note Plus má 64 GB úložiště, nahrává až 40 hodin v kuse a vydrží 60 dní v pohotovosti, nahrávky se přenášejí přes Wi-Fi a synchronizují mezi telefonem a počítačem. Platíte za zařízení: v e-shopu výrobce stojí UMEVO Note 59 $, Note Plus 109 $ a Note ONE 136 $ (prosinec 2026, ceny se mohou měnit kvůli akcím). K Note Plus patří první rok prémiové AI funkce zdarma.
+Klíčové vlastnosti
+- Režim schůzky i režim telefonních hovorů
+- Přepis ve více než 140 jazycích
+- Rozlišení mluvčích a shrnutí
+- Myšlenkové mapy a dotazy na AI
+- 64 GB úložiště a 40 hodin nahrávání
+- Synchronizace mezi telefonem a webem
+Časté dotazy
+Co UMEVO umí?
+Diktafon nahraje schůzku nebo telefonát a aplikace z nahrávky vytvoří přepis ve více než 140 jazycích, shrnutí, myšlenkovou mapu a překlad.
+Kolik UMEVO stojí?
+Platí se za zařízení: Note 59 $, Note Plus 109 $ a Note ONE 136 $ v e-shopu výrobce (prosinec 2026). U Note Plus jsou prémiové AI funkce první rok zdarma.
+Pro koho je určené?
+Pro manažery, obchodníky, novináře nebo studenty, kteří potřebují zápisy ze schůzek, rozhovorů a přednášek. Stačí zařízení a aplikace UMEVO pro iOS nebo Android.
+Kategorie|E||T|CleanYourTV.AI|D|17.12.2026 10:21|P|Aplikace pro Mac, Windows a Android, která bez rootování pomáhá vyčistit Android TV a Google TV od reklam a předinstalovaných aplikací.|M|EJAJ|X|CleanYourTV.AI
+Aplikace pro Mac, Windows a Android, která bez rootování pomáhá vyčistit Android TV a Google TV od reklam a předinstalovaných aplikací.
+O nástroji
+CleanYourTV.AI se připojí k televizi s Android TV, Google TV nebo podporovanou Fire TV přes ladění v domácí síti a ukáže nainstalované aplikace, reklamní komponenty a spořič obrazovky. Než cokoli změníte, zobrazí, co se upraví, a vede lokální záznamy pro obnovení původního stavu. Rootování ani programování není potřeba. Samsung, LG a Roku podporované nejsou a reklamy uvnitř streamovaných videí aplikace neodstraňuje. Součástí je AI asistent pro nastavení, kterému můžete napsat dotaz nebo poslat fotku obrazovky televize, a při potížích lze požádat o lidskou podporu. AI pomoc má denní limit. Kromě úklidu nabízí nové domovské obrazovky, tapety, motivy a aplikace. Zdarma je připojení, kontrola modelu, přehled aplikací, ochrana soukromí, AI pomoc a obnovení změn. Placená verze Plus přidává samotné odstranění reklam a předinstalovaných aplikací a úpravy vzhledu, stojí 4,99 $ měsíčně, 39,99 $ ročně nebo jednorázově 59,99 $. Aplikace stojí na otevřeném projektu CleanYourTV a rozhraní má 30 jazyků včetně češtiny.
+Klíčové vlastnosti
+- Kontrola aplikací a reklamních komponent televize
+- Úklid bez rootování televize
+- Náhled změn před jejich provedením
+- Obnovení původního stavu z lokálních záznamů
+- AI asistent s rozpoznáním fotky obrazovky
+- Motivy, tapety a domovské obrazovky pro TV
+Časté dotazy
+Co CleanYourTV.AI umí?
+Pomůže vypnout podporované reklamy a předinstalované aplikace na Android TV a Google TV a přidat novou domovskou obrazovku. Změny vždy předem ukáže a umí je vrátit.
+Kolik CleanYourTV.AI stojí?
+Kontrola, ochrana soukromí, AI pomoc a obnovení jsou zdarma. Plus s úklidem reklam a úpravami vzhledu stojí 4,99 $ měsíčně, 39,99 $ ročně nebo jednorázově 59,99 $.
+Jak s CleanYourTV.AI začít?
+Stáhněte aplikaci pro Mac, Windows nebo Android, na televizi zapněte ladění a připojte oba přístroje ke stejné síti. Samsung, LG a Roku podporované nejsou.
+Kategorie|E||T|Tiptoeing in My Jordans|D|17.12.2026 10:21|P|Z jedné fotky člověka, zvířete nebo kresby vytvoří 12sekundové AI video ve stylu virálního tance Tip Toeing in My Jordans.|M|EJAJ|X|Tiptoeing in My Jordans
+Z jedné fotky člověka, zvířete nebo kresby vytvoří 12sekundové AI video ve stylu virálního tance Tip Toeing in My Jordans.
+O nástroji
+Tiptoeing in My Jordans je jednoúčelový webový generátor memových videí. Nahrajete fotografii sebe, kamaráda, domácího mazlíčka nebo kresby a AI z ní udělá tanečníka z virálního klipu, ve kterém skřítek po špičkách prochází stodolou plnou slámy. Volitelně přidáte druhou fotku pro postavu pozorovatele. Výsledkem je 12sekundový klip na výšku 9:16 pro TikTok a Reels, nebo na šířku 16:9, v rozlišení 768P nebo 2K. Vybrat si můžete nahrazení celé postavy, nebo jen obličeje. Před zaplacením uvidíte bezplatný náhled, samotné vykreslení podle webu obvykle trvá 15 až 20 minut a nepovedená úloha vrací kredity. Nástroj funguje bez předplatného na jednorázové balíčky: jedno video 768P za 8,99 $, balíček Trio za 17,99 $ (3 videa) a Party za 34,99 $ (6 videí). Kredity platí 365 dní. Web výslovně upozorňuje, že můžete použít jen fotky, ke kterým máte práva, a že nejde o oficiální projekt autorů původního klipu.
+Klíčové vlastnosti
+- 12sekundové video z jedné fotografie
+- Formát 9:16 i 16:9
+- Rozlišení 768P nebo 2K
+- Nahrazení celé postavy nebo jen obličeje
+- Volitelná druhá fotka pro pozorovatele
+- Bezplatný náhled před platbou
+Časté dotazy
+Co nástroj umí?
+Z vaší fotografie člověka, zvířete nebo kresby vytvoří 12sekundové AI video podle virálního memu Tip Toeing in My Jordans, na výšku nebo na šířku.
+Kolik video stojí?
+Jedno video v 768P stojí 8,99 $, balíček tří videí 17,99 $ a šesti videí 34,99 $. Nejde o předplatné, kredity platí rok.
+Jak začít?
+Přihlásíte se účtem Google nebo e-mailem, nahrajete fotku s celou postavou a před platbou si prohlédnete bezplatný náhled.
+Kategorie|E||T|RemoveObject|D|17.12.2026 10:21|P|AI odstraní z fotky lidi, text, vodoznaky nebo jiné objekty podle slovního popisu, bez ručního označování. Výstup až ve 2K.|M|EJAJ|X|RemoveObject
+AI odstraní z fotky lidi, text, vodoznaky nebo jiné objekty podle slovního popisu, bez ručního označování. Výstup až ve 2K.
+O nástroji
+RemoveObject je webový nástroj na odstraňování nežádoucích objektů z fotek. Nahrajete obrázek (JPG, PNG, WebP nebo HEIC) a anglicky napíšete, co má zmizet, například osobu vlevo nebo vodoznak. Ruční maskování není potřeba a výsledek můžete dál upravovat nebo se vrátit k historii úprav. Vedle hlavního nástroje web nabízí odstranění vodoznaků, lidí, textu a pozadí a také AI generátor obrázků s modely jako Nano Banana 2 nebo Seedream 5.5. Hodí se třeba pro fotky nemovitostí, produktů nebo sociální sítě. Po registraci dostanete 30 kreditů zdarma na tři standardní úpravy, s vodoznakem, rozlišením do 1080p a bez komerční licence. Placené balíčky kreditů začínají na 7,90 $ za 350 kreditů, platí 365 dní a odemknou 4K, stažení bez vodoznaku a komerční užití.
+Klíčové vlastnosti
+- odstranění objektu podle slovního popisu
+- odstranění vodoznaků, textu a lidí
+- odstranění pozadí do průhledného PNG
+- podpora formátu HEIC
+- historie úprav a další doladění
+Časté dotazy
+Co RemoveObject umí?
+Podle slovního popisu odstraní z fotky lidi, text, vodoznaky nebo jiné objekty a umí i odstranit pozadí.
+Kolik RemoveObject stojí?
+Po registraci dostanete 30 kreditů zdarma na tři úpravy s vodoznakem. Placené balíčky začínají na 7,90 $ za 350 kreditů s platností 365 dní.
+Pro koho je a jak začít?
+Pro realitní makléře, e-shopy i běžné uživatele. Založíte bezplatný účet, nahrajete fotku a napíšete, co odstranit.
+Kategorie|E||T|ClipPrism|D|17.12.2026 10:21|P|Nástroj pro podcastery a tvůrce videí, který v nahrávce najde vhodné krátké klipy podložené přepisem a připraví je k exportu.|M|EJAJ|X|ClipPrism
+Nástroj pro podcastery a tvůrce videí, který v nahrávce najde vhodné krátké klipy podložené přepisem a připraví je k exportu.
+O nástroji
+ClipPrism hledá v dlouhých videích, rozhovorech a podcastech krátké úseky vhodné na sociální sítě. Každý navržený klip má hodnocení v deseti kritériích a citaci z přepisu, takže vidíte, proč byl vybrán. Klipy můžete hledat i podle tématu, které zadáte. Ve studiu doladíte rozsah, titulky, svislý ořez 9:16 se sledováním mluvčího a zvuk. Ze souborů MP3 a WAV vytvoří audiogram s obalem, názvem a animovanou zvukovou vlnou. Nahrát lze MP4, MP3 a WAV nebo odkaz z 19 platforem včetně YouTube, Zoomu, Riversidu a Google Drive. Bezplatné nástroje zvládnou i poznámky k epizodě s kapitolami. Jednorázová zkouška má 30 minut bez registrace. Bezplatný účet zpracuje 30 minut měsíčně a exportuje v 720p s vodoznakem. Lite za 7,99 $ měsíčně nabízí 90 minut bez vodoznaku, Standard za 14,99 $ 300 minut a dávkové hledání.
+Klíčové vlastnosti
+- Návrh klipů s citací z přepisu
+- Hledání klipů podle zadaného tématu
+- Svislý ořez 9:16 se sledováním mluvčího
+- Úprava a ukládání stylů titulků
+- Audiogram z nahrávky MP3 nebo WAV
+- Import odkazů z 19 platforem
+Časté dotazy
+Co ClipPrism umí?
+V podcastu nebo videu najde vhodné krátké klipy s doložením z přepisu, upraví titulky a svislý ořez a exportuje MP4 nebo audiogram.
+Kolik ClipPrism stojí?
+Zdarma zpracujete 30 minut měsíčně v 720p s vodoznakem. Lite stojí 7,99 $ měsíčně a Standard 14,99 $ měsíčně.
+Pro koho je a jak začít?
+Pro podcastery a tvůrce video rozhovorů. Na webu vložíte odkaz nebo nahrajete soubor a vyzkoušíte 30 minut bez registrace.
+Kategorie|E||T|Yovid|D|17.12.2026 10:21|P|AI generátor videí a obrázků s modely Seedance, Kling, Veo a dalšími. Zkoušet jde bez registrace, nabízí i API a MCP server.|M|EJAJ|X|Yovid
+AI generátor videí a obrázků s modely Seedance, Kling, Veo a dalšími. Zkoušet jde bez registrace, nabízí i API a MCP server.
+O nástroji
+Yovid je webová služba na tvorbu AI videí a obrázků z textu, obrázků nebo videí. Nabízí přes deset modelů, například Seedance 2.5, Kling 4.0, Veo 3.1 nebo MiniMax H3 pro video a GPT Image 2.5, Nano Banana nebo Seedream pro obrázky. Součástí jsou i nástroje na zvětšení rozlišení, odstranění pozadí nebo vodoznaku. První video můžete vyzkoušet bez registrace, po přihlášení dostanete další kredity zdarma a stahování je bez vodoznaku. Pro vývojáře má Yovid API a MCP server. Placený tarif Lite stojí 14,90 $ měsíčně za 100 kreditů (13 $ při ročním placení), Pro 29 $ měsíčně za 200 kreditů. Komerční užití je povolené v placených tarifech a kredity lze dokoupit balíčky.
+Klíčové vlastnosti
+- přes deset modelů včetně Seedance a Kling
+- zkušební generování bez registrace
+- stahování bez vodoznaku
+- zvětšení rozlišení a odstranění pozadí
+- API a MCP server pro vývojáře
+Časté dotazy
+Co Yovid umí?
+Generuje videa a obrázky z textu, obrázků nebo videí s modely jako Seedance, Kling nebo Veo.
+Kolik Yovid stojí?
+Zkoušet jde zdarma, noví uživatelé dostanou kredity. Tarif Lite stojí 14,90 $ měsíčně za 100 kreditů, Pro 29 $ měsíčně.
+Pro koho je a jak začít?
+Pro tvůrce a marketéry, kteří potřebují krátká videa na sociální sítě. Stačí otevřít web a zadat první video i bez registrace.
+Kategorie|E||T|Rap AI Video|D|17.12.2026 10:21|P|Generátor krátkých rapových klipů ze dvou fotek: vyberete scénu a AI vytvoří video s hip-hopovým beatem a rapovými vokály.|M|EJAJ|X|Rap AI Video
+Generátor krátkých rapových klipů ze dvou fotek: vyberete scénu a AI vytvoří video s hip-hopovým beatem a rapovými vokály.
+O nástroji
+Rap AI Video vytvoří krátké rapové video, ve kterém dva lidé z nahraných fotek sdílejí jeden mikrofon a střídají se v rapování. Nahrajete dvě čelní fotografie, případně jednu fotku, na které jsou oba. Hudbu ani hotovou píseň nenahráváte, beat i rapové vokály generuje nástroj sám a zadání scény předvyplní. Na výběr je šest scén, například oranžová místnost, graffiti cypher, neonové studio nebo styl 90. let na VHS. Video má délku 5 až 15 sekund, rozlišení 480p nebo 720p a různé poměry stran včetně svislého 9:16. Vykreslení obvykle trvá 30 až 90 sekund, nahrané fotky se mažou po 30 dnech. Po registraci dostanete 2 kredity zdarma, což stačí na 5sekundové video v 480p. Další kredity se kupují jednorázově bez předplatného, nejmenší balíček stojí 6,99 $ za 10 kreditů.
+Klíčové vlastnosti
+- rapové video ze dvou portrétních fotek
+- šest scén s různým prostředím a beatem
+- délka videa 5 až 15 sekund
+- rozlišení 480p nebo 720p, svislý formát 9:16
+- automaticky generovaný beat a rapové vokály
+- vykreslení obvykle za 30 až 90 sekund
+Časté dotazy
+Co Rap AI Video umí?
+Ze dvou fotek vytvoří krátký klip, ve kterém se oba lidé střídají u mikrofonu, včetně vygenerovaného beatu a rapových vokálů.
+Kolik Rap AI Video stojí?
+Po registraci dostanete 2 kredity zdarma na 5sekundové video v 480p. Další kredity se kupují jednorázově od 6,99 $ za 10 kreditů, bez předplatného.
+Pro koho je Rap AI Video a jak začít?
+Hodí se na vtipná přání a krátká videa na sociální sítě. Nahrajete dvě fotky lidí, kteří s tím souhlasí, vyberete scénu a spustíte generování.
+Kategorie|E||T|Just Read to Me|D|17.12.2026 10:21|P|Online předčítač textu, PDF, Wordu a EPUBu se zvýrazněním čtené věty, se standardními hlasy zdarma i prémiovými AI hlasy.|M|EJAJ|X|Just Read to Me
+Online předčítač textu, PDF, Wordu a EPUBu se zvýrazněním čtené věty, se standardními hlasy zdarma i prémiovými AI hlasy.
+O nástroji
+Just Read to Me je webový nástroj pro hlasité předčítání. Vložíte text, otevřete soubor PDF, Word, EPUB nebo TXT, případně zadáte odkaz na článek, a stisknete přehrávání. Čtená věta se zvýrazňuje, kliknutím na jinou větu přeskočíte a rychlost lze nastavit od 0,75 do 2násobku. Soubory se otevírají v prohlížeči a nenahrávají se na server. Standardních hlasů je 54 v angličtině, španělštině, portugalštině, francouzštině, italštině, hindštině, japonštině a čínštině, prémiové AI hlasy umí i němčinu. Čeština v nabídce není. Předčítání lze sdílet odkazem nebo vložit jako přehrávač na vlastní web. Bez účtu přečtou standardní hlasy 10 000 znaků denně, bezplatný účet má 15 000 znaků denně a 5 000 znaků prémiových AI hlasů měsíčně. Placené tarify Lite, Plus a Pro stojí 4,99, 9,99 a 19,99 $ měsíčně a přidávají stahování MP3.
+Klíčové vlastnosti
+- Předčítání PDF, Wordu, EPUBu a TXT
+- Zvýraznění právě čtené věty
+- 54 standardních hlasů zdarma
+- Rychlost čtení 0,75 až 2×
+- Sdílení odkazem a vložení na web
+- Stahování MP3 v placených tarifech
+Časté dotazy
+Co Just Read to Me umí?
+Nahlas předčítá vložený text, dokumenty a články a zvýrazňuje čtenou větu. Čeština mezi hlasy zatím není.
+Kolik Just Read to Me stojí?
+Standardní hlasy jsou zdarma do 10 000 znaků denně bez účtu. Placené tarify stojí 4,99, 9,99 a 19,99 $ měsíčně.
+Jak začít?
+Stačí otevřít web, vložit text nebo soubor a stisknout přehrávání, registrace není nutná.
+Kategorie|E||T|Český operátor pokryl stanice všech linek pražského metra nejmodernějším 5G+|D|17.12.2026 08:00|P|Operátor O2 rozšířil do všech stanic pražského metra 5G Standalone, které běží na samostatné 5G infrastruktuře. V podzemí zároveň více než zdvojnásobi...|M|Cnews|X|Mobilní signál je v pražském metru už pár let samozřejmostí. Od 22. prosince 2021 tam díky spolupráci dopravního podniku, všech tří operátorů a společnosti CETIN můžete volat, posílat SMS i využívat síť LTE nebo 5G.
+O2 teď ale jde o krok dál. Ve všech stanicích linek A, B a C nově nabízí 5G Standalone, které sám operátor označuje jako 5G+. Na rozdíl od dřívějšího 5G běží na samostatné 5G infrastruktuře, ne na části sítě 4G.
+Větší pásmo obslouží více lidí najednou
+O2 zároveň rozšířilo pásmo 1 800 MHz pro 5G z 10 na 25 MHz, díky čemu má být obslouženo více uživatelů najednou. To se v metru, kde se ve špičce na jednom nástupišti sejdou stovky lidí s telefonem v ruce, rozhodně hodí.
+Při měření dosahovala síť v režimu 5G SA (Standalone) v průměru 163 Mb/s při stahování a 19 Mb/s při odesílání. Využívá přitom techniku MIMO 4×4 a modulaci 256 QAM. Kolik modernizace stála, O2 neuvedl. Hovoří jen o částce přesahující miliony korun.
+Podporuje váš telefon 5G+?
+Pokud si nejste jistí, jestli váš telefon 5G Standalone podporuje, můžete to ověřit kódem vytočením kódu *105# nebo v aplikaci Moje O2. Pokud máte starou SIM kartu, pořídíte si v aplikaci eSIM, případně vám kartu zdarma vymění prodejna O2.|E||T|Recenze Lenovo ThinkPad X11 Gen 1: vyměnitelná baterie je zpět, odolný tablet ale není pro každého|D|17.12.2026 07:00|P|Lenovo ThinkPad X11 Gen 1 sází na odolnost, dlouhou výdrž a vyměnitelnou baterii, takže může dobře posloužit jako pracovní tablet do terénu. Průměrný ...|M|Cnews|X|Vzhled a celkové zpracování:
+Lenovo ThinkPad X11 Gen 1 působí na první pohled jako obyčejný tablet, jakých na trhu najdete desítky. Stačí se však podívat na zadní stranu a hned uvidíte, že je něco jinak. Záda totiž obsahují víko, pod kterým se schovává uživatelsky vyměnitelná baterie. Právě k ní se musí řada výrobců vlivem evropské směrnice (nařízení o bateriích a odpadních bateriích (EU) 2023/1542) vrátit. A právě dnes testovaný tablet jí disponuje, i když ne úplně z tohoto důvodu.
+Černé unibody tělo tabletu doplňuje odnímatelný kryt s nápisem ThinkPad a zadní fotoaparát s LED přísvitem. Na bocích pak najdete hned dvě USB, jedno typu 2.0 a druhé 3.2 s podporou DisplayPortu. Po bocích se nachází také hlasité reproduktory s certifikací Dolby Atmos, které na poměry tabletů nehrají špatně, ovšem slušela by jim bohatší basová složka.
+Horní strana poskytuje úkryt zapínacímu tlačítku s integrovanou čtečkou otisku prstů, kolébkou změny hlasitosti a dalším tlačítkem sloužícím pro spuštění služby Smart Connect. Skrze něj můžete ovládat všechna připojená zařízení s Windows, připojit a vzdáleně ovládat iPhone, přizpůsobit si zvuk bezdrátových sluchátek či sledovat polohu svých zařízení.
+Tablet i přes odnímatelný kryt nabízí odolnost IP68 a po vložení do odolného ochranného krytu také odolnost MIL-STD 810H. Co se mi bohužel nelíbilo, bylo celoplastové tělo, které je doslova magnetem na otisky prstů. Rozhodně tak doporučuji používat tablet v kombinaci s ochranným krytem.
+Parametry:
+Displej:
+Hlavní parádu zde tvoří 10,95" IPS panel s rozlišením 2 560 × 1 600 px, který nepatří mezi špičku v oboru, zároveň ale při používání nijak neurazí. 90Hz obnovovací frekvenci a maximální jas 800 nitů považuji v dané cenovce za obhajitelné. Obraz zkrátka nepůsobí tak živě a barevně jako u dnešních telefonů či iPadů, pro běžné používání ale postačí.
+V nastavení máte možnost barevný profil lehce upravit, případně zapnout ochranu zraku nebo režim čtení, který jen přebarví displej do černobílé. Tato funkce může být šetrnější pro oči například při čtení e-knih. Pokud byste však hledali tablet hlavně na čtení, konkurence (například tablet TCL s technologií NXTPAPER) to zvládá lépe.
+Uživatelské rozhraní:
+Tablet vstupuje na trh s čistým Androidem 16, do kterého výrobce přidal jen pár svých nástrojů. Komu tak vadí různé grafické nadstavby nebo přeplácaný systém, přijde si v případě ThinkPadu X11 na své. Z předinstalovaných nástrojů stojí za zmínku snad jen Lenovo Vantage pro správu zařízení, Secure Hub a výše zmíněný Smart Connect.
+Systém reaguje svižně a je dobře přizpůsobený ovládání gesty. Pěkně funguje i stylus s 4 096 úrovněmi přítlaku, který najdete v balení. Hodí se na psaní poznámek, vyhledávání přes Circle to Search nebo do kreslení pořízených screenshotů. Praktická jsou i gesta, konkrétně přejetí od spodních rohů displeje. Přejetím stylusem od levého rohu spustíte Easy Jot (kreslení do screenshotu), od pravého pak rychlé poznámky.
+Stylus bohužel neumí ovládat systémová gesta, jako je zpět, návrat na domovskou obrazovku nebo otevření přehledu spuštěných aplikací. Na to je stále potřeba prst. Lenovo modelu ThinkPad X11 Gen 1 přislíbilo 4 velké aktualizace (do Androidu 20), bezpečnostní záplaty pak bude poskytovat do roku 2033.
+Výkon:
+Po výkonnostní stránce nabízí použitý chipset poměrně decentní výkon. 8jádrový Snapdragon 7s Gen 3 s taktem až 2,5 GHz nepředstavuje žádného trhače asfaltu, pro běžnou práci má však výkonu dostatek. Kde můžete narazit, je hraní náročnějších her, kde už je zapotřebí ubrat z grafických nároků. Například takový Genshin Impact musel jít s grafikou na střední, aby si zachoval 60 snímků za vteřinu.
+Pokud tablet nebudete zatěžovat náročnou úpravou videí nebo hraním her na vysoké detaily, měl by vám sloužit dobře. Uvnitř najdete 8 GB RAM a 256GB vnitřní úložiště typu UFS 3.1, které je dále rozšířitelné skrze microSD slot až o další 2 TB. Představu o surovém výkonu mohou přiblížit i výsledky benchmarků.
+Výdrž:
+Jak už jsem zmínil, baterie je u ThinkPadu X11 Gen 1 vyměnitelná. Lenovo zde netroškařilo a tablet se pyšní rovnou 10 200mAh baterií. Reálná výdrž se však hodně odvíjí od toho, jak tablet používáte. Při zapnutém tmavém režimu a rozumném jasu mi tablet běžně vydržel okolo čtyř dnů. V mém podání je to občasné použití přes den, streamování video obsahu a lehká úprava fotek na sítě.
+Pokud si k tabletu dokoupíte klávesnici a budete ho používat jako pracovní zařízení, počítejte s výdrží zhruba do dvou dnů. Nabíjení podporuje výkon až 45 W, přesně takový adaptér najdete včetně metrového napájecího kabelu v balení. Nabití 50 % zabere asi 38 minut, do plna pak počítejte hodinku a 26 minut.
+Fotoaparát:
+Přítomnost fotoaparátů je stejně jako u většiny tabletů spíše praktická. Přední 8Mpx kamera se kvalitou hodí maximálně na videohovory. Zadní 13Mpx je na tom s kvalitou o poznání lépe, ovšem i zde nečekejte žádné zázraky. Jediné praktičtější využití můžete najít například při skenování dokumentů.
+Oba senzory zvládají maximálně 1080p video při 30 fps, v případě zadního fotoaparátu si můžete ještě lehce dopomoci přítomností automatického ostření a přisvětlovací LED diodou.
+Závěr:
+Ani po dvoutýdenním testování jsem si nedokázal jasně odpovědět na otázku, zda se tablet za své peníze vyplatí. Na jedné straně nabízí výbornou výdrž, bohaté příslušenství v balení, USB-C s podporou DisplayPortu či uživatelsky vyměnitelnou baterií, na straně druhé zamrzí průměrný displej a výkon, který vás bude nutit dělat ústupky.
+Tablet se nesnaží excelovat ve všem, ale to, co nabízí, zkrátka dělá velmi dobře. Díky zvýšené odolnosti, NFC, čistému Androidu a dlouhé výdrži se skvěle hodí pro práci v terénu, v kioscích, velkoskladech nebo dalších pracovních prostředích, kde výdrž baterie a provozuschopnost má navrch před výkonem a parametry displeje. Navíc přináší zpět to, co dnes už prakticky nikde nenajdete – vyměnitelnou baterii.
+V pracovní sféře tak tablet exceluje, jako domácí zařízení na sledování filmů, čtení, hraní her nebo kreativní tvorbu bych ho ale nedoporučil. Průměrný displej a slabý výkon mu v těchto disciplínách nehrají do karet, stejně jako 80% pokrytí DCI-P3, které vás bude omezovat například při digitální kresbě.
+Lenovo ThinkPad X11 Gen 1 má zkrátka jasně vymezené využití a nejvíce osloví ty, kteří hledají odolný pracovní tablet. Verze s 8 GB RAM a 128GB úložištěm stojí aktuálně asi 10 tisíc korun, varianta s 256GB úložištěm pak lehce přes 15 tisíc. V této cenovce jako domácí tablet seženete už modernější iPady, které jako zdroj multimediální domácí zábavy poslouží násobně lépe.|E||T|Jejich AI sbírá informace ve firmách, a ty za to radostně platí. Technologie z Česka teď má šanci rozvinout se ve světě|D|17.12.2026 06:30|P|Díky spojení s velkou americkou společností se rozšiřuje česká hlasová technologie, která během rozhovorů zachycuje důležité informace, radí mluvčím, ...|M|Lupa|X|Představte si systém, která poslouchá pracovní hovory zaměstnanců, čte jejich e-maily, propojuje si informace z kalendářů a postupně skládá obraz toho, co se ve firmě děje. Ví, s kým kdo jednal, co slíbil zákazníkovi, jak postupuje zakázka, na čem se tým dohodl i které úkoly zůstaly nedokončené. A všechno to uspořádává a radí lidem, aby firma fungovala lépe.
+O tom, jak ji český tým pomáhá rozvíjet, teď nadšeně mluví René Bystroň. Ten má za sebou založení několika startupů, ale taky Meltingpotu na festivalu Colors of Ostrava. A jedním z jeho projektů je startup DeltaGen. Jeho produktem je hlasová technologie, kterou právě koupila americká společnost Worker.ai. Spolu vyvíjejí firemní know-how v digitální podobě, znalostní základnu, kterou označují za „mozek firmy“.
+Z jednoho pohledu by se dalo říct, že technologie toho ví o firmě více než právě ona firma sama. Samozřejmě, že to není tak, že by ve firmě nevěděli o tom, jak fungují, vysvětluje Bystroň. „Přesnější je říct, že firma to často ví. Jen každý ví něco jiného,“ rozvádí.
+Představme si například společnost, která pro jinou firmu zajišťuje montáž. Obchodník zná termín a má ho v jednom softwaru, přes e-mail si se zákazníkem domluvil zálohu, účetní v jiném softwaru zároveň vidí, že peníze ještě nedorazily. „Každý zná svůj kousek. Majitel se to celé může dozvědět až v pondělí ráno, když už chlapi sedí v dodávce,“ popisuje Bystroň.
+AI agent má tohle všechno dát dohromady, „pochopit“, že dodavatel ještě nedostal peníze, které už u něj měly být, vytvořit obchodníkovi úkol prověřit platbu a domluvit se zákazníkem, jestli termín platí. A pokud se situace opakuje, může ještě navrhnout nový krok do postupu, třeba kontrolu zálohy před výjezdem.
+Koupě firmy DeltaGen americkým Workerem je obchod v řádech stovek milionů korun, potvrzuje pro Lupu Bystroň. A dává šanci silněji rozvíjet zajímavé technologie právě z Česka.
+Počkejte, zeptám se
+Zakladateli DeltaGen jsou kromě Bystroně také Michal Studnička a Matúš Ondreička. Už dříve startup získal investici v přepočtu necelých 30 milionů Kč od nizozemského a amerického fondu a zaujal pět velkých amerických korporací včetně BNP Paribas. Původně, ještě s jinými spoluzakladateli, pomáhal firmám s fúzemi a akvizicemi a Bystroň uváděl, že proces z tří až čtyř měsíců stáhl na tři až čtyři týdny.
+Loni se zaměřil na vývoj hlasové technologie, která nejen umožňuje zaznamenat řečené jako psaný text, ale také rozpoznávat, kdo zrovna mluví, a integrovat se třeba s kalendářem. To zajišťovalo systému opravdu registrovat, kdo jsou oni účastníci schůzky. V reálném čase umí zachytit rozhodnutí, dohody, závazky, úkoly nebo plány.
+Pak tým vytvořil jakéhosi našeptávače, který poslouchal, co lidé během hovorů říkají, a pak jim nenápadně radil, co by ještě říct měli. To se líbilo třeba prodejcům technologií, kteří často neuměli sami odpovídat na konkrétní otázky. „A vždy, když k nim došlo, říkali něco jako: ‚no, já vás propojím s někým z technologického oddělení‘. A u klienta opadal zájem,“ vysvětluje Bystroň.
+Jenže když se kuje železo, dokud je žhavé, jde to lépe, popisuje Bystroň. „A my jsme v danou chvíli prodejcům pomohli, aby odpovídali na těžké otázky. To bylo pro Worker velmi zajímavé,“ vysvětluje.
+Worker vytváří operační systém pro malé a střední firmy. Sdružuje řízení firmy, týmové cíle a pro firmy připravuje digitální AI pracovníky pro danou firmu tak, aby mohli být součástí lidského týmu. Umožňuje jim svěřit rutinní práci, třeba přípravu firemních přehledů nebo hlídání termínů a dohodnutých úkolů. Sám se snažil zapojit hlasové technologie, ale nedařilo se. „V tu chvíli dávalo větší smysl koupit nás než investovat peníze do stavby,“ vysvětluje Bystroň.
+CEO Workeru John Roberts byl původně Bystroňův zákazník, a to v době, kdy šéfoval obchodu ve velké americké kyberbezpečnostní firmě. DeltaGen ho pak jako zákazníka ztratila, právě proto, že přešel jako šéf do Workeru. Když chtěli stavět vlastní řešení odpovídající tomu, co dělal český tým, napadlo ho mladou firmu ke spolupráci oslovit.
+Znalostní základnu o firmě Worker s technologiemi DeltaGenu staví, aniž by se do toho společnost, pro kterou to dělá, jakkoliv zapojovala. Když se k Workeru připojí nová firma, systém si ji sám dohledává. Automaticky zjišťuje členy týmu, jejich obor i to, jaký operační systém používají firmy jejich kategorie. Externí data se počítají na terabyty. Část je veřejná a posbíraná z internetu, část firma nakupuje z databází jako Crunchbase nebo Dealroom.
+Pak začíná práce s novými informacemi. Nahrávají se hovory, integrují se kalendáře a e-maily. „Takže chápeme všechno, co se ve firmě děje,“ popisuje Bystroň.
+Systém, který nahrává, rozpoznává hlas a identifikuje osoby, vystavěl tým DeltaGenu od nuly. Tvorba shrnutí schůzek nebo třeba návrhy, co říct, běží na velkých jazykových modelech. „Vlastní model je zbytečné stavět,“ vysvětluje Bystroň.
+Dnes takto technologie pracuje řádově pro stovky firem. Plánem pro konec příštího roku je mít jich 30 tisíc.
+Cena soukromí
+Aby technologie mohly všechno výše zmíněné zajišťovat, potřebují mít perfektní přehled a dosah ideálně opravdu na všechno, co se ve firmě děje.
+Nedá se tak nezeptat na to, jak se firmy strachují o své informace a o soukromí. „Všechny firmy, které dnes používají Worker, jsou v USA,“ říká Bystroň. Pokud prý dají firmám na výběr, jestli něco pokaždé vyplní ručně, nebo Workeru dovolí přístup a ten to udělá za ně, většinou si vyberou druhou možnost.
+„Čekal bych, že v Evropě si tu hranici nastaví víc firem jinak. My dnes stavíme hlavně pro zákazníky, které máme, a ti dávají přednost pohodlí,“ dodává. Za příklad dává kalendář – pokud pracovník chce, aby ho Worker sám připravil na zítřejší schůzku, musí vědět, že ji člověk má a s kým se sejde. Kalendář nemusí těmto technologiím zpřístupnit. Ale pak mu to musí „říct“ sám. „Rád bych řekl, že jde mít všechno soukromí a všechno pohodlí najednou. Nejde,“ dodává Bystroň.
+Firma si vybírá, co připojí, a práva k vlastním podkladům jí zůstávají. Zabezpečení dat je odpovědnost Workeru. U hovorů do řetězce vstupuje ještě člověk na druhé straně. Tomu musí firma vysvětlit, co se s jeho údaji děje a proč se to děje, a získat jeho souhlas tam, kde je potřeba.
+Vystoupit z davu
+René Bystroň studoval na amerických Yale a Dartmouth College. Prošel jako analytik například Barclays v Singapuru a pak přišel s nápadem spustit místo jako součást hudebního festivalu Colors of Ostrava, kde by se diskutovalo o zajímavých myšlenkách. Nadchl zakladatelku festivalu Zlatu Holušovou a vznikl Meltingpot.
+„Na Meltingpotu mi osobně hodně záleželo. Chtěl jsem do Ostravy dostat nositele Nobelových cen a další lidi, které by asi jen tak nenapadlo strávit pár dní na hudebním festivalu mezi vysokými pecemi,“ říká. „V hlavě jsem měl takový náš český Davos, jen s pořádnou dávkou slovanské divočiny. Přes den si zajdete na debatu s nobelistou a večer stojíte v davu pod pódiem. A ono to fungovalo. Hned na první ročník přijel třeba Dan Shechtman, nositel Nobelovy ceny za chemii,“ říká.
+Byl konzultantem v Boston Consulting Group a zakládal vlastní projekty. Držel se rady, že by měl nejdřív získat zkušenosti ve velké firmě. Víc ho ale bavilo „otevřít ráno dveře a zjistit, co způsobilo moje vlastní rozhodnutí. Podnikatelského ducha našel v rodině. „U nás doma se v devadesátkách zkoušelo podnikat snad ve všem, co koho napadlo. Já to od rodiny chytil. Na vlastní firmě mě přitahuje už ten úplný začátek, kdy ještě nemáte produkt, zákazníka ani kolegu, kterému byste mohli říct: ‚Tohle je tvoje práce.‘ Všechno je vaše práce,“ vysvětluje. Odstartoval například platformu pro fúze a akvizice založenou na umělé inteligenci, která však nakonec uvízla na mrtvém bodě.
+Ze všech svých projektů si něco odnesl. Z Meltingpotu to prý bylo ponaučení, který možná zní v kontextu festivalu úsměvně : chce-li vystoupit z davu, má smysl dát dohromady dvě věci, které by vedle sebe málokdo čekal. Podobné je to prý i ve Workeru.
+Nemáme v plánu odcházet
+Za Workerem stojí americký miliardář ruského původu Ratmir Timashev, spoluzakladatel softwarové firmy Veeam, kterou v roce 2020 prodal za zhruba pět miliard dolarů (dnešním kurzem kolem 110 miliard korun) a která v Praze provozuje velké vývojové centrum. Když Bystroň obchod oznamoval, dodal, že součástí byla i hotovostní platba – tak vysoká, že by se zakladatelé prý chvíli nemuseli ničemu věnovat.
+Trojice ale přechází do nové firmy, kde si drží i podíly s klasickým čtyřletým vestingem. „Nikdo z nás nemá plán odcházet,“ říká Bystroň.
+Worker má podle Bystroně aktuálně hodnotu kolem 900 milionů Kč. Tým v rámci Workeru zůstává, česká entita má mít nyní kolem 30 lidí a bude rozvíjet kancelář v Praze, kam nabírá produktový a vývojový tým. Kromě toho hodlá nakupovat další firmy.|E||T|Na návštěvě: Jak se vysílá televize z pražského mrakodrapu|D|17.12.2026 06:00|P|Na nejvyšší budově v Praze je televizní vysílač, který šíří signál multiplexu 24. Firma Digital Broadcasting chce konstrukci ještě zvýšit.|M|Lupa|X|City Tower na pražské Pankráci byla až do roku 2013 nejvyšší budovou v Česku. Pak ji předstihla brněnská AZ Tower. Když ale započítáme i antény, pořadí se podle dostupných údajů obrátí. Brněnská věž měří 111 metrů, s anténou 116 metrů. U pražské City Tower uvádí její majitel 108 metrů, s anténou ovšem 116,5 metru.
+Na střechu pankráckého mrakodrapu se tento týden na pozvání společnosti Digital Broadcasting podívali novináři z odborných médií. Firma má v budově své vysílací technologie. Když zakláníme hlavy, abychom viděli na příhradový stožár s pěti patry bílých antén, ředitel společnosti Jakub Juhas poznamená, že je v plánu zvýšení konstrukce.
+Firma už o povolení požádala. Proč chce stožár zvýšit? „Protože víc antén rovná se méně elektřiny,“ odpovídá lakonicky Juhas. Další patro antén totiž umožní lépe soustředit vysílaný výkon směrem k divákům.
+Pondělní počasí sice příliš nepřeje výhledům, na Žižkov ale vidíme. Právě odtamtud se sem před čtyřmi lety stěhovala část pražského televizního vysílání. Digital Broadcasting tehdy musel opustit věž Ústřední telekomunikační budovy, které Pražané přezdívali Mordor. Areál čekala demolice.
+„Upřímně, o tuhle lokalitu jsme usilovali už od roku 2013,“ vzpomíná Juhas při pohledu na antény na City Tower. Multiplex 24 odtud začal vysílat 1. září 2022.
+Dnes je podle Martina Roztočila z Digital Broadcasting Pankrác jednou z 89 lokalit multiplexu 24. „Nedá se předpokládat, že bychom stavěli nějaké další desítky lokalit,“ říká. Firma se chce soustředit na úpravy těch stávajících. Podle Roztočila by mohla změny v síti i v její programové nabídce dokončit v roce 2027.
+Dvě cesty na Pankrác
+V úzké technické místnosti pod střechou hučí klimatizace. Nad hlavou nám po drátěných žlabech vedou kabely, po pravé ruce máme otevřené kovové stojany s elektronikou. Na 42. kanálu odtud vysílá celoplošný DVB-T2 multiplex 24 s programy skupiny Nova, Primou Sport nebo stanicí Šláger. Na 36. kanálu se drží starší DVB-T. Využívá ho regionální síť 7 s propagační stanicí Televize přes anténu.
+Signál multiplexu 24 sem přichází z centrálního vysílacího pracoviště. Digital Broadcasting má taková pracoviště dvě. „O tom druhém ví jen pár vybraných lidí,“ podotýká Juhas. Záložní centrum má při vážné poruše převzít práci hlavního.
+Na Pankrác přivádí signál multiplexu 24 dvojice operátorů. Hlavní linku má na starosti CETIN, záložní Vodafone. „Druhý operátor nesmí po celé délce trasy využívat služby CETINu,“ vysvětluje Juhas. Kdyby obě linky vedly třeba jen kousek stejným optickým kabelem, stačilo by ho jednou překopnout.
+V horní části stojanu jsou nad sebou dvě nenápadné stříbrné krabičky. Říká se jim budiče. „Je to v podstatě počítač, který připraví slabý výstupní signál,“ přibližuje Juhas. Budič z přijatých dat vytvoří rádiový signál na příslušném televizním kanálu. Kdyby se porouchal, jeho práci převezme druhý.
+O něco níž vidíme tři výkonové zesilovače značky Rohde & Schwarz s nápadnými modrými držadly. Kolik elektřiny vysílač spotřebuje, záleží mimo jiné na tom, jak účinně ji dokáže proměnit v televizní signál.
+„Když jsme v roce 2012 začínali, běžně jsme se setkávali s účinností 19 procent. Teď už se blížíme ke 40 procentům,“ srovnává ředitel. I u moderního vysílače se tak větší část odebrané energie promění v teplo. A to je potřeba z místnosti dostat ven.
+Klimatizace jsou tedy pro jistotu dvě. Z jedné vane studený vzduch, druhá v tu chvíli jen prohání místností vzduch jako ventilátor. Čeká, jestli se první neporouchá.
+„Řekněme si to na rovinu, technika se kazí. Jde o to být připravený na to, že se něco pokazí, a zajistit, aby se vysílalo dál,“ shrnuje Juhas. Dole u nohou máme hned tři záložní zdroje s bateriemi. Při výpadku proudu mají udržet vysílač v chodu i v případě, že se dieselový agregát budovy nepodaří nastartovat napoprvé.
+Co divák nevidí
+„Loni se nám podařilo dosáhnout průměrné dostupnosti vysílače 99,992 procenta času,“ říká Juhas. Po přepočtu na celý rok 2025 vychází na jeden vysílač v průměru zhruba 42 minut nedostupnosti.
+Divák přitom výpadek vůbec nemusí zaznamenat. V Praze vysílá multiplex 24 na stejném kanálu z pěti míst. Pokud domovní anténa zachytí dostatečně kvalitní signál i z jiného vysílače, televize může hrát dál bez přeladění.
+S firmami, které šíří celoplošné televizní nebo rozhlasové vysílání přes pozemní vysílače, počítá červencové nařízení vlády č. 127/2026 Sb. o základních službách. „Přihlásit se musíme. Český telekomunikační úřad nás k tomu také vyzval,“ popisuje Juhas. O zařazení firmy na seznam subjektů kritické infrastruktury rozhoduje ministerstvo vnitra. V době návštěvy podle Juhase podklady od operátora ještě zpracovávalo.
+Firma se podle ředitele připravuje i na případ, že některý vysílač úplně vypadne. Pro důležité vysílače si už léta udržuje zásoby nafty do záložních agregátů. Jenže i s plnou nádrží může vysílač potřebovat opravu. Juhas počítá s tím, že se při uzavírkách technici dostanou i do míst, kam by jinak nesměli.
+Méně energie nazmar
+Vraťme se do technické místnosti. Za bílým panelem nad modrými držadly se sčítají výkony tří zesilovačů multiplexu 24. Silný černý kabel vede ke sdružovači u protější stěny. Tady se k signálu na 42. kanálu přidá i ten na 36. kanálu. Každá síť dál vysílá na svém kmitočtu, obě ale využívají společnou anténní soustavu.
+A jsme zpátky na střeše. Bílým panelům pár metrů nad námi říká Juhas „vaničky“. Když jich technici umístí víc nad sebe, mohou zúžit úhel, pod kterým soustava vyzařuje ve svislé rovině. Anténní soustava má v žádoucím směru větší zisk.
+Juhas to ilustruje na příkladu čtyř a osmi pater. Pokud se zdvojnásobí zisk soustavy, stačí do antén přivést poloviční výkon, aby efektivní vyzářený výkon v hlavním směru zůstal stejný. Kolik elektřiny se skutečně ušetří, záleží také na účinnosti vysílače a ztrátách ve filtrech a kabelech. O kolik pater se má rozrůst dnešní pětice na Pankráci, Juhas neupřesnil.
+Všech pět pater stojí rovně jako podle pravítka. Přesto nejsilnější signál míří mírně dolů, k zástavbě pod vysílačem. „Ten sklon se u těchto vysílačů nenastavuje mechanicky, ale elektronicky,“ vysvětluje Juhas.
+Upozorňuje nás na smyčky černých kabelů pod anténami. „Všechny ty kabely musí být správně nafázované, upravené opravdu na milimetry,“ říká. K některým panelům tak signál dorazí o nepatrný zlomek sekundy dřív než k jiným. Technici délky kabelů volí tak, aby se vlny z jednotlivých pater nejvíc posílily právě ve směru k divákům.
+S přeladěním na jiný kanál se mění i vlnová délka. Při přechodu na DVB-T2 proto technici u přelaďovaných vysílačů přepočítávali, jak bude soustava na novém kmitočtu vyzařovat. „Na některých vysílačích jsme museli právě tyhle kabely vyměnit,“ vzpomíná Juhas.
+Kdo měl doma vhodný přijímač i anténu, mohl mít přeladěno několika stisky tlačítka na dálkovém ovladači. Na druhém konci téže televizní trasy kvůli tomu někdy musel člověk vylézt na stožár.|E||T|Portace linuxového jádra a OpenWrt na napadený 5G router|D|17.12.2026 00:00|P|Po nálezu Tailscale backdooru, root telnetu a opatchovaného jádra v Telstra 5G Modem 2 jsem vyhodil všechno nad bootloaderem a naportoval celou platfo...|M|Root|X|V předchozím článku jsem popsal, že můj bazarový Telstra 5G Modem 2 dorazil v cizím tailnetu, s otevřeným rootovským telnetem a zamčeným jádrem. Jen vypnout Tailscale nestačilo. Nahradil jsem tedy všechno nad bootloaderem: dnes na routeru běží OpenWrt 25.12.6 na vlastním jádru Linux 6.12.118 (tainted=0, nula varování při bootu) s funkčním Ethernetem, 5G (IPv4 + IPv6), oběma Wi-Fi 6 rádii, tepelnou ochranou, LEDkami i tlačítky.
 Co se dozvíte v článku
 Kód, build skripty, podrobný deník 118 pokusů (KERNEL_PORT.md) i předkompilované vydání jádra čistě pod GNU GPL 2.0 jsou v dpusta/telstra-5g-modem-2 a delší anglický rozbor na blog.euhe.eu.
 Hardware a nepřekročitelná pravidla

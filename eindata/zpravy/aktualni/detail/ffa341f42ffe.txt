@@ -1,0 +1,18 @@
+Yovid
+AI generátor videí a obrázků s modely Seedance, Kling, Veo a dalšími. Zkoušet jde bez registrace, nabízí i API a MCP server.
+O nástroji
+Yovid je webová služba na tvorbu AI videí a obrázků z textu, obrázků nebo videí. Nabízí přes deset modelů, například Seedance 2.5, Kling 4.0, Veo 3.1 nebo MiniMax H3 pro video a GPT Image 2.5, Nano Banana nebo Seedream pro obrázky. Součástí jsou i nástroje na zvětšení rozlišení, odstranění pozadí nebo vodoznaku. První video můžete vyzkoušet bez registrace, po přihlášení dostanete další kredity zdarma a stahování je bez vodoznaku. Pro vývojáře má Yovid API a MCP server. Placený tarif Lite stojí 14,90 $ měsíčně za 100 kreditů (13 $ při ročním placení), Pro 29 $ měsíčně za 200 kreditů. Komerční užití je povolené v placených tarifech a kredity lze dokoupit balíčky.
+Klíčové vlastnosti
+- přes deset modelů včetně Seedance a Kling
+- zkušební generování bez registrace
+- stahování bez vodoznaku
+- zvětšení rozlišení a odstranění pozadí
+- API a MCP server pro vývojáře
+Časté dotazy
+Co Yovid umí?
+Generuje videa a obrázky z textu, obrázků nebo videí s modely jako Seedance, Kling nebo Veo.
+Kolik Yovid stojí?
+Zkoušet jde zdarma, noví uživatelé dostanou kredity. Tarif Lite stojí 14,90 $ měsíčně za 100 kreditů, Pro 29 $ měsíčně.
+Pro koho je a jak začít?
+Pro tvůrce a marketéry, kteří potřebují krátká videa na sociální sítě. Stačí otevřít web a zadat první video i bez registrace.
+Kategorie

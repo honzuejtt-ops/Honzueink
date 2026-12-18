@@ -1,0 +1,17 @@
+StoryOutline
+Vizuální plánovač příběhů s 4x10 kartami scén pro sledování dějových linek, emočních zvratů a konfliktů přímo v prohlížeči.
+O nástroji
+StoryOutline je bezplatný online nástroj pro plánování struktury příběhu pomocí vizuální nástěnky s kartami scén rozdělenými do čtyř řádků (aktů) a deseti sloupců, tedy celkem 40 karet. Uživatel může karty přetahovat mezi akty, označovat emoční zvraty (pozitivní/negativní) a jádro konfliktu u každé scény, a sledovat živý graf emočního oblouku i diagnostiku tempa příběhu. K dispozici jsou šablony pro román (80 000 slov), scénář (110 stran), krátkou povídku i krátké video, a také 15-beat kalkulačka, která propočítá počet stran, slov nebo časové značky pro jednotlivé dějové body a odešle je přímo na nástěnku. Nástroj funguje bez registrace a bez stahování – vše se ukládá lokálně v prohlížeči (localStorage), takže je zachována soukromost dat. Export je možný do formátů Markdown, Fountain (pro scénáře), tiskového PDF (ve formátu A4 i US Letter) a JSON pro zálohu. Podle popisu nabízí neomezený počet projektů a karet bez vodoznaků a funguje na desktopových i mobilních prohlížečích (Chrome, Safari, Firefox, Edge). Kromě samotné nástěnky obsahuje web i propojené nástroje jako plánovač charakterových oblouků postav, generátor osnovy kapitol pro romány a knihovnu hotových příkladů (heist thriller, sci-fi survival, mysteriózní vraždy a další), které lze jedním kliknutím naklonovat na vlastní nástěnku.
+Klíčové vlastnosti
+- 40 karet scén ve 4 aktech a 10 sloupcích
+- sledování emočních zvratů (+/-) u scén
+- živý graf emočního oblouku a diagnostika tempa
+- 15-beat kalkulačka stran, slov a časových značek
+Časté dotazy
+Co přesně StoryOutline umí?
+Je to vizuální nástěnka se 40 kartami scén rozdělenými do 4 aktů, kde lze sledovat emoční zvraty, jádro konfliktu a tempo příběhu, případně využít šablony pro román, scénář, povídku či krátké video.
+Kolik to stojí?
+Nástroj je zcela zdarma, bez registrace, bez vodoznaků a s neomezeným počtem projektů i karet.
+Pro koho je nástroj vhodný a jak začít?
+Hodí se spisovatelům, scenáristům i tvůrcům videí – stačí otevřít stránku v prohlížeči, vybrat šablonu nebo začít s prázdnou nástěnkou a rovnou plánovat scény.
+Kategorie

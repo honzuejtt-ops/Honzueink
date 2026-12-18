@@ -1,0 +1,17 @@
+AI Character Swap
+AI Character Swap nahradí ve videu jednu nebo dvě osoby podle nahrané fotografie, zachová původní pohyb, kameru i zvuk.
+O nástroji
+AI Character Swap umožňuje nahrát krátký zdrojový klip ve formátu MP4, MOV nebo WebM a fotografii jedné či dvou osob, které mají nahradit původní účinkující. Nástroj přepočítá celou postavu – obličej, vlasy, oblečení i tělo – zatímco zachová původní pohyb, kameru a zvukovou stopu beze změny. Výsledkem je hotové MP4 video bez vodoznaku, podle uvedených příkladů vygenerované přibližně do tří minut. Příprava videa (oříznutí klipu a výběr fotografií) probíhá lokálně v prohlížeči, nahraná data putují na server až po kliknutí na generování. Hotové soubory jsou uloženy v soukromém úložišti s automatickým mazáním po 30 dnech, případně je lze smazat ručně. Pokud úloha selže, zamítne ji poskytovatel nebo trvá déle než tři hodiny, kredity se podle popisu automaticky vrací zpět na účet. Služba nevyžaduje psaní promptů ani nastavování nástrojů typu ComfyUI, vše běží v cloudu. Podle navrhovatele se platí formou kreditů, s jednorázovými balíčky od 3,99 USD za 2 kredity, bezplatná varianta není v dostupných podkladech zmíněna.
+Klíčové vlastnosti
+- Výměna jedné nebo dvou postav ve videu
+- Zachování původní kamery, pohybu i zvuku
+- Příprava a oříznutí videa lokálně v prohlížeči
+- Výstup bez vodoznaku ve formátu MP4
+Časté dotazy
+Co přesně nástroj umí?
+Nahradí ve videu jednu nebo dvě osoby podle nahrané fotografie – přepočítá obličej, vlasy, oblečení i tělo, zatímco zachová původní pohyb, kameru a zvukovou stopu. Výsledkem je hotové MP4 video bez vodoznaku, obvykle do tří minut.
+Kolik to stojí?
+Platí se formou kreditů, jednorázové balíčky začínají na 3,99 USD za 2 kredity. Bezplatná varianta není podle dostupných podkladů k dispozici.
+Jak se začíná a pro koho je nástroj určený?
+Stačí nahrát krátký zdrojový klip (MP4, MOV nebo WebM) a fotografii jedné či dvou osob, bez psaní promptů nebo nastavování nástrojů typu ComfyUI. Hodí se pro tvůrce videí, kteří chtějí rychle vyměnit herce či postavu ve videu beze ztráty původního pohybu a zvuku.
+Kategorie

@@ -1,0 +1,17 @@
+Froging AI
+Online AI editor fotek, do kterého stačí nahrát snímek a textem popsat požadovanou úpravu – bez registrace a bez vodoznaku.
+O nástroji
+Froging AI je webová aplikace pro úpravu fotografií pomocí textových příkazů. Uživatel nahraje obrázek ve formátu JPG, PNG nebo WebP (max. 20 MB), popíše požadovanou změnu – například výměnu pozadí, přebarvení vlasů, odstranění objektu či retuš produktu – a nástroj úpravu provede přímo v prohlížeči s zachováním původního rámování a poměru stran. Editor nabízí výběr z více AI modelů (mimo jiné Nano Banana 2, GPT Image 2.6, Seedream 5.5, Qwen Image 2.1 a Grok Imagine) a umožňuje nastavit výstupní poměr stran (1:1, 16:9, 9:16, 4:3) i rozlišení (1K, 2K, 4K). Výsledek lze porovnat s originálem pomocí posuvníku „před/po“. Vyzkoušení s modelem Nano Banana 2 Lite je možné zdarma bez nutnosti registrace a bez vodoznaku ve výsledném obrázku. Pro přístup k dalším modelům je na stránce uvedena cena od 4,90 USD, přihlášení přes „Sign In“ pak slouží k využití rozšířených funkcí.
+Klíčové vlastnosti
+- Úprava fotky textovým příkazem v prohlížeči
+- Výběr z více AI modelů (Nano Banana 2, GPT Image 2.6, Seedream 5.5, Qwen Image 2.1, Grok Imagine)
+- Zachování původního rámování a poměru stran
+- Nastavení výstupního poměru stran (1:1, 16:9, 9:16, 4:3) a rozlišení (1K, 2K, 4K)
+Časté dotazy
+Co Froging AI umí?
+Upraví fotku podle textového příkazu – například vymění pozadí, přebarví vlasy, odstraní objekt nebo retušuje produkt, a to přímo v prohlížeči se zachováním poměru stran.
+Kolik Froging AI stojí?
+Vyzkoušení s modelem Nano Banana 2 Lite je zdarma bez registrace a bez vodoznaku, přístup k dalším modelům začíná na 4,90 USD.
+Jak začít nástroj používat?
+Stačí na webu nahrát fotku ve formátu JPG, PNG nebo WebP (max. 20 MB), popsat požadovanou úpravu a nechat ji zpracovat bez nutnosti registrace.
+Kategorie

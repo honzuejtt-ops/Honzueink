@@ -1,0 +1,17 @@
+GeminiClear
+GeminiClear odstraňuje viditelné vodoznaky Gemini, Veo a Google Flow z obrázků a videí přímo v prohlížeči, zdarma a bez registrace.
+O nástroji
+GeminiClear je nástroj pro odstranění viditelné čtyřbodové „sparkle“ značky, kterou Google AI produkty (Gemini, Veo, Imagen, Nano Banana) přidávají do generovaných obrázků a videí. Zpracování probíhá lokálně v prohlížeči – soubory se nikam nenahrávají, nevyžaduje se registrace ani platební karta. Podporované formáty jsou PNG, JPG, WebP pro obrázky a MP4, MOV, WebM pro videa, přičemž lze najednou zpracovat dávku až 100 souborů. U obrázků nástroj neprovádí generativní dotváření, ale reverzuje kalibrované prolnutí vodoznaku, takže výstupní PNG zachovává původní rozměry plátna. U videí se značka zpracovává snímek po snímku v celé stopě, nikoliv jen na jednom náhledovém obrázku, a výsledek je ke stažení jako MP4. Autoři upozorňují, že nástroj odstraňuje pouze viditelný overlay, nikoliv neviditelné provenanční signály typu Google SynthID. Doporučeným postupem je použít přímo originální export z Gemini, Veo, AI Studio nebo Google Flow (nikoliv screenshot či zkomprimovanou kopii), protože ořezy a opakovaná komprese mohou snížit přesnost obnovy. Podle srovnávací tabulky na webu je GeminiClear oproti běžným editorům odlišný tím, že nabízí automatické lokální zpracování pro obrázky i video v jednom workflow bez nutnosti účtu.
+Klíčové vlastnosti
+- Odstranění „sparkle“ vodoznaku z obrázků i videí
+- Zpracování videa snímek po snímku v celé stopě
+- Zachování původních rozměrů plátna u obrázků
+- Vše běží lokálně v prohlížeči bez nahrávání souborů
+Časté dotazy
+Co GeminiClear přesně odstraňuje?
+Odstraňuje viditelnou čtyřbodovou „sparkle“ značku, kterou Google AI produkty (Gemini, Veo, Imagen, Nano Banana) přidávají do obrázků a videí. Neodstraňuje neviditelné provenanční signály jako Google SynthID.
+Kolik GeminiClear stojí?
+Nástroj je zdarma pro obrázky i videa, bez nutnosti registrace nebo platební karty.
+Jak nástroj použít a pro koho je určený?
+Stačí přetáhnout originální export z Gemini, Veo, AI Studio nebo Google Flow do prohlížeče a spustit zpracování – vhodné pro tvůrce obsahu, kteří chtějí z AI generovaných médií odstranit viditelný vodoznak před prezentací či dodáním klientovi.
+Kategorie

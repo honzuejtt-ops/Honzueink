@@ -1,0 +1,17 @@
+Sandbook
+Bezplatná offline aplikace pro iPhone, iPad a Mac, která hlasem přečte knihy, PDF, Word dokumenty i webové stránky.
+O nástroji
+Sandbook je aplikace pro převod textu na řeč určená pro iPhone, iPad a Mac, která funguje zcela offline – žádný text neopouští zařízení. Nabízí 41 přirozených hlasů v šesti jazycích, poháněných open-source modelem Kokoro-82M, jenž je celý uložen přímo v aplikaci. Rychlost čtení lze nastavit od 0,5× do 2,5×. Aplikace umí přečíst téměř cokoliv: knihy a dokumenty ve formátech EPUB, PDF, Word, TXT, RTF, Markdown a HTML, webové stránky (stačí vložit odkaz nebo uložit stránku přes sdílecí nabídku prohlížeče) i naskenované stránky nebo fotografie textu, který aplikace rozpozná přímo v zařízení. Při čtení je aktuální věta zvýrazněna a slovo za slovem označeno, takže je snadné sledovat text a kdykoliv se vrátit na konkrétní místo. Podle popisu nástroje jde o zcela bezplatnou aplikaci bez předplatného a bez nutnosti zakládat účet. Nová instalace obsahuje knihu Alenka v říši divů jako ukázku a nabízí přístup k polici 262 volně dostupných klasických titulů v šesti jazycích. Nástroj lze vyzkoušet i přímo v prohlížeči bez stahování aplikace.
+Klíčové vlastnosti
+- 41 hlasů v šesti jazycích pomocí modelu Kokoro-82M
+- Funguje zcela offline, text neopouští zařízení
+- Čtení EPUB, PDF, Wordu, TXT, RTF, Markdownu a HTML
+- Rozpoznání textu z fotek a naskenovaných stránek
+Časté dotazy
+Co Sandbook umí přečíst?
+Knihy a dokumenty ve formátech EPUB, PDF, Word, TXT, RTF, Markdown a HTML, webové stránky vložené odkazem i naskenované stránky nebo fotky textu, které aplikace rozpozná přímo v zařízení.
+Kolik Sandbook stojí?
+Aplikace je zcela zdarma, bez předplatného, bez nutnosti zakládat účet a bez omezení počtu znaků.
+Jak začít Sandbook používat?
+Stačí stáhnout aplikaci pro iPhone, iPad nebo Mac, případně ji vyzkoušet přímo v prohlížeči bez instalace; nová instalace obsahuje ukázkovou knihu Alenka v říši divů a polici 262 volně dostupných titulů.
+Kategorie

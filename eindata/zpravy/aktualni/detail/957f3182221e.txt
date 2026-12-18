@@ -1,0 +1,15 @@
+Za úspěchem stojí experimentální zařízení Honghuang-70 označované zkratkou HH70. Minulý pátek 11. prosince v něm výzkumníci podle oznámení společnosti Energy Singularity dokázali udržet stabilní plazma po dobu 19 835 sekund, tedy 5 hodin, 30 minut a 35 sekund.
+Dosavadní rekord drželo od roku 2003 japonské experimentální zařízení TRIAM-1M na univerzitě Kjúšú, v němž se vědcům podařilo udržet nepřetržitý plazmový výboj po dobu přibližně 5 hodin a 16 minut. Čínský tým překonal svého japonského předchůdce nejen délkou experimentu, ale také intenzitou elektrického proudu protékajícího plazmatem.
+K rekordu vedly tisíce pokusů
+Zařízení HH70 vytvořilo své první plazma v červnu 2024. Od té doby vědci postupně prodlužovali dobu trvání plazmového výboje. Letos se jim ji podařilo zvýšit ze 120 na 335 a následně na 1337 sekund, tedy více než 22 minut.
+Výrazný skok pak zaznamenali 8. prosince, kdy se jim při experimentu s pořadovým číslem 10 534 podařilo udržet plazma po dobu 11 339 sekund, tedy 3 hodin a 9 minut. Teplota elektronů v plazmatu přitom dosahovala přibližně deseti milionů stupňů Celsia.
+O pouhé tři dny později se vědcům podařilo prodloužit dobu trvání plazmového výboje o dalších 75 procent, tedy na zmíněných pět a půl hodiny.
+Teplota, které dosáhli, se ani zdaleka neblíží hodnotám potřebným pro praktickou výrobu energie.
+Současně zvýšili elektrický proud protékající plazmatem a celkové množství energie zpracované během experimentu dosáhlo 1,422 gigajoulu, tedy téměř třináctinásobku hodnoty zaznamenané při někdejším japonském rekordu. Jak ovšem upozornil server Interesting Engineering, nejde o energii získanou jadernou fúzí. Teplotu plazmatu při nejnovějším experimentu společnost neupřesnila.
+Napodobení procesů uvnitř Slunce
+Jaderná fúze je fyzikální proces, při němž se jádra lehkých atomů slučují za vzniku těžších jader a uvolňuje se značné množství energie. Tímto způsobem získává energii Slunce i další hvězdy.
+Při zahřívání paliva vzniká plazma tvořené volnými elektrony a elektricky nabitými atomy neboli ionty. Pro energeticky výhodnou jadernou fúzi je přitom potřeba zahřát ionty paliva na teplotu kolem sta milionů stupňů Celsia či vyšší.
+K udržení takto žhavého plazmatu slouží například tokamaky, speciální zařízení s komorou ve tvaru prstence, v níž silné magnetické pole usměrňuje pohyb nabitých částic a omezuje jejich kontakt s vnitřními stěnami.
+Magnety i umělá inteligence
+Čínské zařízení se od ostatních tokamaků odlišuje především konstrukcí magnetického systému. Jako první na světě využívá ve všech magnetických cívkách vysokoteplotní supravodiče. Ty umožňují vytvářet silná magnetická pole a v budoucnu by mohly přispět ke stavbě kompaktnějších a levnějších fúzních reaktorů.
+Důležitou úlohu hraje rovněž umělá inteligence, která pomáhá vyhodnocovat stav plazmatu a upravovat provozní parametry zařízení v průběhu experimentu.

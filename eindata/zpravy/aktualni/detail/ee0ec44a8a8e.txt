@@ -1,0 +1,15 @@
+OpenAI vydal svůj nejnovější model GPT-6.3 Astra 11. prosince a ještě ten samý týden se kolem něj rozjela debata o soukromí. Astra totiž zpracovává zvuk a video přímo, nikoliv přes přepisy a jednotlivé snímky. Díky tomu zachytí změny tónu hlasu, zvuky v pozadí i pohyb mezi snímky. Uživatelé tak ihned začali zkoušet, kam až jeho schopnosti sahají.
+Co lidé s Astrou zkoušeli
+PIN ze zakryté obrazovky
+Nejvíc pozornosti vzbudil test startupu Intelligence, který stojí za platformou DesignArena. Vzali běžnou kameru MacBooku a simulovali situaci, kdy někdo nenápadně natáčí oběť na veřejnosti. Cílem AI bylo uhodnout PIN, který osoba do telefonu zadávala.
+Obrazovka telefonu byla ve všech případech zcela zakrytá a Astra přesto ve čtyřech z pěti testů uhodla heslo do deseti pokusů. Šlo ale jen o čtyřmístné PINy, nikoliv o složitější hesla. Pro srovnání, Gemini 4 Neon od Googlu uspěl jednou z pěti a Claude Opus 5.5 se podle autorů testu odmítl zapojit. K videu ale autoři nezveřejnili žádnou studii ani popis metodiky.
+Dokumenty ze skartovačky
+Bývalý stážista OpenAI Thijs Simonian zveřejnil video, na kterém Astra skládá dohromady dokumenty rozřezané skartovačkou na drobné kousky. Vzal obrázek pejska, průkaz a dva dokumenty, které všechny nechal skartovat na skartovačce se stupněm bezpečnosti P4, který se dnes běžně doporučuje firmám a úřadům pro citlivé osobní a finanční údaje.
+Následně vše promíchal, jednotlivé dílky poskládal na stůl, nafotil a nechal umělou inteligenci pracovat. Asi po 20 minutách dostal výsledek – všechny dokumenty i obrázek psa byly pečlivě zrekonstruované.
+Co píšete na klávesnici
+Uživatel Redditu TheReal4982 zase tvrdí, že Astra z kamerového záznamu pohybu prstů odhadla, co dotyčný psal na notebooku. Nic nového to ale není. Algoritmy odhadující stisky kláves z pohybu prstů podle Tom's Hardware existují už desítky let. Astra je tak spíš dalším krokem, který podobné techniky zpřístupňuje komukoliv s předplatným ChatGPT.
+Předpověď rulety
+Jedno z nejsdílenějších videí ukazuje, jak Astra předpovídá, kde skončí kulička na ruletě. Model měl několik sekund před zastavením kola předpovědět číslo 34 a trefit se. Video ale obsahuje střih, ukazatel rychlosti kola se během zpomalování paradoxně zvyšuje a pravá polovina záběru je jen počítačová vizualizace, ne rozhraní Astry. Samotná myšlenka odhadu dopadu kuličky je přitom fyzikálně správná.
+Předpověď čísla na ruletě je tak dost diskutabilní.
+Heslo v odrazu oka
+Uživatel Krishna Agrawal tvrdil, že Astra dokáže přečíst heslo z odrazu v lidském oku. Výsledek byl ale zavádějící, protože text psaný na počítači byl výrazně větší než běžné heslo. Krádež hesel přes odraz v oku tak zatím nehrozí. Pokud na veřejnosti zadáváte PIN, je stále dobré displej zakrýt i rukou, a to nejen před lidmi, ale i před kamerami.

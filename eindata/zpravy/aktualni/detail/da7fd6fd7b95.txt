@@ -1,0 +1,17 @@
+MindlyFlow
+Online AI studio pro úpravu fotek a videí – oživení fotek, záměna obličeje (deepfake), AI foto podle šablon. Funguje v prohlížeči bez instalace.
+O nástroji
+MindlyFlow je webová platforma shromažďující více neuronových sítí pro práci s fotkami a videem na jednom místě. Nabízí oživení statických fotek, DeepFake záměnu obličeje, odstranění pozadí a generování AI fotek podle více než 900 hotových šablon a předpřipravených scén (např. módní portréty, novoroční motivy, lifestylové snímky). Zpracování fotek trvá podle webu 10–60 sekund, video generace (image-to-video, záměna obličeje ve videu) pak přibližně 1–5 minut na klip. Kromě obrazového obsahu nástroj umí i generování hudby a hlasu včetně klonování hlasu z referenčního nahrávky. Vše běží přímo v prohlížeči bez nutnosti instalace programu. Platba probíhá formou tokenů bez předplatného (pay-as-you-go) – tokeny podle webu nikdy nevyprší. Balíčky začínají na 240 tokenech za 3 USD až po 9600 tokenů za 85 USD. Cena jednotlivých generací se liší: generování fotky od 2 tokenů, AI foto od 3 tokenů, DeepFake od 1 tokenu, animace fotky nebo video od 10 tokenů. Nový účet při registraci získává podle webu 35 tokenů zdarma, díky čemuž lze nástroj vyzkoušet bez okamžité platby. Rozhraní webu je v ruštině, oficiální veřejné API ani open-source repozitář nebyly na stránkách dohledány. Nástroj je určen zejména tvůrcům obsahu, správcům sociálních sítí a lidem, kteří chtějí rychle oživit staré fotografie nebo vytvořit stylizovaný vizuál bez znalosti promptování.
+Klíčové vlastnosti
+- Oživení statických fotek do krátkého videa
+- DeepFake záměna obličeje ve fotce i videu
+- Generování AI fotek podle 900+ šablon
+- Odstranění pozadí z fotek
+Časté dotazy
+Co všechno MindlyFlow umí?
+Oživuje staré fotky, mění obličeje (DeepFake) ve fotkách i videích, generuje AI fotky podle hotových šablon a umí také vytvořit hudbu nebo klonovat hlas z nahrávky. Vše běží přímo v prohlížeči bez instalace.
+Kolik MindlyFlow stojí?
+Platí se tokeny bez předplatného, které podle webu nikdy nevyprší – balíčky od 240 tokenů za 3 USD po 9600 tokenů za 85 USD. Generování fotky stojí od 2 tokenů, DeepFake od 1 tokenu, animace nebo video od 10 tokenů.
+Jak začít a je to zdarma?
+Při registraci účet získá 35 tokenů zdarma, takže lze nástroj hned vyzkoušet bez platby. Stačí nahrát fotku a vybrat jednu z připravených šablon nebo scén bez nutnosti psát prompt.
+Kategorie

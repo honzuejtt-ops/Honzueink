@@ -1,0 +1,17 @@
+SmartLandlord
+Platforma pro správu a analýzu výnosnosti nemovitostí s AI nástroji, určená pronajímatelům v šesti evropských zemích.
+O nástroji
+SmartLandlord je PropTech platforma pro inteligentní správu, analýzu a oceňování nemovitostí, která spojuje aktuální tržní data, analýzu portfolia, správu nájmů a AI agenty na jednom místě. Je dostupná v šesti zemích – Německu, Rakousku, Švýcarsku, Španělsku, Itálii a Nizozemsku (aktivně v beta verzi) – přičemž každá nemovitost se řídí pravidly dané země, včetně nájemního a daňového práva. Provozovatelem je estonská společnost Valtura Advisory OÜ, zaštítěná holdingem SmartLandlord Holdings Limited. Dashboard nabízí přehled klíčových finančních ukazatelů, jako je měsíční cashflow, vlastní kapitálová rendita (EK-Rendite), hrubá nájemní rendita (Bruttomietrendite) i porovnání plánovaných a skutečných příjmů a výdajů za posledních 12 měsíců. Platforma umí rozpoznávat transakce z nahraného bankovního výpisu a automaticky je přiřazovat k jednotlivým nemovitostem, spravuje dokumenty a nájemníky a AI modely provádějí hodnocení lokalit, výpočty výnosů i generování tržních prognóz a PDF reportů; web zároveň upozorňuje, že tyto AI analýzy mohou obsahovat chyby a důležitá rozhodnutí je třeba ověřit. Vstupní stránka nabízí tlačítko „Kostenlos starten“ a první nemovitost lze spravovat zdarma, placené tarify pak začínají přibližně na 12,49 € měsíčně. Rozhraní je v němčině a nástroj je určen jak začátečníkům s jednou nemovitostí, tak zkušeným investorům se širším portfoliem.
+Klíčové vlastnosti
+- Dashboard s cashflow, EK-Rendite a Bruttomietrendite
+- Automatické rozpoznání transakcí z bankovního výpisu
+- Správa dokumentů a nájemníků
+- AI hodnocení lokalit a tržní prognózy
+Časté dotazy
+Co SmartLandlord umí?
+Spravuje a analyzuje nemovitosti – sleduje cashflow, výnosnost, rozpoznává transakce z bankovního výpisu a pomocí AI vyhodnocuje lokality, generuje tržní prognózy a PDF reporty.
+Kolik SmartLandlord stojí?
+První nemovitost lze spravovat zdarma, placené tarify pak začínají přibližně na 12,49 € měsíčně.
+Pro koho je nástroj určen a jak začít?
+Je vhodný jak pro začátečníky s jednou nemovitostí, tak pro zkušené investory se širším portfoliem – stačí kliknout na tlačítko „Kostenlos starten“ na úvodní stránce.
+Kategorie

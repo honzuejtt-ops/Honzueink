@@ -1,1 +1,152 @@
-|T|Žádné zprávy|D||P|Nebyly nalezeny.|X|Zkuste to později.|E|
+|T|MindlyFlow|D|19.12.2026 07:24|P|Online AI studio pro úpravu fotek a videí – oživení fotek, záměna obličeje (deepfake), AI foto podle šablon. Funguje v prohlížeči bez instalace.|M|EJAJ|X|MindlyFlow
+Online AI studio pro úpravu fotek a videí – oživení fotek, záměna obličeje (deepfake), AI foto podle šablon. Funguje v prohlížeči bez instalace.
+O nástroji
+MindlyFlow je webová platforma shromažďující více neuronových sítí pro práci s fotkami a videem na jednom místě. Nabízí oživení statických fotek, DeepFake záměnu obličeje, odstranění pozadí a generování AI fotek podle více než 900 hotových šablon a předpřipravených scén (např. módní portréty, novoroční motivy, lifestylové snímky). Zpracování fotek trvá podle webu 10–60 sekund, video generace (image-to-video, záměna obličeje ve videu) pak přibližně 1–5 minut na klip. Kromě obrazového obsahu nástroj umí i generování hudby a hlasu včetně klonování hlasu z referenčního nahrávky. Vše běží přímo v prohlížeči bez nutnosti instalace programu. Platba probíhá formou tokenů bez předplatného (pay-as-you-go) – tokeny podle webu nikdy nevyprší. Balíčky začínají na 240 tokenech za 3 USD až po 9600 tokenů za 85 USD. Cena jednotlivých generací se liší: generování fotky od 2 tokenů, AI foto od 3 tokenů, DeepFake od 1 tokenu, animace fotky nebo video od 10 tokenů. Nový účet při registraci získává podle webu 35 tokenů zdarma, díky čemuž lze nástroj vyzkoušet bez okamžité platby. Rozhraní webu je v ruštině, oficiální veřejné API ani open-source repozitář nebyly na stránkách dohledány. Nástroj je určen zejména tvůrcům obsahu, správcům sociálních sítí a lidem, kteří chtějí rychle oživit staré fotografie nebo vytvořit stylizovaný vizuál bez znalosti promptování.
+Klíčové vlastnosti
+- Oživení statických fotek do krátkého videa
+- DeepFake záměna obličeje ve fotce i videu
+- Generování AI fotek podle 900+ šablon
+- Odstranění pozadí z fotek
+Časté dotazy
+Co všechno MindlyFlow umí?
+Oživuje staré fotky, mění obličeje (DeepFake) ve fotkách i videích, generuje AI fotky podle hotových šablon a umí také vytvořit hudbu nebo klonovat hlas z nahrávky. Vše běží přímo v prohlížeči bez instalace.
+Kolik MindlyFlow stojí?
+Platí se tokeny bez předplatného, které podle webu nikdy nevyprší – balíčky od 240 tokenů za 3 USD po 9600 tokenů za 85 USD. Generování fotky stojí od 2 tokenů, DeepFake od 1 tokenu, animace nebo video od 10 tokenů.
+Jak začít a je to zdarma?
+Při registraci účet získá 35 tokenů zdarma, takže lze nástroj hned vyzkoušet bez platby. Stačí nahrát fotku a vybrat jednu z připravených šablon nebo scén bez nutnosti psát prompt.
+Kategorie|E||T|SmartLandlord|D|19.12.2026 07:23|P|Platforma pro správu a analýzu výnosnosti nemovitostí s AI nástroji, určená pronajímatelům v šesti evropských zemích.|M|EJAJ|X|SmartLandlord
+Platforma pro správu a analýzu výnosnosti nemovitostí s AI nástroji, určená pronajímatelům v šesti evropských zemích.
+O nástroji
+SmartLandlord je PropTech platforma pro inteligentní správu, analýzu a oceňování nemovitostí, která spojuje aktuální tržní data, analýzu portfolia, správu nájmů a AI agenty na jednom místě. Je dostupná v šesti zemích – Německu, Rakousku, Švýcarsku, Španělsku, Itálii a Nizozemsku (aktivně v beta verzi) – přičemž každá nemovitost se řídí pravidly dané země, včetně nájemního a daňového práva. Provozovatelem je estonská společnost Valtura Advisory OÜ, zaštítěná holdingem SmartLandlord Holdings Limited. Dashboard nabízí přehled klíčových finančních ukazatelů, jako je měsíční cashflow, vlastní kapitálová rendita (EK-Rendite), hrubá nájemní rendita (Bruttomietrendite) i porovnání plánovaných a skutečných příjmů a výdajů za posledních 12 měsíců. Platforma umí rozpoznávat transakce z nahraného bankovního výpisu a automaticky je přiřazovat k jednotlivým nemovitostem, spravuje dokumenty a nájemníky a AI modely provádějí hodnocení lokalit, výpočty výnosů i generování tržních prognóz a PDF reportů; web zároveň upozorňuje, že tyto AI analýzy mohou obsahovat chyby a důležitá rozhodnutí je třeba ověřit. Vstupní stránka nabízí tlačítko „Kostenlos starten“ a první nemovitost lze spravovat zdarma, placené tarify pak začínají přibližně na 12,49 € měsíčně. Rozhraní je v němčině a nástroj je určen jak začátečníkům s jednou nemovitostí, tak zkušeným investorům se širším portfoliem.
+Klíčové vlastnosti
+- Dashboard s cashflow, EK-Rendite a Bruttomietrendite
+- Automatické rozpoznání transakcí z bankovního výpisu
+- Správa dokumentů a nájemníků
+- AI hodnocení lokalit a tržní prognózy
+Časté dotazy
+Co SmartLandlord umí?
+Spravuje a analyzuje nemovitosti – sleduje cashflow, výnosnost, rozpoznává transakce z bankovního výpisu a pomocí AI vyhodnocuje lokality, generuje tržní prognózy a PDF reporty.
+Kolik SmartLandlord stojí?
+První nemovitost lze spravovat zdarma, placené tarify pak začínají přibližně na 12,49 € měsíčně.
+Pro koho je nástroj určen a jak začít?
+Je vhodný jak pro začátečníky s jednou nemovitostí, tak pro zkušené investory se širším portfoliem – stačí kliknout na tlačítko „Kostenlos starten“ na úvodní stránce.
+Kategorie|E||T|Build My Shop AI|D|19.12.2026 07:22|P|Nástroj vygeneruje podle popisu obchodu dvě šablony Shopify s texty a fotografiemi, které lze zdarma stáhnout jako ZIP.|M|EJAJ|X|Build My Shop AI
+Nástroj vygeneruje podle popisu obchodu dvě šablony Shopify s texty a fotografiemi, které lze zdarma stáhnout jako ZIP.
+O nástroji
+Build My Shop AI je bezplatný nástroj pro tvorbu šablon e-shopů na Shopify pomocí AI (Gemini). Uživatel popíše, co a komu prodává, odpoví na pět krátkých otázek o produktech, zákaznících a stylu, a na základě toho nástroj vytvoří dva odlišné návrhy úvodní stránky se texty a fotografiemi – například jeden zaměřený na příběh značky, druhý na kolekci produktů. Oba návrhy lze prohlížet v zobrazení pro počítač, tablet i mobil. Vybranou šablonu si uživatel stáhne zdarma jako ZIP bez nutnosti zakládat účet BuildMyShopAI. Soubor se poté nahraje v administraci Shopify přes Online Store → Themes → Import theme, kde lze upravit sekce úvodní stránky, texty a obrázky a propojit kolekce s produkty. Samotné prohlížení a stahování šablon je zdarma, k nahrání a publikování e-shopu je ale potřeba vlastní tarif Shopify podporující vlastní šablony – BuildMyShopAI je nezávislá služba, která se účastní Shopify Affiliate Program, což uživateli nepřináší žádný příplatek.
+Klíčové vlastnosti
+- Vygeneruje dva odlišné návrhy úvodní stránky
+- Texty i fotografie podle popisu obchodu
+- Náhled v zobrazení pro počítač, tablet i mobil
+- Stažení šablony jako ZIP bez registrace
+Časté dotazy
+Co BuildMyShopAI umí?
+Podle popisu obchodu a odpovědí na pět krátkých otázek vytvoří dvě odlišné šablony Shopify s texty a fotografiemi, které lze porovnat v zobrazení pro počítač, tablet i mobil.
+Kolik to stojí?
+Vytváření, prohlížení i stahování šablon je zcela zdarma a bez nutnosti zakládat účet BuildMyShopAI. Za provoz samotného e-shopu se ale platí tarify a poplatky Shopify.
+Jak začít a pro koho je nástroj určený?
+Stačí popsat, co a komu prodáváte, odpovědět na pár otázek, porovnat dvě nabídnuté šablony a vybranou stáhnout jako ZIP, který se pak nahraje v Shopify přes Online Store → Themes → Import theme.
+Kategorie|E||T|People Remover|D|19.12.2026 07:22|P|Online nástroj pro odstranění lidí z fotek pomocí štětce, který dotvoří pozadí podle okolní scény.|M|EJAJ|X|People Remover
+Online nástroj pro odstranění lidí z fotek pomocí štětce, který dotvoří pozadí podle okolní scény.
+O nástroji
+People Remover umožňuje odstranit vybrané osoby z fotografie jednoduchým přemalováním štětcem. Editor vyplní označenou oblast na základě okolní scény, přičemm neoznačené části fotky zůstanou beze změny – jde o rekonstrukci, nikoliv o obnovení skutečně skrytého pozadí. Podporovány jsou formáty JPG, PNG a WebP do velikosti 20 MB a 25 megapixelů, výsledek se stahuje jako PNG v původním rozlišení bez vodoznaku. Přihlášení probíhá přes Google účet, nové účty získají 3 kredity, což stačí na jednu bezplatnou úpravu. Každá další úprava stojí 3 kredity bez ohledu na počet označených osob na fotce, další kredity lze dokoupit formou balíčku nebo měsíčního plánu. Nástroj funguje přímo v prohlížeči i na mobilních zařízeních bez nutnosti instalace aplikace, fotografie a označení zůstávají v zařízení uživatele až do okamžiku odeslání na zpracování.
+Klíčové vlastnosti
+- Odstranění osob z fotky přemalováním štětcem
+- Doplnění pozadí podle okolní scény
+- Podpora JPG, PNG a WebP do 20 MB a 25 MPx
+- Export v původním rozlišení jako PNG bez vodoznaku
+Časté dotazy
+Co přesně People Remover umí?
+Umožňuje přemalovat vybranou osobu na fotce štětcem a editor následně vyplní dané místo na základě okolní scény. Jde o rekonstrukci pozadí, nikoli o obnovení skutečně skryté části scény.
+Kolik People Remover stojí?
+Nové účty po přihlášení přes Google získají 3 kredity na jednu bezplatnou úpravu, každá další úprava stojí 3 kredity bez ohledu na počet označených osob. Další kredity lze dokoupit formou balíčku nebo měsíčního plánu.
+Jak začít nástroj používat?
+Stačí nahrát fotku ve formátu JPG, PNG nebo WebP, štětcem označit osobu k odstranění a přihlásit se přes Google účet ke zpracování. Výsledek lze porovnat s originálem a stáhnout v původním rozlišení bez vodoznaku.
+Kategorie|E||T|AI GIF Background Remover|D|19.12.2026 07:22|P|Online nástroj na odstranění pozadí z animovaných GIFů zdarma, bez vodoznaku a registrace, s volbou lokálního nebo cloudového zpracování.|M|EJAJ|X|AI GIF Background Remover
+Online nástroj na odstranění pozadí z animovaných GIFů zdarma, bez vodoznaku a registrace, s volbou lokálního nebo cloudového zpracování.
+O nástroji
+AI GIF Background Remover umožňuje odstranit pozadí z animovaných GIFů, obrázků i krátkých videoklipů přímo v prohlížeči. Nástroj nabízí dva režimy zpracování: Local Instant pracuje na zařízení uživatele bez nahrávání souboru na server (nulový upload) a je vhodný pro zelené plátno, jednobarevné pozadí a jasné portréty. Cloud HD využívá NVIDIA T4 GPU s rozlišením 1024 px a je určen pro složitější scény, srst zvířat, jemné vlasy, anime kresby a propracované detaily – soubory se při tomto zpracování zpracovávají v dočasné GPU paměti a ihned mažou. Podle uvedených informací lze nahrát GIF, obrázek nebo video do velikosti 20 MB (delší klipy jsou omezeny na 72 snímků) bez nutnosti registrace nebo přihlašování. Výsledný transparentní GIF se na desktopu a Androidu stáhne automaticky, na iPhonu a iPadu lze soubor uložit do Fotek nebo sdílet přímo do aplikací jako Discord či Messages. K dispozici jsou také doplňkové úpravy jako nastavení tolerance barev, feather efektu, potlačení prosvítání barvy pozadí, úprava snímkové frekvence, rychlosti přehrávání nebo export do formátů PNG sprite sheet a WebM.
+Klíčové vlastnosti
+- Lokální zpracování bez uploadu souboru na server
+- Cloud HD přes NVIDIA T4 GPU v rozlišení 1024 px
+- Podpora GIFů, obrázků i krátkých videoklipů
+- Export do PNG sprite sheet nebo WebM
+Časté dotazy
+Co nástroj umí?
+Odstraní pozadí z animovaných GIFů, obrázků i krátkých videoklipů přímo v prohlížeči, buď lokálně bez uploadu nebo přes cloudové GPU zpracování pro složité scény jako srst zvířat či jemné vlasy.
+Kolik to stojí?
+Nástroj je zcela zdarma, bez vodoznaku a bez nutnosti registrace, včetně obou režimů zpracování (Local Instant i Cloud HD).
+Pro koho je nástroj vhodný a jak začít?
+Hodí se pro tvorbu transparentních reakčních GIFů, Discord stickerů, anime výstřižků nebo produktových fotek – stačí přetáhnout soubor do 20 MB (max. 72 snímků) na web a vybrat vhodný režim zpracování.
+Kategorie|E||T|Tesla Wrap Design|D|19.12.2026 07:22|P|Online editor pro návrh fólie na Tesla s oficiálními šablonami Paint Shop, živým 3D náhledem a exportem PNG.|M|EJAJ|X|Tesla Wrap Design
+Online editor pro návrh fólie na Tesla s oficiálními šablonami Paint Shop, živým 3D náhledem a exportem PNG.
+O nástroji
+Tesla Wrap Design je webová aplikace pro navrhování vzhledu fólie na vozy Tesla. Nástroj nabízí šablony pro 12 variant vozidel (Model Y, Model 3, Model S, Model X a Cybertruck v různých ročnících a výbavách), uživatel navrhuje přímo na oficiální šabloně a výsledek si může prohlédnout v živém 3D náhledu otáčením vozu. Hotový návrh lze exportovat jako PNG určené pro nahrání do Paint Shopu přímo ve voze přes USB. Samotný editor a export PNG jsou podle textu na webu zdarma. Aplikace navíc obsahuje volitelný generátor návrhů pomocí AI – buď z textového popisu, nebo z nahrané fotografie, odkud se přebírají barvy a textury. Tato funkce funguje na kreditním systému: textová generace stojí 10 kreditů, generování z fotky 20 kreditů, po přihlášení uživatel dostane 10 kreditů zdarma a další balíčky lze dokoupit od 4,90 USD. Katalog obsahuje desítky předpřipravených návrhů (např. Cherry blossom, Synthwave, Sticker bomb, Deep ocean) roztříděných podle stylu a modelu vozu.
+Klíčové vlastnosti
+- Šablony pro 12 variant vozidel Tesla
+- Živý 3D náhled s otáčením vozu
+- Export PNG pro Paint Shop
+- AI generování návrhu z textu nebo fotky
+Časté dotazy
+Co nástroj umí?
+Umožňuje navrhovat fólii na Teslu přímo na oficiální šabloně vozu, zobrazit výsledek v živém 3D náhledu a exportovat PNG pro nahrání do Paint Shopu ve voze. Navíc obsahuje AI generátor návrhů z textového popisu nebo z nahrané fotografie.
+Kolik to stojí?
+Samotný editor a export PNG jsou zdarma. AI generování funguje na kreditech – textová generace stojí 10 kreditů, generování z fotky 20 kreditů, po přihlášení dostanete 10 kreditů zdarma a další balíčky lze dokoupit od 4,90 USD.
+Pro koho je nástroj a jak začít?
+Je určen majitelům Tesly, kteří chtějí navrhnout vlastní fólii pro svůj model. Stačí vybrat model, rok a výbavu vozu, navrhnout vzhled v editoru a hotový PNG export přes USB nahrát do Paint Shopu ve voze.
+Kategorie|E||T|Desearch|D|19.12.2026 07:22|P|Desearch je vyhledávací API pro AI agenty, které prohledává web i sociální sítě a dohledává lidi a firmy.|M|EJAJ|X|Desearch
+Desearch je vyhledávací API pro AI agenty, které prohledává web i sociální sítě a dohledává lidi a firmy.
+O nástroji
+Desearch je API určené vývojářům, kteří budují AI agenty potřebující přístup k živému webu. Nabízí vyhledávání na webu, extrakci obsahu stránek a také vyhledávání lidí a firem, vše přes jedno rozhraní. Podle textu na webu klíč k API dostanou uživatelé ihned po registraci a nástroj lze připojit i přes MCP server (např. do Claude, ChatGPTu nebo Codexu). Index je postaven na decentralizované síti Bittensor (Subnet 22), kde nezávislé uzly prohledávají web a validátoři kontrolují jejich práci – podle uvedených statistik síť aktuálně obsahuje přes 2,5 miliardy prohledávatelných stránek a od půlnoci bylo provedeno přes 49 milionů vyhledávání. Desearch zveřejňuje také výsledky srovnávacích testů (např. SimpleQA Verified), kde dosahuje 99,1% úspěšnosti v nalezení referenční stránky mezi top 10 výsledky. Cena podle dostupných informací začíná na 5 dolarech, bezplatná varianta není uvedena. Nástroj je v angličtině a je určen především pro vývojáře integrující vyhledávací funkce do vlastních AI agentů a aplikací.
+Klíčové vlastnosti
+- Vyhledávání na webu i sociálních sítích
+- Vyhledávání lidí a firem v jednom API
+- Extrakce obsahu webových stránek
+- Napojení přes MCP server do Claude, ChatGPTu nebo Codexu
+Časté dotazy
+Co přesně Desearch umí?
+Jde o vyhledávací API pro AI agenty – kombinuje vyhledávání na webu a sociálních sítích, extrakci obsahu stránek a dohledání lidí a firem v jednom rozhraní, postavené na decentralizovaném indexu sítě Bittensor.
+Kolik Desearch stojí?
+Cena začíná na 5 dolarech, bezplatná varianta podle dostupných informací není nabízena.
+Pro koho je Desearch určený a jak se začíná?
+Je určen vývojářům, kteří integrují vyhledávací funkce do AI agentů a aplikací – stačí se zaregistrovat a API klíč je k dispozici okamžitě, nástroj lze také připojit přes MCP server například do Claude, ChatGPTu nebo Codexu.
+Kategorie|E||T|CoreMate|D|19.12.2026 07:22|P|CoreMate vyhledává na sociálních sítích příspěvky lidí, kteří hledají váš produkt, a navrhne jim odpověď ke schválení.|M|EJAJ|X|CoreMate
+CoreMate vyhledává na sociálních sítích příspěvky lidí, kteří hledají váš produkt, a navrhne jim odpověď ke schválení.
+O nástroji
+CoreMate je nástroj pro vyhledávání potenciálních zákazníků na sociálních sítích. Stačí vložit odkaz na vlastní web a nástroj z něj automaticky vytvoří stručný profil firmy – co prodáváte, komu a jakým tónem komunikujete. Následně denně prochází platformy TikTok, Instagram, Threads, LinkedIn, Reddit a X a hledá příspěvky, kde lidé popisují poptávku odpovídající nabídce. U každého nalezeného příspěvku zobrazuje procentuální shodu s poptávkou a navrhne odpověď v tónu dané značky. Žádná odpověď se neodešle automaticky – uživatel ji musí nejprve schválit, teprve pak ji CoreMate zveřejní jménem značky. Jednou týdně navíc přichází souhrnná zpráva o tom, kdo na odpověď reagoval a kdo projevil zájem o nákup. Podle webu je možné začít zdarma se 200 kredity bez nutnosti zadávat platební kartu, placené plány začínají na 1 dolaru. Informace o API ani o otevřeném zdrojovém kódu nejsou na stránce uvedeny, rozhraní je v angličtině.
+Klíčové vlastnosti
+- Automatické vytvoření profilu firmy z URL webu
+- Denní prohledávání TikToku, Instagramu, Threads, LinkedIn, Redditu a X
+- Procentuální shoda příspěvku s nabídkou
+- Návrh odpovědi v tónu značky ke schválení
+Časté dotazy
+Co CoreMate přesně dělá?
+Prochází sociální sítě (TikTok, Instagram, Threads, LinkedIn, Reddit, X) a hledá příspěvky lidí poptávajících produkt podobný vašemu. U každého zobrazí procentuální shodu a navrhne odpověď v tónu vaší značky, kterou musíte před zveřejněním schválit.
+Kolik CoreMate stojí?
+Lze začít zdarma se 200 kredity bez nutnosti zadávat platební kartu, placené plány pak začínají na 1 dolaru.
+Jak se začíná používat?
+Stačí vložit odkaz na vlastní web, nástroj z něj automaticky vytvoří profil firmy (co prodáváte, komu a jakým tónem komunikujete) a začne denně hledat relevantní příspěvky.
+Kategorie|E||T|Levný procesor bývá často dražší, jen s vypnutými jádry. Proč to výrobci dělají a jdou zapnout?|D|19.12.2026 07:00|P|Procesory a grafické čipy nevznikají zvlášť pro každý model. Z jednoho křemíkového waferu získá výrobce mnoho kusů a teprve po změření je rozdělí na d...|M|Cnews|X|Ryzen 9 9950X a Ryzen 9 9900X přišly na trh v srpnu 2024 a v českých obchodech se tehdy prodávaly za 17 890 a 12 690 korun. Uvnitř obou jsou dva stejné výpočetní čiplety Zen 5, tedy malé křemíkové čipy, z nichž každý má osm jader a 32 MB mezipaměti třetí úrovně. Dražší model využívá všech šestnáct jader, levnější má na každém čipletu dvě jádra vypnutá, takže pracuje s dvanácti. Kdo si za 5 200 korun navíc koupil dražší model, dostal stejné čipy, jen s větším množstvím zapnutých jader.
+Vypadá to jako marketingový trik, ve skutečnosti jde o rozumný způsob, jak se vyrovnat s nedokonalou výrobou. Žádná továrna na čipy nevyrábí všechny kusy stejné a zcela bez vad. Kolik použitelných čipů výrobce z jednoho waferu získá, závisí na tom, jak kusy roztřídí podle toho, co který zvládne.
+Na jednom waferu vzniká mnoho kopií, každá trochu jiná
+Výroba čipu začíná na kulatém křemíkovém waferu, na kterém vedle sebe vzniká mnoho kopií téhož obvodu, a z každé kopie bude jeden čip. Výrobce přitom nepotřebuje zvláštní návrh pro každý model: stejný obvod může skončit v dražším i levnějším výrobku. U procesorů složených z několika čipletů, jako jsou Ryzeny, je společným základem právě výpočetní čiplet a jednotlivé modely se liší tím, kolik jich výrobce do pouzdra osadí a kolik jader na nich zapne.
+Kopie na jednom waferu ale nejsou totožné. Drobné odchylky při výrobě mění, jak rychle tranzistory spínají a kolik proudu jimi uniká, i když jsou rozepnuté. Jeden kus proto spolehlivě zvládne vyšší takt, jiný při stejném taktu spotřebuje víc energie a víc hřeje. Kus, který dosáhne potřebného taktu, ale překročí povolený příkon, se do daného modelu nehodí, stejně jako úsporný kus, který potřebného taktu nedosáhne. K tomu se přidávají místní vady: nečistota nebo chyba v jedné vrstvě může poškodit jen malou část čipu, třeba jediné jádro.
+O modelu rozhoduje měření, někdy i poptávka
+Výrobce proto čipy měří dvakrát. Poprvé ještě na celém waferu: testovací zařízení přiloží k jednotlivým čipům elektrické sondy a ověří, které fungují. Teprve potom se wafer rozřeže, vybrané kusy dostanou pouzdro a projdou druhým testem. Při něm výrobce u hotového procesoru ověří funkčnost, výkon i příkon a podle výsledku ho zařadí do skupiny se stejnými vlastnostmi. Tomuto rozdělování se říká třídění čipů, v angličtině binning.
+Kusy, které zvládnou vysoký takt při přijatelném příkonu a mají všechny části funkční, výrobce zařadí do dražších modelů. Pomalejší kusy nebo kusy s vadou, kterou jde obejít, skončí v levnějších. Výsledek měření ale není jediné, co rozhoduje. AMD už v roce 2008 v patentové přihlášce popsalo situaci, kdy výrobce vyrobí víc rychlých kusů, než kolik jich zákazníci objednali. Část z nich pak prodá jako pomalejší model, aby levnějších procesorů dodal tolik, kolik zákazníci objednali. Levnější procesor tedy může být plně v pořádku, jen ho výrobce potřeboval prodat levněji.
+Vadné jádro se vypne a z čipu je levnější model
+Nejlépe je třídění vidět na počtu jader. Když vada zasáhne jádro, které návrh dovoluje vyřadit, zbytek čipu může fungovat dál. AMD tento postup popisuje na příkladu osmijádrového čipu s jedním vadným jádrem: po vypnutí vadného jádra zbude sedm funkčních a čip skončí v modelu s menším počtem jader. Z jednoho waferu tak výrobce získá víc použitelných čipů, jinými slovy zvýší výtěžnost.
+Počet jader, která smí procesor používat, může výrobce zapsat do programovatelných pojistek přímo v čipu. Vypnuté jádro na čipu zůstává a zabírá plochu, jen ho procesor nemůže použít.
+Plochu pro jedno jádro navíc dnes výrobci obětují i záměrně. U serverového čipletu Venice přidává AMD k 32 aktivním jádrům jedno záložní i s vlastní částí mezipaměti, takže čiplet má fyzicky 33 jader. Když je jedno z nich vadné, výrobce ho vyřadí a čiplet má dál plných 32 funkčních jader. Procesor, který by měl zapnutých všech 33 jader, AMD prodávat nebude: záložní jádro slouží jen pro případ vady.
+U dvojice Ryzenů z úvodu vypadá vypínání jader takto:
+Za rozdíl 5 200 korun dostal kupující hlavně čtyři jádra navíc. Mezipaměť třetí úrovně zůstala oběma modelům stejná: sdílejí ji všechna jádra čipletu a AMD ji u 9900X ponechalo celou. Levnější 9900X má o 100 MHz vyšší základní takt, o 100 MHz nižší maximální takt a o 50 W nižší TDP. V nezávislém testu vícevláknových aplikací ze srpna 2024 byl 9950X v průměru zhruba o čtvrtinu rychlejší, ačkoli má o třetinu víc jader. Dražší model se proto vyplatí hlavně při renderování, kompilaci a další práci, při které běží všechna jádra najednou. Proč má konkrétní kus 9900X čtyři jádra vypnutá, ale zvenku nepoznáte: mohou být vadná, nebo výrobce jen potřeboval víc levnějších kusů.
+Stejně se třídí čipy grafických karet
+GeForce RTX 5080 měla při uvedení v lednu 2025 českou doporučenou cenu 29 999 korun, RTX 5070 Ti o měsíc později 22 399 korun. Obě karty používají stejný čip GB203 o ploše 378 mm² s 45,6 miliardy tranzistorů a obě mají 16 GB paměti GDDR7 na stejně široké sběrnici. Čip je složený z 84 výpočetních bloků, které Nvidia nazývá SM. RTX 5080 využívá všechny, RTX 5070 Ti má 14 z nich vypnutých a pracuje se 70.
+Dražší karta tedy má o pětinu víc výpočetních bloků a při uvedení stála zhruba o třetinu víc. Ve hrách byl rozdíl menší: v nezávislém testu z února 2025 byla RTX 5080 v průměru o 12 % rychlejší ve Full HD, o 13 % v rozlišení 1440p a o 17 % ve 4K. Na náskoku se přitom podílejí i vyšší takt grafického čipu a rychlejší paměti, které Nvidia dala jen dražší kartě.
+Plný čip GB203 tak využívá přímo herní RTX 5080. Levnější RTX 5070 ale už používá menší čip GB205. Podle toho, že dvě karty patří do stejné řady, proto ještě nepoznáte, jestli mají stejný čip.
+Dají se vypnutá jádra znovu zapnout?
+Zapnout vypnuté jádro zkoušeli kupující už dávno. Kolem roku 2009 přidali výrobci základních desek do BIOSu funkci, která měla na tříjádrových procesorech AMD Phenom II X3 zapnout čtvrté vypnuté jádro. Z levnějšího modelu se tak mohl stát čtyřjádrový, ale jen někdy. Při nezávislém testu tří kusů Phenomu II X3 720 v roce 2009 se čtvrté jádro podařilo zapnout jen u jednoho, a to právě u kusu, který předem vybral výrobce desky. Rozdílně přitom dopadly i dva kusy ze stejného výrobního týdne a stejné revize. Ani procesor, u kterého se čtvrté jádro zapnout podařilo, ale nefungoval se čtyřmi jádry stejně dobře jako se třemi. Přetaktovaný na 3,3 GHz běžel se třemi jádry stabilně, se čtyřmi při stejném napětí chyboval a stabilně běžel nejvýš na 3,2 GHz.
+Test ukázal, že vypnuté jádro nebývá vypnuté náhodou. Někdy je vadné, jindy funguje, ale čip s ním zvládne nižší takt. Kdo kupoval procesor kvůli odemčení jádra, hrál loterii, jejíž výsledek výrobce znal předem a kupující ne.
+Co tedy za vyšší cenu kupujete
+Dva různě drahé výrobky mají stejný základ proto, že výrobce chce prodat co nejvíc z toho, co vyrobil. Čip, který by kvůli jednomu vadnému jádru jinak skončil v odpadu, se po vypnutí části jader stane levnějším modelem. Čip, který nedosáhne nejvyššího taktu, se prodá jako nižší model. A když je levnějších kusů málo, prodá výrobce jako levnější model i kusy, které by zvládly víc.
+Za vyšší cenu proto nekupujete jiný čip, ale zaručenou konfiguraci: počet zapnutých jader nebo výpočetních bloků, takty a u grafik i rychlost paměti. Jestli se příplatek vyplatí, závisí na tom, co na počítači děláte. Čtyři jádra navíc u Ryzenu pomohou při práci, která vytíží všechna najednou; kde program tolik jader nevyužije, rozdíl zmizí. U grafiky rozhoduje hlavně rozlišení: čím víc pixelů karta počítá, tím větší náskok má dražší model. Na cenovce se dva modely liší o tisíce korun, ve vašem počítači někdy o desítku procent a někdy skoro vůbec.|E|

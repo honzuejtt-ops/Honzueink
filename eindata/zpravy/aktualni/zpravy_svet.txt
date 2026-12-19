@@ -1,25 +1,513 @@
-|T|Humanoid se prochází Barcelonou a povídá si s lidmi|D|19.12.2026 00:54|P|Potkat humanoidního robota v evropských ulicích je i přes prudký rozvoj robotiky stále nevšední zážitek. Nicméně jeden takový se nedávno „potuloval“ u...|M|Novinky|X|Přibližně 120 centimetrů vysoký robot dostal jméno Botero a během dvou týdnů si získal plnou pozornost obyvatel barcelonské čtvrti. Místo toho, aby pracoval v továrně nebo pomáhal s domácími pracemi, tráví čas v ulicích. Zdraví kolemjdoucí, zastavuje se na rozhovory, tančí a seznamuje se s lidmi.
-Jeho „vypuštění“ do jedné z nejvíce multikulturních částí Barcelony nebylo nijak náhodné – je součástí sociologického experimentu studia Raval Robotics. Jeho zakladatelé chtějí vyzkoušet jiný přístup k humanoidním robotům: místo užitečného pomocníka nebo stroje, který má nahradit lidskou práci, vytvořit spíše jakéhosi souseda.
-„Co kdybychom z robota udělali něco jako sousedskou kočku?“ vysvětlil agentuře Reuters původní myšlenku projektu Kristian Erhamo, jeden ze zakladatelů Raval Robotics.
-Robot, který si chodí povídat
-Botero se po ulicích pohybuje v oblečení z druhé ruky, které jeho tvůrci pořídili v místních obchodech. S kolemjdoucími sám navazuje kontakt a podle situace reaguje na jejich otázky nebo poznámky.
-„Vstanu, protáhnu se a vyrazím na procházku po sousedství. Mávám lidem, otáčím se a občas se zastavím, abych si s někým popovídal,“ popsal sám sebe robot.
-Jednou z obyvatelek, které oslovil, byla 71letá Maria José Gonzálezová. Ta se netají tím, že by podobného robota uvítala i doma. Představuje si ho především jako pomocníka při domácích pracích.
-„Na robotovi je skvělé, že mu řeknete, co má udělat a on to udělá. Všechno zvládne správně a nikdy se nestane, že by něco neudělal, protože je nemocný nebo se mu nechce,“ řekla.
-Robot jako soused
-Botero má v barcelonské čtvrti El Raval především navazovat kontakt s lidmi. Zdraví kolemjdoucí, povídá si s nimi a tančí. Tvůrci z Raval Robotics zkoumají, jak lidé přijmou humanoida, jehož hlavním posláním je dělat jim společnost. Inspirovala je představa sousedské kočky, kterou místní znají a rádi potkávají.
-Dostal i vlastní „tetování“
-Botero se během svého putování zastavil také v místním tetovacím salonu. Tamní tatér Daniele Fassari mu na tělo vytvořil kresbu připomínající tetování. Dvaatřicetiletý Fassari popsal tuto zkušenost jako neobvyklý zážitek. Sám se označuje za velkého fanouška sci-fi filmů.
-„Vyrostl jsem na těchto filmech, takže si dokážete představit, co to pro mě znamená. Je to neuvěřitelné. Naprosto skvělé,“ popsal setkání s robotem.
-Podobné situace jsou přesně tím, čeho chtějí jeho tvůrci dosáhnout. Botero nemá být jen technologickou atrakcí, ale postavou, která v lidech vyvolává zvědavost, pobavení a chuť komunikovat.
-Kristian Erhamo říká, že lidé mají vůči robotům často dva odlišné postoje. Jedni očekávají, že jim stroje budou nosit věci, pomáhat s úkoly a usnadňovat každodenní život. Jiní se obávají, že jim roboti vezmou práci nebo postupně získají příliš velký vliv. „Botero tak trochu neobratně stojí někde mezi těmito dvěma světy. Prostě chodí po ulicích a navazuje kontakt s lidmi,“ vysvětluje Erhamo.
-Projekt podle něj vychází z představy, že robot nemusí mít vždy konkrétní produktivní úkol. Může být také součástí veřejného prostoru a mezilidských interakcí – podobně jako zvíře, které lidé v sousedství znají a mají ho rádi.
+|T|Německo dělá vše pro bezpečné vánoční trhy, uvedl kancléř Merz na výročí atentátu|D|19.12.2026 11:39|P|Německo dělá vše pro to, aby vánoční trhy byly bezpečné. Na desáté výročí teroristického útoku na vánoční trhy v Berlíně to v sobotu uvedl kancléř Fri...|M|ČT|X|Německo dělá vše pro to, aby vánoční trhy byly bezpečné. Na desáté výročí teroristického útoku na vánoční trhy v Berlíně to v sobotu uvedl kancléř Friedrich Merz. Atentát si před deseti lety vyžádal třináct obětí, včetně Češky Nadi Čižmár.
+„Teroristický útok na náměstí Breitscheidplatz zanechal hluboké rány. O deset let později vzpomínáme na všechny, kteří se už nevrátili domů, a myslíme na všechny, kteří musejí žít s následky,“ uvedl Merz na síti X. Vánoční trhy jsou podle něj součástí německé kultury. „Děláme vše pro to, aby zůstaly bezpečné,“ dodal.
+Vraždil odmítnutý žadatel o azyl
+Na vánoční trhy na berlínském náměstí Breitscheidplatz najel večer 19. prosince 2016 ukradeným kamionem odmítnutý žadatel o azyl z Tuniska Anis Amri. Na místě zabil jedenáct lidí včetně Češky Nadi Čižmár, která se stala první českou obětí teroristického útoku v Evropě. Dalším mrtvým byl polský řidič kamionu, kterého Amri pobodal a zastřelil. Třináctá oběť zemřela na následky zranění utrpěných při atentátu v roce 2021. Vedle Němců, Češky a polského řidiče byli mezi oběťmi také lidé z Izraele, Itálie a Ukrajiny. Téměř sedm desítek lidí utrpělo zranění.
+Atentátníka několik dní po útoku zastřelili policisté v Itálii.
+Výročí tragické události si oběti, pozůstalí i politici připomenou v sobotu na pietní ceremonii v Pamětním kostele císaře Viléma, který stojí na náměstí Breitscheidplatz. Zúčastní se jí i prezident prezident Frank-Walter Steinmeier či berlínský primátor Kai Wegner. Po ekumenické bohoslužbě a proslovech zapálí přítomní svíčky u pomníku obětem na schodech před kostelem. V okamžiku spáchání atentátu, ve 20:02, udeří třináctkrát kostelní zvon za každou z obětí.
+Ceremonie se zúčastní také manžel zesnulé Češky Petr Čižmár se společným synem. V rozhovoru s ČTK Čižmár řekl, že německý stát před deseti lety selhal, když nedokázal teroristickému útoku zabránit. Vyjádřil také pochyby, zda se stát dostatečně poučil a přijal taková opatření, aby podobným útokům zabránil. Stejně jako on i řada dalších pozůstalých kritizuje, že mnoho otázek kolem atentátu zůstává nezodpovězených.
+Berlínská radnice uvedla, že na památku obětí teroristického útoku bude od brzkých večerních hodin nasvícená Braniborská brána. Na fasádu budovy naproti Pamětnímu kostelu se už v pátek večer promítaly a v sobotu večer se opět budou promítat portréty 256 lidí různého stáří, původu, náboženství či identity. Umělecký počin Nicole Urbschatové má být symbolem jednoty a lidskosti.
+K útoku na vánoční trh došlo i v roce 2024
+Vánoční trhy se staly v Německu terčem útoku také předloni. V centru východoněmeckého Magdeburku na ně najel dodávkou saúdskoarabský lékař, zabil šest lidí a více než tři stovky dalších zranil. Letos v červnu jej soud poslal na doživotí do vězení.
+Další teroristický útok zasáhl letos i Berlín. Němec s libanonskými kořeny v červenci najel do davu lidí v parku Tiergarten v den, kdy se ve městě konala manifestace za práva sexuálních a genderových menšin (LGBT+). Zabil jednu ženu, 31 lidí zranil. Policie jej později zastřelila.|E||T|V areálu firmy Safran nedaleko Štrasburku vypukl požár, lidé v okolí mají zůstat doma|D|19.12.2026 11:37|P|V průmyslovém areálu francouzské společnosti Safran v alsaském městě Molsheim blízko Štrasburku v sobotu vypukl požár. Agentura AFP s odkazem na úřady...|M|ČT|X|V průmyslovém areálu francouzské společnosti Safran v alsaském městě Molsheim blízko Štrasburku v sobotu vypukl požár. Agentura AFP s odkazem na úřady napsala, že tři lidé utrpěli lehká zranění. Areál spadá pod evropskou směrnici o nakládání s nebezpečnými látkami. Úřady vyzvaly osoby žijící v blízkosti areálu, aby zůstaly doma a nechaly zavřená okna. Příčina požáru zatím není známa.
+Francouzská společnost, která podniká zejména v oboru letectví a obranného průmyslu, se k situaci bezprostředně nevyjádřila, informovala agentura Reuters. Nad závodem ale stoupá hustý kouř. Více než sedmdesát hasičů se snaží dostat požár pod kontrolu.
+Podle místního deníku Dernières Nouvelles d'Alsace vypukl požár krátce před 8:00. Silnice vedoucí k areálu jsou uzavřené a úřady kolem závodu zřídily bezpečnostní pásmo. Prefektura departementu Bas-Rhin upozornila místní obyvatele, aby se vyvarovali kontaktu s případnými sazemi.
+Společnost Safran na svých webových stránkách uvádí, že závod v Molsheimu vyrábí kola, karbonové brzdy a hydraulická zařízení pro letadla. Areál zajišťuje také údržbu těchto systémů a rovněž podvozků letadel. V průmyslovém areálu firmy v Molsheimu vypukl požár také v srpnu 2022; tehdy se plameny podařilo uhasit a situace se obešla bez zranění.|E||T|V Číně zrušili premiéru třetí Duny|D|19.12.2026 11:25|P|Úřady v Číně zrušily premiéru filmu Duna: Část třetí, oznámil v sobotu oficiální účet filmu na čínské sociální síti Weibo. Podle médií jde o reakci na...|M|Novinky|X|Oficiální čínská premiéra filmu byla naplánována na příští pondělí a úterý, uvedla agentura AFP.
+Čína, která usiluje o upevnění kontroly nad Tibetem, považuje dalajlámu za separatistu a odsuzuje jakékoli kontakty zahraničních vlád s tímto jednadevadesátiletým nositelem Nobelovy ceny za mír.
+Vstupenky na promítání po oficiálním uvedení do čínských kin 31. prosince jsou však nadále v prodeji. První dva díly Duny v Číně zaznamenaly velký úspěch.
+Překročena červená linie
+Podle serveru The Hollywood Reporter čínské úřady už dříve informovaly tamní kina, že v případě třetího dílu filmové série byla překročena červená linie. Důvodem byly podle nejmenovaných zdrojů serveru výroky kostýmní výtvarnice filmu týkající se roucha, které oblékl Timothée Chalamet v roli Paula Atreida.
+„Je to inspirováno designem, který jsem viděla na dalajlámovi, ale ta látka byla ručně utkána v Itálii,“ uvedla Jacqueline Westová v rozhovoru v časopisu W Magazine.
+Některá kina v Pekingu a Šen-čenu už dříve oznámila, že předpremiérová promítání plánovaná na tento víkend byla zrušena. Konkrétní důvod neuvedla. Účet filmu na síti Weibo následně oznámil, že byla zrušena také oficiální premiéra a s ní spojené akce. V oznámení stálo pouze to, že důvodem jsou změny v organizaci.
+Duna: Část třetí je závěrečný díl adaptace sci-fi ságy Franka Herberta od režiséra Denise Villeneuva. Světovou premiéru měl film 2. prosince v Los Angeles, česká premiéra se uskutečnila 17. prosince.|E||T|Peklo v třídírně zásilek. Jak přepravci zvládají předvánoční nápor|D|19.12.2026 11:19|P|Předvánoční nákupy naplno zatěžují přepravce v Česku. Zatímco DPD a Zásilkovna odbavují zhruba o 70 procent více zásilek než obvykle, největší třídírn...|M|Novinky|X|Přepravní společnost DPD teď před Vánoci odbaví za jedinou noc 250 až 300 tisíc zásilek. Podle jejího ředitele Miloše Malaníka je to zhruba o 70 procent víc než ve slabších letních dnech.
+Podobně jsou na tom i v Zásilkovně. Podle tiskového mluvčího Ondřeje Luštince je firma zhruba o dvě třetiny, tedy také asi o 70 procent, nad dlouhodobým průměrem.
+Roboty dali pryč
+Objem balíků ale roste celoročně a některá technika už na něj nestačí. Zásilkovna proto letos vyřadila své třídicí roboty. „Letos jsme je dali pryč, protože se ukázalo, že ta technologie přestala vyhovovat tomu, jak neustále rostl počet zásilek,“ vysvětluje Luštinec.
+Společnost proto už začala stavět nová depa a počítá také s novou technologií.
+V DPD naopak dál spoléhají na svou třídicí linku. Podle Malaníka jede rychlostí tři metry za sekundu a skenuje rozměry všech balíků. Bez technologií by firma zpracovala podstatně méně zásilek a nestíhala by všechno doručovat do druhého dne.
+Vyšší nápor zažívá také Česká pošta. Její největší třídírna v Malešicích odbaví zhruba o 15 procent zásilek víc než obvykle. Nejrušnější to tam přitom bývá začátek týdne.
+AI hlídá kapacitu boxů
+Moderní technologie pomáhají dopravcům nejen přímo v depech, ale také při plánování kapacity výdejních boxů. V Zásilkovně k tomu využívají umělou inteligenci. Ta má za úkol co nejpřesněji odhadnout, jak budou jednotlivé Z-BOXy zaplněné v následujících hodinách a dnech.
+„Vy si objednáte zásilku do boxu, vidíte, že je volný, tak si ji tam objednáte. My ale nevíme úplně přesně, kdy ta zásilka do toho boxu přijde, protože e-shop ji může odbavit za dvě hodiny nebo taky za dva dny. Může jít z České republiky, ale i ze zahraničí. Je tam strašně moc proměnných a musíme co nejpřesněji predikovat, kolik zásilek bude například zítra ráno v tom boxu,“ popisuje Luštinec.
+Právě tady podle něj pomáhá umělá inteligence.
+Práci komplikuje počasí
+Samotné stroje a systémy ale na předvánoční sezónu nestačí. Zásilkovna proto posílila o víc než tisíc lidí a brigádníky s předstihem sháněli i v DPD.
+„Na tohle krátké období se připravujeme už od léta, protože na tak krátkou dobu je dnes relativně složité sehnat brigádníky,“ říká Malaník.
+V Zásilkovně teď ale neřeší jen množství balíků a dostatek pracovníků. „V tuhle chvíli nám nejvíc komplikuje práci počasí, kdy se nedokážeme dostat k boxům, nebo jsou silnice uklouzané a řidičům se nedaří doručovat,“ uzavírá vedoucí depa Zásilkovny ve Štěrboholech Pavel Ruda.|E||T|„Bála jsem se o své děti.“ Rihanna u soudu popsala střelbu na svůj dům|D|19.12.2026 11:15|P|Zpěvačka Rihanna v nově zveřejněné soudní výpovědi popsala okolnosti březnové střelby na svůj dům v Beverly Hills. Obžalovaná žena podle vyšetřovatelů...|M|SZ|X|Americká policie a prokuratura zveřejnily nové podrobnosti o březnové střelbě na dům zpěvačky Rihanny v kalifornském Beverly Hills. Stovky stran nově zpřístupněných soudních dokumentů obsahují dosud nejpodrobnější výpověď zpěvačky i informace o možném motivu obžalované. Informovala o tom britská stanice BBC, která dokumenty získala.
+Rihanna byla v době střelby se svým partnerem, rapperem A$AP Rockym, v obytném přívěsu u jejich domu. Uvnitř domu se nacházely jejich tři malé děti a zpěvaččina matka. Před velkou porotou popsala, že ji vyděsily hlasité rány a následně si všimla stop po střelbě.
+„Rozhodně jsem byla vyděšená,“ uvedla zpěvačka. Největší obavy měla o své děti, k nimž se chtěla co nejrychleji dostat. Nevěděla totiž, zda nejsou zraněné. Při střelbě nakonec nikdo neutrpěl zranění.
+V souvislosti s útokem policie zadržela Ivannu Lisette Ortizovou z Floridy, která pracovala jako logopedka. Žena čelí mimo jiné obvinění z pokusu o vraždu, vinu však odmítá.
+Prokurátor Alexander Bott před soudem uvedl, že si Ortizová vůči zpěvačce vypěstovala obsedantní nenávist a přesvědčila sama sebe, že je Rihanna součástí satanistického spiknutí. Vyšetřovatelé objevili v telefonu obžalované také poznámky, které mají podle obžaloby dokládat její úmysl zpěvačku zabít.
+Nově zveřejněné dokumenty rovněž popisují, jak žena údajně při plánování útoku využívala nástroj umělé inteligence ChatGPT. Policejní detektiv James Ball vypověděl, že chatbot odmítl ženě poskytnout zpěvaččinu adresu s odkazem na ochranu soukromí. Od násilí ji naopak odrazoval a doporučoval jí jiné způsoby, jak se se svými pocity vypořádat.
+BBC v souvislosti s novými zjištěními oslovila právníky obžalované. V případě odsouzení ženě hrozí až doživotní trest odnětí svobody.
+Rihanna, vlastním jménem Robyn Rihanna Fentyová, o střelbě poprvé veřejně promluvila v listopadu při oslavách 60. výročí nezávislosti rodného Barbadosu. Zkušenost tehdy označila za traumatizující a uvedla, že má štěstí, že je stále naživu. Prozradila také, že střela jen těsně minula její hlavu.|E||T|Rusko výrazně snížilo ceny, za které nakupuje zbraně|D|19.12.2026 10:57|P|Ruské ministerstvo obrany výrazně snížilo smluvní ceny, za které od podniků zbrojního průmyslu nakupuje zbraně a techniku. V pátek to oznámil ruský mi...|M|Novinky|X|„Finanční úspora činila 1,5 bilionu rublů (asi 413 miliard Kč). Přijatá opatření umožnila omezit rozpočtové výdaje na úroveň přibližně 8 % HDP,“ citoval ministra ruský opoziční portál The Moscow Times (TMT).
+Belousov úspory nicméně prezentoval jako snížení nákupů techniky a střeliva. „Omezili jsme nákupy řady typů obrněné techniky, dělostřeleckých systémů a střeliva,“ uvedl. Hlavní část z „šetření“ v ruské armádě se projeví až příští rok, kdy bude rozpočet nižší o 1,4 bilionu rublů (asi 386 miliard Kč).
+Portál následně upozornil, že Kreml na rok 2026 počítal s 12 biliony rublů (asi 3,3 bilionu Kč) na obranu, nicméně ve skutečnosti se na základě údajů ruského ministerstva hospodářství a rozvoje výdaje dostaly až na 18,6 bilionu rublů (přibližně 5,1 bilionu Kč).
+„Skutečné vojenské výdaje jsou však ještě vyšší: vezmeme-li v úvahu rozpočty regionů, z nichž se hradí nábor smluvních vojáků, pohřebné a dávky pro rodiny padlých, celková částka dosahuje přibližně 9–10 % HDP,“ vysvětlil vedoucí výzkumu pro východní Evropu a Eurasii v Německém institutu pro mezinárodní vztahy a bezpečnost Janis Kluge na síti X.
+Rusko kvůli vojenským výdajům razantně snížilo rozpočty ve všech civilních oblastech. „Výdaje na podporu národního hospodářství se sníží o 3 %, stejně jako na zdravotnictví. Výdaje na systém bydlení a komunálních služeb se snížily o osm procent a na sociální podporu včetně důchodů o šest procent,“ doplnil TMT.
+Zvětšení kvůli NATO
+Ruský prezident v pátek zároveň podepsal dekret, kterým zvýšil početní stavy v ruské armádě o 2200 osob a odůvodnil to rozšiřováním Severoatlantické aliance.
+„Zvyšujeme početní stavy ne kvůli jakékoli agresivitě Ruské federace, ale proto, že se objevili noví členové NATO. Jsme nuceni na to nějak reagovat, jsme nuceni nasadit příslušné jednotky na směry, kde nám hrozí nebezpečí,“ citoval prezidenta ruský nezávislý web Meduza s tím, že zřejmě měl na mysli Finsko, které do NATO vstoupilo v roce 2023.
+Putin navýšil početní stav ruské armády už popáté během současného roku. Stejný krok učinil již v březnu, červnu, červenci a září. Celkově se od začátku roku počet příslušníků ozbrojených sil zvýšil o více než 54 tisíc osob.|E||T|Opilý cizinec spadl s vozem z mostu v Praze|D|19.12.2026 10:46|P|U železniční trati skončilo v noci z pátku na sobotu osobní auto, které havarovalo v ostré zatáčce u mostu v Malešické ulici na Praze 10. Vozidlo naje...|M|Novinky|X|Ve voze jedné z carsharingových služeb cestovala dvojice cizinců. Podle informací serveru Aktu byla u řidiče zjištěna v dechu přítomnost alkoholu.
+Muž i žena, oba ročník 2007, byli po nehodě, která se stala krátce před půlnocí, převezeni do nemocnice.
+Auto, které spadlo z několikametrové výšky k někdejší železniční trati a poškodilo i parovod, museli vyprostit hasiči. Příčiny a okolnosti nehody policie zjišťuje.
+Vyšetřování a odstraňování následků nehody omezovalo v sobotu ráno i provoz jedné z autobusových linek.|E||T|Křupavé mandlové suchárky. Dobrota, která vám zpříjemní vánoční svátky|D|19.12.2026 10:40|P|Křupavé, voňavé a plné mandlí. Mandlové suchárky patří mezi dobroty, které si zamilujete hned po prvním soustu. Skvěle chutnají ke kávě i čaji a během...|M|Novinky|X|POSTUP:
+- Mandle opláchněte a osušte. Troubu předehřejte na 180 °C a plech vyložte pečicím papírem.
+- V míse prošlehejte vejce s cukrem, přidejte pomerančovou kůru, vanilkový extrakt, anýz a špetku soli. Mouku smíchejte s práškem do pečiva, prosejte ji k vaječné směsi a zpracujte těsto. Nakonec do něj zapracujte mandle a nasekaný kandovaný zázvor.
+- Těsto rozdělte na dvě části a z každé vytvarujte delší váleček. Přeneste je na plech, případně potřete trochou vody, aby měly po upečení lesklejší povrch. Pečte asi 25 minut, až budou pevné, ale stále světlé. Hotové je nechte chvíli vychladnout a ostrým nožem nakrájejte na plátky silné 1,5 cm. Rozložte je naplocho zpět na plech, troubu ztlumte na 140 °C a sušte ještě 15 minut.
+TIP: Suchárky dejte do uzavřené dózy, aby nezvlhly. Místo zázvoru přidejte sušené brusinky nebo pistácie.|E||T|Ukrajina má nyní víc pilotů než letuschopných F-16|D|19.12.2026 10:36|P|Ukrajina má v úmyslu koupit od Spojených států další novější stíhačky F-16. Tyto stroje jsou pro bránící se zemi klíčové v likvidaci ruských proudovýc...|M|Novinky|X|Formální žádost o nákup dalších, ale především novějších stíhaček F-16, už Ukrajinci předložili v Pentagonu. „Snaha o jejich získání je jednou z nejnovějších iniciativ Ukrajiny,“ poznamenal ukrajinský chargé d'affaires v USA Denys Senyk podle magazínu Foreign Policy.
+F-16 v ukrajinských službách úspěšně zachytávají až 40 procent ruských proudových dronů. „Nasazení letounů F-16 umožňuje Ukrajině šetřit dražší rakety protivzdušné obrany pro cíle s vyšší prioritou,“ vysvětlil Senyk.
+Intenzivní využívání těchto letounů však znamená, že vyžadují stále častější opravy. Tato údržba je náročná, protože modely F-16 dodané Ukrajině jsou starší verze, pro něž se již nevyrábějí náhradní díly.
+Kanibalizace F-16
+V důsledku toho je Ukrajina nucena „kanibalizovat“ své stávající stroje F-16 a rozebírat je na součástky. Jako lepší řešení se ale podle Senyka jeví získat od partnerů další letouny.
+„Jsme momentálně v situaci, kdy máme více pilotů než lidí, kteří skutečně létají,“ zdůraznil Senyk. Diplomat podle magazínu neuvedl přesný počet letounů, o které Ukrajina žádá, ani konkrétní modely, poznamenal však, že Ukrajina má zájem o novější verze stíhacích letounů.
+Ukrajinský prezident Volodymyr Zelenskyj v listopadu vyzval západní země, aby Ukrajině poskytly 40 stíhaček F-16.
+Podle Senyka Kyjev usiluje o to, aby americký Kongres podpořil prodej stíhaček prostřednictvím programu zahraničního financování. Ten umožňuje jiným státům získat americký vojenský materiál formou grantů nebo půjček za výhodných podmínek.
+Hlavními cíli jsou ruské proudové drony
+F-16 na Ukrajině slouží zejména jako mobilní součást protivzdušné obrany k ochraně měst a kritické infrastruktury. Jejich hlavními cíli jsou ruské proudové drony, které jsou pro ukrajinské pozemní mobilní týmy s kulomety příliš rychlé, a střely s plochou dráhou letu.
+Proti dronům se ukrajinští piloti snaží využívat palubní rotační kanón M61 Vulcan, čímž šetří nákladné a nedostatkové střely. Jeden z pilotů F-16 ze 107. samostatného křídla ukrajinských vzdušných sil vytvořil rekord, když pouze pomocí palubního kanónu sestřelil během jediného bojového letu devět ruských útočných dronů.
+Podle údajů citovaných magazínem The Atlantic dokázala zmíněná jednotka se stroji F-16 sestřelit již přes 2 500 ruských dronů a více než 600 střel s plochou dráhou letu.
+M61 Vulcan je hydraulicky nebo pneumaticky poháněný šestihlavňový, vzduchem chlazený, elektricky odpalovaný rotační kanón typu Gatling, který střílí náboje ráže 20 mm při kadenci až 6600 ran za minutu. M61 a jeho deriváty patří k vybavení amerických vojenských letadel již 50 let.|E||T|Donald by měl pouta mít. Skotský klavírista se stal senzací sociálních sítí|D|19.12.2026 10:30|P|Skotský pianista a skladatel Ian Rae se ve svých 79 letech stal hvězdou sociálních sítí. Ve své nové písni vyjádřil podporu Ukrajině a Kanadě a zárove...|M|Novinky|X|„Donald Rusko a Čínu za nejlepší má, Západ přitom Zelenskyj s Ukrajinou brání sám,“ zpívá hudebník v jedné z pasáží.
+Na sociální síti TikTok přitom začal působit až ve svých 74 letech na doporučení své dcery. Zpočátku hrál skladby jiných interpretů, postupně však začal publiku představovat i vlastní tvorbu.
+V písni se nebál ani ostřejších slov na adresu amerického prezidenta. „Donald by měl pouta mít, za mřížemi pěkně hnít,“ zpívá v další části písně.
+Rodák ze skotského Glasgow se hudbě věnuje už od dětství a svou první píseň napsal ve čtrnácti letech.
+Dnes ho na sociálních sítích sleduje na 800 tisíc lidí a jeho skladby zaznamenaly na hudební platformě Spotify téměř sedm milionů přehrání. Svým hudebním úspěchem navíc pomáhá potřebným. Z výdělků věnoval na charitu již více než 50 tisíc liber (zhruba 1,4 milionu korun).|E||T|Deset dětských knih pod stromeček, které zabaví i poučí|D|19.12.2026 10:22|P|Do Vánoc zbývá posledních pár dní. Pokud kupujete dárky na poslední chvíli a lámete si hlavu s tím, co pod stromeček koupit dětem, třeba vám jako rozc...|M|Novinky|X|Vojtěch Bernatský: Sporťákovy psí pohádky (Rosier, 144 stran)
+Měli jste někdy pocit, že psi se svým způsobem chovají jako lidé? Právě na tuto myšlenku sází známý sportovní novinář Vojtěch Bernatský ve své další pohádkové sbírce, kterou tentokrát zasvětil našim věrným čtyřnohým parťákům.
+Patnáct nepříliš dlouhých, ale zato hutných a zábavných příběhů odráží stejný počet různých plemen, z nichž každé má svá specifika. Poučnou charakteristiku jednotlivých ras autor chytře prolíná se čtivými zápletkami, které vězí třeba v otázce, jaké profesní sny by psi mohli mít či jakých sportovních úspěchů by chtěli dosáhnout.
+Petr Brož: Vesmírníček 3 – Zpátky na Zem (Drobek, 153 stran)
+Pokud vám ratolest s oblibou pokládá všetečné dotazy začínající příslovcem proč, je pro ni jako dělaný nový díl z populárně naučné série knih o tajích vesmíru. Ten se tentokrát vrací zpátky na naši planetu a přibližuje její předlouhý vývoj.
+Na první pohled se publikace může zdát vzhledem k tématu složitá i dospělým čtenářům. Když se do ní ale ponoříte, zjistíte, že to, s čím vás ve škole trápili zeměpisáři, předává srozumitelným a vtahujícím stylem. Čím to, že se pevnina rozdělila na kontinenty? Proč se dějí přírodní katastrofy? A jak dlouho bude Země existovat? Nejen to kniha zodpoví.
+Lucy Flemingová: Arlo a havran (Albatros, 32 stran)
+„Vrána k vráně sedá, rovný rovného si hledá, jenže peří jako já žádný z ptáků nemá,“ uvozuje britská spisovatelka a ilustrátorka pocity titulního chlapce, který má křídla, ale do hejna nepatří. V dospělosti většinou dojdeme k poznání, že odlišovat se od ostatních není špatně. Pro děti, které touží zapadnout do kolektivu, to ale bývá obtížnější.
+Hřejivý příběh potěší všechny, kdo se kdy na světě cítili sami, aniž by si to dokázali vysvětlit. Nejde přitom o žádné depresivní čtení, ba naopak. Arlo najde spřízněnou duši tam, kde by to vůbec nečekal, a objeví, že pravé přátelství je mnohem víc než zalíbení se ostatním.
+Matěj Houška: Život zálesáka (Albatros, 119 stran)
+Na dospívající kluky, ale nejenom na ně, cílí příručka od Matěje Houšky. Teprve osmnáctiletý student gymnázia už dlouho s nadšením vyráží bivakovat do lesa, aby si na chvíli oddechl od neustálého šumu sociálních sítí. Točí o tom videa, sdílí příspěvky a teď navrch přibyla knížka.
+Přespání ve volné přírodě může budit strach. Tento zdatný zálesák vás však přesvědčí, že pokud se člověk drží určitých pravidel, zjistí, o jak skvělý offline koníček jde. Nepřináší nudnou encyklopedii, nýbrž osobní zkušenosti plné praktických tipů, jak pod korunami stromů přežít a hlavně z toho mít bezvadný zážitek.
+Dominic Sandbrook: Druhá světová válka (Host, 280 stran)
+Hodiny dějepisu se nezřídka omezují na poněkud únavné výčty jmen, dat a zkratkovitých údajů. Komplikované historické události vám dnes sice může jednoduše shrnout nástroj umělé inteligence, hlubší pochopení jejich příčin a následků od něj ale nezískáte.
+Nabízí ho kniha britského historika, jenž se po dřívějším prozkoumání první světové války zaměřil na následující celosvětový konflikt. Výsledek je strhující román. Málokdo má z biflování například představu, kým vlastně byl muž, který to celé rozpoutal. Nešťastný kluk, který vášnivě maloval, odpovídá autor, který počin doporučuje čtenářům od dvanácti let.|E||T|Trumpova administrativa dala souhlas s dodávkou zbraní Izraeli za miliardy USD|D|19.12.2026 10:18|P|Dodávky zbraní v hodnotě zhruba sedmi miliard dolarů, které odsouhlasila Trumpova administrativa, zahrnují letecké pumy nebo munici pro protivzdušné s...|M|SZ|X|Administrativa amerického prezidenta Donalda Trumpa schválila dodávky zbraní za několik miliard dolarů Izraeli. Uvedly to v sobotu agentura AFP a deník The New York Times (NYT), podle kterého součástí dodávek jsou letecké pumy či rakety k protivzdušné obraně. Krok přichází krátce před jednáním mezi Trumpem a novým izraelským premiérem Gadim Eisenkotem.
+Americké ministerstvo zahraničí uvedlo, že Kongresu notifikovalo dodávky zbraní čtyřem zemím celkem za 7,75 miliardy dolarů (178 miliard Kč). Podle deníku The New York Times dodávky Izraeli činí zhruba sedm miliard dolarů, agentura AFP uvádí o jednu miliardu dolarů méně.
+Dodávky zahrnují na 40 000 leteckých pum o hmotnosti 2000 liber, bojové hlavice, které se používají proti bunkrům, a přesně naváděnou munici pro letadla, píše NYT. Izrael by měl dostat i munici pro své protivzdušné systémy zhruba za jednu miliardu dolarů.
+Administrativa podle médií fakticky obešla Kongres, když zaslala notifikaci krátce před Vánocemi, kdy zákonodárci nezasedají. Pro ně je tak výrazně obtížnější vznést námitky proti prodeji v 15denní lhůtě, se kterou počítají zákony.
+Za předchozí izraelské vlády premiéra Benjamina Netanjahua sílily výhrady kongresmanů vůči dodávkám zbraní Izraeli kvůli válce v Pásmu Gazy. Trump se má v úterý sejít s Eisenkotem, který Netanjahua vystřídal u moci na začátku prosince. Krok Trumpovy administrativy kritizovala například demokratická senátorka Jeanne Shaheenová, podle které měl Washington s povolením dodávek počkat, až se ukáže, jak se nová vláda zachová vůči Palestincům či ohledně konfliktů v regionu.|E||T|Tragická nehoda na Táborsku. Chodce v husté mlze přejelo víc aut|D|19.12.2026 10:10|P|Tragédie se odehrála v pátek večer na silnici mezi Táborem a obcí Slapy. Chodce v husté mlze zřejmě přejelo několik aut. Policisté zatím neznají totož...|M|Novinky|X|Na nebezpečně se pohybujícího muže upozornila policii řidička, která jej potkala za obcí Slapy. Podle oznámení se muž pohyboval po vozovce a mohl být pod vlivem alkoholu.
+„Žena u něj zastavila a nabídla mu pomoc. Muž však reagoval agresivně, a proto z místa odjela a přivolala policii,“ uvedl policejní mluvčí Jiří Matzner.
+Policisté vyrazili na místo společně s dalším řidičem, který se v okolí pohyboval. Kolem 22:40 zde objevili muže už bez známek života.
+„Pravděpodobně byl v husté mlze postupně přejet několika vozidly,“ doplnil Matzner.
+Zjišťují totožnost zemřelého
+Operační středisko zdravotnické záchranné služby vyslalo na místo lékařský vůz a posádku z Tábora. „Lékař s ohledem na charakter utrpěných zranění konstatoval smrt,“ uvedl mluvčí jihočeské záchranky Václav Burian.
+Táborští kriminalisté společně s dopravními policisty nyní zjišťují totožnost zemřelého i okolnosti nehody. Zatím se jim nepodařilo zjistit ani vozidlo, které muže srazilo nebo přejelo jako první.
+Policie proto žádá případné svědky, kteří místem v inkriminované době projížděli nebo mají k tragické události jakékoli informace, aby se přihlásili na tísňové lince 158.|E||T|Nemůžu dceři ukázat svět. Manželka mluvčího Kremlu se kvůli sankcím soudí s EU|D|19.12.2026 09:50|P|Na trvající sankce a nemožnost cestovat s dětmi po světě si postěžovala manželka mluvčího Kremlu Dmitrije Peskova. Krasobruslařka Taťjána Navkovová př...|M|Novinky|X|„Všechno postupuje velmi pomalu. Nikdo je (sankce) nehodlá zrušit, přestože chápu, proč byly sankce uvaleny právě na mě. Měly být výkladní skříní pro celý svět. Krátce před začátkem speciální vojenské operace (SVO) jsem už měla na stole dokumenty týkající se našich vystoupení v Las Vegas. Všechny kontakty byly přerušeny,“ postěžovala si Navkovová v rozhovoru s ruským stylistou Aleko Nadirjanem.
+Manželka mluvčího Kremlu řekla, že ji to trápí především kvůli nemožnosti ukázat svět své nejmladší, dvanáctileté dceři Naděždě.
+„Byla jsem zvyklá na to, že se lidé mohou svobodně pohybovat. Mně to nevadí, nepovažuji se kvůli tomu za nešťastného člověka. Jediné, co bych si přála, je cestovat se svým nejmladším dítětem a poznávat svět. To je opravdu jediné, co bych chtěla,“ řekla s tím, že jinak jí Moskva nabízí vše, co k životu potřebuje.
+Krasobruslařka přesto dodala, že stále doufá, že jednoho dne bude moci znovu uvádět svá lední představení v zahraničí.
+„Všichni rozumní lidé čekají, až toto šílenství skončí a sport, kultura i umělecká tvorba se osvobodí od vlivu politiky,“ dodala Peskovova manželka.
+Oba manželé jsou na sankčním seznamu
+Na sankčním seznamu se Navkovová nachází od roku 2022, kdy Rusko zahájilo stále trvající rozsáhlou vojenskou invazi na Ukrajinu. Na seznam byla zařazena mimo jiné kvůli svému vlastnictví společností a nemovitostí na Krymu. Sankce byly tehdy uvaleny také na jejího manžela Dmitrije Peskova.
+Už dříve podala žalobu k Soudnímu dvoru Evropské unie, v níž se domáhá zrušení sankcí uvalených na svou osobu. V žalobě požaduje také náhradu nákladů na právní zastoupení a odškodnění za nemajetkovou újmu ve výši dvou milionů eur.
+Navkovová a Peskov se vzali v roce 2015. O rok později se jim narodila dcera Naděžda. Podle informací médií začal jejich vztah v době, kdy byl Peskov ještě ženatý s Jekatěrinou Solocinskou, s níž má tři děti. Navkovová má také starší, šestadvacetiletou dceru Alexandru Žulinovou, jejímž otcem je krasobruslař Alexandr Žulin.|E||T|V Radě bezpečnosti je shoda na překlenovacím generálním tajemníkovi OSN, píše AP|D|19.12.2026 09:34|P|V Radě bezpečnosti je shoda na tom, že OSN povede od ledna překlenovací generální tajemník s mandátem omezeným na několik měsíců. Píše o tom agentura ...|M|ČT|X|V Radě bezpečnosti je shoda na tom, že OSN povede od ledna překlenovací generální tajemník s mandátem omezeným na několik měsíců. Píše o tom agentura AP s odkazem na své zdroje. Příslušné jednání se uskuteční v pondělí, nastínil velvyslanec Panamy Eloy Alfaro de Alba. Oslovení odborníci se shodují na tom, že neshoda na novém generálním tajemníkovi OSN je odrazem hlubokých rozporů mezi velmocemi.
+Mandát současného generálního tajemníka Antónia Guterrese končí 31. prosince. Mezi členy Rady bezpečnosti OSN zatím není shoda na jméně jeho nástupce, který by měl plný pětiletý mandát. Podle diplomatů tak nyní panuje mezi členy Rady bezpečnosti shoda na tom, že OSN povede na několik měsíců generální tajemník s překlenovacím mandátem.
+Podle zdrojů agentur AP a Reuters je na stole jméno guyanské diplomatky Catherine Pollardové, která už mnoho let působí v strukturách OSN. V současnosti mimo jiné vede oddělení, které zajišťuje personální obsazení, finanční plánování a přípravu rozpočtu OSN. Podle neformálních pravidel by měl post generálního tajemníka připadnout v novém období představiteli Latinské Ameriky.
+Panamský velvyslanec Alfaro de Alba naznačil, že by prozatímní generální tajemník mohl mít dvouměsíční překlenovací mandát, který by bylo možné prodloužit. Velvyslanci o víkendu projednají záležitost se svými zeměmi a v pondělí o věci budou znovu jednat.
+Podle agentury Reuters se nikdy nestalo, že by mandát generální tajemníka OSN vypršel bez zvolení jeho nástupce. Charta OSN navíc mlčí o tom, jak se v takové situaci zachovat.
+Charta OSN stanoví, že Valné shromáždění OSN volí generálního tajemníka na doporučení Rady bezpečnosti OSN. Klíčovou roli ve volbě tak mají stálí členové rady – tedy USA, Rusko, Čína, Británie a Francie. Tyto země mohou doporučení určitého kandidáta vetovat. K tomu, aby byl kandidát doporučen Valnému shromáždění, potřebuje v Radě bezpečnosti nejméně devět z patnácti hlasů a žádné veto.
+Odborníci upozorňují na neshody mezi členy OSN
+Obtížný průběh výběru příštího generálního tajemníka OSN se podle oslovených odborníků dal očekávat, odkazují na současný stav mezinárodních vztahů. Za výjimečnou a znepokojivou ale považují skutečnost, že nástupce není vybrán ani dva týdny před koncem mandátu stávajícího generálního tajemníka Antónia Guterrese.
+Neshody mezi stálými členy Rady bezpečnosti OSN při výběru generálního tajemníka nejsou podle vedoucí Katedry mezinárodního práva Právnické fakulty Univerzity Karlovy Veroniky Bílkové ničím novým. „V minulosti již několikrát vedly k velmi zdlouhavým jednáním. Například v roce 1981 se výběr nástupce Kurta Waldheima podařilo odblokovat až po 16 kolech hlasování, když se objevil nový kompromisní kandidát Javier Pérez de Cuéllar,“ uvedla. Na stejný případ poukázal i Michal Kolmaš z Katedry asijských studií Metropolitní univerzity Praha.
+Podle obou expertů je dnes výjimečné především to, jak málo času zbývá do konce mandátu Guterrese, který ve funkci skončí po dvou pětiletých mandátech 31. prosince. „Státy o termínu věděly roky, přesto hrozí, že nástupce nebude včas vybrán, což by bylo bráno jako poměrně vážné institucionální selhání, a zároveň to poměrně hodně vypovídá o současných vztazích mezi velmocemi,“ podotkl Kolmaš. Podle Bílkové se tak OSN může poprvé ve své historii dostat do situace, kdy funkční období generálního tajemníka řádně skončí, aniž by byl vybrán jeho nástupce.
+„Vedle širších geopolitických rozporů hrají roli i výhrady jednotlivých států vůči konkrétním kandidátům. Do výběru se promítá rovněž snaha latinskoamerických a karibských států získat tento post pro svůj region a poměrně silná podpora myšlenky, že by se generálním tajemníkem OSN měla poprvé stát žena,“ poznamenala Bílková.
+Každá z velmocí chce mít podle Kolmaše jistotu, že jí nový generální tajemník nebude příliš komplikovat život. „A protože každá z pěti stálých mocností může kandidáta vetovat, ani výrazná většina hlasů úspěch nezaručuje,“ uvedl.
+Výsledek je podle obou expertů v tuto chvíli obtížné předvídat. Podle informací Reuters má Británie nadále odmítavý postoj k diplomatce Spojených arabských emirátů Laně Nusajbíové, a to kvůli roli její země v občanské válce v Súdánu. Ve výběru je ještě šest dalších kandidátů včetně bývalé kostarické viceprezidentky Rebecy Grynspanové, která v uplynulých kolech hlasování patřila k favoritům. Podle expertů se ale proti jejímu jmenování staví Rusko a Spojené státy.
+„Rozhodující bude, kdo dokáže přesvědčit své odpůrce, případně zda se objeví někdo další, na kom se velmoci snáze shodnou. Počítám, že Viktor Orbán to nebude. Takový vývoj by ale v historii OSN nebyl výjimečný,“ uvedl Kolmaš. Rovněž podle Bílkové nelze vyloučit, že ze současné patové situace nakonec vzejde zcela nový kandidát. „U současných odhadů je navíc potřeba počítat s tím, že výsledky známe z diplomatických úniků a část veřejných vyjádření může být součástí vyjednávání,“ dodal Kolmaš.
+OSN se bez řádného generálního tajemníka ocitla jen v roce 1961, kdy tehdejší šéf organizace Dag Hammarskjöld zahynul při leteckém neštěstí. Podle expertů by nyní případné prozatímní vedení mělo pravděpodobně slabší politickou autoritu k prosazování reforem organizace nebo by s většími změnami váhalo. „Pokud by takové provizorium trvalo delší dobu, mohlo by přispět k dalšímu oslabení postavení OSN na mezinárodní scéně,“ doplnila Bílková.|E||T|Policie pátrá po padesátiletém muži z Děčínska. Mohl by stopovat|D|19.12.2026 09:19|P|Děčínští policisté pátrají po padesátiletém Vladimíru Havelkovi. Muž odešel v pátek ráno ze zařízení v Krásné Lípě a dosud se nevrátil. Mohl by stopov...|M|Novinky|X|„Nelze vyloučit, že stopuje a snaží se získat odvoz. To je také důležité upozornění pro řidiče. Pokud jste muže viděli nebo máte informace o jeho pohybu, volejte linku 158,“ uvedla policie.
+Muž by se mohl pohybovat směrem na Prahu, ke které má osobní vazby.
+Pohřešovaný je 180 cm vysoký, hubené postavy, má modré oči, krátké prořídlé světlé vlasy a nosí dioptrické brýle. V době odchodu měl na sobě černou zimní bundu, modré džíny, tmavé trekové boty a černou kšiltovku s nápisem Adidas.|E||T|Ukrajinské drony zasáhly jednoho z největších ruských výrobců vojenských vrtulníků|D|19.12.2026 09:16|P|Ukrajinské síly v noci na sobotu zaútočily na ruské město Rostov na Donu. Terčem útoku měl být podle ruských telegramových kanálů letecký závod Rostve...|M|Novinky|X|Při dronovém útoku bylo poškozeno šest bytových domů. Informuje o tom Kyiv Independent s odvoláním na tamní úřady. Podle analýzy nezávislého ruského média Astra byly škody zaznamenány na budovách vzdálených méně než kilometr od leteckého závodu.
+Média uvedla, že podle místních obyvatel byl zasažen i samotný výrobní areál. Rozsah případných škod na závodu zatím není znám. Informace se deníku The Kyiv Independent nepodařilo nezávisle ověřit. Ukrajinská armáda se k útoku zatím nevyjádřila.
+Rostov na Donu se vzhledem ke své blízkosti k frontové linii stává opakovaně terčem ukrajinských útoků. Ukrajina se údery na vojenské a strategické objekty na ruském území snaží oslabit schopnost Moskvy pokračovat ve válce.
+Jen několik hodin před útokem na Rostov měly ukrajinské síly zasáhnout také ropnou rafinerii Ilskij v Krasnodarském kraji, kde následně vypukl rozsáhlý požár.|E||T|FOTO: Záhadné schody v pražském lese. Nevedou nikam|D|19.12.2026 09:13|P|Nikam nevedou, nikdo po nich nechodí. V pražském Krčském lese se desítky let rozpadají betonové schody, které jsou záhadou pro místní i návštěvníky. P...|M|Novinky|X|Hlavní obsah
+FOTO: Záhadné schody v pražském lese. Nevedou nikam
+Praha
+Nikam nevedou, nikdo po nich nechodí. V pražském Krčském lese se desítky let rozpadají betonové schody, které jsou záhadou pro místní i návštěvníky. Postaveny byly ve 30. letech, zřejmě jako „hladová stavba“, jejíž zbudování mělo pomoct s následky hospodářské krize. Na konci druhé světové války byly poškozeny a od té doby se je nikdo ani nepokusil opravit. Postupně si je bere zpátky příroda.
+Postranní panel|E||T|Americké úřady si otevřely cestu k vyhoštění několika tisíc Somálců|D|19.12.2026 09:09|P|Somálští obyvatelé, kteří v USA získali status uprchlíka, ale ne trvalý pobyt, podle amerického ministerstva zahraničí ohrožují zahraniční politiku ze...|M|SZ|X|Americké ministerstvo zahraničí otevřelo cestu k vyhoštění několika tisíců Somálců ze Spojených států. Napsaly to v noci na sobotu tiskové agentury. Jedná se o lidi, kteří nezískali v USA trvalý pobyt. Somálci dlouhodobě čelí ostré kritice ze strany prezidenta Donalda Trumpa.
+Americké ministerstvo zahraničí rozhodlo, že somálští občané, kteří v USA získali status uprchlíka, ale pak nezískali trvalý pobyt, přináší Spojeným státům „vážné negativní dopady na zahraniční politiku“. Podle ministerstva se tito lidé nedokázali dostatečně integrovat do americké společnosti. Podle Washingtonu „teroristé využívají somálské regiony jako bezpečné útočiště“ a somálští uprchlíci „nadměrně čerpají federální sociální služby“.
+Rozhodnutí ministerstva zahraničí podle Bílého domu „vytváří podmínky pro to, aby ministerstvo domácí bezpečnosti zahájilo vyhošťovací řízení proti 4440 somálským občanům“. Bezpečnostní složky by podle Bílého domu mohly vyhostit všechny Somálce, kteří mají pouze status uprchlíka.
+Americký prezident Trump v minulosti označil členy somálské komunity ve státě Minnesota za odpad a Somálce kritizoval v souvislosti s vyšetřováním některých podvodů týkajících se sociálních programů. Trump a jeho spojenci také útočili na členku Sněmovny reprezentantů z Minnesoty Ilhan Omarovou, která se narodila v Somálsku.|E||T|Na hypotéku dosáhne běžná domácnost bezpečně jen ve třech krajích|D|19.12.2026 09:07|P|Byty v Česku stály ve druhém čtvrtletí zhruba o 63 procent více, než by si mohla bezpečně dovolit běžná domácnost financující nákup hypotékou. Vyplývá...|M|Novinky|X|„Pořízení vlastního bydlení prostřednictvím hypotéky zůstává i přes pokračující růst příjmů pro většinu domácností obtížně dostupné,“ uvedl člen bankovní rady Jakub Seidler.
+ČNB považuje za bezpečnou hypotéku takovou, u níž domácnost pokryje pětinu ceny bytu z vlastních peněz a na splátky vydá nejvýše 35 procent čistého měsíčního příjmu.
+Domácnosti s takzvaným středním příjmem mají nejsnazší situaci v Ústeckém kraji, nejsložitější v Praze. Střední příjem rozděluje domácnosti na polovinu s vyššími a polovinu s nižšími příjmy.
+Centrální banka pracovala s cenami nemovitostí za letošní druhé čtvrtletí. Například v Praze by domácnosti se středním příjmem potřebovaly, aby byty a domy stály v průměru 6,4 milionů korun; ve skutečnosti je to 11,3 milionu. V Jihomoravském kraji se bezpečná hranice pohybuje poblíž pěti milionů, skutečné ceny pak nad devíti miliony.
+Pomalá výstavba
+Na nedostupnost bydlení upozorňují kromě ČNB také realitní makléři. „Pokud chceme situaci změnit, potřebujeme především výrazně zrychlit povolování nové výstavby a vytvořit podmínky pro větší nabídku bytů,“ konstatoval Jan Hrubý, generální ředitel sítě realitních kanceláří RE/MAX pro Česko.
+Zrychlení výstavby má podle vlády zajistit schválená novela stavebního zákona, která povolování centralizuje a zjednodušuje. Velké bytové projekty podle ní začnou úřady posuzovat už od ledna, naplno začne zákon fungovat od roku 2028. Developeři ale upozorňují, že reálné dopady budou vidět až s odstupem několika let.
+Už příští rok může domácnostem přinést drobnou úlevu vývoj na trhu. Pokud se vyplní předpoklady bank, růst cen nemovitostí zpomalí na zhruba čtyři až pět procent. Mohl by tak být podobný nebo nižší než růst mezd.
+Některé nemovitosti už zlevňují
+Některé nemovitosti už prodávající postupně zlevňují. Snaží se tak nalákat kupce, kteří i kvůli drahým a nedostupným hypotékám přestali být ochotni platit dosavadní vysoké ceny.
+„Domníváme se, že tento nesoulad povede k určité cenové korekci, která může alespoň částečně přispět ke zlepšení dostupnosti bydlení,“ konstatoval Jakub Šolar, obchodní ředitel realitní kanceláře Maxima Reality. Případné zlevnění se podle něj za běžných okolností bude pohybovat do deseti procent.
+Alespoň na chvíli by pak mohl kupcům ulevit i současný vývoj na hypotečním trhu. Úvěry na bydlení v prosinci po osmi měsících zlevnily. Průměrná nabídková sazba podle Swiss Life Hypoindexu klesla z listopadových 5,96 na 5,81 procenta. Další pokles by mohl podle analytiků přijít v příštím roce.
+Experti ale upozorňují, že levnější hypotéky dlouhodobě k dostupnějšímu bydlení nepovedou. Nižší sazby by totiž vedly pouze k větší poptávce, což by prodejci využili k tomu, aby opět zvyšovali ceny nemovitostí.|E||T|Jak přestat přitahovat muže, kteří nehledají partnerku, ale spíš matku|D|19.12.2026 09:02|P|Žádná žena nemá na čele napsáno, že touží po někom, o koho bude muset pečovat jako o dítě. Většina mužů tak zpočátku nepůsobí. Postupně je ale všechno...|M|Novinky|X|Takový muž není hrubý ani zlý, ale pozvolna ženě přenechává veškerou zodpovědnost. Je to jako s tou žábou v hrnci, ve kterém se vaří voda. Až po měsících či dokonce po letech si žena řekne: Proč za něj všechno dělám?
+„Prokletím řady žen je skutečnost, že si dokážou se vším poradit samy. Ve vztahu to pak funguje podobně jako v práci, kde ten nejschopnější dostane za odměnu naloženo ještě víc,“ říká psycholog a vztahový poradce Gary Lewandowski.
+Proč by něco dělal, když nemusí
+Co je s takovým mužem špatně? Jde o dospělé dítě, mužský protějšek dámy v nesnázích, které je silně závislé na druhých. Do jisté míry mu v tom pomáhá lidská přirozenost. „Člověk je kognitivní lakomec, což znamená, že každý z nás má tendenci šetřit energií a nevydávat jí víc, než je nutné,“ vysvětluje odborník.
+Proč by si tedy muž sám pral, vařil nebo cokoli plánoval, když to za něj ochotně udělá jeho žena? „Obzvlášť si toho všímají klientky po padesátce či šedesátce. Mnozí jejich vrstevníci mají pocit, že už se nemusí tolik snažit a všechno nechávají na ženách,“ doplňuje vztahový a seznamovací kouč Adam LoDolce.
+Když však dlouhodobě děláte všechno za svého muže, jeho dovednosti stagnují a vyvine se u něj naučená bezmoc. Není to lenost. Odnaučí se starat sám o sebe, protože to za něj dělá někdo jiný.
+Čím to, že si takové muže vybíráte
+Neztrácejte čas pátráním po tom, proč je váš muž takový. Raději si položte otázku: Proč si takové muže vybírám a proč to toleruji?
+„Ženy, které mají všechno pod kontrolou a poradí si v každé situaci, se stejně průbojným mužem soupeří a bojují o to, kdo bude vztah řídit. Proto podvědomě přitahují muže, kteří jsou méně samostatní,“ upozorňuje psycholog Lewandowski.
+On vás potřebuje, vy cítíte, že jste potřebná. „Jenže vezmete-li muži prostor na plánování či jinou iniciativu, odradíte ho. Například když ho necháte vybrat restauraci na rodinnou večeři a pak mu vpálíte, že je příšerná. Ztratí motivaci a chuť se snažit,“ vysvětluje odborník.|E||T|KEMEL: Donaldova holubice míru|D|19.12.2026 09:01|P|Přestaň bránit vypuštění holubice vaší kapitulace! Přítel Putin je pro!!!|M|Novinky|X|Novinky.cz
+Vyhledat
+Osobní menu
+Seznam.cz
+Hlavní menu
+Zavřít menu
+Hlavní stránka
+Moje sledované
+Stalo se
+Domácí
+Volby
+Komunální volby
+Volby do Senátu
+Parlamentní volby
+Krajské volby
+Prezidentské volby
+Eurovolby
+Volby USA
+Zahraniční
+Evropa
+Blízký a Střední východ
+Amerika
+Svět
+Válka na Ukrajině
+Krimi
+Kultura
+Film
+Hudba
+TV a streaming
+Knihy
+Divadlo
+Ekonomika
+Lifestyle
+Dítě a rodina
+Zdraví
+Sex a vztahy
+Móda a kosmetika
+Osobnosti
+Gastro
+Recepty
+Bydlení
+Zahrada
+Jak na to
+Koktejl
+Internet a PC
+Hardware
+Software
+Testy
+Hry a herní systémy
+Mobil
+Bezpečnost
+AI
+AutoMoto
+Testy
+Rallye Dakar
+Autosalon Ženeva
+Autosalon Frankfurt
+Tuning
+Sauto.cz »
+Smoto.cz »
+Věda a školy
+Vzdělávání
+Cestování
+Tipy na výlety
+Sdovolená.cz »
+Tipy na výlety na Mapy.cz »
+Historie
+17. listopad
+Podcasty a pořady
+Sport
+Kvízy
+Speciály
+Dokumenty
+Počasí
+TV program
+Denní tisk
+Zprávy
+Ekonomika
+Internet a PC
+AutoMoto
+Žena
+Bulvár
+Sport
+Bydlení
+Cestování
+Ostatní
+Tiráž
+Zobrazení snímku 1 z 0
+záhlaví
+Hlavní menu
+Hlavní stránka
+Stalo se
+Domácí
+Volby
+Zahraniční
+Válka na Ukrajině
+Krimi
+Kultura
+Ekonomika
+Lifestyle
+Koktejl
+Internet a PC
+AutoMoto
+Věda
+Cestování
+Historie
+Podcasty a pořady
+Sport
+Kvízy
+Speciály
+Počasí
+TV program
+Denní tisk
+Sledované
+Drobečková navigace
+Novinky.cz
+Vtipy
+KEMEL: Donaldova holubice míru
+Hlavní obsah
+KEMEL: Donaldova holubice míru
+Miroslav Kemel
+eBook
+Dnes 19. 12., 9:01
+Foto: Miroslav Kemel
+Přestaň bránit vypuštění holubice vaší kapitulace! Přítel Putin je pro!!!
+Vtipy »
+Přeskočit carousel
+Nehezké slovní spojení
+vain
+Stejně je skvělý, že jsou Češi v humanitárních sbírkách na špici Evropy... Příkladem jsou dotace pro Agrofert...
+Miroslav Kemel
+To bylo rychlé
+vain
+Příchod Spasitele? Neočekávají spíš příchod nějakýho lockdownu?
+Miroslav Kemel
+Bacha na spasitelský šmejdy. Nabízej spasení a pak tě místo toho zadlužej...
+Miroslav Kemel
+Hodnocení od Rutteho
+vain
+Pokorně se vracím k Ježíškovi. Umělá inteligence jako spasitel vyloženě zklamala...
+Miroslav Kemel
+Andrej a veverka
+vain
+Z mé roční bilance plyne, že deficit 386 miliard je v porovnání s cenou za imunitu zanedbatelný.
+Miroslav Kemel
+Babiš za klávesnicí
+vain
+Zobrazení snímku 1 z 10
+1
+Související témata:
+Miroslav Kemel
+Vtipy
+Postranní panel
+Výběr článků
+Načítám
+Postranní panel
+KEMEL: Donaldova holubice míru - Novinky|E||T|Vítr bude ještě silnější. Meteorologové zvýšili stupeň výstrahy|D|19.12.2026 08:51|P|Jižní vítr, který bude vát po celý víkend zejména ve východních oblastech republiky, může v neděli dosahovat v nárazech rychlosti až 90 kilometrů v ho...|M|Novinky|X|Ta zůstává v platnosti do půlnoci z neděle na pondělí. Zatímco v sobotu bude na Moravě a ve Slezsku vítr dosahovat v nárazech rychlosti až 70 kilometrů v hodině, v neděli během dopoledne by měl ještě zesílit.
+Největší poryvy meteorologové očekávají v severním závětří Jeseníků, Beskyd a Bílých Karpat a na Vsetínsku.
+Takto silný vítr může způsobovat i další komplikace, a to zejména v dopravě a energetice. Hrozí poškození stromů i možné přerušení dodávek elektřiny.
+V sobotu jde přitom již o druhou aktualizaci výstrah. Ráno a dopoledne hrozila kvůli slabému mrznoucímu dešti na západě Čech tvorba nebezpečné ledovky.
+Oblačnost se srážkami se nad území západních Čech přesouvala od jihozápadu, přičemž varování platilo do 11 hodin.|E||T|Skoro polovina Čechů se letos musela uskromňovat|D|19.12.2026 08:37|P|Téměř polovina Čechů, 49 procent, se musela v letošním roce uskromňovat. Nemuselo tak činit 45 procent lidí. Přes 51 procent jich sáhlo do svých úspor...|M|Novinky|X|Rok 2026 nebyl pro řadu českých domácností jednoduchý a dotazování ukázalo, že ani od toho příštího si příliš neslibují. Vedle zdražování, které očekává drtivá většina lidí, se část z nich obává také ztráty zaměstnání. Ve srovnání se Slovenskem jsou však Češi v hodnocení letošního roku i v očekáváních o něco optimističtější.
+Úspory se letos zvýšily 42 procentům dotázaných Čechů. „Finanční situace českých domácností se sice zlepšuje, ale pomalu. Řada domácností ale stále dohání ztrátu kupní síly z let vysoké inflace. Není proto divu, že se polovina lidí letos bez sáhnutí do úspor neobešla,“ uvedl analytik Portu Lukáš Raška.
+Spíše opatrná jsou i očekávání do budoucna. To, že bude rok 2027 celkově lepší než letošní, si myslí třetina respondentů, 37 procent si netroufá situaci odhadnout. Zlepšení své finanční situace očekává 39 procent dotázaných.
+„Oficiální inflace je přitom v posledních měsících nízká, v listopadu činila meziroční inflace 2,4 procenta. Lidé si ale stále dobře pamatují roky 2022 a 2023, kdy ceny rostly dvouciferným tempem. Navíc dál zdražují položky, které domácnosti cítí nejvíc, například nájemné bylo v listopadu meziročně vyšší o 6,4 procenta. Pocitová inflace je tak výrazně vyšší než ta měřená a většina lidí počítá s dalším zdražováním i v roce 2027,“ popsal Raška.
+Rezervu na horší časy nemají zdaleka všichni
+Klidnější jsou Češi v pohledu na trh práce. Ztráty zaměstnání se v příštím roce neobává 52 procent z nich, obavy naopak přiznává 23 procent Čechů.
+„Český trh práce je stále v poměrně dobré kondici. Zprávy o hromadném propouštění v některých firmách a odvětvích ale část lidí zneklidňují,“ podotkl Raška.
+Přes 40 procent lidí očekává zvýšení platu, 34 procent čeká, že příští rok ušetří více peněz než letos, a 39 procent plánuje začít investovat nebo navýšit investice. Nejvíc optimismu je mezi mladými lidmi ve věku 18 až 26 let:
+Průzkum zároveň ukázal, jak tenký je finanční polštář mnoha domácností. Téměř pětina Čechů nemá žádné úspory a dalších 16 procent by ze svých úspor vyžilo nanejvýš měsíc. Bez příjmu by tak déle než měsíc nevydržela více než třetina lidí. Půl roku a déle by ze svých úspor dokázalo žít 42 procent respondentů.|E||T|Už v 15. století hájila rovnost žen a mužů|D|19.12.2026 08:35|P|Sepsala tak brilantní text na obhajobu žen, že ji obvinili z toho, že převzala myšlenky formulované mužem. Renesanční humanistka Laura Ceretová tím do...|M|Novinky|X|Zasazovala se o rovné příležitosti žen i přístup ke vzdělání. Formulovala také názory na práva žen, vedle vzdělání také v manželství. A to vše o několik století dřív, než se její teze o rovnoprávnosti mužů a žen staly předmětem odborného zájmu.
+Narodila se roku 1469 v Brescii (Lombardie) jako nejstarší ze šesti dětí v rodině právníka. V sedmi letech ji rodiče poslali do kláštera, aby se naučila číst a psát a vypěstovala si poslušnost a sebekázeň. Během pobytu trpěla nespavostí, a tak bezesné noci vyplnila čtením, psaním a vyšíváním.
+Když se vrátila po dvou letech domů, její stav se nezlepšil, takže se po nocích vzdělávala i nadále. S otcem se pak učila latinsky a řecky, projevovala zájem o filozofii, matematiku a astrologii. Sestavovala horoskopy a snažila se pochopit vliv hvězd na člověka i působení planet na léčivé rostliny. Kromě toho vypočítávala vzdálenost mezi planetami.
+Ve studiu nepolevila, ani když se v patnácti či šestnácti letech (rok 1484 nebo 1485) provdala za obchodníka Pietra Serinu. Manželství nemělo dlouhého trvání, protože po osmnácti měsících Serina zemřel. Bezdětná a ovdovělá Laura znovu nacházela útěchu ve studiu a četbě literatury starověkého Řecka a Říma. A také v psaní dopisů, v nichž rozvíjela úvahy na různá témata.
+Zapojila se i do akademického světa, vedla diskuse s humanisty a dalšími učenci. Svůj první veřejný projev přednesla, když jí bylo osmnáct let, v roce 1488 pak dokončila latinsky psanou sbírku Listy přátelům, která obsahovala 82 dopisů a jeden komický dialog. V dopisech zpracovávala témata osudu, štěstěny, manželství a rodiny, lásky a samoty, a také válek a jejich příčin.
+Nejdřív urážka, potom polemika
+Sbírka kolovala mezi italskými humanisty v Brescii, Benátkách i ve Veroně, a některé z nich literární i intelektuální úroveň spisu natolik ohromila, že Lauru obvinili, že sbírku ve skutečnosti napsal její otec.
+Jeden z dopisů vyniká nad ostatními. Je adresován Bibolu Sempronimu, pravděpodobně fiktivní postavě a nástroji autorčiny polemiky. Semproni v textu projevuje údiv nad Lauřiným mimořádným intelektem, který příroda uštědřuje spíše nejvzdělanějším mužům. Dívka takových kvalit se podle něj vyskytuje zcela výjimečně. Laura to vzala jako urážku a polemizuje, že každá žena je schopna rozvíjet své intelektuální dovednosti. Nižší vzdělání žen pramení pouze ze zvyku vychovávat dívky s důrazem na vnější vzhled.
+Do protikladu postavila ženy, které pečují o vlasy, oděv a šperky, oddávají se tanci a touží po bohatě prostřených stolech, a ty, pro něž je hledání dobra vyšší hodnotou, zabývají se vznešenými záměry, posilují svá těla střídmostí a námahou a připravují svou mysl na noční bdění. Laura popsala rozdíl mezi těmi, které „zahálejí, mají spoustu volného času a žádné vlastní zájmy“, a ženami, které „věří ve studium, tvrdou práci a bdělost“.|E||T|Češi věnují na charitu miliardy, říká šéfka Fóra dárců Šplíchalová|D|19.12.2026 08:30|P|Jen v loňském roce darovali Češi na dobročinné účely téměř osmnáct miliard korun, více než o rok dříve. Prostředky věnují jak starší a střední generac...|M|Novinky|X|Na sociálních sítích se často objevují sbírky například na nemocné lidi, kterým pojišťovna neproplatí léky a musejí si je draze kupovat v cizině. Jak poznám, že daný člověk moje peníze skutečně potřebuje?
+Tady je každá rada drahá. Některé platformy ověřují sbírky více, jiné méně, byť je lépe držet se těch seriózních, jako jsou například Darujspravne.cz, Znesnaze.cz nebo Darujme.cz.
+Jinak, pokud člověk není lékař a nemá jasné medicínské informace, nepozná, zda jsou třeba dané léky v příkladu nutné. Já osobně vždy přispívám na téma, případně na konkrétní osobu, za kterou stojí nezisková organizace nebo nadace. Ta je pro mě garantem, že ten člověk dostal plný servis.
+Proč?
+Žadatel je bohužel v takové situaci poprvé v životě a musí si všechno zjišťovat. Organizace nebo nadace se tématem většinou zabývají i několik let. Vědí, kde se dá požádat o jaký příspěvek. A vnímají, že sbírka je až poslední možností, když už žádné institucionální mechanismy neexistují. Mám pak plnou jistotu, že moje peníze padnou na úrodnou půdu.
+U sbírky, o které nevím, kdo za ní stojí, jestli organizace, nebo jednotlivec, si to musím sama pořádně ověřit. Nebo se rozhodnu, že ať je to, jak je to, chci toho člověka nebo projekt podpořit, a peníze pošlu.
+Nadace ale většinou sídlí ve velkých městech. Třeba ze Šluknovska se tak jejich pomoci nemusím dovolat. Nebo to tak není?
+Není. Řada nadací funguje celostátně a dnes se vše vyřídí bezplatně on-line nebo telefonem. Veškeré podklady se jí dají přes e-mail velmi jednoduše poslat. Technologie tu slouží jako dobrý sluha.
+I když vlastně někdy i jako onen příslovečný zlý pán. Sbírku totiž založíte na pár kliknutí. Je jich příliš a lidé se v nich ztrácejí. Nevědí, která má smysl a která už ne.
+Navíc se podle našich průzkumů loni minimálně každý třetí člověk setkal s podivnou nebo podvodnou sbírkou. To bylo víc než předloni, což je škoda. Dárcovství stojí na důvěře, transparentnosti a férovosti. Peníze získat může být často ta nejsnazší část. Ale transparentně s nimi nakládat bývá složitější.
+I bez nadace, která by za ní stála, ale může být sbírka opravdu určena potřebným lidem. Podle čeho to poznat?
+Určitě se může stát, že i bez nadace je daná sbírka nutná a potřebná. Pak už to stojí na důvěře dárců.
+Ale pořadatel sbírky, což je většinou rodina nebo přátelé toho, na koho se vybírá, by měl pak komunikovat transparentně, informovat o vývoji situace, zveřejňovat vyúčtování a informace od nezávislých třetích stran. Dárce pak vidí, na co přispěl a komu pomohl.
+V minulosti se v médiích hodně psalo o podvodných sbírkách a zásazích proti nim. Letos je v tomto směru docela ticho. Je jich méně?
+Spíše si myslím, že lidé jsou ostražitější. Podvodů v on-line prostředí naopak obecně přibývá. Třeba mé mamince chodí minimálně třikrát týdně zpráva, že špatně zaparkovala a že má někam poslat peníze, a přitom neřídí.
+Proto jsou lidé obezřetnější a víc zvažují, jestli podporu vůbec poskytnou. Snad už se tak snadno nenechají obalamutit sugestivními řečmi.
+Naše dárcovská populace na rozdíl od zahraničí nestárne. V okolních zemích se dárci posouvají k šedesáti letům, protože nové generace nepřicházejí|E||T|Ostravský chrám luxusu roky chřadl před očima. Nakonec zvítězila nostalgie|D|19.12.2026 08:20|P|Obchodní dům Ostravica – Textilia se do vzpomínek místních zapsal jako nejzářivější chrám luxusu a jedna z největších ostravských nostalgií. V dubnu 2...|M|Novinky|X|Jedním ze znaků rodícího se velkoměsta jsou nové obchodní domy. V meziválečné Moravské Ostravě jich vyrostla celá řada. Brouk a Babka, Bachner, Baťa nebo Ostravica – Textilia. Perly společenského života, symboly sebevědomí, modernity a nového životního stylu.
+Ačkoliv už jen málo ze současných obyvatel Ostravy pamatuje nejzářivější meziválečnou éru OD Ostravica – Textilia, duch slavné budovy přetrval. Pokud v současnosti navštívíte centrum Ostravy, budete se moci pokochat novou fasádou a obnoveným interiérem ikonické budovy. Nedávno dokončená rekonstrukce (2022 – 2024) totiž zůstala maximálně věrná původní podobě z roku 1911, což se nám zdá z dnešního pohledu jako logický a možná i jediný správný krok. Nechybělo mnoho a mohli jste na tomto místě, co by kamenem dohodil od Nové Karoliny, vidět úplně jiný obraz.
+Palác luxusu
+Přenesme se nejprve v krátkosti do historie. Je rok 1928 a židovský podnikatel Igo Wechsler kupuje prostory na lukrativní třídě 28. října. Jeho vize je jednoduchá: učinit z této adresy ten nejluxusnější obchodní dům, jaký Ostrava ještě neviděla. Pět pater – tři pro nakupování a dvě pro administrativu. „Textilia nabízí P. T. obecenstvu jen prvotřídní zboží za ceny skutečně levné, o čemž každý se přesvědčiti může,“ lákají reklamní novinové titulky.
+Jen co zákazník vstoupí dovnitř, okouzlí ho velkolepý prostor s impozantním schodištěm a proskleným světlíkem vysoko nad hlavou, jímž sem proniká denní světlo. To celé má upoutat pozornost příchozích, kteří, fascinováni pohledem, utratí za tento luxus více peněz, než původně zamýšleli. Tolik meziválečný obraz.
+Další vývoj ovšem už k budově tak přející nebyl. V roce 1945 zasáhla obchodní dům letecká puma a silně ho poškodila. Po zdlouhavých úvahách, jestli Textilii zbořit, bylo nakonec v závěru padesátých let přikročeno k její rekonstrukci. V éře socialismu tak její hvězda znovu zářila a stala se pro místní jedním z ostravských symbolů.
+Po revoluci ale začala její sláva pohasínat. Dům byl v roce 1992 zprivatizován a volal po nutné rekonstrukci. Když ale v roce 2000 koupil chátrající objekt opavský podnikatel, došlo k jeho zkáze. Při nepovolených stavebních úpravách se v dubnu téhož roku přímo za provozu v prvních dvou podlažích zřítila část střechy a vyšších pater. Jen zázrakem se nikomu nic nestalo. Slavný dům se stal troskou, do které pršelo.
+Obchodní dům za obchodní centrum
+Chátrající stavba po dlouhá léta strašila kolemjdoucí a bylo třeba s touto ostudou v centru Ostravy něco dělat. Kolem roku 2010 se tak dostává na řadu první nerealizovaný návrh. Velkokapacitní obchodní centrum, které počítalo s mohutnou zástavbou, jež bude dominovat celému bloku.
+Vizuálně by snad tento návrh nepůsobil špatně. Počítal s odkazem na původní budovu a hodlal ve svém interiéru zachovat prosklený světlík i původní schodiště. Bohužel ale stál zcela mimo realitu. Nejen, že počítal s pohlcením i okolních zpustošených budov, které měly své majitele a ti se stavbou nesouhlasili, ale nedomýšlel ani dopravní přístup.
+Dnes se nám zdá naprosto samozřejmé zajet do obchodního centra autem a nechat si auto v podzemních garážích. Starší obchodní domy, navíc v centru města, ale s touto variantou nepočítaly. Za koncem této vize pak udělaly definitivní tečku finance i skutečnost, že by nové centrum stálo hned vedle střediska obchodu Nová Karolina.
+V moderním plášti
+Budova Ostravica - Textilia tak i nadále chátrala. Zvenčí byl pohled více než neuspokojivý, skutečný rozměr problému se ale skrýval v útrobách budovy. Poté, co byly na internetu zveřejněny fotky katastrofálního stavu vnitřních prostor, probudila se mohutná občanská iniciativa, která po více než deseti letech vytrvalého tlaku vybojovala návrh kompletní rekonstrukce.
+Původní interiér s typickým schodištěm a světlíkem měl být znovuoživen a na fasádu měl být instalován moderní plášť z dlouhých lamel, který by zdůraznil novost a odvahu této stavby. Bezesporu pozoruhodná vize, která by navrátila slavnému domu jeho dřívější status dominanty. Do cesty ji však vystavily stopku památkáři. „Ocelová konstrukce instalovaná na budovu by mohla nešetrně porušit zdi budovy,“ zněl verdikt komise na adresu návrhu.
+Nostalgie a návrat k originálu
+I když se tento vizuálně atraktivní návrh realizace nedočkal, proti výslednému řešení nikdo nic nenamítal. Zvítězila nostalgie i návrat k originálu. Nové průčelí se štuky teď odkazuje k podobě domu z roku 1911 a meziválečných let.
+Ačkoli cestu k tomuto výsledku lemovaly nerealizované návrhy, tentokrát za nimi nezůstává pocit promarněné šance. Současná podoba bývalého obchodního domu v sobě nese paměť několika generací místních a představuje citlivé porozumění jeho dřívějšímu odkazu. Odkazu, který by odvážnější vize mohly nenávratně přepsat.
 Anketa
-Jméno podle slavného umělce
-Jméno Botero je pak jako samotný robot také zvláštní. Jednak odkazuje na slovo „bot“, což je zkrácené označení robota, jednak na kolumbijského umělce Fernanda Botera. Na barcelonské Rambla del Raval se totiž nachází jeho známá bronzová socha kočky.
-Právě tato socha je jedním z místních symbolů a inspirací pro celý projekt. Tvůrci chtěli, aby jejich robot zapadl do charakteru čtvrti a nepůsobil jako anonymní technologické zařízení.
-Botero je humanoidní robot R1 od čínské společnosti Unitree. Měří přibližně 1,2 metru, váží kolem 30 kilogramů a jeho pořizovací cena se pohybuje okolo 10 tisíc eur (cca 245 tisíc korun).
-Fiasko v Barceloně
-Předvést dovednosti nejmodernějších humanoidních robotů se snažili také čínští tvůrci zkraje března na největším mobilním veletrhu na světě MWC 2026. Operátor China Mobile prezentoval v Barceloně koncept robotické restaurace, skončilo to ale naprostým fiaskem.
-Po vyhrazené ploše stylizované do podoby moderní restaurace se čínští roboti pohybovali pomalu, nekoordinovaně a bez zjevného cíle. Z jejich trajektorií nebylo patrné, zda rozvážejí jídlo, hledají zákazníka, nebo jen bloudí. Občas se zastavili, jako kdyby přemýšleli. Jindy změnili směr bez zjevné příčiny.
-V zákulisí mezitím bylo rušno. Čínští technici se dohadovali, rychle ťukali příkazy do notebooků a snažili se roboty na dálku „přesvědčit“, aby dělali to, co mají. Na první pohled bylo patrné, že místo autonomní spolupráce probíhá spíše nouzové dálkové řízení, jak se můžete dozvědět v naší dřívější reportáži.|E|
+Pořad Nepostaveno za využití moderních technologií oživuje příběhy staveb, které z různých důvodů nikdy nevznikly.
+Vrací se k odvážným architektonickým vizím, zapomenutým soutěžím i nerealizovaným projektům, které mohly změnit podobu našich měst a lokalit po celé České republice.
+Díky archivním materiálům a umělé inteligenci pořad ukazuje, jak tato místa zhruba mohla vypadat, kdyby nerealizované návrhy dostaly svou šanci. Pořadem provází Magdaléna Pánková a hlas Aleše Procházky.|E||T|Vytvořte si vánoční zátiší z přírodních materiálů, které najdete na zahradě|D|19.12.2026 08:09|P|Čas spojený s čekáním na Ježíška můžete využít k tvorbě dekorací vonících přírodou. Kombinace zelené, červené a stříbrné krásně vyzní doma i venku na ...|M|Novinky|X|Slavnostně okrášlená zátiší se stanou milou předzvěstí nejštědřejších svátků v roce. Kouzlit se dá s málem, zvlášť po domluvě s přírodou, která inspiruje na mnoho podmanivých způsobů. Když navíc zvolíte rostliny, které jsou s Vánocemi spjaté nebo s nimi harmonicky ladí, ke sváteční pohodě už nic chybět nebude.
+Mezi to nejlepší, co nyní najdete u zahradníka či v květinářství, patří krásnohlávek. Spletitý keřík na sebe upozorňuje stříbrošedou barvou drátovitě tenkých, na první pohled bezlistých výhonků připomínajících malbu, kterou na okně vyčaroval mráz. Na vánoční dekoraci ho povýší sametové mašle v barvě rozpálených františků.
+Červené akcenty sluší také cesmíně, pichlavé nositelce zářivých peckoviček rozvěšených mezi třpytivými listy. V prvních letech můžete tuto jinak poměrně robustní dřevinu pěstovat v květináči na terase nebo za oknem v truhlíku. Mějte přitom na paměti, že neprochází vegetační pauzou, proto potřebuje zalévat i přes zimu. Stejný požadavek mají jehličnany, včetně těch miniaturních, které teď koupíte spolu s rohlíky i v obchodě pro kutily.
+Trochu magie do příjemně uvolněné atmosféry vnesou snítky jmelí, ať už zavěšené ve dveřích, nebo nápaditě naaranžované ve skleněných vánočních koulích. V originální ozdoby hravě proměníte také suroviny nasbírané v zahradě či v lese. Šišky jsou jasnou volbou, ovšem nedostatkem půvabu netrpí ani větvičky stálezelených keřů či bylinek. Dokonce i jindy zatracovaný mech hvězdně zazáří a krásně odpočítá týdny, které zbývají do Vánoc.|E||T|Ve Španělsku je na prodej celá vesnice|D|19.12.2026 08:07|P|Za pouhých 28 500 eur (697 tisíc Kč) je na severu Španělska k mání celá vesnice. Experti to označují za „směšně nízkou cenu“, ale nabídka má háček, a ...|M|Novinky|X|Tím největším je, že osada El Mortorio je opuštěná a její domy polorozbořené. Kdo by tedy projevil o koupi zájem, jeho výdaje by uhrazením kupní ceny zdaleka neskončily.
+Podle realitní kanceláře Aldeas Abandonadas, která se specializuje na prodej opuštěných lokalit, jde o vesnici se 13 starobylými domy a zastavěnou plochou 800 metrů čtverečních. Sedm domů jsou kamenné obytné stavby, zbývajících šest jsou vedlejší budovy.
+Součástí jsou i pozemky o celkové rozloze více než dvou hektarů. Osada leží v západní části autonomní oblasti Asturie a neobydlená je už několik let.
+Podle deníku Bild leží osada v troskách. Pouze dva domy si zachovaly části střechy, ty zbývající jsou zralé na kompletní rekonstrukci.
+Se vende una aldea asturiana entera con 7 casas de piedra en ruinas por 28.500 €: incluye 2 fincas con árboles autóctonos, río y cascada a 800 metros: https://t.co/kPD1s9gKY5
+— ADMTV@S CANTABRIA (@admtvoscoles) December 8, 2026
+Spektakulární vodopád
+Některé místnosti stále připomínají, že tady kdysi žili lidé. Jsou v nich zbytky vestavěných skříní, kamen i dalšího inventáře. Zachovaly se i staré kamenné ploty, které obyvatelé používali k rozdělení pastvin a zahrad.
+Pokud si tedy někdo bude chtít osadu koupit, bude potřebovat nejen dostatek peněz na opravy, ale i spoustu času a řemeslné zručnosti.
+Co vesnici chybí na pohodlí, to částečně vynahrazuje její okolí. Osada leží v zalesněné krajině poseté duby, kaštany a borovicemi. Lákavá pro milovníky přírody je blízkost vody, protože nedaleko protéká řeka.
+Asi 800 metrů od domů se nachází také vodopád, který je v prodejním inzerátu označen jako „spektakulární“.
+Dá se tam dojít jen pěšky
+Dalším z „háčků“ nabídky je fakt, že do osady se lze dostat jen pěšky. I s terénním vozidlem je možné popojet pouze na místo, které je od vesnice vzdálené půl kilometru. Případná obnova cesty by tak opět šla k tíži nabyvatele.
+Nejbližší obydlená lokalita se nachází vzdušnou čarou 1300 metrů a na pobřeží Atlantského oceánu se lze dostat po půlhodinové jízdě autem.
+Prodávající realitní kancelář současně upozorňuje, že možnost obnovy domů bude záviset na místních územních předpisech. Podmínkou je také okamžitá platba, tedy žádná koupě s využitím hypotečního úvěru.
+Pokud jde o napojení na zdroje elektrické energie či zásobování vodou, o tom se nabídka nezmiňuje. I tuto otázku si případný kupec bude muset zodpovědět a vyřešit sám.
+„S potřebnými penězi a pořádnou dávkou odvahy byste zde mohli vytvořit malý ráj,“ poznamenal k nabídce Bild.|E||T|Chmel odolný vůči klimatickým změnám. Bude mít pivo brzy jinou chuť?|D|19.12.2026 08:00|P|Bavorští pěstitelé chmele mají za sebou špatnou sklizeň: rostliny trpěly horkem a suchem. Řešením by mohly být odrůdy odolnější vůči klimatickým změná...|M|ČT|X|Bavorští pěstitelé chmele mají za sebou špatnou sklizeň: rostliny trpěly horkem a suchem. Řešením by mohly být odrůdy odolnější vůči klimatickým změnám. Říká se však, že z hlediska chuti nejsou příliš oblíbené. Je to ale skutečně pravda?
+Oblast Hallertau, která se nachází severně od Mnichova, je největší souvislou chmelařskou oblastí na světě. Největší pěstitel chmele v Německu, který zde působí, nedávno oznámil, že ukončuje činnost, informoval server BR24.
+Vedle ekonomických problémů označil zemědělec za jeden z hlavních důvodů svého rozhodnutí také klimatickou změnu. Vysvětlil, že tři horká léta během pouhých pěti let jeho úrodu vážně poškodila a vedla ke špatným sklizním. Pokusy o pěstování nových odrůd odolných vůči klimatickým změnám nebyly úspěšné – nikoli kvůli problémům s jejich pěstováním, ale proto, že o ně kvůli jejich chuťovým vlastnostem nebyl na trhu zájem.
+Nové odrůdy lépe snášejí horko a sucho
+Právě tyto nové odrůdy by přitom mohly být pro budoucnost pěstování chmele zásadní. Horko a sucho totiž snášejí lépe než mnohé tradiční odrůdy. Bude tedy pivo v budoucnu skutečně chutnat jinak?
+Odpovědi zná Walter König, který je ředitelem Výzkumného centra pro chmel v Hüllu v oblasti Hallertau a zároveň Bavorského svazu pivovarů. Ve výzkumném centru se vyvíjejí nové odrůdy chmele. Jejich kořeny sahají hlouběji, takže mohou v období sucha čerpat vodu z hlubších vrstev půdy. Mají také příznivější poměr chmelových hlávek k listům, výhonkům a stonkům. To přináší dvě výhody: rostliny poskytují vyšší výnosy a ztrácejí méně vody odpařováním přes listy.
+Dřívější šlechtění nových odrůd podnítila vlna „řemeslných piv“
+Skutečnost, že nově vyšlechtěný chmel může chutnat jinak než tradiční odrůdy, nemusí nutně souviset s jeho odolností vůči klimatickým změnám. König to přičítá především vlně „řemeslných piv“, která se objevila kolem roku 2000.
+Tehdy byla poptávka po šlechtění chmele s tóny „citrusů, mučenky, květin, pepře nebo koření“. Tyto vlastnosti však neodpovídaly tradičním, zavedeným bavorským pivním recepturám. „Když sládci používají nové odrůdy chmele, snaží se samozřejmě navzdory všem výhodám, které mohou při pěstování přinášet, zachovat nezměněnou chuť piva,“ říká König.
+Na trhu se však v posledních letech mnohé změnilo. „Nyní máme odrůdy chmele, které velmi věrně napodobují klasický aromatický profil starých odrůd,“ říká ředitel Výzkumného centra pro chmel. Jak u aromatických odrůd, tak u hořkých odrůd, které pivu dodávají základní hořkost, tak existují alternativy s „klasickým aromatickým profilem“ a zároveň příznivými pěstitelskými vlastnostmi, například vyšší odolností vůči škůdcům, horku a suchu způsobeným klimatickou změnou.
+Stále více pěstitelů chmele přechází na nové odrůdy
+Potvrzuje to i pěstitel chmele Christoph Lechner. V oblasti Hallertau pěstoval jak odrůdy používané pro řemeslná piva, o které už není tak vysoká poptávka, tak novější, nedávno vyšlechtěné odrůdy. Před dvěma lety však musel první zkušební výsadbu těchto nových odrůd zlikvidovat kvůli nedostatečnému zájmu. Zdá se, že pivovary zatím necítily skutečný tlak na změnu.
+Situace se však mění. Vzhledem ke klimatické změně se stále více pěstitelů chmele spoléhá na nejnovější odrůdy. To je výhodné i pro pivovary, říká Lechner, protože nové odrůdy mají stabilnější obsah látek důležitých pro výrobu piva. Díky tomu lze lépe předvídat výnosy.
+Plocha osázená novými odrůdami chmele se pomalu zvětšuje
+Když sládci mění recepturu, dělají to vždy postupně, vysvětluje König, který působí také jako ředitel Bavorského svazu pivovarů. Ačkoli je to pracné, „mnoho sládků je dnes ochotnějších k takovým změnám než před čtyřmi nebo pěti lety“, říká König.
+Plocha osázená novými odrůdami se rovněž zvětšuje, zatím však jen pomalu. Jedním z důvodů jsou dlouhodobé dodavatelské smlouvy, které mnoho pěstitelů chmele a pivovarů zavazují k dosavadním odrůdám.
+Pivo se vždy měnilo
+Walter König z Výzkumného centra pro chmel v Hüllu však neočekává, že by se chuť piva v důsledku těchto změn postupně proměňovala. Ani v minulosti totiž pivo nezůstávalo zcela stejné. Podle Königa se bavorská piva v průběhu desetiletí měnila především v důsledku proměňujících se preferencí spotřebitelů.
+Bavorská piva jsou tak dnes celkově „lehčí“, mají světlejší barvu a „snáze se pijí“ než před několika desetiletími. Klimatická změna tedy pravděpodobně v budoucnu ovlivní druhy chmele používané při výrobě našeho piva. Díky modernímu šlechtění rostlin a pivovarskému umění však tento rozdíl při pití pravděpodobně vůbec nepoznáme.
+Článek napsal Simon Plentinger (BR), poprvé byl publikován 18. prosince 2026 v 05:02 (SEČ).
+Tento článek byl přeložen za pomoci umělé inteligence.|E||T|Trefa Miroslava Kalouska: Kdo může za drahé hypotéky|D|19.12.2026 08:00|P|Vláda obviňuje Českou národní banku, že vysokou sazbou zdražuje hypotéky. Opak je pravdou. Ceny hypoték neurčuje sazba národní banky, ale odhad inflac...|M|Novinky|X|Vysokou sazbou národní banka inflaci brzdí. Kdyby to nedělala, byly by hypotéky ještě dražší.
+Příští rok si vláda na svůj obří deficit a refinancování starých dluhů bude muset půjčit devět set miliard korun. To je dvakrát víc, než si lidé půjčí na hypotéky a jejich refinancování.
+Může-li komerční banka půjčit státu bez práce a bez rizika za pět procent, proč by lidem na hypotéky s jejich rizikem a pracností měla půjčovat levněji?
+Kdo tedy hledá viníka drahých hypoték, měl by vědět, že národní banka jejich ceny tlačí dolů, zatímco vláda svojí zadlužovací politikou jejich ceny povzbuzuje a tlačí nahoru.
+Miroslav Kalousek je bývalý poslanec (KDU-ČSL a TOP 09) a exministr financí. Poslancem byl nepřetržitě až do roku 2021, kdy fakticky ukončil politickou kariéru.
+Trefy jsou stručné video komentáře vybraných osobností k aktuálnímu dění doma i ve světě. Zaberou zhruba minutu času a najdete je také na našich sociálních sítích.|E||T|Balíky házela z dodávky na zem. Záběry kurýrky v Kladně šokovaly internet|D|19.12.2026 07:51|P|S neobyčejnou hrubostí si počínala kurýrka v Kladně. Ta během úterního dopoledne začala nevybíravě házet přímo na zem z dodávky balíčky. Řada dotčenýc...|M|Novinky|X|Počínání pracovnice na náměstí Jana Masaryka natočila z okna místní obyvatelka.
+„Její chování považuji za naprosto nepřijatelné a neprofesionální. Naštěstí mezi těmito zásilkami nebyl můj vlastní balíček, protože ten má právě zpoždění a stále na něj čekám. Upřímně jsem ale po tom, co jsem viděla, začala přemýšlet, jak se zachází i s ostatními zásilkami,“ popsala Novinkám svědkyně.
+Řadění s balíčky na videu nyní koluje na sociálních sítích a ženino chování vyvolává v lidech bouřlivé reakce. „Tak to je bomba! Takhle se zachází s balíky. Hnus. Toho člověka bych okamžitě vyhodil!“ uvedl jeden z komentujících.
+„Nechce se mi tomu věřit, vždyť by to šlo i k úhradě řidiče, podobně jsem se s takovým chováním ještě nesetkala není mi jasné, proč to hází,“ přidala se další žena v komentářích.
+Výtečnice tak dostala výpověď a její dodavatelská firma GLS musela vydat vyjádření: „Moc nás mrzí, co se stalo. Šlo o selhání jednoho člověka, které nedokážeme pochopit ani omluvit a které vůbec neodpovídá tomu, jak chceme fungovat. Kurýrka pracovala pro naši partnerskou firmu a spolupráci s ní jsme hned ukončili.“|E||T|Vláda tlačí zákony přes poslance a bez připomínek. Dvakrát častěji než za Fialy|D|19.12.2026 07:44|P|Za první rok podali koaliční poslanci 27 návrhů zákonů, pod patnáct z nich se podepsal někdo z členů vlády. Kabinet naopak zaostává v počtu vládních n...|M|Novinky|X|Podle ústavního právníka z Univerzity Karlovy Ondřeje Preusse je postup vlády špatný. „Může to vést k tomu, že se v zákoně přehlédne nějaká klíčová věc,“ řekl Novinkám.
+Ministr spravedlnosti a předseda Legislativní rady vlády Jeroným Tejc (za ANO) se s experty shoduje, že poslanecké návrhy by neměly systematicky nahrazovat standardní proces.
+„Jejich vyšší počet na začátku volebního období však není ničím neobvyklým, protože každá nová vláda se přirozeně snaží co nejrychleji naplňovat programové priority,“ uvedl pro Novinky.
+Když zákon navrhne ministr standardní cestou, než ho projedná vláda, prochází připomínkovým řízením. To dává příležitost dalším resortům a dotčeným organizacím se k záměru vyjádřit a upozornit na případné nedostatky. Zákony posuzuje také Legislativní rada.
+Na návrh předložený poslancem se připomínkování nevztahuje. Pouze projde vládou, parlamentními výbory a schvalováním ve Sněmovně, v Senátu a u prezidenta.
+Změny ve stavebnictví i zákaz mobilů
+Ve srovnání s vládou Petra Fialy (ODS) jsou poslanecké návrhy koaličních zákonodárců častější. Za první rok minulé vlády jich vládní poslanci předložili třináct, tedy polovinu oproti současným 27. Navíc tehdy šest z nich podepsali i poslanci tehdejší opozice, což se za poslední rok stalo jen jednou.
+S novým Babišovým kabinetem naopak ubylo vládních návrhů. Z 96 za první Fialův rok na 65 nyní. V obou případech okolo čtyřicítky z nich byly transpozice evropských předpisů.
+Pod sedm poslaneckých návrhů se podepsal přímo premiér Andrej Babiš (ANO). Nejčastěji šlo o změnu trestního zákoníku, třeba zvýšení postihů za trestání zvířat. Zákony podávali jako poslanci i další členové vlády.
+„Je třeba rozlišovat mezi rozsáhlými systémovými reformami a dílčími změnami, které jsou především otázkou politického a hodnotového rozhodnutí,“ bránil část poslaneckých návrhů Tejc. Širší diskuze podle něj nebyla nutná třeba v případě znovuzavedení trestnosti neplacení výživného.
+Jako poslanecký návrh ale do Sněmovny zamířila také novela stavebního zákona, zrušení zákona o státní službě, zákaz mobilů ve školách nebo rozšíření pravomocí policie.
+Místo odborné debaty politický střet
+Právě zásadnější poslanecké změny jsou podle právníka Preusse problém. „Je to neblahá praxe, která se projevovala už v minulosti, ale ne v takové míře. Chápu, že je to zdůvodňováno tlakem na čas, ale zejména pokud se tak řeší klíčové reformy, může to být kontraproduktivní,“ řekl.
+„Může to vést k tomu, že byť je návrh připraven na ministerstvu nebo externími odborníky, nedostatečně zohlední kontext, může se prostě dotknout něčeho v oblasti, kam ani nesměřuje,“ vysvětlil Preuss. Dá se proto očekávat, že bude častěji potřeba zákony opravovat.
+Podle právníka a člena Legislativní rady vlády Bohumila Havla je navíc smyslem připomínkového řízení i to, aby zákony byly apolitické.
+„Pokud vládní legislativa proces obchází poslaneckou iniciativou členů kabinetu, přesouvá se odborná diskuse na plénum Sněmovny, tedy do politiky. To nelze považovat za vhodný model tvorby zákonů,“ popsal.
+Pokud vláda považuje připomínkové řízení za příliš složité a zdlouhavé, měla by jeho fungování změnit a ne ho obcházet, míní Preuss.|E||T|Trumpova administrativa schválila dodávku zbraní Izraeli v hodnotě miliard dolarů|D|19.12.2026 07:37|P|Administrativa amerického prezidenta Donalda Trumpa schválila dodávky zbraní za několik miliard dolarů Izraeli. V sobotu to napsaly agentura AFP a den...|M|ČT|X|Administrativa amerického prezidenta Donalda Trumpa schválila dodávky zbraní za několik miliard dolarů Izraeli. V sobotu to napsaly agentura AFP a deník The New York Times (NYT), podle kterého jsou součástí dodávek letecké pumy či rakety k protivzdušné obraně. Krok přichází krátce před jednáním mezi Trumpem a novým izraelským premiérem Gadim Eisenkotem.
+Americké ministerstvo zahraničí informovalo, že Kongresu notifikovalo dodávky zbraní čtyřem zemím celkem za 7,75 miliardy dolarů (178 miliard korun). Podle deníku The New York Times dodávky Izraeli činí zhruba sedm miliard dolarů, agentura AFP uvádí o jednu miliardu dolarů méně.
+Dodávky zahrnují na čtyřicet tisíc leteckých pum o hmotnosti dva tisíce liber, bojové hlavice, které se používají proti bunkrům, a přesně naváděnou munici pro letadla, píše NYT. Izrael by měl dostat i munici pro své protivzdušné systémy zhruba za jednu miliardu dolarů.
+Administrativa podle médií fakticky obešla Kongres, když zaslala notifikaci krátce před Vánocemi, kdy zákonodárci nezasedají, a je pro ně tak výrazně obtížnější vznést námitky proti prodeji v patnáctidenní lhůtě, se kterou počítají zákony.
+Za předchozí izraelské vlády premiéra Benjamina Netanjahua sílily výhrady kongresmanů vůči dodávkám zbraní Izraeli kvůli válce v Pásmu Gazy. Trump se má v úterý sejít s Eisenkotem, který Netanjahua vystřídal u moci na začátku prosince.
+Krok Trumpovy administrativy kritizovala například demokratická senátorka Jeanne Shaheenová, podle které měl Washington s povolením dodávek počkat, až se ukáže, jak se nová vláda zachová vůči Palestincům či ohledně konfliktů v regionu.|E||T|Prodat lze také podíl na domě. Cenu ovlivní i ten, kdo v něm bydlí|D|19.12.2026 07:30|P|Bývá to častý problém například při dědických řízeních. Nemovitost má po jeho skončení více vlastníků, kteří se mezi sebou neshodnou. Jednotliví majit...|M|Novinky|X|„Vždy je nejdůležitější se pokusit nejprve domluvit se spoluvlastníkem,“ uvedl pro Novinky Patrik Kirov, jednatel společnosti Fair Share, která podíly od lidí vykupuje. Až ve chvíli, kdy se shodu nedaří nalézt, by měli lidé zjišťovat další možnosti.
+V Česku se loni podle dat firmy Narovnáno, která se výkupem podílů také zabývá, prodalo 29 tisíc nemovitostních podílů. Zmíněný Fair Share odhaduje, že podíly tvoří zhruba tři procenta realitních inzerátů.
+Častou cestou ke spoluvlastnictví je zmíněné dědictví, kdy například dům po rodičích připadne více sourozencům. Podíly také vznikají při společné koupi nebo darem, případně při vypořádání majetku po rozvodu.
+Prodej bez souhlasu ostatních
+Vlastní podíl lze zpravidla prodat bez souhlasu ostatních. Když například dům po jediném majiteli zdědí více lidí, mají ostatní spoluvlastníci při prodeji jednoho z podílů až na výjimky předkupní právo. Trvá šest měsíců od vzniku spoluvlastnictví.
+Kirov doporučuje, aby lidé získali nabídky více společností a vzájemně je porovnali. Důvěryhodnost společnosti posiluje také využívání úschovy peněz u advokáta či notáře.
+„Hlídal bych i to, aby se cena v průběhu neměnila, protože to ve mně vzbuzuje nedůvěru. Případná změna ceny by měla být odůvodněná,“ prohlásil. K úpravě mohou vést například nové informace o stavu budovy.
+Firmy si od majitele nejdřív zjišťují adresu, velikost podílu a stav domu. Do ceny se promítá i to, kdo v domě bydlí a jak těžké bude dohodnout se s ostatními vlastníky. Podle Kirova bývá nabídka výkupce o 30 až 50 procent nižší než částka, která by majiteli podílu připadla při společném prodeji celé nemovitosti.
+Přes realitního makléře
+Alternativou k uvedenému postupu je klasická cesta prodeje skrze realitního makléře. Ten pomůže určit nabídkovou cenu a připraví inzerci. Následně po dohodě s tím, kdo v domě bydlí, může provádět prohlídky.
+Také v tomto případě ale lidé musejí počítat s tím, že kupci nebudou ochotni za podíl zaplatit stejnou sumu jako za celou nemovitost. Konkrétní výše slevy se odvíjí například od toho, zda kupec bude moci nemovitost užívat. Nebo od toho, jak jednoduché je domluvit se na budoucím vypořádání s ostatními vlastníky.
+„Je třeba počítat s tím, že prodej podílu bývá obchodně složitější než prodej celé nemovitosti,“ uvedl realitní makléř Jindřich Svačina z kanceláře RE/MAX Atrium.
+Zájemců o koupi nemovitostních podílů je standardně méně než těch shánějících celou nemovitost. A Kirov očekává, že v nejbližší době ubude i těch, kteří obchodování s podíly berou jako podnikání. Spojuje to i s tím, že obchodníci už nemohou tak snadno získat údaje o vlastnících z katastru.|E||T|Trump hrozí stažením amerických vojsk z Jižní Koreje|D|19.12.2026 07:29|P|Americký prezident Donald Trump prohlásil, že stáhne americké vojáky z Korejského poloostrova, pokud se Jižní Korea nezačne podílet na nákladech spoje...|M|Novinky|X|Trump své plány představil při páteční schůzce s jihokorejským prezidentem I Če-mjongem v letovisku Mar-a-Lago. Vyjádřil přitom nespokojenost s tím, že Spojené státy nesou náklady na udržování 28 500 amerických vojáků rozmístěných v Jižní Koreji.
+„Je to velmi obtížné, protože jim poskytujeme vojenskou ochranu v podstatě zadarmo,“ řekl Trump podle The New York Post. „Nemůžeme obchodovat se zemí, která má obchodní deficit, a zároveň se starat o její armádu.“
+„Měli bychom dostávat zaplaceno“
+„Pracujeme ale na nějaké dohodě, díky níž naši vojáci v zemi zůstanou a všichni budou spokojeni,“ poznamenal Trump. Dodal, že není spravedlivé, že Spojené státy za jejich rozmístění v Jižní Koreji „nedostávají vůbec nic“.
+„Měli bychom za to dostávat zaplaceno,“ prohlásil. „Doufám, že se nám podaří najít nějakou dohodu. Pokud se to nepodaří, budeme muset odejít.“
+Prezident I Če-mjong uvedl, že jeho země pracuje na zvýšení výdajů na obranu.
+„Rád bych znovu zdůraznil, že Korejská republika je odhodlána posilovat vlastní obranyschopnost. Věřím, že o této otázce budeme dnes moci podrobněji jednat,“ řekl.
+Američtí vojáci jsou na Korejském poloostrově rozmístěni od korejské války. Podle agentury AP je nyní v Jižní Koreji 28 500 amerických vojáků.
+Setkání s Kimem
+Trump v pátek dále uvedl, že očekává, že se někdy v příštím roce setká se severokorejským vůdcem Kim Čong-unem. Kim v listopadu nereagoval na Trumpovo pozvání k setkání, které mu americký prezident nabídl během své návštěvy Asie.
+„Mám s Kim Čong-unem velmi dobré vztahy, a to je velmi dobře. Je to něco velmi pozitivního. Předpokládám, že se někdy příští rok uskuteční schůzka mezi mnou a Kim Čong-unem,“ řekl v pátek Trump.|E||T|Girona si opomíjení nezaslouží. Město filmařských kuriozit návštěvníky okouzlí|D|19.12.2026 07:10|P|Putovat za místy, kde se točily slavné filmy, je trendy. Ale trochu se zapomíná na to, jak dalekou cestu za posledních sto let urazil filmový průmysl....|M|Novinky|X|V roce 2025 dorazila do českých domácností díky Netflixu španělská minisérie Město stínů. Děj se odehrává v Barceloně a pro milovníky tohoto města je tak díky napínavému seriálu možné vidět zblízka detaily některých unikátních staveb a podívat se i do míst, kam běžný turista nemá šanci proniknout.
+Zločiny se odehrávají prakticky ve všech ikonických památkách navržených Gaudím pro bohatého průmyslníka Eusebia Güella. Před očima vám tak na obrazovce běží Casa Milà, Palau Güell i park Güell nebo krypta kostela v dělnické kolonii postavená pro zmíněného mecenáše. I ten, kdo už v Barceloně byl, si tak památky vychutná zblízka, navíc s mrazením v zádech.
+Slavní předchůdci
+Pouhých čtyřicet minut vlakem severně od Barcelony leží krásné stotisícové město Girona. Možná jste o něm už slyšeli, anebo o něm naopak vůbec nic netušíte. Napovím vám, je to v oblasti Costa Brava. Tohle divoké pobřeží, kam ročně směřují desetitisíce turistů, svým názvem zastiňuje slávu Girony. Což je trochu škoda, protože má co nabídnout, a to nejen milovníkům filmu. I když pro ně má připravenou skutečnou lahůdku. Ale popořádku.
+Na Gironu byste si měli vyhradit dostatek času. Kdybyste ji totiž jenom proběhli, vystoupali po schodech ke gotické katedrále, kde se točil jeden z mnoha záběrů Hry o trůny, a rychle se vyfotili před červeně natřeným mostem navrženým Gustavem Eiffelem, vězte, že ve vzpomínkách vám zůstane jen cosi jako hvězdný prach po létavici. Nevěděli byste nic o lidech, kteří městu vdechli filmovou duši.
+Girona skrývá mnoho pokladů a jedním z nich je Muzeum filmu, Museo del Cinema. Kdybych tady žila, určitě bych se stala „amiga“ tohoto muzea, protože za pouhých 20 euro (zhruba 490 korun) na rok bych mohla chodit na všechny výstavy o filmu, na oslavy filmových narozenin a výročí a také na speciální kurzy a přednášky. A ještě bych si až do konce života mohla prohlížet sbírkové exempláře, kterých je tu shromážděno na desetitisíce.
+Bonviván s šedivou hřívou
+Dívám se na fotografii Tomàse Mallola, jehož sbírka se stala v roce 1998 základem tohoto muzea. Tenhle fešák se dožil 89 let. Celý život sháněl a třídil všechno, co mělo něco společného se španělským, katalánským a francouzským filmem. Během třiceti let, kdy sbírka vznikala, navštěvoval trhy v Katalánsku, Španělsku a Francii a navazoval četné osobní kontakty s antikváři specializujícími se na film a fotografii. Ti mu pak vždycky dali vědět, když měli na prodej nějaký předmět související s raným filmem.
+On sám točil amatérské dokumenty, byl mnohokrát oceněn, a kromě práce fotografa shromažďoval vše, co souvisí s tím, jak se dělal a dělá film. Jeho sbírky pak rozšířili další nadšenci, takže dnes tu najdete kinematografické přístroje z celého světa. A v kině, které nese jméno slavného francouzského filmového kritika a tvůrce Françoise Truffauta, se můžete podívat na unikátní snímky natočené v první polovině 20. století.
+Hrátky s fantazií
+Do muzea chodí mnoho dětí, které ani tak neobdivují novodobé výdobytky techniky, ale předměty a zařízení, jež promítaly obrazy v době před vznikem kinematografie. Je tu 134 předmětů souvisejících s divadlem čínských stínů a 2883 kusů týkajících se kouzelné lucerny, nejoblíbenější vizuální podívané před vynálezem filmu.
+Objevíte tu i přístroje a rytiny související se zachycováním reality pomocí kamery obskury a jejich promítáním prostřednictvím optických skříněk. Všechno se odehrává jen a jen ve vaší fantazii. Můžete pomocí rukou vytvářet stínové postavy a točit kouzelnou lucernou. A přitom se třeba i trochu bát, ale tak příjemně, ne jako ve Městě stínů, kde vám krev tuhne v žilách.
+V roce 2008 zařadilo Muzeum filmu do svých archivů významnou fotografickou sbírku věnovanou Vicençem Arroyem. Ta čítá přes 22 tisíc kusů především fotografií filmových herců a hereček od 20. let 20. století až po současnost. Nechybí snímky všech velkých hvězd filmového plátna, na které si pan Arroyo musel počkat někde v hotelu nebo jim osobně napsat.
+Často za nimi jezdil na filmové festivaly do Bilbaa a San Sebastiánu. Originální je podpis na fotografii Evy Garnerové v indickém sárí, který pochází z jejího indického pasu.
+Mně se jen tak nepoštěstí, aby po mně někdo chtěl foto s mým podpisem. Jednak nejsem filmová hvězda a za druhé, svět se smrsknul na občanky s vodoznakem a fotografií, kterou většina z nás nikde nechce vystavovat. Ale na fotky filmových hvězd s jejich věnováním se určitě jděte v Gironě podívat. Je to svět bez digitálního klamu.|E||T|OSN zřejmě od ledna povede prozatímní generální tajemník|D|19.12.2026 07:07|P|Členové Rady bezpečnosti OSN se podle diplomatických zdrojů shodují na dočasném řešení. Mandát Antónia Guterrese vyprší na konci prosince, jeho nástup...|M|SZ|X|V Radě bezpečnosti je shoda na tom, že OSN povede od ledna překlenovací generální tajemník s mandátem omezeným na několik měsíců. Píše to v sobotu agentura AP s odkazem na své zdroje. Jednání o tom se uskuteční v pondělí, řekl velvyslanec Panamy Eloy Alfaro de Alba.
+Mandát současného generálního tajemníka Antónia Guterrese končí 31. prosince a mezi členy Rady bezpečnosti OSN zatím není shoda na jméně jeho nástupce, který by měl plný pětiletý mandát. Podle diplomatů tak nyní panuje mezi členy Rady bezpečnosti shoda na tom, že OSN povede na několik měsíců generální tajemník s překlenovacím mandátem.
+Podle zdrojů agentur AP a Reuters je na stole jméno guyanské diplomatky Catherine Pollardové, která už mnoho let působí v strukturách OSN. V současnosti mimo jiné vede oddělení, které zajišťuje personální obsazení, finanční plánování a přípravu rozpočtu OSN. Podle neformálních pravidel by měl post generálního tajemníka připadnout v novém období představiteli Latinské Ameriky.
+Podle panamského velvyslance Alfara de Alby by prozatímní generální tajemník mohl mít dvouměsíční překlenovací mandát, který by bylo možné prodloužit. Velvyslanci o víkendu projednají záležitost se svými zeměmi a v pondělí o věci budou znovu jednat.
+Podle agentury Reuters se nikdy nestalo, že by mandát generální tajemníka OSN vypršel bez zvolení jeho nástupce. Charta OSN navíc mlčí o tom, jak se v takové situaci zachovat.
+Charta OSN stanoví, že Valné shromáždění OSN volí generálního tajemníka na doporučení RB OSN. Klíčovou roli ve volbě tak mají stálí členové rady - tedy USA, Rusko, Čína, Británie a Francie. Tyto země mohou doporučení určitého kandidáta vetovat. K tomu, aby byl kandidát doporučen Valnému shromáždění, potřebuje v Radě bezpečnosti nejméně devět z 15 hlasů a žádné veto.|E||T|Řidič ještěrky z Tachovska byl obviněn za smrt kolegyně. V hale ji přejel při couvání|D|19.12.2026 07:03|P|Soudní dohru bude mít zřejmě tragická dopravní nehoda v Plané na Tachovsku z letošního léta, při které přišla o život devětačtyřicetiletá žena. Ta zem...|M|Novinky|X|K události došlo 10. července po šesté hodině ranní. Podle obvinění řidič ještěrky přehlédl kolegyni při couvání. Žena po střetu utrpěla mnohačetná zranění včetně amputace ruky.
+„Pacientce jsme už nedokázali pomoci. Měla poranění neslučitelná se životem. Lékařka už bohužel jen konstatovala smrt,“ uvedla Karolina Korčíková z krajské záchranky.
+Policisté u řidiče provedli dechovou zkoušku na alkohol s negativním výsledkem.
+Pokud ho soud uzná vinným, hrozí mu až šest let vězení.|E||T|Žena v pozadí Putinovy války. Kreml chce ohnout pravidla, aby ji neztratil|D|19.12.2026 06:00|P|Elvira Nabiullinová pomohla ruské ekonomice přežít pět let války. Zároveň se ale dostává do stále většího střetu s těmi, kteří chtějí, aby centrální b...|M|SZ|X|Třikrát a dost. Takové rčení by mělo platit u předsedkyně ruské centrální banky Elviry Nabiullinové, která by měla v létě kvůli zákonem stanovenému omezení počtu funkčních období skončit.
+Jenže žena, která tahá za nitky ruské ekonomiky, se podle některých zdrojů těší velké oblibě u ruského prezidenta Vladimira Putina. A to natolik, že by ve funkci končit nemusela.
+Nasvědčuje tomu i jeho prohlášení během výroční tiskové konference, že je připraven její mandát prodloužit. Dosavadní pravidla by tak režim musel změnit právě kvůli ní.
+Zda k tomu opravdu dojde a jaké jsou důvody tohoto rozhodnutí, nicméně zůstává předmětem spekulací.
+Zčásti může jít o touhu po kontinuitě. Jeden ze zdrojů agentury Reuters popsal, že její odchod by byl na pozadí pokračující války proti Ukrajině „mimořádně riskantní“. Návrh novely, která by jí umožnila pokračovat i ve čtvrtém funkčním období, měly společně připravit centrální banka a Kreml. Konečné rozhodnutí má učinit Putin.
+Navzdory rozšířeným předpovědím se ruská ekonomika po zahájení plnohodnotné invaze na Ukrajinu a zavedení tvrdých západních sankcí nezhroutila. Jedním z důvodů je podle řady ekonomů právě práce Nabiullinové a jejího týmu. Dokumentarista Alexandr Uržanov ji popisuje jako „ženu, která má v Rusku největší moc a zároveň se drží v ústraní“.
+Úspěšné balancování nad propastí
+Její pozice v ruském systému přitom není úplně jednoduchá. Centrální banka se snaží držet inflaci pod kontrolou a bránit přehřátí ekonomiky, zatímco část ruské politické elity požaduje levnější úvěry a rychlejší růst výroby.
+Zejména zbrojní průmysl a další odvětví napojená na státní zakázky tlačí na uvolnění měnové politiky. Nabiullinová se však dlouhodobě brání tomu, aby se centrální banka podřídila krátkodobým potřebám Kremlu.
+Přestože je součástí Putinova mocenského aparátu, její úřad si zachovává větší míru nezávislosti než většina ostatních státních institucí. Právě to je podle analytiků jedním z důvodů, proč se prezidentovi její setrvání ve funkci vyplácí.
+Jenže tato nezávislost je v posledních letech stále obtížnější. Vysoké vojenské výdaje sice pomohly nastartovat hospodářský růst, zároveň ale přispěly k přehřívání ekonomiky, nedostatku pracovníků a rostoucí inflaci. Centrální banka proto držela úrokové sazby na vysoké úrovni, což vyvolávalo stále hlasitější kritiku ze strany podnikatelů i politiků.
+Nabiullinová se tak ocitla mezi dvěma protichůdnými požadavky. Na jedné straně stojí Kreml, který potřebuje peníze na pokračování války, na druhé centrální banka, která se snaží zabránit tomu, aby se ekonomika kvůli válečným výdajům vymkla kontrole.
+Rozhovor o potížích Ruska
+Navzdory velkým potížím ruský režim zkolabovat nemusí. Alespoň podle Paula Chaistyho, který působí na Oxfordské univerzitě. Má za to, že ruské protizápadní postoje souvisí hlavně s jakousi národní hrdostí.
+„Zatímco životní úroveň v Rusku kvůli sankcím klesla, podmínky by pravděpodobně byly mnohem horší, nebýt jejích prozíravých rozhodnutí. Myslím, že je fér říci, že píše návod, jak reagovat na tlak vnějších sankcí,“ popsal pro server Business Insider Daniel McDowell, profesor na Syrakuské univerzitě, který se specializuje na mezinárodní politickou ekonomii.
+Napětí kolem jejího dalšího působení ve funkci se naplno ukázalo už letos v červnu. Nabiullinová tehdy na téměř dva týdny zmizela z veřejného prostoru. Vynechala mimo jiné Petrohradské ekonomické fórum i schůzku s Putinem. Centrální banka její nepřítomnost vysvětlovala nemocí. Absence ale přesto vyvolala spekulace o možném odchodu.
+Na rozdíl od většiny vysokých úředníků válku nikdy veřejně nepodpořila, přesto udržuje jeden z jejích hlavních pilířů nad vodou. Server Politico ji tak pro rok 2024 dosadil na vrchol žebříčku kategorie narušitelů, tedy lidí se schopností posunout věci v Evropě špatným směrem.
+Dlouhodobé vazby s Putinem
+Její současné postavení je výsledkem více než desetileté práce v čele ruské centrální banky. Když ji Putin do funkce v roce 2013 jmenoval, měla už za sebou několik důležitých postů v ruských ekonomických strukturách, ostatně po boku prezidenta už stála jako jeho poradkyně nebo ministryně. Mezinárodní renomé si ale vybudovala až v následujících letech.
+Nabiullinová postupně zastávala funkce v ruské vládě, mimo jiné byla ministryní hospodářského rozvoje a později také Putinovou ekonomickou poradkyní. V čele centrální banky se pustila do rozsáhlého čištění bankovního sektoru. Zavírala problematické banky a snažila se posílit důvěru ve finanční systém. Ne vždy šlo o populární kroky.
+V roce 2014, po ruské anexi Krymu a zavedení prvních západních sankcí, například výrazně zvýšila úrokové sazby, aby zastavila propad rublu a rostoucí inflaci.
+Právě schopnost přijímat i nepříjemná rozhodnutí jí vynesla uznání zahraničních ekonomů. V roce 2015 ji časopis Euromoney vyhlásil nejlepší guvernérkou centrální banky roku, o dva roky později stejné ocenění získala od magazínu The Banker.
+Ještě větší zkouška ale přišla o několik let později. Plnohodnotná invaze na Ukrajinu postavila ruskou ekonomiku před situaci, na kterou se ani Nabiullinová nemohla plně připravit. Západní země zmrazily značnou část ruských devizových rezerv, odřízly tamní banky od některých mezinárodních finančních služeb a rubl se ocitl pod silným tlakem.
+Podle agentury Bloomberg měla Nabiullinová krátce po začátku invaze dokonce nabídnout Putinovi rezignaci. Prezident ji ale údajně odmítl přijmout.
+Samotná ekonomka se k těmto zprávám veřejně nevyjádřila. Podle lidí z jejího okolí, s nimiž hovořila Meduza, nicméně hned první den války svému týmu řekla, že jeho úkolem je „zachránit všechny“ a zajistit, aby lidé utrpěli co nejmenší ztráty.
+Z funkce nakonec neodešla a pustila se do stabilizace finančního systému. Centrální banka prudce zvýšila úrokové sazby, zavedla omezení pohybu kapitálu a přijala další mimořádná opatření. Ruské hospodářství se postupně přizpůsobilo novým podmínkám a navzdory předpovědím o jeho rychlém zhroucení pokračovalo v růstu.
+S každým dalším rokem vedení války je tento úkol složitější. Putin nenaznačuje, že by se chystal invazi v dohledné době ukončit, a ruská ekonomika tak bude pod tlakem i nadále.
+Případná změna v čele centrální banky by měla zásadní dopady, jelikož Nabiullinová rozhoduje o klíčových nástrojích měnové politiky, od nastavování úrokových sazeb přes boj s inflací až po dohled nad bankovním sektorem.
+V mnoha zemích, včetně Spojených států nebo členských států Evropské unie, jsou jednotlivé oblasti hospodářské politiky rozdělené mezi více institucí. V Rusku má ovšem centrální banka v těchto otázkách mimořádně silné postavení a Nabiullinová tak patří k nejvlivnějším lidem, kteří určují, jak se země s ekonomickými dopady války vypořádá.|E||T|Americké úřady nesmí používat Guantánamo pro zadržování migrantů, rozhodl soud|D|19.12.2026 04:12|P|Americké federální úřady nesmí používat vojenskou základnu v kubánském Guantánamu pro zadržování migrantů, které chtějí vyhostit. Podle agentur AFP a ...|M|ČT|X|Americké federální úřady nesmí používat vojenskou základnu v kubánském Guantánamu pro zadržování migrantů, které chtějí vyhostit. Podle agentur AFP a AP o tom rozhodl v pátek federální soud. Podle něj americké zákony totiž umožňují zřizování center pro vyhoštění migrantů jen na americkém území a v některých dalších místech, mezi které Guantánamo nepatří.
+V loňském roce americký prezident Donald Trump oznámil, že americké federální agentury a úřady budou smět používat Guantánamo pro umístění migrantů, které chtějí vyhostit. Podle údajů z kontroly Kongresu bylo na základnu na kubánském území od loňského ledna umístěno skoro 900 migrantů. Většina z nich pak byla deportovaná. Trump chtěl nechat umístit na základnu až 30 tisíc migrantů.
+Na soud se obrátili dva občané Nikaraguy, kteří byli přemístěni na základnu poté, co dostali rozhodnutí o vyhoštění. Soud v pátek rozhodl, že americké federální úřady mohou zřizovat deportační tábory jen „na kontinentálním území Spojených států, Aljašce, Havaji a některých dalších uvedených územích“, kam ale nepatří Guantánamo či Kuba.
+Šéf právního oddělení ministerstva pro domácí bezpečnost James Percival označil rozhodnutí za soudcovský aktivismus. Naopak zástupkyně organizace na ochranu lidských práv ACLU My Khanhová Ngová mluví o „větším vítězství pro práva migrantů a právní stát“.|E||T|Soud uznal vinným z podvodu amerického vojáka, jenž si vsadil na sesazení Madura|D|19.12.2026 02:23|P|Americký soud uznal vinným z podvodu vojáka, který si úspěšně vsadil na sesazení venezuelského vládce Nicoláse Madura, kterého v lednu unesly americké...|M|ČT|X|Americký soud uznal vinným z podvodu vojáka, který si úspěšně vsadil na sesazení venezuelského vládce Nicoláse Madura, kterého v lednu unesly americké speciální síly. Soud muže ale zprostil obžaloby v dalších čtyřech bodech obžaloby, píší agentury. Voják vyhrál díky úspěšným sázkám na 400 tisíc dolarů (9,2 milionu korun).
+Obžaloba tvrdila, že voják, který byl členem speciálních sil, si úspěšně vsadil díky důvěrným informacím, ke kterým měl přístup v rámci své služby. To ale muž odmítal a tvrdil, že sázky učinil na základě veřejně dostupných zpráv. Odmítal také, že by svým chováním porušil zákon.
+Soud vojáka v pátek uznal vinným z podvodu spáchaného za použití elektronických prostředků, v dalších čtyřech bodech obžaloby ho ale osvobodil. Jednalo se například o obvinění, že využil vládních informací pro osobní obohacení. Soud výši trestu stanoví v červnu. Podle agentury AP vojákovi hrozí, že stráví několik let ve vězení.
+Osmatřicetiletý Gannon Ken Van Dyke uskutečnil loni na konci prosince a v lednu několik sázek na platformě Polymarket souvisejících s Venezuelou. Celkem za ně utratil na 32 tisíc dolarů (zhruba 732 tisíc korun). Když americké speciální síly 3. ledna unesly Madura a jeho manželku, vyhrál na 400 tisíc dolarů (přibližně 9,2 milionu korun).
+Podle deníku The New York Times svědci před soudem vypověděli, že Van Dyke byl zapojen do přípravy operace. Van Dyke argumentoval, že nevěděl, že mohl spáchat trestný čin. Poukazoval, že přísnější pravidla pro aktivity na platformách jako Polymarket, kde si lze vsadit na velké množství různých událostí, armáda schválila až později. Van Dyke již nepůsobí ve speciálních silách ale stále je příslušníkem armády, píše AP.|E|

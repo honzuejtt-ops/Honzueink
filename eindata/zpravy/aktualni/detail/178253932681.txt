@@ -1,0 +1,17 @@
+CoreMate
+CoreMate vyhledává na sociálních sítích příspěvky lidí, kteří hledají váš produkt, a navrhne jim odpověď ke schválení.
+O nástroji
+CoreMate je nástroj pro vyhledávání potenciálních zákazníků na sociálních sítích. Stačí vložit odkaz na vlastní web a nástroj z něj automaticky vytvoří stručný profil firmy – co prodáváte, komu a jakým tónem komunikujete. Následně denně prochází platformy TikTok, Instagram, Threads, LinkedIn, Reddit a X a hledá příspěvky, kde lidé popisují poptávku odpovídající nabídce. U každého nalezeného příspěvku zobrazuje procentuální shodu s poptávkou a navrhne odpověď v tónu dané značky. Žádná odpověď se neodešle automaticky – uživatel ji musí nejprve schválit, teprve pak ji CoreMate zveřejní jménem značky. Jednou týdně navíc přichází souhrnná zpráva o tom, kdo na odpověď reagoval a kdo projevil zájem o nákup. Podle webu je možné začít zdarma se 200 kredity bez nutnosti zadávat platební kartu, placené plány začínají na 1 dolaru. Informace o API ani o otevřeném zdrojovém kódu nejsou na stránce uvedeny, rozhraní je v angličtině.
+Klíčové vlastnosti
+- Automatické vytvoření profilu firmy z URL webu
+- Denní prohledávání TikToku, Instagramu, Threads, LinkedIn, Redditu a X
+- Procentuální shoda příspěvku s nabídkou
+- Návrh odpovědi v tónu značky ke schválení
+Časté dotazy
+Co CoreMate přesně dělá?
+Prochází sociální sítě (TikTok, Instagram, Threads, LinkedIn, Reddit, X) a hledá příspěvky lidí poptávajících produkt podobný vašemu. U každého zobrazí procentuální shodu a navrhne odpověď v tónu vaší značky, kterou musíte před zveřejněním schválit.
+Kolik CoreMate stojí?
+Lze začít zdarma se 200 kredity bez nutnosti zadávat platební kartu, placené plány pak začínají na 1 dolaru.
+Jak se začíná používat?
+Stačí vložit odkaz na vlastní web, nástroj z něj automaticky vytvoří profil firmy (co prodáváte, komu a jakým tónem komunikujete) a začne denně hledat relevantní příspěvky.
+Kategorie

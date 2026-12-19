@@ -1,0 +1,17 @@
+People Remover
+Online nástroj pro odstranění lidí z fotek pomocí štětce, který dotvoří pozadí podle okolní scény.
+O nástroji
+People Remover umožňuje odstranit vybrané osoby z fotografie jednoduchým přemalováním štětcem. Editor vyplní označenou oblast na základě okolní scény, přičemm neoznačené části fotky zůstanou beze změny – jde o rekonstrukci, nikoliv o obnovení skutečně skrytého pozadí. Podporovány jsou formáty JPG, PNG a WebP do velikosti 20 MB a 25 megapixelů, výsledek se stahuje jako PNG v původním rozlišení bez vodoznaku. Přihlášení probíhá přes Google účet, nové účty získají 3 kredity, což stačí na jednu bezplatnou úpravu. Každá další úprava stojí 3 kredity bez ohledu na počet označených osob na fotce, další kredity lze dokoupit formou balíčku nebo měsíčního plánu. Nástroj funguje přímo v prohlížeči i na mobilních zařízeních bez nutnosti instalace aplikace, fotografie a označení zůstávají v zařízení uživatele až do okamžiku odeslání na zpracování.
+Klíčové vlastnosti
+- Odstranění osob z fotky přemalováním štětcem
+- Doplnění pozadí podle okolní scény
+- Podpora JPG, PNG a WebP do 20 MB a 25 MPx
+- Export v původním rozlišení jako PNG bez vodoznaku
+Časté dotazy
+Co přesně People Remover umí?
+Umožňuje přemalovat vybranou osobu na fotce štětcem a editor následně vyplní dané místo na základě okolní scény. Jde o rekonstrukci pozadí, nikoli o obnovení skutečně skryté části scény.
+Kolik People Remover stojí?
+Nové účty po přihlášení přes Google získají 3 kredity na jednu bezplatnou úpravu, každá další úprava stojí 3 kredity bez ohledu na počet označených osob. Další kredity lze dokoupit formou balíčku nebo měsíčního plánu.
+Jak začít nástroj používat?
+Stačí nahrát fotku ve formátu JPG, PNG nebo WebP, štětcem označit osobu k odstranění a přihlásit se přes Google účet ke zpracování. Výsledek lze porovnat s originálem a stáhnout v původním rozlišení bez vodoznaku.
+Kategorie

@@ -1,0 +1,17 @@
+Desearch
+Desearch je vyhledávací API pro AI agenty, které prohledává web i sociální sítě a dohledává lidi a firmy.
+O nástroji
+Desearch je API určené vývojářům, kteří budují AI agenty potřebující přístup k živému webu. Nabízí vyhledávání na webu, extrakci obsahu stránek a také vyhledávání lidí a firem, vše přes jedno rozhraní. Podle textu na webu klíč k API dostanou uživatelé ihned po registraci a nástroj lze připojit i přes MCP server (např. do Claude, ChatGPTu nebo Codexu). Index je postaven na decentralizované síti Bittensor (Subnet 22), kde nezávislé uzly prohledávají web a validátoři kontrolují jejich práci – podle uvedených statistik síť aktuálně obsahuje přes 2,5 miliardy prohledávatelných stránek a od půlnoci bylo provedeno přes 49 milionů vyhledávání. Desearch zveřejňuje také výsledky srovnávacích testů (např. SimpleQA Verified), kde dosahuje 99,1% úspěšnosti v nalezení referenční stránky mezi top 10 výsledky. Cena podle dostupných informací začíná na 5 dolarech, bezplatná varianta není uvedena. Nástroj je v angličtině a je určen především pro vývojáře integrující vyhledávací funkce do vlastních AI agentů a aplikací.
+Klíčové vlastnosti
+- Vyhledávání na webu i sociálních sítích
+- Vyhledávání lidí a firem v jednom API
+- Extrakce obsahu webových stránek
+- Napojení přes MCP server do Claude, ChatGPTu nebo Codexu
+Časté dotazy
+Co přesně Desearch umí?
+Jde o vyhledávací API pro AI agenty – kombinuje vyhledávání na webu a sociálních sítích, extrakci obsahu stránek a dohledání lidí a firem v jednom rozhraní, postavené na decentralizovaném indexu sítě Bittensor.
+Kolik Desearch stojí?
+Cena začíná na 5 dolarech, bezplatná varianta podle dostupných informací není nabízena.
+Pro koho je Desearch určený a jak se začíná?
+Je určen vývojářům, kteří integrují vyhledávací funkce do AI agentů a aplikací – stačí se zaregistrovat a API klíč je k dispozici okamžitě, nástroj lze také připojit přes MCP server například do Claude, ChatGPTu nebo Codexu.
+Kategorie

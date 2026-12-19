@@ -1,0 +1,17 @@
+Tesla Wrap Design
+Online editor pro návrh fólie na Tesla s oficiálními šablonami Paint Shop, živým 3D náhledem a exportem PNG.
+O nástroji
+Tesla Wrap Design je webová aplikace pro navrhování vzhledu fólie na vozy Tesla. Nástroj nabízí šablony pro 12 variant vozidel (Model Y, Model 3, Model S, Model X a Cybertruck v různých ročnících a výbavách), uživatel navrhuje přímo na oficiální šabloně a výsledek si může prohlédnout v živém 3D náhledu otáčením vozu. Hotový návrh lze exportovat jako PNG určené pro nahrání do Paint Shopu přímo ve voze přes USB. Samotný editor a export PNG jsou podle textu na webu zdarma. Aplikace navíc obsahuje volitelný generátor návrhů pomocí AI – buď z textového popisu, nebo z nahrané fotografie, odkud se přebírají barvy a textury. Tato funkce funguje na kreditním systému: textová generace stojí 10 kreditů, generování z fotky 20 kreditů, po přihlášení uživatel dostane 10 kreditů zdarma a další balíčky lze dokoupit od 4,90 USD. Katalog obsahuje desítky předpřipravených návrhů (např. Cherry blossom, Synthwave, Sticker bomb, Deep ocean) roztříděných podle stylu a modelu vozu.
+Klíčové vlastnosti
+- Šablony pro 12 variant vozidel Tesla
+- Živý 3D náhled s otáčením vozu
+- Export PNG pro Paint Shop
+- AI generování návrhu z textu nebo fotky
+Časté dotazy
+Co nástroj umí?
+Umožňuje navrhovat fólii na Teslu přímo na oficiální šabloně vozu, zobrazit výsledek v živém 3D náhledu a exportovat PNG pro nahrání do Paint Shopu ve voze. Navíc obsahuje AI generátor návrhů z textového popisu nebo z nahrané fotografie.
+Kolik to stojí?
+Samotný editor a export PNG jsou zdarma. AI generování funguje na kreditech – textová generace stojí 10 kreditů, generování z fotky 20 kreditů, po přihlášení dostanete 10 kreditů zdarma a další balíčky lze dokoupit od 4,90 USD.
+Pro koho je nástroj a jak začít?
+Je určen majitelům Tesly, kteří chtějí navrhnout vlastní fólii pro svůj model. Stačí vybrat model, rok a výbavu vozu, navrhnout vzhled v editoru a hotový PNG export přes USB nahrát do Paint Shopu ve voze.
+Kategorie

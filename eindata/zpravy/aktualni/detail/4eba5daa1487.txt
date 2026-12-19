@@ -1,0 +1,17 @@
+AI GIF Background Remover
+Online nástroj na odstranění pozadí z animovaných GIFů zdarma, bez vodoznaku a registrace, s volbou lokálního nebo cloudového zpracování.
+O nástroji
+AI GIF Background Remover umožňuje odstranit pozadí z animovaných GIFů, obrázků i krátkých videoklipů přímo v prohlížeči. Nástroj nabízí dva režimy zpracování: Local Instant pracuje na zařízení uživatele bez nahrávání souboru na server (nulový upload) a je vhodný pro zelené plátno, jednobarevné pozadí a jasné portréty. Cloud HD využívá NVIDIA T4 GPU s rozlišením 1024 px a je určen pro složitější scény, srst zvířat, jemné vlasy, anime kresby a propracované detaily – soubory se při tomto zpracování zpracovávají v dočasné GPU paměti a ihned mažou. Podle uvedených informací lze nahrát GIF, obrázek nebo video do velikosti 20 MB (delší klipy jsou omezeny na 72 snímků) bez nutnosti registrace nebo přihlašování. Výsledný transparentní GIF se na desktopu a Androidu stáhne automaticky, na iPhonu a iPadu lze soubor uložit do Fotek nebo sdílet přímo do aplikací jako Discord či Messages. K dispozici jsou také doplňkové úpravy jako nastavení tolerance barev, feather efektu, potlačení prosvítání barvy pozadí, úprava snímkové frekvence, rychlosti přehrávání nebo export do formátů PNG sprite sheet a WebM.
+Klíčové vlastnosti
+- Lokální zpracování bez uploadu souboru na server
+- Cloud HD přes NVIDIA T4 GPU v rozlišení 1024 px
+- Podpora GIFů, obrázků i krátkých videoklipů
+- Export do PNG sprite sheet nebo WebM
+Časté dotazy
+Co nástroj umí?
+Odstraní pozadí z animovaných GIFů, obrázků i krátkých videoklipů přímo v prohlížeči, buď lokálně bez uploadu nebo přes cloudové GPU zpracování pro složité scény jako srst zvířat či jemné vlasy.
+Kolik to stojí?
+Nástroj je zcela zdarma, bez vodoznaku a bez nutnosti registrace, včetně obou režimů zpracování (Local Instant i Cloud HD).
+Pro koho je nástroj vhodný a jak začít?
+Hodí se pro tvorbu transparentních reakčních GIFů, Discord stickerů, anime výstřižků nebo produktových fotek – stačí přetáhnout soubor do 20 MB (max. 72 snímků) na web a vybrat vhodný režim zpracování.
+Kategorie

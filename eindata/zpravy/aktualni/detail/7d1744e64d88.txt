@@ -1,0 +1,17 @@
+Denoisa
+Odstraňuje šum na pozadí ze zvuku a videa přímo v prohlížeči i přes cloud, zachovává přirozené znění hlasu.
+O nástroji
+Denoisa je nástroj pro odstranění šumu z nahrávek zvuku a videa. Nabízí dva režimy – Standard, který zpracovává soubor lokálně v prohlížeči pomocí modelu DeepFilterNet 3 (soubor se nikam nenahrává), a Enhanced, který soubor pošle na server a používá výkonnější model určený pro silnější šelesty, hudbu na pozadí nebo zachování čistoty hlasu. Standard zvládá dopravní hluk, vítr, hukot klimatizace, elektrický brum i hovor davu, zatímco Enhanced je vhodnější na syčení mikrofonu a hudbu pod mluveným slovem. Podporovány jsou formáty MP3, WAV, M4A, FLAC, OGG, MP4, MOV a WebM, u videa zůstává obraz beze změny a bez vodoznaku. Standard zvládne soubory do 60 minut a 2 GB, Enhanced do 30 minut a 500 MB (audio) nebo 2 GB (video). K dispozici je bezplatná 30sekundová ukázka bez registrace, po registraci uživatel získá 2 kredity zdarma na export celého souboru; další zpracování ve Standardu stojí 1 kredit za minutu, v Enhanced 2 kredity za minutu. Placené paušály začínají na 4,99 $ týdně nebo 14,99 $ měsíčně (zvýhodněné ceny ze 7 $, respektive 29,99 $).
+Klíčové vlastnosti
+- Lokální zpracování v prohlížeči bez nahrávání souboru (Standard)
+- Cloudový režim Enhanced pro silný šum, hudbu a čistotu hlasu
+- Podpora MP3, WAV, M4A, FLAC, OGG, MP4, MOV a WebM
+- Zachování obrazu u videa beze změny a bez vodoznaku
+Časté dotazy
+Co přesně Denoisa umí odstranit ze zvuku?
+Potlačuje dopravní hluk, vítr, hukot klimatizace, elektrický brum a hovor davu v režimu Standard, zatímco Enhanced si lépe poradí se syčením mikrofonu a hudbou pod mluveným slovem. Hlas přitom zůstává přirozený a zachovává si původní úroveň a tón.
+Kolik Denoisa stojí?
+Bezplatná je 30sekundová ukázka bez registrace a po registraci 2 kredity na export celého souboru zdarma. Další zpracování stojí 1 kredit za minutu ve Standardu nebo 2 kredity v Enhanced, případně lze zvolit paušál od 4,99 $ týdně nebo 14,99 $ měsíčně.
+Pro koho je Denoisa vhodná a jak začít?
+Hodí se pro čištění podcastů, rozhovorů, hlasových poznámek, přednášek, nahraných hovorů i starých nahrávek nebo videí z telefonu, Reels či YouTube. Stačí nahrát soubor na web, poslechnout si 30sekundovou ukázku zdarma a po registraci exportovat celý vyčištěný soubor.
+Kategorie

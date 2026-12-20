@@ -1,0 +1,17 @@
+RemoveSynthID
+Webový nástroj pro odhalení a odstranění neviditelného vodoznaku SynthID a metadat C2PA/EXIF z AI obrázků, videí a zvuku. Skenování je zdarma, bez registrace.
+O nástroji
+RemoveSynthID funguje přímo v prohlížeči a slouží k odhalení i odstranění skrytých značek, kvůli kterým platformy automaticky označují obsah jako vytvořený AI. Detekuje dvě vrstvy: vodoznak SynthID zakódovaný přímo v pixelech obrázku (přežívá oříznutí, zmenšení i uložení) a metadatovou vrstvu C2PA/Content Credentials, která nese podepsaný záznam o tom, jaký generátor soubor vytvořil. Podporuje soubory z nástrojů jako ChatGPT, Gemini, Nano Banana nebo Veo, a to jak obrázky (PNG, JPG, WebP do 50 MB a 40 MP), tak video a zvuk. Samotné skenování souborů i odstranění metadat (EXIF/XMP/C2PA) jsou podle webu zdarma navždy a probíhají lokálně, soubory se neukládají. Plné odstranění vodoznaku SynthID z pixelové vrstvy je po přihlášení zpoplatněné kreditovým systémem (4 kredity na obrázek), přičemž první odstranění obrázku je zdarma. Placené tarify Starter (9 USD/měsíc, 600 kreditů) a Grow (19 USD/měsíc, 1200 kreditů) nabízejí zpracování obrázků, videí do 60 s a zvuku, existují i jednorázové kreditové balíčky bez expirace (od 4,90 USD za 120 kreditů).
+Klíčové vlastnosti
+- Detekce SynthID vodoznaku v pixelech obrázku
+- Odhalení a odstranění C2PA/EXIF/XMP metadat
+- Podpora obrázků, videa i zvuku z ChatGPT, Gemini, Veo
+- Skenování probíhá lokálně v prohlížeči bez ukládání
+Časté dotazy
+Co přesně RemoveSynthID dokáže?
+Nástroj odhalí neviditelný vodoznak SynthID zakódovaný v pixelech a zároveň metadata C2PA/EXIF/XMP, která platformám prozrazují, že jde o AI obsah. Umí obě vrstvy i odstranit, a to u obrázků, videí i zvuku z nástrojů jako ChatGPT, Gemini nebo Veo.
+Kolik to stojí?
+Skenování a čištění metadat je zdarma navždy, první odstranění SynthID vodoznaku z obrázku je po přihlášení také zdarma. Další odstranění stojí 4 kredity na obrázek, placené tarify začínají na 9 USD/měsíc za 600 kreditů (Starter) nebo 19 USD/měsíc za 1200 kreditů (Grow), k dispozici je i jednodenní zkušební trial za 1 USD.
+Pro koho je nástroj a jak začít?
+Je určen tvůrcům, kteří chtějí ze svých AI souborů odstranit automatické „AI-generated“ označení před publikací. Stačí přetáhnout soubor do prohlížeče bez registrace a spustit bezplatné skenování, pro plné odstranění vodoznaku je potřeba se přihlásit.
+Kategorie

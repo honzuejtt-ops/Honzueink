@@ -1,0 +1,17 @@
+Coda One
+Bezplatný detektor AI textu bez denního limitu a bez nutnosti registrace, doplněný o humanizér, přeformulování a kontrolu gramatiky.
+O nástroji
+Coda One nabízí čtyři nástroje pro práci s psaným textem: AI Detector, AI Humanizer, AI Rewriter a Grammar Checker. AI Detector označí věty, které čtou jako text napsaný AI, vysvětlí proč (formální spojky, vycpávková slova, AI slovník) a běží na vlastních serverech nástroje, takže text není odesílán žádné AI společnosti – tento detektor je zdarma bez denního limitu a bez nutnosti registrace. Ostatní tři nástroje (Humanizer, Rewriter, Grammar Checker) posílají text k AI poskytovateli (standardně OpenAI, na placeném tarifu i DeepSeek) a mají zdarma omezení na 3 použití denně do 300–500 slov, po bezplatné registraci se limit zvyšuje na 5 použití denně do 500–800 slov. Placené tarify začínají na 7,99 USD měsíčně a odemykají vyšší limity. Součástí je i generátor citací pro použití AI (např. ChatGPT, Claude) ve formátu MLA, tvorba akademického CV s importem publikací přes DOI a export do PDF, a to vše zdarma bez registrace. K dispozici je také rozšíření pro Chrome, které umožňuje kontrolovat a upravovat text přímo na libovolné webové stránce, a je zmíněno i API.
+Klíčové vlastnosti
+- AI Detector označí konkrétní věty s vysvětlením vzoru (konektory, vycpávky)
+- Detekce probíhá na vlastních serverech bez odeslání textu AI firmě
+- AI Humanizer přepíše ztuhlé věty do přirozenějšího znění
+- AI Rewriter a Grammar Checker opraví formulaci i gramatiku
+Časté dotazy
+Co přesně Coda One umí?
+Nabízí AI Detector, který označí věty znějící jako AI a vysvětlí proč, dále Humanizer a Rewriter pro přepsání textu a Grammar Checker na opravu gramatiky. Navíc obsahuje generátor citací AI nástrojů a tvorbu akademického CV s importem publikací přes DOI.
+Kolik Coda One stojí?
+AI Detector je zdarma bez denního limitu a bez registrace. Humanizer, Rewriter a Grammar Checker mají zdarma 3 použití denně do 300–500 slov (po registraci 5 použití do 500–800 slov), placené tarify začínají na 7,99 USD měsíčně.
+Pro koho je Coda One určená a jak začít?
+Hodí se studentům před odevzdáním práce, autorům ladícím styl textu i uchazečům o doktorské studium tvořícím akademické CV. Stačí otevřít web a vyzkoušet AI Detector bez registrace, ostatní nástroje po založení volného účtu nabídnou vyšší limity.
+Kategorie

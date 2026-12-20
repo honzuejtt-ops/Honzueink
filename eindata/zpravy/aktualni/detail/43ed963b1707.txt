@@ -1,0 +1,17 @@
+Fish Voice
+Fish Voice je online generátor řeči z textu s klonováním hlasu – nabízí stovky veřejných hlasů a tvorbu nahrávek přímo v prohlížeči.
+O nástroji
+Fish Voice je webová aplikace pro převod textu na řeč, která nabízí 464 studiových hlasů, mezi nimiž jsou i veřejné profily (např. Elon Musk, SpongeBob SquarePants, Donald J. Trump). Uživatel vloží text, vybere hlas z nabídky nebo své vlastní hlasy, nastaví rychlost přehrávání (0,75x až 1,25x) a pomocí značek jako [pause 3s], [whisper] nebo [calm] může upravit přednes a pauzy ve výsledné nahrávce. Výstup je generován ve vzorkovací frekvenci 48 kHz a 24 bitech. Po registraci zdarma lze jednorázově vygenerovat text o délce až 1 000 znaků, nový uživatel navíc získá 15 uvítacích kreditů, přičemž jedno vygenerování stojí 1 kredit. Placená verze zdarma dostupná není, ale momentálně web uvádí dočasnou slevu 50 % na text-to-speech a AI hlasy. Informace o API nebo open-source variantě nejsou v podkladech uvedeny.
+Klíčové vlastnosti
+- 464 studiových hlasů včetně veřejných profilů
+- Klonování vlastního hlasu
+- Nastavení rychlosti přednesu 0,75x až 1,25x
+- Značky pro pauzy a styl [pause 3s], [whisper], [calm]
+Časté dotazy
+Co Fish Voice umí?
+Převádí text na řeč pomocí 464 studiových hlasů, včetně veřejných profilů jako Elon Musk nebo SpongeBob SquarePants, a umožňuje klonovat vlastní hlas i upravovat přednes pomocí značek jako [pause 3s] nebo [whisper].
+Kolik Fish Voice stojí?
+Po registraci získáte 15 uvítacích kreditů, přičemž jedno vygenerování stojí 1 kredit; placená verze zdarma není, ale aktuálně platí dočasná sleva 50 % na text-to-speech a AI hlasy.
+Pro koho je Fish Voice a jak začít?
+Hodí se pro tvorbu krátkých namluvených ukázek a experimentování s hlasy přímo v prohlížeči – stačí se zdarma zaregistrovat, vložit text do 1 000 znaků a vybrat hlas.
+Kategorie

@@ -1,0 +1,17 @@
+RenderAlpha
+Online nástroj pro odstranění pozadí z videa bez zeleného plátna, s exportem do průhledného WebM nebo ProRes 4444.
+O nástroji
+RenderAlpha umožňuje online odstranit pozadí videa a uložit soubor se skutečným alfa kanálem – buď jako transparentní WebM (VP9) pro prohlížeče, streamování a OBS, nebo jako ProRes 4444 pro editory typu Premiere Pro, Final Cut či After Effects. Nástroj zpracovává videa ve formátu MP4, MOV nebo WebM, maximálně v rozlišení 1080p a do velikosti 200 MB; standardní plán umožňuje klipy do 20 sekund, Pro tarif do 60 sekund a export do ProRes je omezen na 10 sekund. Po registraci získají uživatelé 5 kreditů zdarma na zkušební export délky 5 sekund bez vodoznaku a bez nutnosti zadávat platební kartu. Zpracování funguje na systém kreditů (1 kredit/s u standardního zpracování, 2 kredity/s u Pro), přičemž jednorázové balíčky kreditů začínají na 9,99 USD (120 kreditů) a nikdy nevyprší. Nahrané soubory se automaticky mažou po 24 hodinách a v případě neúspěšného zpracování je kredit vrácen zpět.
+Klíčové vlastnosti
+- Export do průhledného WebM (VP9) nebo ProRes 4444
+- Zpracování videa bez zeleného plátna
+- Podpora MP4, MOV i WebM vstupu do 1080p a 200 MB
+- Standardní klipy do 20 s, Pro tarif do 60 s
+Časté dotazy
+Co RenderAlpha přesně umí?
+Odstraní pozadí z videa bez zeleného plátna a uloží výsledek se skutečným alfa kanálem – jako průhledné WebM pro prohlížeče a streamování, nebo jako ProRes 4444 pro editory typu Premiere Pro, Final Cut či After Effects.
+Kolik RenderAlpha stojí?
+Funguje na jednorázové kreditové balíčky od 9,99 USD za 120 kreditů (kredity nikdy nevyprší), přičemž standardní zpracování stojí 1 kredit/s a Pro zpracování 2 kredity/s.
+Jak začít a je k dispozici zkušební verze zdarma?
+Po registraci získáte 5 kreditů zdarma na exportsí 5sekundové ukázky bez vodoznaku a bez nutnosti zadávat platební kartu, poté stačí nahrát video a vybrat výstupní formát.
+Kategorie

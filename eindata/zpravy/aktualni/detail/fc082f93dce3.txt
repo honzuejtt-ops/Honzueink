@@ -1,0 +1,17 @@
+Image to Prompt
+Nástroj, který z nahraného obrázku vygeneruje detailní textový prompt pro AI generátory jako Midjourney, Stable Diffusion nebo FLUX.
+O nástroji
+Image to Prompt umožňuje nahrát obrázek (podporuje formáty JPEG, PNG a další) a během pár sekund z něj vytvořit podrobný textový popis – prompt. Výsledný text lze použít k opětovnému generování podobného obrázku v jiných AI nástrojích, konkrétně je zmíněna kompatibilita s Midjourney, Stable Diffusion, FLUX a DALL·E. Nástroj nabízí volbu výstupního jazyka a lze vybrat obecný typ promptu optimalizovaný pro různé obrazové modely. Podle informací na webu je služba kompletně zdarma bez omezení počtu generování a bez nutnosti registrace nebo přihlášení. Nahrané obrázky se podle FAQ na serveru neukládají – po vygenerování promptu jsou okamžitě smazány, což řeší otázku soukromí. Pokud vygenerovaný prompt uživateli plně nevyhovuje, lze jej ručně upravit, případně zkusit nahrát jiný obrázek nebo fotografii z jiného úhlu. Kromě samotného generátoru nabízí stránka i galerii příkladů promptů s odkazem na externí platformu Inspia, kde si lze prohlédnout vizuální reference a kompletní prompty od různých autorů. Rozhraní nástroje je v angličtině, česká lokalizace není uvedena.
+Klíčové vlastnosti
+- Generuje detailní prompt z nahraného obrázku za pár sekund
+- Kompatibilní s Midjourney, Stable Diffusion, FLUX a DALL·E
+- Volba výstupního jazyka promptu
+- Nahrávání přes soubor i přes URL obrázku
+Časté dotazy
+Co nástroj Image to Prompt umí?
+Z nahraného obrázku (JPEG, PNG a další formáty) vygeneruje za pár sekund detailní textový prompt, který lze použít k opětovnému generování podobného obrázku v nástrojích jako Midjourney, Stable Diffusion, FLUX nebo DALL·E.
+Kolik stojí používání nástroje?
+Služba je zcela zdarma, bez omezení počtu generování a bez nutnosti registrace či přihlášení.
+Pro koho je nástroj vhodný a jak se začíná?
+Hodí se pro každého, kdo chce rychle popsat obrázek slovy pro AI generátory – stačí nahrát fotku nebo vložit URL, kliknout na generování a výsledný prompt zkopírovat či případně ručně upravit.
+Kategorie

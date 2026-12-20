@@ -1,0 +1,17 @@
+Summrs AI
+Nástroj pro přetvoření virálních videí s vlastními fotkami – vyberete šablonu, nahrajete snímky a AI vygeneruje video bez natáčení.
+O nástroji
+Summrs AI umožňuje vložit vlastní fotografie do populárních virálních videí – tanečních scén, memů i filmových momentů. Uživatel vybere šablonu z knihovny (např. taneční duet, outfit transition, selfie s divokým zvířetem) nebo vloží odkaz na podporované video, nahraje fotky do jednotlivých rolí a nastaví parametry jako délku klipu (4–30 s), rozlišení (např. 480p) nebo zapnutí zvuku. Po vygenerování lze výsledek prohlédnout v sekci „My creations“ a stáhnout. Služba používá modely jako Seedance 2.0, Kling 2.6 Motion Control, MAGI-2 nebo GPT Image 2 pro generování obrázků a videí, přičemž vyšší plány nabízejí rozlišení až 4K u obrázků a HD u videí, úpravu obrázků, přenos pohybu a stahování bez vodoznaku. Podle dostupných údajů je nejlevnější placený tarif Starter za 8,33 $ měsíčně (při roční platbě 100 $ ročně, 2 400 kreditů) nebo 800 kreditů měsíčně při měsíční platbě – bezplatná varianta ani API v dostupných informacích uvedeny nejsou.
+Klíčové vlastnosti
+- Vložení vlastních fotek do virálních video šablon
+- Knihovna šablon – tance, memy, outfit transition
+- Možnost vložit odkaz na podporované video místo šablony
+- Nastavení délky klipu 4–30 s a rozlišení
+Časté dotazy
+Co přesně Summrs AI umí?
+Umožňuje vybrat virální video šablonu (tanec, outfit transition, selfie se zvířetem) nebo vložit odkaz na podporované video, nahrát vlastní fotky do rolí a AI vygeneruje nové video bez natáčení.
+Kolik Summrs AI stojí?
+Nejlevnější tarif Starter vyjde na 8,33 $ měsíčně při roční platbě (100 $ ročně, 2 400 kreditů) nebo 800 kreditů měsíčně při měsíční platbě. Bezplatná varianta není uvedena.
+Jak začít s tvorbou videa?
+Vyberte scénu a fotku, zkontrolujte délku klipu, rozlišení a odhad kreditů, poté klikněte na Generate a hotové video najdete v sekci „My creations“ ke stažení.
+Kategorie

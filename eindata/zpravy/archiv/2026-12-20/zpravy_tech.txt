@@ -1,3 +1,173 @@
+|T|Summrs AI|D|20.12.2026 07:23|P|Nástroj pro přetvoření virálních videí s vlastními fotkami – vyberete šablonu, nahrajete snímky a AI vygeneruje video bez natáčení.|M|EJAJ|X|Summrs AI
+Nástroj pro přetvoření virálních videí s vlastními fotkami – vyberete šablonu, nahrajete snímky a AI vygeneruje video bez natáčení.
+O nástroji
+Summrs AI umožňuje vložit vlastní fotografie do populárních virálních videí – tanečních scén, memů i filmových momentů. Uživatel vybere šablonu z knihovny (např. taneční duet, outfit transition, selfie s divokým zvířetem) nebo vloží odkaz na podporované video, nahraje fotky do jednotlivých rolí a nastaví parametry jako délku klipu (4–30 s), rozlišení (např. 480p) nebo zapnutí zvuku. Po vygenerování lze výsledek prohlédnout v sekci „My creations“ a stáhnout. Služba používá modely jako Seedance 2.0, Kling 2.6 Motion Control, MAGI-2 nebo GPT Image 2 pro generování obrázků a videí, přičemž vyšší plány nabízejí rozlišení až 4K u obrázků a HD u videí, úpravu obrázků, přenos pohybu a stahování bez vodoznaku. Podle dostupných údajů je nejlevnější placený tarif Starter za 8,33 $ měsíčně (při roční platbě 100 $ ročně, 2 400 kreditů) nebo 800 kreditů měsíčně při měsíční platbě – bezplatná varianta ani API v dostupných informacích uvedeny nejsou.
+Klíčové vlastnosti
+- Vložení vlastních fotek do virálních video šablon
+- Knihovna šablon – tance, memy, outfit transition
+- Možnost vložit odkaz na podporované video místo šablony
+- Nastavení délky klipu 4–30 s a rozlišení
+Časté dotazy
+Co přesně Summrs AI umí?
+Umožňuje vybrat virální video šablonu (tanec, outfit transition, selfie se zvířetem) nebo vložit odkaz na podporované video, nahrát vlastní fotky do rolí a AI vygeneruje nové video bez natáčení.
+Kolik Summrs AI stojí?
+Nejlevnější tarif Starter vyjde na 8,33 $ měsíčně při roční platbě (100 $ ročně, 2 400 kreditů) nebo 800 kreditů měsíčně při měsíční platbě. Bezplatná varianta není uvedena.
+Jak začít s tvorbou videa?
+Vyberte scénu a fotku, zkontrolujte délku klipu, rozlišení a odhad kreditů, poté klikněte na Generate a hotové video najdete v sekci „My creations“ ke stažení.
+Kategorie|E|
+|T|Fish Voice|D|20.12.2026 07:23|P|Fish Voice je online generátor řeči z textu s klonováním hlasu – nabízí stovky veřejných hlasů a tvorbu nahrávek přímo v prohlížeči.|M|EJAJ|X|Fish Voice
+Fish Voice je online generátor řeči z textu s klonováním hlasu – nabízí stovky veřejných hlasů a tvorbu nahrávek přímo v prohlížeči.
+O nástroji
+Fish Voice je webová aplikace pro převod textu na řeč, která nabízí 464 studiových hlasů, mezi nimiž jsou i veřejné profily (např. Elon Musk, SpongeBob SquarePants, Donald J. Trump). Uživatel vloží text, vybere hlas z nabídky nebo své vlastní hlasy, nastaví rychlost přehrávání (0,75x až 1,25x) a pomocí značek jako [pause 3s], [whisper] nebo [calm] může upravit přednes a pauzy ve výsledné nahrávce. Výstup je generován ve vzorkovací frekvenci 48 kHz a 24 bitech. Po registraci zdarma lze jednorázově vygenerovat text o délce až 1 000 znaků, nový uživatel navíc získá 15 uvítacích kreditů, přičemž jedno vygenerování stojí 1 kredit. Placená verze zdarma dostupná není, ale momentálně web uvádí dočasnou slevu 50 % na text-to-speech a AI hlasy. Informace o API nebo open-source variantě nejsou v podkladech uvedeny.
+Klíčové vlastnosti
+- 464 studiových hlasů včetně veřejných profilů
+- Klonování vlastního hlasu
+- Nastavení rychlosti přednesu 0,75x až 1,25x
+- Značky pro pauzy a styl [pause 3s], [whisper], [calm]
+Časté dotazy
+Co Fish Voice umí?
+Převádí text na řeč pomocí 464 studiových hlasů, včetně veřejných profilů jako Elon Musk nebo SpongeBob SquarePants, a umožňuje klonovat vlastní hlas i upravovat přednes pomocí značek jako [pause 3s] nebo [whisper].
+Kolik Fish Voice stojí?
+Po registraci získáte 15 uvítacích kreditů, přičemž jedno vygenerování stojí 1 kredit; placená verze zdarma není, ale aktuálně platí dočasná sleva 50 % na text-to-speech a AI hlasy.
+Pro koho je Fish Voice a jak začít?
+Hodí se pro tvorbu krátkých namluvených ukázek a experimentování s hlasy přímo v prohlížeči – stačí se zdarma zaregistrovat, vložit text do 1 000 znaků a vybrat hlas.
+Kategorie|E|
+|T|PulsePost|D|20.12.2026 07:23|P|Plánovač příspěvků na sociální sítě – napíšete příspěvek jednou a naplánujete publikaci na více platforem z jednoho kalendáře.|M|EJAJ|X|PulsePost
+Plánovač příspěvků na sociální sítě – napíšete příspěvek jednou a naplánujete publikaci na více platforem z jednoho kalendáře.
+O nástroji
+PulsePost je nástroj od Nindzia zaměřený na plánování a publikaci příspěvků na sociálních sítích. Podle popisu nástroje platí princip „schedule once, publish everywhere“ – uživatel připraví obsah jednou a nástroj se stará o jeho zveřejnění na více kanálech najednou. Ceny začínají na 12 dolarech měsíčně v tarifu Starter, ke kterému je k dispozici 14denní zkušební období. Bezplatná verze bez časového omezení není uvedena. Stránka nástroje je v angličtině, česká lokalizace rozhraní není v důkazech zmíněna.
+Klíčové vlastnosti
+- Plánování příspěvků na více sociálních sítí najednou
+- Jedno vytvoření obsahu, publikace na všech kanálech
+- Centrální kalendář pro správu publikování
+- 14denní zkušební období u tarifu Starter
+Časté dotazy
+Co PulsePost umí?
+Umožňuje napsat příspěvek jednou a naplánovat jeho publikaci na více sociálních sítích z jednoho kalendáře podle principu „schedule once, publish everywhere“.
+Kolik PulsePost stojí?
+Ceny začínají na 12 dolarech měsíčně v tarifu Starter, ke kterému je k dispozici 14denní zkušební období.
+Pro koho je PulsePost vhodný a jak začít?
+Hodí se pro ty, kdo spravují více sociálních účtů a chtějí publikovat obsah hromadně; začít lze vyzkoušením 14denní zkušební verze tarifu Starter.
+Kategorie|E|
+|T|SeparateVocals|D|20.12.2026 07:23|P|Online AI nástroj pro oddělení vokálů a instrumentálů ze skladeb či videí přímo v prohlížeči bez nahrávání souboru a bez registrace.|M|EJAJ|X|SeparateVocals
+Online AI nástroj pro oddělení vokálů a instrumentálů ze skladeb či videí přímo v prohlížeči bez nahrávání souboru a bez registrace.
+O nástroji
+SeparateVocals rozděluje audio nebo video soubory na vokální a instrumentální stopu. Standardní režim běží 100% lokálně v prohlížeči (na desktopu s podporou WebGPU využívá neuronovou separaci, na mobilu a v prohlížečích bez WebGPU přepíná na spektrální separaci) – žádná data se nenahrávají na server. Podporované formáty zahrnují MP3, WAV, FLAC, M4A, OGG, AAC, WEBM, MP4, MOV, MKV a AVI, soubory do velikosti 500 MB. Zpracování ve standardním režimu je zdarma pro soubory do 5 minut, export probíhá do 16bitového WAV nebo 320 kbps MP3. Uživatelé mohou doladit sílu separace, hranici pro zachování basů a horní mez pro vokální pásmo. Pro náročnější případy (mono nahrávky, živé nahrávky s dozvukem nebo rozdělení na 4 stopy – vokály, bicí, basa, ostatní) je k dispozici cloudový Enhanced HD režim s 30sekundovým náhledem zdarma a 2 minutami zdarma po registraci, dále zpoplatněný formou týdenního, měsíčního předplatného nebo platby dle spotřeby (uvedena cena 4,90 $). Nahrané soubory v cloudu jsou automaticky smazány po 7 dnech, výstupy po 30 dnech.
+Klíčové vlastnosti
+- Lokální zpracování v prohlížeči bez nahrávání souborů
+- Podpora formátů MP3, WAV, FLAC, MP4, MOV a dalších
+- Export do 16bitového WAV nebo 320 kbps MP3
+- Doladění síly separace, basového crossoveru a horní meze vokálů
+Časté dotazy
+Co SeparateVocals umí?
+Rozdělí audio nebo video soubor na vokální a instrumentální stopu přímo v prohlížeči, bez nahrávání na server. Pro náročnější případy (mono nahrávky, živé nahrávky s dozvukem, rozdělení na 4 stopy) je k dispozici cloudový Enhanced HD režim.
+Kolik to stojí?
+Standardní režim je zdarma pro soubory do 5 minut. Enhanced HD nabízí 30sekundový náhled zdarma, 2 minuty zdarma po registraci, dále týdenní nebo měsíční předplatné, případně platbu dle spotřeby od 4,90 $.
+Pro koho je nástroj vhodný a jak začít?
+Hodí se pro karaoke, hudební rehearsal, DJ remixy nebo přípravu zvuku k videím a podcastům. Stačí přetáhnout soubor do okna v prohlížeči nebo vyzkoušet jeden ze 4 ukázkových tracků bez registrace.
+Kategorie|E|
+|T|RenderAlpha|D|20.12.2026 07:23|P|Online nástroj pro odstranění pozadí z videa bez zeleného plátna, s exportem do průhledného WebM nebo ProRes 4444.|M|EJAJ|X|RenderAlpha
+Online nástroj pro odstranění pozadí z videa bez zeleného plátna, s exportem do průhledného WebM nebo ProRes 4444.
+O nástroji
+RenderAlpha umožňuje online odstranit pozadí videa a uložit soubor se skutečným alfa kanálem – buď jako transparentní WebM (VP9) pro prohlížeče, streamování a OBS, nebo jako ProRes 4444 pro editory typu Premiere Pro, Final Cut či After Effects. Nástroj zpracovává videa ve formátu MP4, MOV nebo WebM, maximálně v rozlišení 1080p a do velikosti 200 MB; standardní plán umožňuje klipy do 20 sekund, Pro tarif do 60 sekund a export do ProRes je omezen na 10 sekund. Po registraci získají uživatelé 5 kreditů zdarma na zkušební export délky 5 sekund bez vodoznaku a bez nutnosti zadávat platební kartu. Zpracování funguje na systém kreditů (1 kredit/s u standardního zpracování, 2 kredity/s u Pro), přičemž jednorázové balíčky kreditů začínají na 9,99 USD (120 kreditů) a nikdy nevyprší. Nahrané soubory se automaticky mažou po 24 hodinách a v případě neúspěšného zpracování je kredit vrácen zpět.
+Klíčové vlastnosti
+- Export do průhledného WebM (VP9) nebo ProRes 4444
+- Zpracování videa bez zeleného plátna
+- Podpora MP4, MOV i WebM vstupu do 1080p a 200 MB
+- Standardní klipy do 20 s, Pro tarif do 60 s
+Časté dotazy
+Co RenderAlpha přesně umí?
+Odstraní pozadí z videa bez zeleného plátna a uloží výsledek se skutečným alfa kanálem – jako průhledné WebM pro prohlížeče a streamování, nebo jako ProRes 4444 pro editory typu Premiere Pro, Final Cut či After Effects.
+Kolik RenderAlpha stojí?
+Funguje na jednorázové kreditové balíčky od 9,99 USD za 120 kreditů (kredity nikdy nevyprší), přičemž standardní zpracování stojí 1 kredit/s a Pro zpracování 2 kredity/s.
+Jak začít a je k dispozici zkušební verze zdarma?
+Po registraci získáte 5 kreditů zdarma na exportsí 5sekundové ukázky bez vodoznaku a bez nutnosti zadávat platební kartu, poté stačí nahrát video a vybrat výstupní formát.
+Kategorie|E|
+|T|Tally AI|D|20.12.2026 07:23|P|Aplikace pro iPhone na evidenci výdajů hlasem, textem nebo vyfocením účtenky, s automatickým rozdělením do kategorií.|M|EJAJ|X|Tally AI
+Aplikace pro iPhone na evidenci výdajů hlasem, textem nebo vyfocením účtenky, s automatickým rozdělením do kategorií.
+O nástroji
+Tally AI je aplikace pro iPhone, která umožňuje zaznamenávat výdaje hlasem, textem nebo vyfocením účtenky či screenshotu platby. Stačí říct nebo napsat například „Coffee for $5 and lunch for $12“ a aplikace rozpozná částky i kategorie a rozdělí je do samostatných položek v evidenci. Podporována je i rychlá volba Back Tap na iPhonu, kdy lze výdaj zaznamenat poklepáním na zadní stranu telefonu podle nastaveného zkratkového příkazu. Zaznamenané výdaje lze sledovat podle kategorií a v čase pomocí grafů, nastavit měsíční rozpočet a sledovat zůstatek. Aplikace umí rozpoznat a převést i cizí měny, pokud je uživatel uvede při zadávání výdaje. K dispozici je také import a export evidence ve formě souboru. Tally AI je ke stažení zdarma na App Store a nabízí nákupy v aplikaci, konkrétní ceny ani rozsah placených funkcí nejsou v dostupných podkladech uvedeny. Aplikace je v angličtině, česká lokalizace není dostupná.
+Klíčové vlastnosti
+- Záznam výdaje hlasem nebo textem s rozdělením do položek
+- Vyfocení účtenky nebo screenshotu platby
+- Rychlé zaznamenání poklepáním Back Tap na iPhonu
+- Grafy výdajů podle kategorií a v čase
+Časté dotazy
+Co Tally AI umí?
+Zaznamenává výdaje hlasem, textem nebo vyfocením účtenky či screenshotu platby a automaticky je rozdělí do kategorií. Umí také sledovat rozpočet pomocí grafů a rozpoznávat cizí měny.
+Kolik Tally AI stojí?
+Aplikace je zdarma ke stažení na App Store a nabízí nákupy v aplikaci, konkrétní ceny ani rozsah placených funkcí ale nejsou v podkladech uvedené.
+Jak začít Tally AI používat?
+Stačí stáhnout aplikaci z App Store na iPhone a začít zapisovat výdaje hlasem, textem nebo foto účtenky. Pro rychlé zaznamenání lze nastavit zkratku Back Tap v Nastavení iPhonu.
+Kategorie|E|
+|T|RemoveSynthID|D|20.12.2026 07:23|P|Webový nástroj pro odhalení a odstranění neviditelného vodoznaku SynthID a metadat C2PA/EXIF z AI obrázků, videí a zvuku. Skenování je zdarma, bez reg...|M|EJAJ|X|RemoveSynthID
+Webový nástroj pro odhalení a odstranění neviditelného vodoznaku SynthID a metadat C2PA/EXIF z AI obrázků, videí a zvuku. Skenování je zdarma, bez registrace.
+O nástroji
+RemoveSynthID funguje přímo v prohlížeči a slouží k odhalení i odstranění skrytých značek, kvůli kterým platformy automaticky označují obsah jako vytvořený AI. Detekuje dvě vrstvy: vodoznak SynthID zakódovaný přímo v pixelech obrázku (přežívá oříznutí, zmenšení i uložení) a metadatovou vrstvu C2PA/Content Credentials, která nese podepsaný záznam o tom, jaký generátor soubor vytvořil. Podporuje soubory z nástrojů jako ChatGPT, Gemini, Nano Banana nebo Veo, a to jak obrázky (PNG, JPG, WebP do 50 MB a 40 MP), tak video a zvuk. Samotné skenování souborů i odstranění metadat (EXIF/XMP/C2PA) jsou podle webu zdarma navždy a probíhají lokálně, soubory se neukládají. Plné odstranění vodoznaku SynthID z pixelové vrstvy je po přihlášení zpoplatněné kreditovým systémem (4 kredity na obrázek), přičemž první odstranění obrázku je zdarma. Placené tarify Starter (9 USD/měsíc, 600 kreditů) a Grow (19 USD/měsíc, 1200 kreditů) nabízejí zpracování obrázků, videí do 60 s a zvuku, existují i jednorázové kreditové balíčky bez expirace (od 4,90 USD za 120 kreditů).
+Klíčové vlastnosti
+- Detekce SynthID vodoznaku v pixelech obrázku
+- Odhalení a odstranění C2PA/EXIF/XMP metadat
+- Podpora obrázků, videa i zvuku z ChatGPT, Gemini, Veo
+- Skenování probíhá lokálně v prohlížeči bez ukládání
+Časté dotazy
+Co přesně RemoveSynthID dokáže?
+Nástroj odhalí neviditelný vodoznak SynthID zakódovaný v pixelech a zároveň metadata C2PA/EXIF/XMP, která platformám prozrazují, že jde o AI obsah. Umí obě vrstvy i odstranit, a to u obrázků, videí i zvuku z nástrojů jako ChatGPT, Gemini nebo Veo.
+Kolik to stojí?
+Skenování a čištění metadat je zdarma navždy, první odstranění SynthID vodoznaku z obrázku je po přihlášení také zdarma. Další odstranění stojí 4 kredity na obrázek, placené tarify začínají na 9 USD/měsíc za 600 kreditů (Starter) nebo 19 USD/měsíc za 1200 kreditů (Grow), k dispozici je i jednodenní zkušební trial za 1 USD.
+Pro koho je nástroj a jak začít?
+Je určen tvůrcům, kteří chtějí ze svých AI souborů odstranit automatické „AI-generated“ označení před publikací. Stačí přetáhnout soubor do prohlížeče bez registrace a spustit bezplatné skenování, pro plné odstranění vodoznaku je potřeba se přihlásit.
+Kategorie|E|
+|T|Denoisa|D|20.12.2026 07:23|P|Odstraňuje šum na pozadí ze zvuku a videa přímo v prohlížeči i přes cloud, zachovává přirozené znění hlasu.|M|EJAJ|X|Denoisa
+Odstraňuje šum na pozadí ze zvuku a videa přímo v prohlížeči i přes cloud, zachovává přirozené znění hlasu.
+O nástroji
+Denoisa je nástroj pro odstranění šumu z nahrávek zvuku a videa. Nabízí dva režimy – Standard, který zpracovává soubor lokálně v prohlížeči pomocí modelu DeepFilterNet 3 (soubor se nikam nenahrává), a Enhanced, který soubor pošle na server a používá výkonnější model určený pro silnější šelesty, hudbu na pozadí nebo zachování čistoty hlasu. Standard zvládá dopravní hluk, vítr, hukot klimatizace, elektrický brum i hovor davu, zatímco Enhanced je vhodnější na syčení mikrofonu a hudbu pod mluveným slovem. Podporovány jsou formáty MP3, WAV, M4A, FLAC, OGG, MP4, MOV a WebM, u videa zůstává obraz beze změny a bez vodoznaku. Standard zvládne soubory do 60 minut a 2 GB, Enhanced do 30 minut a 500 MB (audio) nebo 2 GB (video). K dispozici je bezplatná 30sekundová ukázka bez registrace, po registraci uživatel získá 2 kredity zdarma na export celého souboru; další zpracování ve Standardu stojí 1 kredit za minutu, v Enhanced 2 kredity za minutu. Placené paušály začínají na 4,99 $ týdně nebo 14,99 $ měsíčně (zvýhodněné ceny ze 7 $, respektive 29,99 $).
+Klíčové vlastnosti
+- Lokální zpracování v prohlížeči bez nahrávání souboru (Standard)
+- Cloudový režim Enhanced pro silný šum, hudbu a čistotu hlasu
+- Podpora MP3, WAV, M4A, FLAC, OGG, MP4, MOV a WebM
+- Zachování obrazu u videa beze změny a bez vodoznaku
+Časté dotazy
+Co přesně Denoisa umí odstranit ze zvuku?
+Potlačuje dopravní hluk, vítr, hukot klimatizace, elektrický brum a hovor davu v režimu Standard, zatímco Enhanced si lépe poradí se syčením mikrofonu a hudbou pod mluveným slovem. Hlas přitom zůstává přirozený a zachovává si původní úroveň a tón.
+Kolik Denoisa stojí?
+Bezplatná je 30sekundová ukázka bez registrace a po registraci 2 kredity na export celého souboru zdarma. Další zpracování stojí 1 kredit za minutu ve Standardu nebo 2 kredity v Enhanced, případně lze zvolit paušál od 4,99 $ týdně nebo 14,99 $ měsíčně.
+Pro koho je Denoisa vhodná a jak začít?
+Hodí se pro čištění podcastů, rozhovorů, hlasových poznámek, přednášek, nahraných hovorů i starých nahrávek nebo videí z telefonu, Reels či YouTube. Stačí nahrát soubor na web, poslechnout si 30sekundovou ukázku zdarma a po registraci exportovat celý vyčištěný soubor.
+Kategorie|E|
+|T|Coda One|D|20.12.2026 07:23|P|Bezplatný detektor AI textu bez denního limitu a bez nutnosti registrace, doplněný o humanizér, přeformulování a kontrolu gramatiky.|M|EJAJ|X|Coda One
+Bezplatný detektor AI textu bez denního limitu a bez nutnosti registrace, doplněný o humanizér, přeformulování a kontrolu gramatiky.
+O nástroji
+Coda One nabízí čtyři nástroje pro práci s psaným textem: AI Detector, AI Humanizer, AI Rewriter a Grammar Checker. AI Detector označí věty, které čtou jako text napsaný AI, vysvětlí proč (formální spojky, vycpávková slova, AI slovník) a běží na vlastních serverech nástroje, takže text není odesílán žádné AI společnosti – tento detektor je zdarma bez denního limitu a bez nutnosti registrace. Ostatní tři nástroje (Humanizer, Rewriter, Grammar Checker) posílají text k AI poskytovateli (standardně OpenAI, na placeném tarifu i DeepSeek) a mají zdarma omezení na 3 použití denně do 300–500 slov, po bezplatné registraci se limit zvyšuje na 5 použití denně do 500–800 slov. Placené tarify začínají na 7,99 USD měsíčně a odemykají vyšší limity. Součástí je i generátor citací pro použití AI (např. ChatGPT, Claude) ve formátu MLA, tvorba akademického CV s importem publikací přes DOI a export do PDF, a to vše zdarma bez registrace. K dispozici je také rozšíření pro Chrome, které umožňuje kontrolovat a upravovat text přímo na libovolné webové stránce, a je zmíněno i API.
+Klíčové vlastnosti
+- AI Detector označí konkrétní věty s vysvětlením vzoru (konektory, vycpávky)
+- Detekce probíhá na vlastních serverech bez odeslání textu AI firmě
+- AI Humanizer přepíše ztuhlé věty do přirozenějšího znění
+- AI Rewriter a Grammar Checker opraví formulaci i gramatiku
+Časté dotazy
+Co přesně Coda One umí?
+Nabízí AI Detector, který označí věty znějící jako AI a vysvětlí proč, dále Humanizer a Rewriter pro přepsání textu a Grammar Checker na opravu gramatiky. Navíc obsahuje generátor citací AI nástrojů a tvorbu akademického CV s importem publikací přes DOI.
+Kolik Coda One stojí?
+AI Detector je zdarma bez denního limitu a bez registrace. Humanizer, Rewriter a Grammar Checker mají zdarma 3 použití denně do 300–500 slov (po registraci 5 použití do 500–800 slov), placené tarify začínají na 7,99 USD měsíčně.
+Pro koho je Coda One určená a jak začít?
+Hodí se studentům před odevzdáním práce, autorům ladícím styl textu i uchazečům o doktorské studium tvořícím akademické CV. Stačí otevřít web a vyzkoušet AI Detector bez registrace, ostatní nástroje po založení volného účtu nabídnou vyšší limity.
+Kategorie|E|
+|T|Image to Prompt|D|20.12.2026 07:22|P|Nástroj, který z nahraného obrázku vygeneruje detailní textový prompt pro AI generátory jako Midjourney, Stable Diffusion nebo FLUX.|M|EJAJ|X|Image to Prompt
+Nástroj, který z nahraného obrázku vygeneruje detailní textový prompt pro AI generátory jako Midjourney, Stable Diffusion nebo FLUX.
+O nástroji
+Image to Prompt umožňuje nahrát obrázek (podporuje formáty JPEG, PNG a další) a během pár sekund z něj vytvořit podrobný textový popis – prompt. Výsledný text lze použít k opětovnému generování podobného obrázku v jiných AI nástrojích, konkrétně je zmíněna kompatibilita s Midjourney, Stable Diffusion, FLUX a DALL·E. Nástroj nabízí volbu výstupního jazyka a lze vybrat obecný typ promptu optimalizovaný pro různé obrazové modely. Podle informací na webu je služba kompletně zdarma bez omezení počtu generování a bez nutnosti registrace nebo přihlášení. Nahrané obrázky se podle FAQ na serveru neukládají – po vygenerování promptu jsou okamžitě smazány, což řeší otázku soukromí. Pokud vygenerovaný prompt uživateli plně nevyhovuje, lze jej ručně upravit, případně zkusit nahrát jiný obrázek nebo fotografii z jiného úhlu. Kromě samotného generátoru nabízí stránka i galerii příkladů promptů s odkazem na externí platformu Inspia, kde si lze prohlédnout vizuální reference a kompletní prompty od různých autorů. Rozhraní nástroje je v angličtině, česká lokalizace není uvedena.
+Klíčové vlastnosti
+- Generuje detailní prompt z nahraného obrázku za pár sekund
+- Kompatibilní s Midjourney, Stable Diffusion, FLUX a DALL·E
+- Volba výstupního jazyka promptu
+- Nahrávání přes soubor i přes URL obrázku
+Časté dotazy
+Co nástroj Image to Prompt umí?
+Z nahraného obrázku (JPEG, PNG a další formáty) vygeneruje za pár sekund detailní textový prompt, který lze použít k opětovnému generování podobného obrázku v nástrojích jako Midjourney, Stable Diffusion, FLUX nebo DALL·E.
+Kolik stojí používání nástroje?
+Služba je zcela zdarma, bez omezení počtu generování a bez nutnosti registrace či přihlášení.
+Pro koho je nástroj vhodný a jak se začíná?
+Hodí se pro každého, kdo chce rychle popsat obrázek slovy pro AI generátory – stačí nahrát fotku nebo vložit URL, kliknout na generování a výsledný prompt zkopírovat či případně ručně upravit.
+Kategorie|E|
 |T|SVT-AV2 je na světě, Intel Xe3 zrychluje až o 13 %|D|20.12.2026 00:00|P|Týden v KDE a poslední novinky tohoto roku, týden v GNOME #278 a nejen vylepšené mapy, Wine 12.0-rc3 přinášející 50 oprav, jeden řádek a Intel Xe3 GPU...|M|Root|X|Týden v KDE: poslední novinky tohoto roku
 I vývojáři KDE si po posledním týdnu prací berou zasloužené volno, které stráví hlavně se svými rodinami. Něco ještě stihli a převážně to míří do budoucí Plasmy 6.9.
 V systémových nastavením pro Wi-Fi a sítě lze nově graficky konfigurovat DNS over TLS a vytvářet nové VLAN s bond interfaces. Rychlý přepínač mezi světlým a tmavým vzhledem prostředí v příslušném widgetu nově nabízí i nastavení automatického módu.

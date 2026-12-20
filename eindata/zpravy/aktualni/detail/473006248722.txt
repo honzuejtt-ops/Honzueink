@@ -1,0 +1,17 @@
+SeparateVocals
+Online AI nástroj pro oddělení vokálů a instrumentálů ze skladeb či videí přímo v prohlížeči bez nahrávání souboru a bez registrace.
+O nástroji
+SeparateVocals rozděluje audio nebo video soubory na vokální a instrumentální stopu. Standardní režim běží 100% lokálně v prohlížeči (na desktopu s podporou WebGPU využívá neuronovou separaci, na mobilu a v prohlížečích bez WebGPU přepíná na spektrální separaci) – žádná data se nenahrávají na server. Podporované formáty zahrnují MP3, WAV, FLAC, M4A, OGG, AAC, WEBM, MP4, MOV, MKV a AVI, soubory do velikosti 500 MB. Zpracování ve standardním režimu je zdarma pro soubory do 5 minut, export probíhá do 16bitového WAV nebo 320 kbps MP3. Uživatelé mohou doladit sílu separace, hranici pro zachování basů a horní mez pro vokální pásmo. Pro náročnější případy (mono nahrávky, živé nahrávky s dozvukem nebo rozdělení na 4 stopy – vokály, bicí, basa, ostatní) je k dispozici cloudový Enhanced HD režim s 30sekundovým náhledem zdarma a 2 minutami zdarma po registraci, dále zpoplatněný formou týdenního, měsíčního předplatného nebo platby dle spotřeby (uvedena cena 4,90 $). Nahrané soubory v cloudu jsou automaticky smazány po 7 dnech, výstupy po 30 dnech.
+Klíčové vlastnosti
+- Lokální zpracování v prohlížeči bez nahrávání souborů
+- Podpora formátů MP3, WAV, FLAC, MP4, MOV a dalších
+- Export do 16bitového WAV nebo 320 kbps MP3
+- Doladění síly separace, basového crossoveru a horní meze vokálů
+Časté dotazy
+Co SeparateVocals umí?
+Rozdělí audio nebo video soubor na vokální a instrumentální stopu přímo v prohlížeči, bez nahrávání na server. Pro náročnější případy (mono nahrávky, živé nahrávky s dozvukem, rozdělení na 4 stopy) je k dispozici cloudový Enhanced HD režim.
+Kolik to stojí?
+Standardní režim je zdarma pro soubory do 5 minut. Enhanced HD nabízí 30sekundový náhled zdarma, 2 minuty zdarma po registraci, dále týdenní nebo měsíční předplatné, případně platbu dle spotřeby od 4,90 $.
+Pro koho je nástroj vhodný a jak začít?
+Hodí se pro karaoke, hudební rehearsal, DJ remixy nebo přípravu zvuku k videím a podcastům. Stačí přetáhnout soubor do okna v prohlížeči nebo vyzkoušet jeden ze 4 ukázkových tracků bez registrace.
+Kategorie

@@ -1,0 +1,4 @@
+Údaje společnosti Thoughtful podtrhují rostoucí využívání otevřených AI modelů k útokům na podniky či vládní úřady. Otevřené AI modely, které jsou často čínského původu, si mohou uživatelé stáhnout a upravit pro vlastní potřeby.
+Podle serveru The Information hackeři často využívají otevřené AI modely, protože uzavřené modely bývají nastaveny tak, aby neodpovídaly na otázky o zneužívání bezpečnostních slabin.
+Český Národní úřad pro kybernetickou a informační bezpečnost (NÚKIB) v loňském roce varoval před hrozbami spojenými s používáním produktů čínské společnosti DeepSeek. Tyto produkty podle úřadu nakládají s daty způsobem, který může představovat bezpečnostní riziko. Česká vláda loni zakázala používat produkty společnosti DeepSeek ve státní správě.
+Letos v říjnu americká federální vláda zakázala americkým civilním úřadům používání modelů umělé inteligence (AI) od společnosti DeepSeek.

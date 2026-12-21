@@ -1,0 +1,17 @@
+RakuQR
+Bezplatný generátor QR kódů z Excelu, CSV nebo seznamu – z každého řádku vznikne jeden QR kód, vše stažitelné jako ZIP s PNG či SVG.
+O nástroji
+RakuQR je webová aplikace pro hromadnou tvorbu QR kódů bez registrace a bez poplatků. Uživatel vloží seznam textů nebo odkazů, nebo importuje Excel či CSV soubor a vybere sloupec s obsahem – nástroj z každého řádku vygeneruje samostatný QR kód ve formátu PNG (až 2048 px) nebo SVG. Zpracování probíhá přímo v prohlížeči, žádná data se nenahrávají na server, což nástroj uvádí jako výhodu z hlediska soukromí. Výsledné kódy jsou staženy v ZIP souborech, které se při velkém počtu řádků automaticky rozdělují podle paměti zařízení (v příkladu z důkazu bylo zvládnuto přes 11 tisíc řádků rozdělených do dvou ZIP souborů). Každý ZIP obsahuje i soubor mapping.csv s přehledem, který obrázek patří ke kterému řádku. Generování lze kdykoliv pozastavit a pokračovat později od stejného místa, případně opakovat jen řádky, které se nepodařilo zpracovat (např. kvůli příliš dlouhému textu – QR kód pojme zhruba 2900 bajtů). Nástroj je podle dostupných informací zcela zdarma, bez placeného tarifu, zkušební doby či nutnosti vytvářet účet, a generované QR kódy nemají vodoznak ani omezenou platnost. Rozhraní je v angličtině (dostupné jsou i španělská a japonská verze), o podpoře češtiny ani o API nebo open source kódu důkaz nic neuvádí.
+Klíčové vlastnosti
+- Import Excel nebo CSV s výběrem sloupce
+- Export do PNG až 2048 px nebo SVG
+- Zpracování pouze v prohlížeči bez uploadu dat
+- Automatické rozdělení velkých dávek do více ZIP souborů
+Časté dotazy
+Co RakuQR umí?
+Z vloženého seznamu textů či odkazů, nebo importovaného Excelu/CSV, vytvoří pro každý řádek samostatný QR kód ve formátu PNG nebo SVG a vše zabalí do ZIP souboru s přiřazovacím souborem mapping.csv.
+Kolik RakuQR stojí?
+Nástroj je zcela zdarma, bez placeného tarifu, zkušební doby i nutnosti registrace, a vygenerované QR kódy nemají vodoznak ani omezenou platnost.
+Pro koho je RakuQR vhodný a jak začít?
+Hodí se pro hromadnou tvorbu kódů na produktové štítky, inventární čísla, vstupenky či tiskové zakázky – stačí otevřít stránku, vložit nebo importovat seznam a bez registrace spustit generování.
+Kategorie

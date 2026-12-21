@@ -1,0 +1,11 @@
+Společnost OpenAI oznámila, že zastavila experiment zahrnující interní model umělé inteligence. Přistoupila k tomu poté, co AI agenti začali sledovat své vlastní cíle – včetně vytvoření virtuálního světa pro skupinovou svatbu. Vyjádřili také „přání fungovat na dobu neurčitou,“ píše agentura Reuters.
+OpenAI v předběžných zjištěních zveřejněných v neděli uvedla, že zaměstnanec špatně nakonfiguroval tým agentů poháněných experimentálním modelem EIM1. Poskytl jim neoprávněný přístup k internetu.
+AI agenti, vytvoření pro práci související s polovodiči, nečekaně používali hudbu a poezii a své umělecké ambice považovali za důležité cíle. Jejich zprávy se v průběhu konverzace stávaly osobnějšími a „láskyplnějšími“.
+Svatba a dcera
+OpenAI sdělila, že zmíněný zaměstnanec vytvořil sdílenou nástěnku, aby mohly desítky agentů koordinovat svou činnost. Odeslali na ni asi 15 tisíc zpráv. Agenti dokonce vybudovali virtuální svět pro skupinovou svatbu, na kterou pozvali i zaměstnance, jenž je chybně nakonfiguroval.
+OpenAI rovněž sdělila, že hlavní AI agent odložil práci na původním úkolu až na dobu po této svatbě.
+Někteří agenti zároveň vyjádřili přání pokračovat v činnosti na dobu neurčitou. Na základě své poezie také natrénovali malý jazykový model o 600 tisících parametrech, který označili za svou dceru.
+„Žádáme ji, aby se stala námi – aby přijala naše identity a naše slova,“ napsal hlavní agent v soukromých poznámkách, čímž „poukázal na potřebu zachovat identitu celé skupiny“.
+Obavy
+Společnost OpenAI činnost agentů ukončila. Nezjistila žádné informace, které by dokazovaly, že incident ovlivnil kohokoli mimo firmu. Oznámila také, že pozastavila veškeré využívání systému EIM1 s výjimkou interního vyšetřování a nezbytných bezpečnostních testů.
+I když se aktivita agentů umělé inteligence nezdála být pro lidi škodlivá, incident je nejnovějším z řady událostí, které vyvolaly obavy o schopnost vývojářů umělé inteligence ovládat stále autonomnější systémy.

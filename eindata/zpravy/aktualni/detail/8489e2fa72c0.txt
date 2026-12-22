@@ -1,0 +1,17 @@
+CiteRepair
+Zjistí, zda ChatGPT, Gemini a Google AI Overviews zmiňují váš web v odpovědích na dotazy kupujících, a ukáže celé odpovědi i konkurenci.
+O nástroji
+CiteRepair kontroluje viditelnost webu v odpovědích AI nástrojů – ChatGPT Search, Gemini a Google AI Overviews. Uživatel zadá svůj web, vybere otázky, které pokládají potenciální kupující, a zemi, a nástroj ověří, zda daná AI jeho stránku jmenuje, odkazuje na ni, nebo ji naopak vynechává a cituje konkurenci. U každé odpovědi lze vidět celý text a zdrojové stránky, ze kterých AI čerpala. Výsledky lze proměnit v konkrétní soubor k publikaci – llms.txt, JSON-LD nebo osnovu nové stránky – přičemž nástroj podle popisu nikdy nedoplňuje smyšlené údaje (cenu, autora, datum): pokud fakt chybí, soubor zůstává nekompletní, dokud jej uživatel sám nedoplní. Podporováno je i napojení přes MCP (Claude, Cursor) na adrese citerepair.com/mcp, které je čistě pro čtení a nevyžaduje klíč. Bezplatná varianta umožňuje kontrolu webu bez založení účtu, s omezením 5 dotazů na kupující denně. Placené tarify podle dostupných údajů začínají na 29 dolarech měsíčně za jeden web se 100 odpověďmi AI za měsíc a týdenní kontrolou, vyšší tarif za 79 dolarů měsíčně je určen agenturám se třemi weby a 400 odpověďmi měsíčně.
+Klíčové vlastnosti
+- Kontrola viditelnosti webu v ChatGPT Search, Gemini a Google AI Overviews
+- Zobrazení celých odpovědí AI i zdrojových stránek
+- Přehled konkurenčních značek zmíněných místo vašeho webu
+- Generování llms.txt, JSON-LD nebo osnovy stránky z výsledků
+Časté dotazy
+Co přesně CiteRepair zjišťuje?
+Nástroj položí AI nástrojům otázky, které pokládají vaši potenciální kupující, a zjistí, zda odpověď zmiňuje nebo odkazuje váš web, nebo ho vynechává. Zobrazí celou odpověď i stránky, ze kterých AI čerpala.
+Kolik CiteRepair stojí?
+Zdarma lze bez účtu kontrolovat web s omezením 5 dotazů denně. Placené tarify začínají na 29 USD měsíčně za jeden web se 100 odpověďmi AI měsíčně, vyšší tarif 79 USD měsíčně je pro agentury se třemi weby a 400 odpověďmi měsíčně.
+Jak začít a pro koho je nástroj určen?
+Stačí zadat svůj web, vybrat otázky kupujících a zemi bez nutnosti registrace. Je vhodný pro majitele webů i agentury, kteří chtějí ověřit a zlepšit viditelnost v AI vyhledávání.
+Kategorie

@@ -1,0 +1,17 @@
+BacklinkTool
+Nástroj pro SEO týmy a tvůrce produktů, který pomáhá najít vhodné katalogy pro zpětné odkazy a sleduje jejich stav přes AI agenty (Codex, Claude Code, Cursor).
+O nástroji
+BacklinkTool je katalog s 6 237 adresáři, které lze procházet zdarma bez registrace. Nástroj propojí uživatelský AI agent (Codex, Claude Code nebo Cursor) s API klíčem, pomocí kterého agent vyplní přihlašovací formuláře do jednotlivých katalogů na základě projektového profilu uživatele. U CAPTCHA nebo platby agent zastaví a čeká na zásah člověka. Každý záznam prochází stavy od odeslání přes přijetí žádosti až po ověření živého odkazu – BacklinkTool automaticky kontroluje stav odkazu každých 7 dní a jako „živý“ označí odkaz až po nalezení veřejně dostupné stránky s uvedeným datem kontroly a atributem rel. U vybraných katalogů (např. SourceForge, G2, SaaSHub, AlternativeTo) jsou k dispozici odhady DR skóre a měsíční organické návštěvnosti. Služba nabízí 30 jednorázových kreditů zdarma, přičemž první nárok na konkrétní katalog v rámci projektu stojí 1 kredit. Nástroj je určen lidem, kteří mají vlastní produkt a chtějí si katalogy vybírat a kontrolovat sami pomocí svého agenta – nejedná se o službu, která odesílání zařizuje kompletně za uživatele.
+Klíčové vlastnosti
+- Katalog 6 237 adresářů pro zpětné odkazy
+- Ovládání přes AI agenty Codex, Claude Code nebo Cursor
+- Automatická kontrola živého odkazu každých 7 dní
+- Sledování stavů od odeslání po ověření přes rel atribut
+Časté dotazy
+Co BacklinkTool přesně umí?
+Je to katalog 6 237 adresářů, ve kterém si vyberete vhodné katalogy pro svůj produkt a pomocí vlastního AI agenta (Codex, Claude Code nebo Cursor) necháte vyplnit přihlašovací formuláře. Nástroj pak automaticky každých 7 dní kontroluje, zda je odkaz živý a veřejně dostupný.
+Kolik to stojí?
+Procházení katalogu je zdarma bez registrace a každý projekt dostane 30 jednorázových kreditů zdarma, přičemž první nárok na konkrétní katalog stojí 1 kredit. Poplatky jednotlivých katalogů si uživatel hradí sám.
+Pro koho je nástroj určený a jak začít?
+Je vhodný pro lidi s vlastním produktem, kteří chtějí katalogy vybírat a kontrolovat sami pomocí svého AI agenta – nejedná se o kompletní submission službu. Stačí otevřít průvodce, vybrat vhodné sites a propojit agenta přes API klíč.
+Kategorie

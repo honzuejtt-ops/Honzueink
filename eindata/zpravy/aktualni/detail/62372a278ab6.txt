@@ -1,0 +1,17 @@
+Nolyn
+Nástroj pro agentury, který z odkazů na příspěvky nebo nahrané tabulky vytvoří přehledný report výkonu influencer kampaně.
+O nástroji
+Nolyn slouží agenturám ke sledování influencer kampaní. Stačí vložit odkazy na veřejné příspěvky z TikToku, Instagramu a YouTube (jeden na řádek), nebo nahrát vlastní tabulku ve formátu Excel či CSV. Nástroj doplní počty zhlédnutí, lajků, komentářů a dalších metrik ke každému řádku, zachová původní pořadí řádků a vygotoví jednostránkový report pro klienta se souhrny za jednotlivé tvůrce i platformy, s nejlepšími příspěvky a celkovým shrnutím kampaně. Pro čtení příspěvků nejsou potřeba přihlašovací údaje tvůrců ani API klíče k sociálním sítím. Podle popisu nástroj zpracovává data po jednotlivých příspěvcích za přibližně 1 kredit na příspěvek plus psaný report. V ukázce z reálné kampaně (16 příspěvků od 15 tvůrců) nástroj spočítal celkem 631 673 zhlédnutí, podíl dvou nejsilnějších tvůrců na celkovém dosahu (68,1 %) a cenu za 1 000 zhlédnutí. Nástroj umožňuje i další scénáře, například automatické doplnění vlastní tabulky, přidání poplatků a ceny za 1000 zhlédnutí, nebo porovnání dvou kampaní. Bezplatná verze není v důkazech uvedena, ceník zmiňuje částku 19 dolarů a API je zmíněno jako dostupné.
+Klíčové vlastnosti
+- Zpracování odkazů z TikToku, Instagramu i YouTube
+- Nahrání vlastní tabulky v Excelu nebo CSV
+- Doplnění zhlédnutí, lajků, komentářů a dalších metrik
+- Zachování původního pořadí řádků v tabulce
+Časté dotazy
+Co přesně Nolyn umí?
+Z vložených odkazů na příspěvky nebo nahrané tabulky doplní počty zhlédnutí, lajků, komentářů a dalších metrik ke každému řádku a vygeneruje jednostránkový report s přehledy za jednotlivé tvůrce, platformy i nejlepší příspěvky.
+Kolik Nolyn stojí?
+Ceník uvádí částku 19 dolarů, zpracování vychází přibližně na 1 kredit na příspěvek plus psaný report. Bezplatná verze není doložena.
+Pro koho je nástroj určený a jak začít?
+Je určen agenturám sledujícím influencer kampaně – stačí vložit veřejné odkazy na příspěvky nebo nahrát vlastní tabulku, přihlašovací údaje tvůrců ani API klíče nejsou potřeba.
+Kategorie

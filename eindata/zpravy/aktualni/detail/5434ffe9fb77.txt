@@ -1,0 +1,17 @@
+Meman
+AI agent pro malé firmy, který postaví web, najde potenciální zákazníky a napíše první e-mail.
+O nástroji
+Meman je sada vždy aktivních AI agentů, která pro firmy prodávající jiným firmám zajišťuje celý prodejní proces bez nutnosti najímat lidi. Agent napíše a publikuje web na adrese yourname.meman.si, pomocí nástroje Meman Sourcing vyhledá firmy odpovídající nabídce včetně jména, pozice a kontaktu na rozhodující osobu a každý lead obodu je podle pravděpodobnosti nákupu. Následně sám napíše první e-mail a navazující zprávy, které odesílá z vlastní domény uživatele, a odpovědi přiřazuje ke konkrétnímu leadu. Součástí je také Meman Line pro telefonování s nahráváním a přepisem hovorů a CRM, které eviduje e-maily, hovory i poznámky u jednotlivých obchodních případů s přehledem pipeline. Nástroj dále nabízí tvorbu Android a iOS aplikací se zdarma hostingem, propojení s Telegramem pro zadávání úkolů a možnost spouštět příkazy na vlastním serveru uživatele. Cena je 89 dolarů měsíčně za plán Core (900 leadů, 900 kreditů, 150 minut volání) nebo 179 dolarů měsíčně za plán Pro (2000 leadů, 2000 kreditů, 400 minut volání). K dispozici je 14denní bezplatná zkušební doba bez nutnosti zadávat platební kartu, rozhraní je v angličtině a arabštině.
+Klíčové vlastnosti
+- Vytvoří a publikuje web na yourname.meman.si
+- Vyhledá firmy a kontakty na rozhodující osoby
+- Obodování leadů podle pravděpodobnosti nákupu
+- Odesílá první e-mail a follow-upy z vlastní domény
+Časté dotazy
+Co přesně Meman umí?
+Agent napíše a publikuje web, pomocí Meman Sourcing najde firmy a rozhodující osoby odpovídající nabídce, sám napíše první e-mail i follow-upy a odesílá je z vaší domény. Zahrnuje i telefonování s nahráváním a přepisem hovorů (Meman Line) a CRM s přehledem pipeline.
+Kolik Meman stojí?
+Plán Core vyjde na 89 dolarů měsíčně (900 leadů, 900 kreditů, 150 minut volání), plán Pro na 179 dolarů měsíčně (2000 leadů, 2000 kreditů, 400 minut volání). K dispozici je 14denní bezplatná zkušební doba bez nutnosti zadat platební kartu.
+Pro koho je Meman a jak začít?
+Je určen malým firmám prodávajícím jiným firmám (B2B), které si nechtějí najímat obchodní tým. Stačí popsat, co a komu firma prodává, a agent se postará o web, vyhledání leadů i první kontakt.
+Kategorie

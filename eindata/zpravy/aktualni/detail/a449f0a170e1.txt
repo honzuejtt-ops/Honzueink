@@ -1,0 +1,17 @@
+Pohádka pro tebe
+Česká aplikace generuje pomocí AI pohádky na dobrou noc podle věku, hrdiny a nálady, které vyberete klikáním bez psaní.
+O nástroji
+Pohádka pro tebe je česká webová aplikace, která během pár vteřin vytvoří klidnou pohádku na usínání přímo pro vaše dítě. Stačí klepnutím zvolit věk dítěte, hlavní postavu (například ježka, zajíčka nebo draka), prostředí, téma a ponaučení (kamarádství, odvaha, strach ze tmy a další) a náladu pohádky – žádné psaní zadání není potřeba. Po přihlášení si lze uložit údaje o dítěti, jako je jméno, oblíbené věci a hrdina, takže se příští pohádka vytvoří jediným klepnutím a vždy bude o konkrétním dítěti. Hotovou pohádku si lze nechat přečíst nahlas umělým hlasem (technologie ElevenLabs) ve verzi ženského nebo mužského hlasu, pohádku lze také vytisknout jako dárek s věnováním a QR kódem nebo poslat odkazem. Autoři uvádějí, že texty vznikají podle pravidel pro klidné usínání – bez strašidelných prvků a násilí – s jazykem přizpůsobeným věku dítěte, doporučují ale pohádku před čtením krátce zkontrolovat. Služba nabízí 5 pohádek a jedno předčtení zdarma bez nutnosti zadávat platební kartu. Dále je k dispozici předplatné za 99 Kč měsíčně (až 3 pohádky denně) nebo jednorázový balíček 10 pohádek za 69 Kč s neomezenou platností. Předčítání nahlas je samostatný doplněk za 99 Kč za 10 předčtení, opakované přehrání stejným hlasem je zdarma.
+Klíčové vlastnosti
+- Výběr věku, hrdiny, prostředí a nálady klikáním bez psaní
+- Uložení profilu dítěte pro pohádky na jedno klepnutí
+- Předčítání pohádky AI hlasem (ElevenLabs), mužský i ženský
+- Tisk pohádky jako dárku s věnováním a QR kódem
+Časté dotazy
+Co přesně aplikace umí?
+Podle klikacího zadání (věk dítěte, hrdina, prostředí, téma a nálada) vygeneruje za pár vteřin klidnou pohádku na usínání, kterou lze nechat přečíst nahlas AI hlasem nebo vytisknout jako dárek s věnováním a QR kódem.
+Kolik to stojí?
+Zdarma je 5 pohádek a 1 předčtení bez karty, dál je předplatné 99 Kč/měsíc (až 3 pohádky denně) nebo balíček 69 Kč za 10 pohádek bez expirace; předčítání nahlas je doplněk za 99 Kč/10 předčtení.
+Jak začít a pro koho je to vhodné?
+Stačí se přihlásit e-mailem nebo přes Google, vybrat klepnutím parametry pohádky a nechat si ji vygenerovat – hodí se pro rodiče, kteří chtějí dětem rychle připravit personalizovanou pohádku na dobrou noc.
+Kategorie

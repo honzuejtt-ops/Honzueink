@@ -1,0 +1,54 @@
+Dnešním hostem je Ondřej Surý, vývojář DNS serveru Bind, správce balíčku PHP a vysokoškolský pedagog. Rozhovor vychází v přepisu týden po zveřejnění podcastu. Ten najdete ve své oblíbené podcastové aplikaci pod názvem Podcast Root.cz.
+Stal jsi se všeobecně známým poté, co jsi v říjnu začal pracovat na opravách, které řešily velké významné chyby, které se objevily v PHP. Kdy ti došlo, že tentokrát nebude stačit čekat na standardní vydání a bude potřeba udělat jako mimořádnou opravu?
+Já bych řekl, že docela pozdě. Lidé z PHP mě pozvali na interní Slack, že bude nějaká větší oprava. Já jsem o tom věděl nějakou dobu dopředu, asi týden. Ale že to je takhle závažné, mi vlastně secvaklo někdy v pondělí, úterý.
+Jak ses o problému dozvěděl?
+V tom Slacku. Oni mi z PHPčka dali vědět dopředu a začali to koordinovat s dalšími důležitými lidmi z komunity.
+Rozhovor si můžete pustit v audioverzi přímo zde:
+Jak brzy jsi věděl, o co přesně se jedná a v čem je konkrétně problém?
+V pondělí nebo v úterý. Právě v tu chvíli mi došlo, že to je jedna z nejzávažnějších chyb, která v PHP za poslední dobu byla. Vlastně co pamatuji.
+To už jsi měl konkrétní patche v ruce a věděl jsi, co v nich je?
+Někdy okolo úterního večera už jsem měl patche v ruce. Vzhledem k tomu, že to mělo vyjít ve čtvrtek, šel jsem v klidu spát. Ve středu ráno jsem vybavil děti do školy jako obvykle a sedl jsem na to a nabackportoval jsem změny do starých verzí, které ještě lidi používají a začalo se kompilovat.
+Jakým se vlastně udrží tajemství v takové komunitě?
+Je snaha je udržet v malé skupince lidí, ale i tak se to zjevně nepovedlo a někde to uniklo. Další kolečko proběhlo v listopadu, kdy už to nebylo tak závažné a informace unikly o den dřív. Někdo je omylem poslal na web místo jiné aktualizace.
+Myslím si, že skupina lidí informovaných předem o chybách v PHP už je poměrně velká.
+Tvůj repozitář s balíčky je určený pro uživatele Ubuntu a Debianu. Jak dlouho už to děláš?
+Já jsem se díval do Gitu a myslím si, že jsem začal kolem roku 2000, takže to bude nějakých dvacet šest let. Úplně přesně to nevím. Přidal jsem se s v dobách PHP 5. Tenkrát to dělal ještě Petr Čech a ještě nějací další lidé. Já jsem nejdéle sloužící správce PHP v Debianu, který vydržel a nezbláznil se z toho.
+Tvůj repozitář je známý tím, že dodává i verze, které už jsou upstreamem nepodporované. Podle čeho se rozhoduje, které verze ještě budou ve tvém repozitáři?
+Mým protějškem pro RPM je Remi Collet, který dělá pro Red Hat a ten dlouhou dobu potřeboval udržovat PHP 5.4. Teď už to nepotřebují, takže tam to zařízli na PHP 7.2 a výš. O mnou udržované starší verzi PHP 5.6 rozhoduji jen já. Když mě to přestane bavit, můžu říct, že příští rok už to nebude. Jednoho dne se to zřejmě stane.
+Jak je těžké udělat úpravu pro takhle starou verzi, která se už musí od těch současných hodně lišit?
+Tyhle opravy byly poměrně výjimečné v tom, že samotné PHP vydalo opravu pro 7.4 a další už nepodporované verze. Velkou část připravil Remi a já jsem třeba dodělal něco, na co třeba neměl čas. Velké jazykové modely jsou dnes mnohem lepší než já. Takže jsem na to pustil nějaký model, který mi pomohl to pomohl portovat starší verze. Pak jsem se na to koukl, jestli to dává smysl a smysl to dávalo. V tomhle duchu mi AI usnadnilo práci
+Jak v tom případě ověříš, že se opravuje jenom jedna věc a nemění se jiné chování?
+Každá verze PHP má nějakou sadu testů. Pustíš si ty testy a porovnáš, jestli ty předchozí testy selhaly na těch samých věcech.
+Je z hlediska uživatele rozdíl mezi tvými vydáními a těmi od vývojářů PHP?
+Z hlediska uživatele ne, ale pokud někdo používá PHP 5.6, tak by měl přestat. Protože je tam nějaká míra nejistoty toho, že tam už nikdo aktivně problémy nehledá a třeba je tam začne hledat někdo jiný. Ručně nebo pomocí nějakého LLM.
+Neděláš ale medvědí službu tím, že pořád udržuješ takhle staré věci?
+No, trochu jo. Na druhou stranu, myslíš si, že tihle lidi by nezůstali prostě běžet na poslední verzi? Já si myslím, že jo. Co by udělali lidi, kdyby v PHP 5.6 byly vážné zranitelnosti? Myslíš, že by migrovali na PHP 7.0? Já si myslím, že by se prostě jenom pomodlili ke křemíkovému bohu a prostě by to nechali běžet. Já poskytuji verzi, která je aspoň trošku záplatovaná a tím zvyšuji bezpečnost internetu.
+Je něco dalšího, co může uživatel ještě udělat kromě běžné aktualizace?
+Je potřeba přepsat ty weby do nové verze PHP. Je dobrý nápad weby udržovat. U softwaru nestačí, že se jednou udělá. Spousta lidí to tak ale pořád ještě vnímá. Teď se možná maličko změní s tím, jak je svět mnohem dynamičtější díky AI a hledání bezpečnostních chyb. Pokud má někdo napsaný web v PHP 5.6, tak včera bylo pozdě ho přepsat do 8.6.
+Stoupá tedy naléhavost s tím, jak vlastně automaty objevují problémy a umožňují vlastně téměř komukoli je zneužít?
+Podstatné je, že je to dostupné komukoliv. Dřív musel přijít někdo, kdo tomu rozuměl víc do hloubky, aby byl schopen nějakou zranitelnost najít. I když taková zranitelnost v softwaru byla nebo byla opravená, nebyla popsaná přesně. To zase vyžadovalo někoho s dostatečnou úrovní znalostí, aby na to dokázal vyrobit exploit. Dneska si může takový funkční exploit vyrobit kdokoliv na základě popisu chyby.
+Máš za svou práci na PHP nějakou odměnu?
+Co se týče otevřených balíčků, tam žádnou odměnu nemám. Dostávám jen peníze přes GitHub sponsorship nebo přes Patreon, to jsou ale dobrovolné příspěvky od lidí, kteří to používají.
+Spolupracuji ale se společností Freexian, která stojí za Debian Extended LTS. To je normální komerční projekt, kde děláme balíčky i pro starší Debiany a Ubuntu. Z toho mám nějakou provizi. Není to úplně fifty fifty, protože zátěž na jejich straně je velká. Týká se to administrativy, kontraktů se zákazníky, komunikace a podobně. Já dělám jenom tu technickou stránku, někam nahraju balíček a z mojí strany je hotovo.
+Je to takhle udržitelné dlouhodobě?
+Myslím si, že i kdyby to s tím Freexianem přestalo fungovat, určitě bych v tom pokračoval. Mně to zase nezabere tolik času. Když to není takováhle krizová situace, kdy bylo potřeba se tomu věnovat naplno, tak tomu věnuji řekněme dvě odpoledne z měsíce.
+Dokázal by v tom někdo pokračovat po tobě?
+Všechno je to otevřený software. Pokud se rozhodnu jít do Beskyd pást ovce, tak to může pokračovat úplně v klidu beze mě. Asi by se objevilo mnoho následovníků a chvíli by trvalo, než by se to ustálo. Pokud se bavíme o kontinuitě, tak doufám, že to dlouhodobě přejde pod Freexian. Ale do důchodu mám ještě daleko a ještě mě to baví. Ale když se třeba za deset patnáct let rozhodnu, že jsem unavený, vezme si to pod svoje křídla Freexian a bude v tom pokračovat.
+Existují nějaké rozdíly mezi balíčky pro Debian a Ubuntu, nebo je to úplně, úplně stejný balíček?
+Většinu času je to úplně stejný balíček. Zrovna dneska jsem integroval patch, kterou, který poslali z Ubuntu. Občas tam je nějaká změna. Jednou mě docela vypekli, že nějak zvýšili epochu toho balíčku, tak jsem to musel udělat taky. Měli jsme na tohle téma diskusi a jsme dohodnutí, že kdyby potřebovali nějakou změnu tohohle druhu, že mi dají vědět dopředu a že se nějak dohodneme.
+Přemýšlel jsi někdy o svojí zodpovědnosti k tomu projektu?
+Trochu to vnímám. Jedna výhoda toho, že to nedělám čistě komerčně, je to, že si to tak neberu. Prostě ve chvíli, kdy od toho budu chtít odejít, tak od toho prostě odejdu. Jsou k tomu zdrojáky, někdo to může převzít. Já něco nabízím a lidi si to berou, ale není mezi námi jiný než dobrovolný vztah. Open source je v tomhle velmi osvobozující, že si můžeš říct: „Já těm lidem nic nedlužím.“
+Občas to tak je, že někdo přijde a začne křičet nebo sprostě nadávat. Já jim ale nic nedlužím. Možná oni dluží trošku něco mně, že můžou výsledky mé práce používat zdarma. Měli by mít trochu pokory. S uživateli, kteří se chovají slušně, máme velmi hezký vztah. Většina lidí se mnou komunikuje slušně.
+Na to si stěžuje řada vývojářů, že lidé mají pocit, že jim máš být vděčný, že používají tvůj produkt.
+Myslím si, že by pomohlo, kdyby si vývojáři stanovovali víc pevně hranice a tyhle lidi prostě posílali pryč. Když se někdo takhle chová, tak mu řeknu: „Takhle se nechovej.“ Když v tom pokračuje, tak ho zablokuju a vůbec to dál neřeším. Já mám svou hranici jako nějakou obranu, takže si to tak neberu. Ale asi to taky přichází s věkem, zkušenostmi, hodinami psychoterapie a tak.
+Je něco, co by podobným projektům pomohlo?
+V open source je obecně nerovnost. Mně vůbec nevadí, když moje balíčky používají lidi v nějaké malé firmě. Tam je mezi námi rovný vztah. Na druhou stranu, pokud na mojí práci má někdo rozjetý byznys, kde vydělává fakt velké peníze, tak tam nějakou nerovnost cítím. Jsou firmy, které by svůj byznys bez mého balíčkování nerozjely. Myslím si, že by měly vracet něco zpátky do open source. Ne nutně mně, může to být i do PHP Foundation, kde to je taky důležité.
+Ty děláš víc věcí, pracuješ na DNS serveru Bind, učíš a máš další aktivity. Přemýšlíš nad něčím jako je time management, nebo věci děláš, jak přijdou?
+Jak to přijde. Já jsem byl vždycky takový. Mám velké štěstí v tom, že mám velkou míru volnosti v tom, jak si můžu svůj čas řídit. Kdybych dělal někde na píchačky v korporátu, tak by to asi nefungovalo. Považuji za ohromné štěstí ve svém životě, že jsem v takové životní fázi, kdy si můžu dovolit řídit svůj čas.
+Myslíš, že open source v tom hraje nějakou roli?
+Myslím si, že určitě. Já jsem do open source vlastně přispíval vždycky tak nějak přirozeně v rámci svojí práce. PHP jsem taky začal dělat díky tomu, že jsme dělali webhosting a bylo to potřeba. Tak nějak to se mnou zůstalo a byla možnost to dělat i v rámci CZ.NIC.
+Jak tohle předat třeba studentům?
+Nevím, jak do toho nadchnout stávající generaci, která je na středních školách nebo na vysoké škole. Jak jim předat nadšení z toho, že prostě můžou dělat na něčem, co pak budou používat lidé na celém světě.
+Mám na kontě dva DNS servery, které pohánějí DNS ekosystém. Když se připojíš na internet, pravděpodobně se nějak dotkneš mého výtvoru. To je dobrý, ne?
+Je to naplňující. To je to, co mě u toho drží. Ta práce dává smysl, protože děláš něco pro lidi. Něco, co tady zůstane.
+Děkuji za rozhovor a ať se daří v další práci.

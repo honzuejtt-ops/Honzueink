@@ -1,0 +1,17 @@
+Gemini Logo Remover
+Nástroj pro automatické odstranění viditelného loga Gemini, Nano Banana, Veo či Google Flow z obrázků a krátkých videí.
+O nástroji
+Gemini Logo Remover odstraňuje viditelné rohové logo z podporovaných exportů nástrojů Gemini, Nano Banana, Veo nebo Google Flow, a to u obrázků i krátkých videí. Obrázky ve formátu JPEG, PNG nebo WebP se zpracovávají přímo v prohlížeči bez nahrávání na server a bez nutnosti přihlášení, najednou lze zpracovat dávku až 10 souborů o velikosti do 20 MB každý. Krátká videa (MP4, MOV, WebM) do 60 sekund, rozlišení 1920×1080 nebo odpovídající portrétní formát, 60 fps a maximálně 50 MB se zpracovávají soukromě přes infrastrukturu Cloudflare, výsledkem je soubor MP4. Detekce loga probíhá automaticky bez ručního maskování nebo výběru štětcem – nástroj rozpozná podporované umístění značky a zastaví se srozumitelným hlášením, pokud značka není podporovaná (např. jde o screenshot nebo upravené rozvržení). Ve free režimu je k dispozici 20 videí denně bez přihlášení, existuje i prémiová varianta s odlišným způsobem enkódování výsledného videa. Výsledné obrázky lze stáhnout v původních rozměrech jednotlivě nebo jako ZIP archiv u dávky, bez nutnosti zakládat účet či prohlížet historii.
+Klíčové vlastnosti
+- Automatická detekce loga bez ručního maskování
+- Dávkové zpracování až 10 obrázků najednou
+- Zpracování obrázků přímo v prohlížeči bez uploadu
+- Soukromé zpracování videí přes Cloudflare
+Časté dotazy
+Co přesně nástroj umí odstranit?
+Odstraňuje viditelné rohové logo z podporovaných exportů nástrojů Gemini, Nano Banana, Veo nebo Google Flow, a to u obrázků i krátkých videí. Nemá ruční štětec pro libovolný text nebo jiné značky, funguje jen na podporovaná umístění loga.
+Kolik to stojí a co je zdarma?
+Ve free režimu lze zpracovat 20 videí denně bez přihlášení a obrázky bez omezení přímo v prohlížeči. Existuje i prémiová varianta s odlišným způsobem enkódování výsledného videa.
+Jak se s nástrojem začíná?
+Stačí přetáhnout obrázek nebo video do okna na webu bez nutnosti registrace – obrázky (JPEG, PNG, WebP) do 20 MB po dávkách až 10 kusů, videa (MP4, MOV, WebM) do 60 sekund a 50 MB.
+Kategorie

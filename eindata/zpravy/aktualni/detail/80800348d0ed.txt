@@ -1,0 +1,42 @@
+Kolik je vašemu psovi lidských let, ukáže přehled od 1 roku do 15 let
+Roční pes odpovídá zhruba jednatřicetiletému člověku, čtyřletý třiapadesátiletému. Orientační přepočet navrhli vědci z Kalifornské univerzity v San Diegu a zveřejnil ho i americký institut pro výzkum lidského genomu.
+Hodně lidí počítá věk svého psa jednoduše krát sedm. Jenže tohle pravidlo neplatí. Psí život neběží stejným tempem od štěněte až do stáří, a proto se nedá převést jedním násobením.
+Devítiměsíční fenka už může mít štěňata
+Fenka stará devět měsíců už může mít vlastní štěňata, a to s pravidlem krát sedm nejde dohromady. Mladí psi totiž oproti lidem stárnou rychle. Kolem sedmi let se jejich stárnutí zpomaluje.
+Staré pravidlo se přesto drží pevně. Americký institut pro výzkum lidského genomu ho přitom označuje za zavádějící.
+Přesnější přepočet se hodí spoustě domácností. Podle výroční zprávy evropské federace výrobců krmiv z roku 2026 žilo v Česku zhruba 2,23 milionu psů.
+Studie na 104 psech
+Vědci ze San Diega zveřejnili svou studii 2. července 2020 v odborném časopise Cell Systems. Pracovali se vzorky krve 104 psů, většinou labradorů. Nejmladším bylo čtyři týdny, nejstarším 16 let. Porovnávali, jak se s věkem mění chemické značky na dědičné informaci psů a 320 lidí. Z výsledků sestavili nový vzorec pro přepočet psího věku na lidský.
+Vzorec vznikl hlavně na datech labradorů. Očekávaná délka života labradora je podle studie 12 let. Autoři ji přirovnávají k sedmdesátiletému člověku. Podle vzorce po zaokrouhlení vychází 71 let.
+Vzorec na pár řádků
+Vzorec zveřejněný vědci počítá s věkem psa v letech. Vypadá takhle: lidský věk = 16 × ln(věk psa) + 31. Značka „ln“ je tlačítko na vědecké kalkulačce (přirozený logaritmus).
+Postup má tři kroky. Na kalkulačce zadejte věk psa v letech a stiskněte ln. Výsledek vynásobte šestnácti. Nakonec přičtěte 31.
+💡 Zajímavost: Podle zprávy amerického institutu odpovídá prvních osm týdnů psího života zhruba prvním devíti měsícům života miminka.
+Vyzkoušejte to na dvouletém psovi. Přirozený logaritmus dvou je 0,693. Po vynásobení a přičtení vyjde 16 × 0,693 + 31, tedy zhruba 42 lidských let. Kdo nechce počítat, najde výsledek v tabulce.
+Najděte si svého psa
+Orientační přehled, kolik let by měl váš pes, kdyby byl člověk:
+- pes 1 rok → zhruba 31 lidských let
+- pes 2 roky → zhruba 42 lidských let
+- pes 3 roky → zhruba 49 lidských let
+- pes 4 roky → zhruba 53 lidských let
+- pes 5 let → zhruba 57 lidských let
+- pes 6 let → zhruba 60 lidských let
+- pes 7 let → zhruba 62 lidských let
+- pes 8 let → zhruba 64 lidských let
+- pes 9 let → zhruba 66 lidských let
+- pes 10 let → zhruba 68 lidských let
+- pes 11 let → zhruba 69 lidských let
+- pes 12 let → zhruba 71 lidských let
+- pes 13 let → zhruba 72 lidských let
+- pes 14 let → zhruba 73 lidských let
+- pes 15 let → zhruba 74 lidských let
+Tabulku jsme spočítali podle vzorce a zaokrouhlili na celé roky. Vědci z San Diega v tiskové zprávě uvádějí pro jeden a čtyři roky 30 a 52 let, což je o rok méně než vzorec.
+Z přehledu je dobře vidět, jak se tempo mění. Mezi prvním a čtvrtým rokem pes „zestárne“ o víc než dvacet lidských let, mezi desátým a patnáctým jen asi o šest.
+Labradoři v datech převažují
+Vzorec má jedno omezení. Stojí hlavně na datech labradorů, kterých bylo ve studii nejvíc. Plemena se přitom dožívají různého věku, takže u jiných psů může přepočet vycházet jinak. Autoři studie proto chtějí vzorec otestovat i na dalších plemenech.
+Čísla v přehledu proto berte jako orientační odhad pro radost a pro lepší představu, ne jako přesné určení. Vycházejí ze změn v dědičné informaci, ne z toho, jak se pes chová nebo vypadá. Kdo má psa jiného plemene než labradora, může si věk přepočítat stejně. Jen musí brát v úvahu, že výsledek může být méně přesný.
+Ověřeno z:
+- Kalifornská univerzita v San Diegu – tisková zpráva ke studii v Cell Systems (2. 7. 2020)
+- Národní institut pro výzkum lidského genomu (NHGRI, USA) – zpráva o výpočtu psího věku (9. 7. 2020)
+- Cell Systems – studie o epigenetickém přepočtu věku psů a lidí (2. 7. 2020)
+- Evropská federace výrobců krmiv pro zvířata (FEDIAF) – výroční zpráva Facts & Figures 2026 (červen 2026)

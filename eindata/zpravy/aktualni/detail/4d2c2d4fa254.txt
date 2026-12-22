@@ -1,0 +1,17 @@
+Riko
+Rozšíření pro Chrome, které pomocí AI shrne hlavní bod článku nebo příspěvku a umožní přeskočit přímo na klíčové pasáže v původním textu.
+O nástroji
+Riko je AI asistent pro čtení ve formě rozšíření do prohlížeče Chrome. Na povolených webech zobrazuje v rohu stránky bublinu se skóre důležitosti, stručným shrnutím hlavního bodu a odkazy na klíčové pasáže, na které lze kliknutím přeskočit a nechat si je zvýrazněné v původním článku. Funguje i na síti X (Twitter), kde pod vybranými příspěvky zobrazuje kartu s hodnotícím skóre, rychlostí šíření a jednořádkovým shrnutím, případně nabízí vložení odpovědi. Nástroj čte obsah pouze na stránkách, které si uživatel sám přidá do seznamu povolených webů, a text spolu s URL odesílá ke zpracování externí AI službě; citlivé stránky jako bankovnictví, e-mail nebo přihlašovací formuláře nikdy nečte. Uživatel si může nastavit úroveň citlivosti (od „Quiet“ po „Max“), která určuje, od jakého skóre se mu zobrazí upozornění na stojící za přečtení obsah. Po instalaci nabízí 300 startovacích kreditů bez nutnosti zadávat platební kartu, podrobnosti o placených tarifech ale v dostupných materiálech uvedeny nejsou.
+Klíčové vlastnosti
+- Bublina se shrnutím hlavního bodu článku v rohu stránky
+- Skóre důležitosti podle nastavené úrovně citlivosti
+- Proklik na zvýrazněné klíčové pasáže v textu
+- Karty se skóre a rychlostí šíření u příspěvků na X
+Časté dotazy
+Co přesně Riko dělá?
+Riko je rozšíření do Chromu, které na povolených webech zobrazí krátké shrnutí hlavního bodu článku a skóre, jak moc stojí za přečtení, a umožní proklikem skočit na zvýrazněné klíčové pasáže v textu. Na X ukazuje pod vybranými příspěvky kartu se skóre, rychlostí šíření a jednořádkovým shrnutím.
+Kolik Riko stojí?
+Po instalaci dostanete 300 startovacích kreditů zdarma bez nutnosti zadávat platební kartu. Podrobnosti o placených tarifech nejsou v dostupných materiálech uvedené.
+Jak Riko začít používat a pro koho je určené?
+Stačí nainstalovat rozšíření do Chromu, zapnout ho na konkrétním blogu či zpravodajském webu a potvrdit, co se odesílá ke zpracování AI. Hodí se pro každého, kdo chce rychle posoudit, zda se mu vyplatí číst celý článek nebo příspěvek na X.
+Kategorie

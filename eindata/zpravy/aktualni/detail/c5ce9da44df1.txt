@@ -1,0 +1,17 @@
+Motionscript
+Vizuální editor motion graphics pro explainer videa s AI agentem a znovupoužitelnými komponentami.
+O nástroji
+Motionscript je editor motion graphics určený pro tvorbu explainer videí, technických walkthroughů, datových příběhů, kurzových modulů, release notes nebo konferenčních prezentací. Místo ručního nastavování keyframů se komponentám zadávají příkazy, čím se mají stát a za jak dlouho, a engine sám dopočítá všechny mezisnímky. Scéna je uložená jako JSON dokument uzlů a časovaných příkazů (morph, orbit, progress), nástroj obsahuje vizuální editor se scénami, vrstvami, timeline a knihovnou assetů. Renderování probíhá přes WebGPU renderer pro 2D i 3D scény, prohlížeč musí WebGPU podporovat a export do MP4 vyžaduje nainstalovaný ffmpeg. Vedle vizuálního editoru je k dispozici i CLI pro inicializaci projektu, kontrolu, render stillů a export videa, a jako samostatné online nástroje fungují animace kódu krok po kroku (14 jazyků, 5 témat) a animace LaTeX derivací symbol po symbolu. Lokální desktopový workspace je zdarma a nevyžaduje účet. Placené plány se vztahují k cloudové části – více úložiště, synchronizace mezi zařízeními a hostovaný AI asistent.
+Klíčové vlastnosti
+- Scéna uložená jako JSON dokument uzlů a příkazů
+- Automatický dopočet mezisnímků z příkazů morph, orbit, progress
+- WebGPU renderer pro 2D i 3D scény
+- CLI pro inicializaci projektu, render stillů a export videa
+Časté dotazy
+Co Motionscript přesně umí?
+Je to vizuální editor motion graphics, ve kterém se komponentám zadávají příkazy (morph, orbit, progress) a engine sám dopočítá mezisnímky – hodí se na explainer videa, technické walkthroughy, datové příběhy nebo konferenční prezentace.
+Kolik Motionscript stojí?
+Lokální desktopový workspace je zdarma bez nutnosti účtu, placené plány se týkají cloudové části – více úložiště, synchronizace mezi zařízeními a hostovaný AI asistent.
+Co potřebuji na spuštění a export videa?
+Prohlížeč musí podporovat WebGPU a export do MP4 vyžaduje nainstalovaný ffmpeg; k dispozici je i CLI pro inicializaci projektu a render.
+Kategorie

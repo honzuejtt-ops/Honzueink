@@ -1,0 +1,17 @@
+PresellKit
+AI generátor advertoriálů a listicle pre-sell stránek z odkazu na produkt, určený pro DTC e-shopy a výkonnostní marketéry.
+O nástroji
+PresellKit vytváří pre-sell stránky pro reklamní kampaně – stačí vložit odkaz na produkt a nástroj vygeneruje advertoriál (text ve stylu článku) nebo listicle (očíslované důvody ke koupi). Pokud produktový odkaz chybí, lze zadat název, cenu a krátký popis ručně. Před samotným psaním textu nástroj zobrazí nalezený titulek, popis a cenu produktu, které lze opravit nebo odstranit, aby obsah vycházel jen z ověřených údajů. Celý koncept je možné na stránce přímo upravovat, měnit fotky i rozvržení a následně stáhnout jako hotovou stránku. Výstupem je ZIP se soubory index.html, styles.css, script.js, složkou s obrázky a souborem manifest.json s produktovými detaily – stránku tak lze nahrát na Shopify, WordPress, Webflow, Netlify nebo Cloudflare Pages a používá se i po případném zrušení předplatného. Cenu, text tlačítka i odkaz lze změnit na jednom místě, což se promítne do nabídkového boxu i tlačítek na stránce. Psaní a úpravy jsou zdarma, platí se až za stažení stránky. Tarif „One page“ stojí 9 USD jednorázově za jednu stránku bez vodoznaku PresellKit a 6 AI fotek scén. Měsíční tarif „Growth“ za 29 USD nabízí 10 stránek měsíčně a 60 AI fotek, tarif „Agency“ za 69 USD měsíčně pak 35 stránek a 210 fotek pro více značek. Na stránce je k dispozici i bezplatná kalkulačka návratnosti reklamy (breakeven ROAS).
+Klíčové vlastnosti
+- Generování advertoriálu nebo listicle z odkazu na produkt
+- Kontrola a úprava nalezeného titulku, popisu a ceny před psaním
+- Export do ZIP s HTML, CSS, JS a obrázky pro vlastní hosting
+- AI generované fotky produktových scén (6–210 dle tarifu)
+Časté dotazy
+Co PresellKit přesně umí?
+Z odkazu na produkt (nebo ručně zadaných údajů) vygeneruje pre-sell stránku ve formě advertoriálu nebo listicle, kterou lze upravovat přímo v prohlížeči a následně stáhnout jako hotové soubory HTML, CSS a JS i s obrázky.
+Kolik PresellKit stojí?
+Psaní a úpravy jsou zdarma, platí se až za stažení stránky: jednorázově 9 USD za jednu stránku, nebo měsíčně 29 USD za 10 stránek (Growth) či 69 USD za 35 stránek pro více značek (Agency).
+Pro koho je PresellKit vhodný a jak začít?
+Je určený pro DTC e-shopy a výkonnostní marketéry, kteří potřebují rychle vytvořit pre-sell stránky pro reklamní kampaně. Stačí vložit odkaz na produkt, zkontrolovat nalezené údaje a nechat vygenerovat návrh zdarma.
+Kategorie

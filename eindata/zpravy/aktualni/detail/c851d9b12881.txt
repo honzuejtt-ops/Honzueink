@@ -1,0 +1,17 @@
+SpatioCAD
+Bezplatný 2D/3D CAD program pro návrh interiérů s lokálním AI asistentem, knihovnou nábytku a stavebními normami 195 zemí.
+O nástroji
+SpatioCAD je 2D/3D CAD aplikace pro interiérové architekty, která kombinuje kreslení okótovaných půdorysů (import DWG/DXF), 3D editor a Render Studio v jednom projektu. Lokální AI asistent pomáhá s úpravou dispozice, ptá se před provedením změn a každý krok lze vrátit jedním kliknutím – vše běží přímo na zařízení uživatele, projekty tak výchozím způsobem zůstávají lokálně. Základní aplikace je dostupná zdarma pro Windows, macOS, Linux, Android, iOS a jako WebGPU/WASM demo v prohlížeči. Součástí je globální databáze interiérových prvků se standardizovanými .glb modely nábytku, PBR materiály a stavebními normami pro 195 zemí, 12 regionů a 14 technických standardů, včetně identifikátorů produktů (SKU, EAN, GTIN, UPC, JAN, MPN). Nástroj nabízí také otevřený MCP server (mcp.spatiocad.com) s funkcemi jako search_assets či get_country_standards, díky kterému se připojí k ChatGPT, Claude, Antigravity, Codexu nebo Cursoru. Jádro aplikace je trvale zdarma bez předplatného. Volitelné cloudové služby – fotorealistický 4K rendering metodou path tracing a převod PDF/skenu půdorysu na upravitelný plán – fungují na principu platby za jednotlivé použití, bez měsíčního poplatku.
+Klíčové vlastnosti
+- Import a kreslení okótovaných půdorysů (DWG/DXF)
+- Lokální AI asistent navrhující úpravy dispozice s možností vrácení
+- Databáze .glb modelů nábytku a PBR materiálů pro 195 zemí
+- Stavební normy a identifikátory produktů (SKU, EAN, GTIN, UPC, JAN, MPN)
+Časté dotazy
+Co SpatioCAD umí?
+Jde o 2D/3D CAD program pro interiérové architekty – umožňuje kreslit okótované půdorysy, navrhovat ve 3D s lokálním AI asistentem a vytvářet vizualizace pro klienty, včetně přístupu ke knihovně nábytku a stavebním normám 195 zemí.
+Kolik SpatioCAD stojí?
+Základní aplikace pro Windows, macOS, Linux, Android, iOS i prohlížeč je trvale zdarma bez předplatného. Volitelné cloudové služby jako 4K rendering nebo převod PDF půdorysu na plán se platí jednotlivě za použití.
+Pro koho je nástroj určený a jak začít?
+Je určen interiérovým architektům, kteří chtějí navrhovat dispozice i prezentovat klientům hotové vizualizace. Stačí si zdarma stáhnout aplikaci pro svůj systém nebo vyzkoušet živé 3D demo přímo v prohlížeči bez instalace.
+Kategorie

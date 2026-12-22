@@ -1,0 +1,17 @@
+TweenSlopVideo
+Nástroj promění jednu fotku dospělého člověka ve videomem podle vybrané z předpřipravených scén, s využitím AI.
+O nástroji
+TweenSlopVideo vytváří krátké videoklipy typu „TweenSlop“ z jedné portrétové fotografie. Uživatel nahraje snímek dospělé osoby čelem k fotoaparátu a vybere jednu ze čtyř referenčních scén (Chair, Gamer Rage, Fighting, Head Snap), podle které AI přenese pohyb a časování na nahranou fotku. Výsledkem je krátké MP4 video v délce přibližně 7 až 17,5 sekundy, přičemž délka i akce vycházejí z vybrané šablony. Prohlížení originálních klipů a ukázkových AI videí je zdarma bez nutnosti nahrávat fotku. Samotné vygenerování vlastního videa vyžaduje přihlášení a stojí 1 až 4 kredity podle zvolené scény a rozlišení (720p nebo 1080p) – delší klip Gamer Rage stojí dvojnásobek oproti ostatním. Stažení hotového MP4 je zdarma a při neúspěšném vygenerování se kredity vrací zpět na účet. Nástroj při generování automaticky porovnává obličej pomocí Cloudflare a v případě potřeby nabízí až dvě opravy v 720p zdarma. Rozhraní je v angličtině, cena kreditových balíčků začíná na 4,99 USD.
+Klíčové vlastnosti
+- 4 předpřipravené scény: Chair, Gamer Rage, Fighting, Head Snap
+- Generování videa z jedné portrétové fotky
+- Výstup MP4 v délce 7 až 17,5 sekundy
+- Volba rozlišení 720p nebo 1080p
+Časté dotazy
+Co TweenSlopVideo umí?
+Z jedné portrétové fotky dospělé osoby vytvoří krátké AI video podle vybrané šablony (Chair, Gamer Rage, Fighting nebo Head Snap), kde AI přenese pohyb a časování ze vzorové scény na nahranou fotku.
+Kolik to stojí?
+Prohlížení originálních i ukázkových videí je zdarma, samotné vygenerování vlastního videa stojí 1 až 4 kredity podle scény a rozlišení (Gamer Rage stojí dvojnásobek), kreditové balíčky začínají na 4,99 USD.
+Pro koho je nástroj a jak začít?
+Stačí nahrát čelní portrétovou fotku dospělé osoby, vybrat jednu ze čtyř scén a rozlišení, potvrdit souhlas a přihlásit se – není potřeba natáčet video ani psát prompt.
+Kategorie

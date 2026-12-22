@@ -1,0 +1,13 @@
+S informací přišla ČTK, které to v úterý řekl předseda správní rady společnosti, která se specializuje na vývoj informačních systémů pro městské a obecní policie a softwaru pro správu parkování ve městech. Z bezpečnostních důvodů si nepřál uvést své jméno a název firmy.
+Podle něj bylo nutné systémy okamžitě aktualizovat, aby se nestaly snadným terčem kybernetických útoků.
+„V posledních několika dnech jsme ale zaznamenali řadu měst, která včas neprovedla základní bezpečnostní opatření na chybu NemesIIS. Když jsme v rámci bezpečnostních kontrol aktualizovali náš software, tak jsme zjistili, že servery některých měst jsou už napadené útočníky zvenčí,“ uvedl.
+Téměř vrcholná hrozba
+Která města hackeři zasáhli, není známo. Novinky oslovily s dotazem ministerstvo vnitra, které ale do vydání článku nereagovalo.
+Kritická bezpečnostní chyba označovaná jako NemesIIS umožňuje útočníkům bez znalosti přihlašovacích údajů na dálku spouštět škodlivý kód na zranitelných webových serverech s operačním systémem Windows a získat nad nimi kontrolu. Na desetibodové stupnici závažnosti bezpečnostních chyb byla ohodnocena 9,8 bodu.
+Společnost Microsoft vydala bezpečnostní opravu 8. prosince. Už následující den odborníci z bezpečnostní společnosti Acronis zaznamenali úspěšné útoky využívající tuto chybu v Evropě, Americe i Asii.
+Odborníci následky odstraňují
+Kybernetickému útoku čelila polovina z deseti měst, jejichž servery podle zjištění firmy nebyly aktualizovány proti chybě NemesIIS.
+„Postupně jsme proto servery vypnuli a po konzultaci s Národním úřadem pro kybernetickou a informační bezpečnost (NÚKIB) zabezpečili. Je podezření, že u některých napadených serverů mohlo dojít ke kompromitaci osobních i technických údajů,“ dodal odborník. Podle něj nebylo radno s aktualizací serverů otálet. „My jsme naše servery aktualizovali hned 9. prosince,“ podotkl.
+Předminulý týden ministerstvo vnitra kvůli kybernetickému útoku preventivně odstavilo systémy správních evidencí a digitální služby pro veřejnost včetně Portálu občana, eDokladů, Identity občana či služeb Czech Point. Tyto systémy už úřad obnovil. Kvůli pokusům o kybernetické útoky byl například předminulý týden vypnutý systém zón placeného stání v Praze.
+V příštích třech až šesti měsících lze podle NÚKIB velmi pravděpodobně očekávat další nárůst kybernetických hrozeb souvisejících s rostoucí autonomií umělé inteligence.
+Hlavním rizikem podle NÚKIB není vyšší technická sofistikovanost útoků, ale rychlost, četnost a rozsah. NÚKIB proto doporučuje organizacím urychlit nasazování bezpečnostních aktualizací, omezit vystavení systémů potenciálním útokům a zajistit včasnou detekci a rychlou reakci na bezpečnostní incidenty.

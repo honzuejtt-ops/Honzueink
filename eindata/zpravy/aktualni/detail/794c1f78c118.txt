@@ -1,0 +1,9 @@
+Jedna z nejvýraznějších českých čipových společností přišla o jednoho ze spolumajitelů a spoluzakladatelů. Jan Pleskač těsně před koncem roku prodal svůj pětiprocentní podíl ve firmě Tropic Square. Koupila ho společnost SatoshiLabs, která je majoritním podílníkem a která vlastní i Trezor.
+V Tropic Square už tak nejsou dva spoluzakladatelé. Pleskač skončil nyní a Evžen Englberth byl vyplacen už v roce 2024.
+Englberth byl původní výkonný ředitel a po neshodách o dalším směřování firmy po dohodě skončil. Pleskač, mimo jiné veterán z Intelu, byl nejdříve technologický ředitel a později firmu vedle jako CEO. Nedávno ho nahradil Jan Kovalský, který přešel z pražského vývojového centra japonské čipové společnosti Renesas. Vzal s sebou osm kolegů.
+Tropic Square má na trhu bezpečnostní čip (secure element) Tropic01. Je otevřený a auditovatelný a slouží k ukládání kryptografických klíčů. Nasazen je v kryptopeněžence Trezor Safe 7 od SatoshiLabs a u některých dalších zákazníků. Vyrábí se na Tchaj-wanu u zakázkového producenta UMC.
+Nové vedení a posílený tým Tropic Square má nyní vytvořit druhou generaci čipu. Podle původních plánů měl obsahovat i procesor RISC-V. Zabudováno má být postkvantové šifrování (PQC).
+Tropic Square nyní na financování vývoje shání investici series A, přesná částka není veřejná. Tento proces už se ale nějakou dobu táhne.
+Financování vývoje a výroby čipů je drahé. Takzvaný tape-out (testovací várka) v případě Tropic01 stál kolem sto milionů korun. Tyto prostředky poskytl švýcarský fond Auzera, který v Tropic Square drží minoritní podíl. Většinu ovládají SatoshiLabs, kteří vložili i prvotní peníze.
+SatoshiLabs nyní drží přes 70 procent, Auzera 20 procent a zbytek spadá na investiční firmu Nasa Capital, kterou ovládá podnikatel v realitách Nader Safari.
+Termíny ani technické detaily kolem vydání nového čipu nejsou jasné. „Jsme v přípravné fázi,“ řekl Lupě Kovalský.

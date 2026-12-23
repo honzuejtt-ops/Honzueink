@@ -1,0 +1,17 @@
+Na případ upozornil na síti X fotbalový trenér pražského klubu Bohemians Martin Baláž, který sdílel snímky příspěvku z facebookové skupiny věnované umělé inteligenci.
+Součástí zveřejněných podkladů je obrázek údajné faktury Googlu a fotografie dokumentu označovaného za policejní záznam.
+Podle zveřejněného příběhu někdo zneužil přístup k téměř nepoužívanému účtu Google Cloud a začal přes platformu Vertex AI využívat umělou inteligenci. Červencové vyúčtování údajně přesáhlo milion korun. Příběh popsal také český technologický web Chiptron.
+Když zjistíte, že Googlu dlužíte milion korun.
+Ačkoliv je značná část komentujících přesvědčená, že jde o hoax, podle analýz předních AI modelů, detailů na faktuře i doloženého úředního záznamu z policie to vypadá, že se tohle opravdu stalo.
+Jde o variantu relativně nového typu… pic.twitter.com/Q4suZRIz0d
+— Martin Balaz (@phasE89) December 23, 2026
+Tento příběh je ale jen špičkou ledovce a rozhodně se netýká jen Googlu. Podobné podvody využívající LLMjacking opakovaně popsali bezpečnostní experti, jak Novinky upozornily již dříve.
+„Generativní umělá inteligence se rychle stává jedním z nejvýnosnějších způsobů využití odcizených přihlašovacích údajů do cloudu,“ uvedl Ondřej Šťáhlavský, regionální senior ředitel společnosti Fortinet pro střední a východní Evropu.
+Podle něj mohou zločinci zneužít legitimní cloudové služby k vlastnímu provozu AI nebo získaný přístup přeprodávat. Lákají je nízké náklady na provedení útoku a vysoké potenciální výnosy.
+Jako černý odběr elektřiny
+Jak vlastně LLMjacking probíhá v praxi? Princip lze přirovnat k situaci, kdy se někdo tajně připojí k cizímu elektroměru. Elektřinu spotřebovává útočník, zaplatit ji má majitel přípojky.
+V případě umělé inteligence zločinci zneužívají přístupové údaje ke cloudovým službám nebo takzvané API klíče. Ty umožňují aplikacím komunikovat s AI a čerpat placené služby.
+U takového přístupu se často platí podle skutečné spotřeby. Každý požadavek proto může zvýšit účet. Při automatizovaném provozu velkého množství požadavků mohou náklady rychle narůstat.
+Útočníci navíc nemusí používat ukradený přístup jen pro sebe. Mohou jej přeprodávat dalším zájemcům. Sami inkasují peníze za levnější přístup k AI, zatímco skutečné náklady se účtují napadenému zákazníkovi.
+Případy vyšetřoval i Google
+Útoky označované jako LLMjacking popsala bezpečnostní společnost Sysdig už v květnu 2024. Její výzkumníci tehdy zaznamenali zneužití odcizených cloudových přístupových údajů k získání přístupu k jazykovým modelům.

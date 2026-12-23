@@ -1,0 +1,25 @@
+Skupina zveřejnila výhrůžku tento týden na svých stránkách na darknetu, tedy ve skryté části internetu. Apple vyzvali útočníci k dohodě a připojili odpočet. Podle serveru Cybernews dala společnosti více než tři týdny, než údajně odcizené soubory zveřejní.
+Výši požadovaného výkupného útočníci ve zveřejněném oznámení neuvedli. Jako důkaz, že mají citlivé materiály skutečně k dispozici, předložili snímky obrazovky s údajnou interní dokumentací.
+Podle jejich tvrzení se soubory týkají telefonů, tabletů, chytrých hodinek, ale také síťových karet, cloudových serverů a systémů pro vysoce výkonné výpočty. Část materiálů má souviset i s produkty, které jsou stále ve vývoji.
+Schémata i seznamy součástek
+Výčet údajně získaných dokumentů je rozsáhlý. Vedle projektových souborů a technických specifikací hackeři zmiňují schémata elektroniky, výsledky testů, komunikaci mezi inženýry nebo dokumenty o technologických partnerech.
+Tvrdí také, že mají podrobné soupisy součástek. Ty popisují, jaké komponenty jsou potřeba k výrobě konkrétního zařízení. Spolu s konstrukčními plány by mohly prozradit, jak výrobce své produkty navrhuje a z čeho je sestavuje.
+Snímky obrazovky prozkoumal výzkumný tým serveru Cybernews. Podle něj většina ukázek skutečně připomíná podrobná hardwarová schémata a produktovou dokumentaci. To ale samo o sobě nepotvrzuje celý příběh útočníků.
+„Snímky obrazovky podle všeho zachycují podrobnou produktovou dokumentaci, neprokazují však, jaké množství materiálů souvisejících s Applem skupina má, ani odkud pocházejí,“ uvedl tým Cybernews.
+Tisíce hlášení o chybách
+Zvlášť citlivou část údajného úlovku má představovat více než 5000 záznamů ze systému Radar. Apple jej používá ke sledování chyb a technických problémů při vývoji produktů, popsal server French Breaches.
+Takové záznamy mohou popisovat závady hardwaru či softwaru, průběh jejich řešení nebo komunikaci mezi vývojáři. Pokud by obsahovaly dosud nevyřešené problémy, mohly by útočníkům napovědět, na které části zařízení či programového vybavení se zaměřit.
+Výzkumníci Cybernews však ukázky těchto záznamů neviděli. Nemohli tak potvrdit jejich existenci ani uváděný počet. Nepotvrzené zůstává také to, zda útočníci získali funkční přihlašovací údaje k interním firemním portálům.
+Dokumenty mohly pocházet od dodavatele
+Ani případné potvrzení pravosti dokumentů by automaticky neznamenalo, že se kyberzločinci dostali přímo do počítačové sítě Applu.
+Společnost spolupracuje s řadou výrobců součástek, dodavatelů a dalších partnerů. Ti mohou mít část technické dokumentace k dispozici kvůli vývoji nebo výrobě zařízení. Materiály tak mohly uniknout také od některého z nich.
+SafePay tvrdí, že se před zveřejněním výhrůžky pokoušela Apple kontaktovat přibližně půldruhého měsíce. Údajně se obrátila i na zákaznickou podporu a získala číslo případu. Apple to ale zatím oficiálně nekomentoval a na žádost serveru Cybernews o vyjádření nereagoval.
+Únik zákaznických dat doložen není
+Dosud zveřejněná tvrzení se týkají především vývojových a technických dokumentů. Nebyl doložen únik zákaznických hesel, osobních fotografií, bankovních údajů ani dat uložených na iCloudu.
+Pokud by se pravost materiálů potvrdila, mohlo by jít především o ohrožení duševního vlastnictví Applu. Podrobné konstrukční návrhy mohou mít hodnotu pro konkurenci či výrobce padělků.
+SafePay patří mezi ransomwarové skupiny, které kradou data a vydírají oběti hrozbou jejich zveřejnění. Při svých útocích také šifrují systémy a požadují peníze za jejich odblokování.
+Jak funguje darknet
+Darknet původně vznikl s ušlechtilou myšlenkou, mělo jít o prostor na internetu bez regulací a státního dohledu. Nejprve tedy sloužil především jako anonymní digitální prostor v zemích, kde panuje na sítích tvrdá cenzura, a k těmto účelům slouží i nyní.
+Postupně však darknet začal přitahovat zločince, kteří pod rouškou anonymity mohli prodávat prakticky jakékoli zboží bez omezení – na internetovém černém trhu tak není problém sehnat drogy, zbraně, léky, padělané dokumenty, škodlivý software či odcizené osobní údaje běžných uživatelů.
+K darknetu se lidé mohou připojit prostřednictvím speciálních internetových prohlížečů, jež jsou schopny pracovat přes šifrované sítě a nabízejí konfiguraci komunikačních protokolů a portů.
+Jako platidlo zde slouží virtuální mince, nejčastěji bitcoiny, ethereum či monero, díky kterým jsou kupující a prodávající prakticky nevystopovatelní. Ochránci zákona tedy mají jen velmi omezené možnosti, jak obchodování na černém internetovém trhu zarazit.

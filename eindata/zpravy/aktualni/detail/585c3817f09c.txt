@@ -1,0 +1,17 @@
+StickSEO
+StickSEO je SEO a AI viditelnost kontrolní nástroj: zadáte doménu a získáte skóre z 10 0, audit webu i pokyny k opravám.
+O nástroji
+StickSEO nabízí kontrolu webu zdarma i placenou studii se 126 SEO nástroji. Po zadání domény nástroj živě načte data z veřejných zdrojů a zobrazí skóre, přehled toho, co opravit nejdříve, informace o tom, kdo smí web procházet, a srovnání s dalšími doménami. Mezi bezplatné nástroje patří site audit, test rychlosti stránky (Google PageSpeed), kontrola robots.txt a sitemap, kontrola schema markup, meta tagů a Open Graph, rozpoznání použitých technologií, kontrola AI crawlerů (ChatGPT, Claude, Perplexity, Gemini), kontrola souboru llms.txt, kontrola stáří domény a DMARC/SPF kontrola zabezpečení e-mailu. Pokročilejší funkce jsou dostupné až po přihlášení přes Google, X nebo e-mail ve studiu nástroje – patří sem broken link checker, sledování AI Overviews, backlink checker, link gap analýza konkurence, keyword research, rank tracker, SERP checker, analýza návštěvnosti webu, local SEO nástroj a generátor SEO reportů. Konkrétní ceny placeného tarifu nejsou v podkladech uvedeny. Nástroj se připojuje i do AI asistentů přes MCP server (Grok, Claude, ChatGPT, Gemini CLI, GitHub Copilot, Cursor, Windsurf, Mistral Le Chat, Microsoft Copilot Studio) a nabízí JSON API i OpenAPI specifikaci pro vlastní integrace. Výstupem kontroly je také PDF report. Rozhraní je v angličtině.
+Klíčové vlastnosti
+- Živý audit domény se skóre 0–100 a prioritou oprav
+- Kontrola AI crawlerů (ChatGPT, Claude, Perplexity, Gemini) a llms.txt
+- Test rychlosti stránky přes Google PageSpeed
+- Kontrola robots.txt, sitemap, schema markup a Open Graph
+Časté dotazy
+Co StickSEO přesně kontroluje?
+Po zadání domény živě načte data z veřejných zdrojů a zobrazí SEO skóre 0–100, co opravit nejdříve, kdo smí web procházet (včetně AI crawlerů) a srovnání s dalšími doménami. Výstupem je i PDF report.
+Kolik stojí používání StickSEO?
+Základní kontrola webu je zdarma bez registrace. Pokročilejší studio se 126 SEO nástroji (backlink checker, rank tracker, keyword research aj.) vyžaduje přihlášení, konkrétní ceny placeného tarifu nejsou uvedeny.
+Jak se StickSEO začíná používat?
+Stačí zadat doménu do vyhledávacího pole pro okamžitý bezplatný audit, pro plný report a přístup ke studiu se lze přihlásit přes Google, X nebo e-mail. Nástroj lze také připojit do AI asistentů (ChatGPT, Claude, Cursor aj.) přes MCP server.
+Kategorie

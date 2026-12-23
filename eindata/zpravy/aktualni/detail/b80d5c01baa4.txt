@@ -1,0 +1,17 @@
+Aivy Marketing
+AI marketingový agent pro malé firmy – pozná značku z webu, naplánuje obsah na 12 měsíců a publikuje příspěvky na sociální sítě.
+O nástroji
+Aivy je marketingový operační systém pro malé firmy a tvůrce obsahu. Z webu uživatele si vytvoří tzv. Brand DNA, na jejím základě sestaví marketingovou strategii a dvanáctiměsíční obsahový plán, následně píše příspěvky a plánuje či publikuje je na propojené sociální sítě – LinkedIn, Facebook, Instagram a X. Výsledky poté reportuje zpět uživateli. Nástroj nabízí také MCP server pro AI asistenty a vývojáře (dostupný na adrese aivymarketing.com/api/mcp), ke kterému se lze připojit přes ChatGPT, Claude, Grok, Cursor či jiné MCP klienty pomocí Streamable HTTP, OAuth 2.1 přihlášení nebo API klíče ze Settings. Asistent přes toto rozhraní dokáže číst data o značce, nastavit Brand DNA, strategii i obsahový plán, navrhovat příspěvky, připojovat média a po schválení je plánovat nebo publikovat. K dispozici jsou i vývojářská dokumentace a OpenAPI reference. Cenově nabízí Aivy bezplatný plán Free, nad kterým jsou dostupné placené tarify Solo, Growth a Scale – konkrétní ceny ani limity jednotlivých tarifů nejsou v dostupných podkladech uvedeny. Za nástrojem stojí společnost Aivy Tech s.r.o. se sídlem v Praze.
+Klíčové vlastnosti
+- Vytvoří Brand DNA z webu uživatele
+- Sestaví 12měsíční obsahový plán
+- Automaticky píše příspěvky na sociální sítě
+- Plánuje a publikuje na LinkedIn, Facebook, Instagram a X
+Časté dotazy
+Co přesně Aivy umí?
+Z webu uživatele vytvoří tzv. Brand DNA, na jejím základě navrhne marketingovou strategii a dvanáctiměsíční obsahový plán, poté píše příspěvky a plánuje či publikuje je na propojené sítě jako LinkedIn, Facebook, Instagram nebo X.
+Kolik Aivy stojí?
+Nástroj nabízí bezplatný plán Free a dále placené tarify Solo, Growth a Scale, konkrétní ceny ani limity ale podklady neuvádějí.
+Pro koho je Aivy určená a jak začít?
+Je určená malým firmám a tvůrcům obsahu, kteří chtějí automatizovat plánování a publikování na sociálních sítích – stačí propojit web a sociální účty a nástroj si poradí sám.
+Kategorie

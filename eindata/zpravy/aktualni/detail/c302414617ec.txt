@@ -1,0 +1,17 @@
+LiveGen
+LiveGen je nástroj pro streamery, který pomocí AI v reálném čase mění obraz z webkamery na postavu, outfit nebo scénu podle triggerů diváků na Twitchi či Kicku.
+O nástroji
+LiveGen přepisuje celý obraz z webkamery v reálném čase pomocí AI – streamer se může proměnit v postavu, vyměnit outfit nebo se ocitnout v nové scéně, aniž by potřeboval VTuber model, rig nebo výkonnou grafickou kartu. Vše běží přímo v prohlížeči a generovaný obraz se posílá do výstupního okna, které se zachytí v OBS jako Window Capture zdroj. Proměny spouštějí diváci: napsáním příkazu „!look“ v chatu, útratou Bitů, výměnou Channel Points, odběrem nebo dýškem přes Streamlabs či StreamElements. Každý vybraný vzhled trvá od 10 sekund do 5 minut, poté se vrátí reálný obraz streamera. Channel Points, odběry, raidy, KICKs a dýšky jsou aktuálně v beta verzi, stejně jako čtení chatu na YouTube. Nové účty získají jednorázově zkušební kredity zdarma bez nutnosti zadávat platební kartu. Po jejich vyčerpání lze pokračovat buď jednorázovým nákupem za 6,90 USD, nebo měsíčním předplatným – živé vysílání stojí 2 kredity za sekundu v HD kvalitě a 1 kredit za sekundu v režimu Fast.
+Klíčové vlastnosti
+- Překreslení celého obrazu z webkamery v reálném čase
+- Spouštění vzhledů diváky přes chat, Bity nebo Channel Points
+- Běží v prohlížeči bez nutnosti VTuber modelu či riggingu
+- Výstup kompatibilní s OBS jako Window Capture
+Časté dotazy
+Co přesně LiveGen umí?
+Přepisuje obraz z webkamery v reálném čase pomocí AI – streamer se může proměnit v postavu, vyměnit outfit nebo se ocitnout v nové scéně podle toho, co zvolí diváci v chatu, přes Bity nebo Channel Points.
+Kolik LiveGen stojí?
+Nové účty dostanou jednorázově zkušební kredity zdarma bez nutnosti zadávat kartu. Po jejich vyčerpání lze koupit jednorázový balíček za 6,90 USD nebo měsíční předplatné, přičemž živé vysílání stojí 2 kredity za sekundu v HD a 1 kredit za sekundu v režimu Fast.
+Pro koho je LiveGen a jak začít?
+Je určen streamerům na Twitchi a Kicku, kteří chtějí nabídnout divákům interaktivní proměny bez VTuber modelu či výkonné grafiky. Stačí zapnout Streamer mode, propojit kanál, nastavit triggery pro jednotlivé vzhledy a přidat výstupní okno do OBS.
+Kategorie

@@ -1,0 +1,17 @@
+Enhance Photo
+Online nástroj na vylepšení fotek – zaostření, rozjasnění a zvětšení obrázků zdarma v prohlížeči, bez registrace a vodoznaku.
+O nástroji
+Enhance Photo nabízí dva režimy úpravy fotografií. Instant Enhance pracuje 100% lokálně v prohlížeči pomocí HTML5 Canvas, nevyžaduje nahrání souboru na server, je zdarma a neomezený, umí zaostřit rozmazané snímky, rozjasnit tmavé fotky, potlačit šum a zvětšit obrázek až 2× (do 3000 px). Druhý režim, AI HD Enhance, běží v cloudu na modelu Google Nano Banana 3 a poskytuje 2 bezplatné úspěšné zpracování denně ve formátu PNG v rozlišení 1K nebo 2K – zde se fotka dočasně nahraje na server kvůli zpracování a poté je automaticky smazána. Nástroj podporuje formáty JPG, PNG, WebP, AVIF, JFIF a HEIC, nahrávání přetažením nebo vložením přes Ctrl+V, a nevyžaduje registraci. K dispozici jsou přednastavené úpravy jako Auto Clarity, Unblur & Sharpen, Low-Light Rescue, Vivid Color, Vintage Restore nebo Depixelate, dále specializované funkce AI HD režimu – například oprava starých fotografií, kolorizace černobílých snímků, odstranění šumu při vysokém ISO, zvětšení log a grafiky nebo rozšíření/odkrojení obrázku do poměru 16:9. Výsledek lze stáhnout bez vodoznaku ve formátu PNG, JPG nebo WebP; výstup je srovnatelný před/po pomocí posuvného dělítka.
+Klíčové vlastnosti
+- Lokální úprava v prohlížeči bez nahrání na server
+- Zaostření, rozjasnění a potlačení šumu
+- Zvětšení obrázku až 2× do 3000 px
+- AI HD režim s opravou starých fotek a kolorizací
+Časté dotazy
+Co nástroj Enhance Photo umí?
+Nabízí lokální úpravu fotek přímo v prohlížeči (zaostření, rozjasnění, odšumění, 2× zvětšení) a cloudový AI HD režim pro náročnější opravy, jako je rekonstrukce rozmazaných textur, oprava starých fotografií, kolorizace černobílých snímků nebo rozšíření obrázku na 16:9.
+Kolik Enhance Photo stojí?
+Instant Enhance je zdarma a neomezený, protože běží lokálně v prohlížeči. AI HD Enhance nabízí 2 bezplatná úspěšná zpracování denně bez registrace, výstup ve formátu PNG v rozlišení 1K nebo 2K.
+Jak začít fotku vylepšovat?
+Stačí přetáhnout fotku do nástroje, vybrat ji z počítače/telefonu nebo vložit přes Ctrl+V, zvolit Instant nebo AI HD režim a stáhnout výsledek bez vodoznaku – registrace není potřeba.
+Kategorie

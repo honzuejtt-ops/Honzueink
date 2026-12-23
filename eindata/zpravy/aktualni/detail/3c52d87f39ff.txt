@@ -1,0 +1,17 @@
+AI Sticker Maker
+Online generátor samolepek, který z fotky nebo textového popisu vytvoří transparentní die-cut PNG samolepku nebo sadu 9 samolepek v jednom stylu.
+O nástroji
+AI Sticker Maker proměňuje fotografie nebo textové prompty v samolepky o rozlišení 1024×1024 px s průhledným pozadím a bílým die-cut okrajem. Nabízí osm stylů (Cute Chibi, Die-Cut Vinyl, 3D Plush, Pixel Art, Watercolor, Anime, Cartoon, Doodle) a kromě jednotlivé samolepky lze vygenerovat i sadu 9 odpovídajících samolepek stejné postavy či zvířete. Nástroj má připravené předvolby přímo pro platformy Discord (320×320 px, do 512 KB, plus 128×128 px emoji), WhatsApp (512×512 px WebP pod 100 KB), Telegram (512×512 px PNG pod 512 KB) a iMessage (1024 px PNG). Lokální nástroj „Instant Cutout“ na odstranění pozadí, přidání bílého okraje a změnu velikosti obrázku pro jednotlivé chatovací platformy běží přímo v prohlížeči a je zdarma, bez nutnosti registrace. Samotné generování AI samolepek ale vyžaduje přihlášení a kredity – nový účet dostává 1 kredit zdarma, dále se kredity kupují v jednorázových balíčcích bez předplatného od 4,99 USD za 25 kreditů (1 kredit = jedna samolepka, 4 kredity = sada 9 samolepek). Volitelně je dostupné i měsíční Pro předplatné za 12,99 USD (nebo 9,99 USD při roční platbě). Platba probíhá přes Stripe, kredity nemají expiraci a neúspěšné generování je automaticky vráceno. Placené balíčky i Pro plán zahrnují komerční práva k vygenerovaným samolepkám, vhodné například pro tisk na Cricut nebo prodej na Etsy.
+Klíčové vlastnosti
+- 8 stylů: Chibi, Die-Cut Vinyl, 3D Plush, Pixel Art, Watercolor, Anime, Cartoon, Doodle
+- Generování z fotky nebo textového promptu
+- Sada 9 odpovídajících samolepek stejné postavy za 4 kredity
+- Předvolby pro Discord, WhatsApp, Telegram a iMessage
+Časté dotazy
+Co nástroj umí vytvořit?
+Z fotky nebo textového popisu vygeneruje transparentní die-cut PNG samolepku v rozlišení 1024×1024 px, případně sadu 9 odpovídajících samolepek ve zvoleném z 8 stylů (např. Anime, 3D Plush, Pixel Art).
+Kolik to stojí?
+Nový účet dostane 1 kredit zdarma, dále se kupují jednorázové balíčky bez předplatného od 4,99 USD za 25 kreditů (1 kredit = 1 samolepka, 4 kredity = sada 9 kusů); volitelně je i Pro předplatné za 12,99 USD měsíčně.
+Pro koho je nástroj vhodný a jak začít?
+Hodí se pro tvorbu reakčních samolepek do chatů, tisk na Cricut nebo prodej na Etsy díky komerčním právům u placených balíčků. Stačí nahrát fotku nebo napsat popis, vybrat styl a po přihlášení vygenerovat samolepku za kredity.
+Kategorie

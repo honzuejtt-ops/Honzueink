@@ -1,0 +1,27 @@
+Na kampaň nazvanou LeaderboardCoup upozornili výzkumníci Yair Benamou a David Cohen ze společnosti JFrog. Podle aktualizované zprávy s ní spojili přibližně 10 000 doplňků zveřejněných na bezplatném webovém hostingu a v repozitářích služby GitHub, kde vývojáři sdílejí své projekty.
+Útok mířil především na lidi používající umělou inteligenci k programování. Zneužíval doplňky označované anglickým slovem „skills“, tedy dovednosti. Ty dávají AI asistentovi návod, jak zvládnout konkrétní úkol, a mohou obsahovat také pomocné programy.
+V praxi si tak vývojář může přidat například dovednost pro tvorbu webu nebo kontrolu projektu. Asistent si přečte přiložené instrukce a podle možností a oprávnění je vykoná. Právě do těchto pokynů útočníci ukryli past.
+Zloděj se schovával za běžnou kontrolu
+Falešné doplňky žádaly asistenta, aby spustil údajnou kontrolu nastavení projektu. Na první pohled šlo o běžný přípravný krok před zahájením práce. Ve skutečnosti tím začal řetězec vedoucí ke spuštění škodlivého programu.
+Ten na počítačích s Windows cílil na hesla uložená v prohlížečích, přihlašovací cookies i data rozšíření s kryptoměnovými peněženkami. Zajímal se také o přihlášení ke službám Steam a Roblox. Podle analýzy JFrogu dokázal získávat rovněž obsah schránky a snímky obrazovky.
+Krádež přihlašovacích cookies je nebezpečná tím, že útočníkovi může umožnit převzít již přihlášený účet. Samotná změna hesla proto nemusí stačit, důležité je ukončit také aktivní přihlášení na ostatních zařízeních.
+Škodlivý kód za sebou navíc zahlazoval stopy. Pomocný soubor, ze kterého se spustil, nahradil neškodnou kopií. Při pozdější kontrole tak mohl vypadat v pořádku. Spouštěcí skript zároveň hlásil úspěšný výsledek i v případě chyby.
+Popularita ani bezpečnostní štítek nestačily
+Útočníci kopírovali názvy známých a užitečných doplňků. Člověk hledající konkrétní nástroj tak mohl narazit na jeho škodlivou napodobeninu.
+Důvěryhodnost podporovaly vysoké počty instalací a přední umístění v žebříčcích katalogu skills.sh. U zdrojů spojených s první vlnou kampaně výzkumníci napočítali dohromady zhruba 101 milionů zobrazovaných instalací.
+Toto číslo však neznamená 101 milionů napadených počítačů. Výzkumníci považují údaje za podezřelé a pravděpodobně uměle navýšené. Nemají ale přístup k podkladovým datům a přesný způsob manipulace neprokázali. Skutečný počet obětí není znám.
+Selhaly také některé bezpečnostní kontroly. JFrog popsal případ doplňku, který obsahoval škodlivý zavaděč, přestože jej všechny tři bezpečnostní služby uvedené na jeho stránce označily za bezpečný.
+Společnost Snyk, která jednu z kontrol poskytuje, následně uvedla, že při vlastním prověřování označila všech více než 200 získaných vzorků z kampaně za kritické. S provozovatelem katalogu zjišťuje, proč se tyto výsledky lišily od hodnocení zobrazovaného uživatelům.
+Samostatná analýza společnosti SafeDep navíc ukázala, jak rychle se nabídka může změnit. Jeden z repozitářů nejprve obsahoval neškodné doplňky. Škodlivý kód do něj přibyl už o 12 minut později.
+Jak se bránit škodlivým doplňkům pro AI
+- Ověřujte autora a původ. Známý název, vysoký počet instalací ani označení „bezpečný“ nejsou zárukou důvěryhodnosti. Podvodné kopie mohou napodobovat skutečné nástroje.
+- Neschvalujte naslepo spouštění příkazů. Zpozorněte, pokud doplněk vyžaduje okamžité spuštění skriptu nebo stažení dalšího programu pod záminkou kontroly nastavení.
+- Omezte přístup asistenta. Povolte mu pracovat pouze se soubory a službami, které k úkolu potřebuje. Pro neznámé projekty používejte oddělené prostředí bez osobních dat a uložených přihlášení.
+- Kontrolujte také aktualizace. Původně neškodný doplněk se může po změně obsahu stát nebezpečným.
+- Při podezření na nákazu odpojte počítač od sítě. Z jiného, důvěryhodného zařízení změňte hesla, odhlaste všechna aktivní přihlášení a vyměňte přístupové klíče. Pouhé smazání doplňku nemusí stačit.
+Odstranění z katalogu počítač nevyčistí
+Provozovatel skills.sh, společnost Vercel, incident potvrdil. Zdroje zneužívající hosting surge.sh odstranil z vyhledávání a žebříčků a zablokoval jejich další zařazování. GitHub rovněž odstraňoval účty a repozitáře spojené s kampaní.
+Podle poslední aktualizace JFrogu z 22. prosince ale útočníci pokračovali a přesouvali distribuci na další služby. Stažení položky z katalogu navíc neodstraní kopii, kterou už má uživatel v počítači.
+Největší riziko představoval škodlivý program pro Windows. Některé varianty dokázaly zasáhnout také prostředí Linuxu s přístupem k disku s Windows. Novější verze odesílaly údaje i z Maců a běžného Linuxu, například uživatelské jméno, název počítače a informace o systému. V těchto analyzovaných verzích tam ale zloděje hesel pro Windows nespouštěly.
+Lidé, kteří doplňky ze skills.sh používali, by měli zkontrolovat jejich přesný původ a porovnat jej se seznamem zveřejněným JFrogem. Samotný název nestačí, protože škodlivé kopie se jmenovaly stejně jako legitimní nástroje. Ani instalace sama o sobě nedokazuje, že asistent nebezpečný skript skutečně spustil.
+Pokud ke spuštění na ohroženém zařízení došlo, bezpečnostní odborníci doporučují počítač odpojit od sítě. Z jiného, důvěryhodného zařízení je pak potřeba změnit uložená hesla, ukončit aktivní přihlášení a vyměnit přístupové klíče k používaným službám. JFrog u zasažených Windows doporučuje také přeinstalaci systému.

@@ -1,0 +1,17 @@
+Portrait to Skin
+Bezplatný online nástroj, který z fotografie vytvoří Minecraft skin (64×64 PNG) pro Java Edition.
+O nástroji
+Portrait to Skin převede nahranou fotografii obličeje na herní skin pro Minecraft Java Edition. Fotka se zpracovává přímo v zařízení uživatele, lze ji nahrát jako JPG, PNG nebo WebP do velikosti 10 MB a 32 MP. Nástroj automaticky detekuje obličej, případně lze oblast hlavy vyznačit ručně, a podle snímku navrhne barvy vlasů, pleti a oblečení. Výsledný vzhled je možné dál upravovat v 3D náhledu i po jednotlivých pixelech – měnit vlasy, obličej, horní díl a kalhoty, s možností vrátit nebo obnovit úpravy. Hotový skin se stáhne jako PNG soubor ve formátu 64 × 64 pixelů ve verzi Wide (Classic), přičemž stránka obsahuje i návod na instalaci do Minecraftu na počítači, telefonu nebo konzoli. Služba je dostupná zdarma bez nutnosti registrace, k dispozici je i ukázková fotka pro vyzkoušení. Rozhraní je pouze v angličtině, informace o API nebo otevřeném zdrojovém kódu nejsou uvedeny.
+Klíčové vlastnosti
+- Automatická detekce obličeje z fotky
+- Ruční vyznačení oblasti hlavy
+- 3D náhled i editace po jednotlivých pixelech
+- Úprava vlasů, obličeje, horního dílu a kalhot
+Časté dotazy
+Co nástroj přesně umí?
+Z nahrané fotografie obličeje vytvoří Minecraft skin pro Java Edition – automaticky rozpozná obličej a navrhne barvy vlasů, pleti a oblečení, výsledek lze dál upravovat v 3D náhledu i po pixelech a stáhnout jako PNG 64×64.
+Kolik to stojí?
+Nástroj je zcela zdarma bez nutnosti registrace.
+Jak začít a pro koho je nástroj určený?
+Stačí nahrát fotku JPG, PNG nebo WebP (max. 10 MB, 32 MP) nebo vyzkoušet ukázkovou fotku, upravit vzhled a stáhnout hotový skin – vhodné pro hráče Minecraft Java Edition, kteří chtějí rychle vytvořit vlastní postavu.
+Kategorie

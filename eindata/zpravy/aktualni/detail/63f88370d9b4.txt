@@ -1,0 +1,17 @@
+ProfileGen
+Online nástroj pro úpravu fotek na doklady a profilové snímky ze selfie – ořez, výměna pozadí a vylepšení.
+O nástroji
+ProfileGen je webový editor, který ze selfie nebo jiné fotografie vytvoří fotografii na doklady (pas, víza) nebo profesionální headshot například pro LinkedIn či životopis. Uživatel si vybere zemi a typ dokumentu, čímž se nastaví požadovaný formát fotografie, může fotku oříznout podle poměru stran, upravit nebo odstranit pozadí (včetně exportu průhledného PNG) a doladit jas, kontrast a ostrost u tmavších snímků. Nástroj funguje bez registrace a bez vodoznaku ve staženém výsledku. Podporuje formáty JPG, PNG, WebP a HEIC, nahrané fotky jsou podle uvedených informací automaticky smazány do hodiny. Hotovou fotografii lze stáhnout jednotlivě nebo jako tiskový arch s více kopiemi pro fyzický tisk. Zpracování fotografie probíhá prostřednictvím externí obrazové služby, které je snímek odeslán.
+Klíčové vlastnosti
+- Ořez podle formátu pro pasy a víza
+- Výměna nebo odstranění pozadí s exportem do PNG
+- Vylepšení jasu, kontrastu a ostrosti
+- Generování tiskového archu s více kopiemi
+Časté dotazy
+Co přesně ProfileGen umí?
+Z nahrané selfie vytvoří fotografii na doklady (pas, víza) podle vybrané země a typu dokumentu, nebo profesionální headshot třeba pro LinkedIn. Umí ořez podle poměru stran, výměnu či odstranění pozadí (včetně průhledného PNG) a vylepšení jasu, kontrastu a ostrosti.
+Kolik ProfileGen stojí?
+Nástroj je zcela zdarma, bez skrytých poplatků a bez nutnosti registrace, výsledek je ke stažení bez vodoznaku.
+Jak začít a pro koho je nástroj určený?
+Stačí nahrát fotku ve formátu JPG, PNG, WebP nebo HEIC přímo na webu bez zakládání účtu, vybrat zemi/typ dokumentu nebo styl portrétu a stáhnout výsledek jednotlivě nebo jako tiskový arch. Hodí se pro lidi, kteří potřebují fotku na doklady nebo profesionální profilovku bez fotografa.
+Kategorie

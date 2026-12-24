@@ -1,0 +1,17 @@
+LyricViz
+Prohlížečový nástroj pro tvorbu lyric videí a hudební vizualizér. Synchronizuje text s písní a exportuje 720p MP4 bez registrace.
+O nástroji
+LyricViz je webová aplikace pro tvorbu lyric videí přímo v prohlížeči, bez nutnosti registrace. Uživatel nahraje skladbu (MP3, WAV, M4A, OGG, FLAC nebo AAC, max. 50 MB a 10 minut), text se buď automaticky přepíše pomocí rozpoznávání řeči na úrovni jednotlivých slov, nebo lze vlastní text vložit a ručně doladit na waveform timeline. K dispozici je 12 animací textu (např. Karaoke Glow, Kinetic Pop, Typewriter), 12 komerčně bezpečných fontů a sada vizualizérů pozadí, přičemž vrstvu textu i vizualizéru lze nezávisle zapínat a vypínat. Export probíhá lokálně v prohlížeči jako celopísňové MP4 ve 720p při 30 snímcích/s v pěti formátech (16:9, 9:16, 1:1, 4:5 a smyčka 3–8 s), zdarma a bez registrace, ale s nenápadným vodoznakem v rohu. Pro export bez vodoznaku v 1080p je třeba zaplatit 12 USD za skladbu, případně zvolit měsíční tarif Creator Monthly za 19 USD za 10 skladeb včetně 4K UHD. Nahraná audia se po přepisu textu ze serveru mažou, projekty a presety se ukládají lokálně v prohlížeči. Nástroj je určen zejména pro nezávislé hudebníky vydávající singly, tvůrce využívající AI nástroje pro skládání hudby a producenty, kteří potřebují rychle vytvořit lyric video nebo smyčku pro sociální sítě. Podle testu výrobce se 42sekundové video v 720p30 vyrenduje lokálně v prohlížeči za méně než 2 sekundy.
+Klíčové vlastnosti
+- Automatický přepis textu na úrovni jednotlivých slov
+- 12 animací textu a 12 komerčně bezpečných fontů
+- Nezávislé vrstvy textu a hudebního vizualizéru
+- Export do 5 formátů (16:9, 9:16, 1:1, 4:5, smyčka)
+Časté dotazy
+Co LyricViz přesně umí?
+Nahrajete skladbu, text se automaticky přepíše a sesynchronizuje se slovy, poté vyberete animaci textu, font a vizualizér pozadí a video exportujete jako MP4 přímo v prohlížeči ve 720p ve 5 formátech.
+Kolik LyricViz stojí?
+Export ve 720p s vodoznakem je zdarma bez registrace. Export bez vodoznaku v 1080p stojí 12 USD za skladbu, nebo lze zvolit Creator Monthly za 19 USD měsíčně pro 10 skladeb včetně 4K UHD.
+Pro koho je nástroj určený a jak začít?
+Je určen nezávislým hudebníkům, tvůrcům s AI hudbou a producentům, kteří potřebují rychle lyric video pro YouTube nebo sociální sítě. Stačí nahrát skladbu ve formátu MP3, WAV, M4A, OGG, FLAC nebo AAC a bez registrace spustit automatický přepis textu.
+Kategorie

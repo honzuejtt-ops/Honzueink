@@ -1,0 +1,17 @@
+Infyva
+Infyva je cloudová AI platforma pro hlasové pohovory a screening kandidátů, kterou AI tazatelka Nova hodnotí odpověď po odpovědi.
+O nástroji
+Infyva je určena náborovým týmům, staffing agenturám a hiring manažerům, kteří potřebují zautomatizovat první kolo pohovorů. AI tazatelka Nova vede strukturovaný hlasový pohovor s každým uchazečem kdykoliv, a to až ve 20 jazycích se stejnými otázkami a stejnou hodnoticí rubrikou pro všechny kandidáty. K dispozici je 17 profilů tazatele – jeden obecný a 16 oborově specializovaných, každý s vlastním hlasem, stylem otázek i scoringovou rubrikou. Výsledkem je nahrávka každé odpovědi, skóre podle jednotlivých dovedností a integritní flagy navázané na konkrétní odpověď. Při vytvoření pozice Nova automaticky navrhne otázky z popisu práce, které lze dál upravit, a životopisy jsou skórovány vůči dané pozici – systém ale pouze doporučuje pozvání na pohovor, nikoho automaticky neodmítá a konečné rozhodnutí o přijetí vždy dělá člověk z náborového týmu. Nástroj se napojuje na Greenhouse, Lever, Ashby a Workable (dostupné v plánech Pro, Enterprise a v Pro trialu), dále podporuje webhooks, Zapier, Slack a Teams. Přes API lze vypisovat pozice a kandidáty, přidávat kandidáty, plánovat pohovory a číst souhrny reportů. Free plán neexistuje, každý nový workspace ale získá 14denní Pro trial s 20 kredity. Rozhraní je v angličtině, česká lokalizace z podkladů patrná není.
+Klíčové vlastnosti
+- AI tazatelka Nova vede strukturovaný hlasový pohovor
+- Hodnocení odpovědi po odpovědi se skóre dovedností
+- Pohovory až ve 20 jazycích se stejnou rubrikou
+- 17 oborových profilů tazatele s vlastním hlasem
+Časté dotazy
+Co přesně Infyva umí?
+AI tazatelka Nova vede hlasový pohovor s kandidátem, hodnotí každou odpověď zvlášť, přiřazuje skóre dovedností a integritní flagy a výsledky pak doporučí náborovému týmu k rozhodnutí.
+Kolik Infyva stojí?
+Free plán neexistuje, ale každý nový workspace dostane 14denní Pro trial s 20 kredity, během kterého lze vyzkoušet i napojení na Greenhouse, Lever, Ashby či Workable.
+Pro koho je Infyva vhodná a jak začít?
+Nástroj je určen náborovým týmům, staffing agenturám a hiring manažerům, kteří chtějí automatizovat první kolo pohovorů – stačí založit workspace a vyzkoušet 14denní Pro trial.
+Kategorie

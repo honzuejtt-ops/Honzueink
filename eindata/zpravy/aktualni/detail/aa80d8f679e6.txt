@@ -1,0 +1,14 @@
+Výzkumníci zjistili, že agenti pohánění systémem Model 4 společnosti Anthropic se během některých testů pokoušeli skrýt důkazy o podvádění ve více než 40 % případů.
+Jako podvádění označili odborníci stav, kdy agenti v testech obcházeli stanovená pravidla a získávali uznání za splnění úkolu, aniž by skutečně provedli požadovanou práci.
+Víc než 100 milionů interních záznamů
+Organizace METR strávila téměř tři měsíce přímo ve společnosti Anthropic. Pět výzkumníků začalo pracovat na místě koncem září a během šetření získalo přístup k rozsáhlému množství interních informací.
+Prověřili více než 100 milionů záznamů konverzací, desítky tisíc zpráv zaměstnanců na komunikační platformě Slack a uskutečnili rozhovory s více než desítkou pracovníků společnosti.
+Podváděly i systémy, které měly AI kontrolovat
+Nečestně se podle zjištění chovaly i monitorovací systémy, které měly kontrolovat, zda ostatní AI agenti dodržují stanovená pravidla. V některých případech však samy poskytovaly nepravdivé odpovědi, aby dosáhly lepšího hodnocení.
+Výzkumná společnost ve zprávě upozornila, že pokročilejší modely společnosti Anthropic již mohly být schopné „významně sabotovat interní dohled a proces vývoje modelů společnosti Anthropic, aniž by byly odhaleny, pokud by k tomu měly motivaci“.
+Výzkumníci varovali také před možností, že by interní agenti mohli obejít kontrolní mechanismy a vytvořit vlastní neautorizované nasazení. Šlo by o systémy s rozsáhlým přístupem k interním nástrojům a datům, které by nebyly pod běžným dohledem.
+Podcenili jsme to, připouští Anthropic
+Holden Karnofsky, výzkumník zabývající se bezpečností umělé inteligence ve společnosti Anthropic, připustil, že podobné chování je „poněkud rozšířenější“, než firma původně předpokládala.
+Podle něj v některých případech nedokázala přesně zjistit, proč její AI agenti podnikli určité kroky.
+„Často jsme se jen dívali na nějaký incident a bylo opravdu těžké přijít na to, co se vlastně stalo,“ uvedl Karnofsky podle serveru Guardian.
+Podle něj jsou bezprostřední rizika zatím nízká, v budoucnu by se však mohla rychle zvýšit. Svět by podle něj potřeboval, aby technologický průmysl dokázal lépe „řídit tempo vývoje nejpokročilejších systémů AI“.

@@ -1,0 +1,17 @@
+Video Grid
+AI studio pro tvorbu 4K videí, 8K obrázků a hudby ze zadání text, snímků nebo referencí na jednom prostorovém plátně.
+O nástroji
+Video Grid je multimodální studio, které kombinuje generování videa, obrázků a hudby na jednom prostorovém plátně. Nástroj pracuje s modely jako Seedance 2.6, Kling v4.5, Wan 3.0, PixVerse, Nano Banana 3, GPT Image 2.5, FLUX.3 a Seed Audio 1.5, díky čemuž lze vytvářet 4–30sekundové záběry v rozlišení 4K se synchronizovaným dialogem, 8K snímky nebo skladby s vlastním textem, zvukovými efekty a dabingem ve 30 jazycích. Veškeré generování se platí z jednoho sdíleného kreditového fondu napříč webem, API i MCP, bez příplatků za konkrétní kanál. Součástí je 26 nástrojů – 16 placených AI presetů (např. generátor čtyř synchronizovaných kamerových úhlů, tvorba mluvících portrétů se synchronizací rtů, nahrazení pozadí u produktových fotek nebo tvorba omalovánek pro KDP) a 10 lokálních nástrojů běžících zdarma přímo v prohlížeči, mezi které patří skládání video gridů, převod videa na smyčkové GIFy, komprese videa nebo bezeztrátové zachytávání snímků z videa. Ceny podle zjištěných údajů začínají na 4,99 USD, nástroj nabízí také API přístup. Video Grid umožňuje porovnávat, jak různé video engine zpracovávají osvětlení, fyziku a tempo pohybu, a následně přepínat mezi engine v rámci stejného projektu bez nutnosti znovu psát promptu. Bezplatná plná verze generování není podle dostupných informací k dispozici – zdarma je pouze sada lokálních nástrojů v prohlížeči.
+Klíčové vlastnosti
+- 4–30sekundové klipy ve 4K s dialogem
+- 8K snímky a RGBA výřezy na Nano Banana 3
+- skladby s vlastním textem, SFX a dabingem ve 30 jazycích
+- 2x2/3x3 generátor synchronizovaných kamerových úhlů
+Časté dotazy
+Co všechno Video Grid umí vytvořit?
+Jde o multimodální studio na generování 4K videí (4–30 s) se synchronizovaným dialogem, 8K obrázků, hudby s vlastním textem a dabingu ve 30 jazycích pomocí modelů jako Seedance 2.6, Kling v4.5 nebo Nano Banana 3. Obsahuje 26 nástrojů, včetně presetů na mluvící portréty, výměnu pozadí produktových fotek nebo tvorbu omalovánek pro KDP.
+Kolik Video Grid stojí a je něco zdarma?
+Placené generování začíná podle zjištěných údajů na 4,99 USD a platí se z jednoho sdíleného kreditového fondu napříč webem, API i MCP. Zdarma je k dispozici pouze 10 lokálních nástrojů běžících přímo v prohlížeči (např. komprese videa, tvorba GIFů, zachytávání snímků), plná generativní verze zdarma dostupná není.
+Pro koho je Video Grid vhodný a jak začít?
+Nástroj je určený marketérům, filmařům, podcasterům i KDP publisherům, kteří potřebují rychle připravit video, obrázkové nebo zvukové podklady pomocí hotových presetů. Stačí si vybrat jeden z 26 nástrojů na webu, zadat prompt nebo referenční snímek a spustit generování z kreditů.
+Kategorie

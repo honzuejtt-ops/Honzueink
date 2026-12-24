@@ -1,0 +1,17 @@
+ImageBranch
+ImageBranch vytváří emote packy, odznaky a nálepky z vlastní postavy pro Twitch, Kick a Discord a nabízí AI editor obrázků s historií verzí.
+O nástroji
+ImageBranch je zaměřen na streamery a tvůrce komunit – z nahrané postavy vygeneruje sadu odpovídajících emotů, odznaků a nálepek, vyřezaných do průhledných PNG souborů. Součástí jsou volné nástroje běžící přímo v prohlížeči, které emoty a ikony přizpůsobí rozměrům pro Twitch (112, 56 a 28 px), Kick (500×500 px), Discord (128px emoji, 320px nálepky), YouTube, 7TV, BTTV a FFZ, včetně animace statických emotů. Nástroj zahrnuje i AI editor obrázků s historií verzí – uživatel označí jen tu část obrázku, která se má změnit, zbytek zůstává beze změny a každá úprava se ukládá jako samostatná verze ve stromu, mezi kterými lze přepínat a porovnávat. Podle dokumentace nástroj zpřístupňuje API. Cenově nabízí 15 kreditů zdarma bez nutnosti zadávat platební kartu, dále jednorázové balíčky kreditů bez předplatného nebo měsíční plány od 9,90 USD, přičemž cena obrázku se zobrazuje před odesláním a nepovedené či vypršené generování je automaticky vráceno. Podle dokumentace je cena jednoho obrázku ve Swift režimu při plném měsíčním využití přibližně 0,05 USD.
+Klíčové vlastnosti
+- Generuje sadu emotů, odznaků a nálepek z jedné postavy
+- Vyřezává emoty do průhledných PNG souborů
+- Zdarma resize pro Twitch, Kick, Discord, YouTube, 7TV, BTTV a FFZ
+- Animace statických emotů (bounce, shake, spin)
+Časté dotazy
+Co ImageBranch přesně umí?
+Z nahrané postavy vygeneruje sadu odpovídajících emotů, odznaků a nálepek jako průhledné PNG soubory a zároveň nabízí AI editor, kde lze upravit jen označenou část obrázku, přičemž každá úprava se ukládá jako samostatná verze ve stromu.
+Kolik ImageBranch stojí?
+Zdarma je 15 kreditů bez nutnosti zadávat kartu, dál jsou jednorázové balíčky kreditů bez předplatného nebo měsíční plány od 9,90 USD; cena jednoho obrázku ve Swift režimu při plném měsíčním využití vychází přibližně na 0,05 USD.
+Pro koho je ImageBranch a jak začít?
+Je určen streamerům a tvůrcům komunit na Twitchi, Kicku a Discordu – stačí nahrát vlastní postavu a získat hotovou sadu emotů a ikon ve správných rozměrech, k čemuž slouží i volné nástroje přímo v prohlížeči bez nutnosti registrace.
+Kategorie

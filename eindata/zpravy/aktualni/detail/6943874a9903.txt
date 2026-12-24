@@ -1,0 +1,32 @@
+Jak se v průběhu let proměnila vaše obec, uvidíte zdarma na snímcích z družic
+Novou čtvrť, vykácený les nebo plný rybník poznáte na snímcích družic Sentinel-2. Podle Evropské kosmické agentury je zdarma ukáže prohlížeč programu Copernicus. Najdete v něm snímky od roku 2015 a dva různé dny si můžete dát vedle sebe.
+Kde u vás přibyly domy, kam se rozrostl les a jak vypadal rybník v suchém létě? Podívat se můžete doma u počítače. Evropské družice Sentinel-2 krajinu pravidelně snímají a prohlížeč Copernicus Browser k jejich snímkům dává snadný a bezplatný přístup.
+Nemusíte nic instalovat ani ničemu rozumět. Stačí trocha trpělivosti a chuť se dívat.
+Nejdřív si založte účet zdarma
+Za prohlížeč se neplatí, vyplatí se ale založit si bezplatný účet. Počítá s ním i oficiální návod k prohlížeči a podle vývojářů teprve s účtem fungují všechny pokročilé funkce. Založíte ho jednou a pak se jen přihlašujete.
+Prohlížeč umí všechny úřední jazyky Evropské unie, takže i češtinu. Český překlad je ale převážně dílem umělé inteligence a tvůrci sami upozorňují, že v něm mohou být chyby. Když vám nějaké slovo nebude dávat smysl, nelekejte se. Většinou jde jen o kostrbatý překlad.
+Jak najít svou obec a porovnat ji s minulostí
+Zvládnete to v několika krocích:
+- Přihlaste se ke svému bezplatnému účtu.
+- Najděte svou obec. Mapu přiblížíte kolečkem myši, nebo název napište do vyhledávání vpravo nahoře.
+- Podívejte se do bočního panelu. Snímky z družic Sentinel-2 už tam jsou nastavené, a to jen takové, na kterých je nejvýš 30 procent mraků. Když mapu přiblížíte, tlačítko Show latest date vám ukáže nejnovější snímek. U vrstev s časovou osou si v nabídce data můžete vybrat i jiný dostupný den.
+- Oba snímky, které chcete porovnat, přidejte tlačítkem Add to compare do panelu pro porovnání a zapněte režim Split. Uvidíte je vedle sebe, třeba letošní léto a léto o několik let dřív.
+- Kdo chce víc, vyzkouší nástroj Timelapse. Z řady snímků složí krátké zrychlené video a uloží ho jako animovaný obrázek GIF nebo jako video MP4. To pak můžete poslat rodině nebo sousedům.
+Názvy tlačítek uvádíme anglicky. Jak je pojmenoval strojový překlad, předem nevíme.
+Svůj dům nepoznáte, novou čtvrť ano
+I na těch nejostřejších snímcích Sentinel-2 odpovídá jeden bod obrazu čtverci o straně deset metrů. Dům, auto ani plot proto nerozeznáte.
+Uvidíte ale celek: tvar obce, pole, lesy, louky a rybníky. A právě na nich jsou změny vidět nejlépe. Nová čtvrť na okraji, vykácený les, zelené pole místo hnědého, vyschlá nebo naopak plná vodní plocha.
+💡 Zajímavost: První družice Sentinel-2A krouží kolem Země už víc než deset let. Hlavní snímkování převzaly mladší družice a Evropská kosmická agentura na ní zkouší nové věci, třeba snímání v noci.
+Láká vás ještě dávnější minulost? Vedle družicového snímku si můžete položit i kolorovanou mapu obce z 19. století.
+Z prvních let je snímků méně
+Archiv začíná v roce 2015. První družice téhle řady odstartovala 23. června 2015, druhá ji následovala až v březnu 2017.
+Dokud létala jen jedna, vracela se nad stejné místo na rovníku jednou za deset dní. Se dvěma družicemi je to každých pět dní. Nad Českem a dalšími místy ve středních zeměpisných šířkách dokonce každé dva až tři dny.
+Potíž dělají hlavně mraky. Co je pod nimi, družice nevidí. Prohlížeč sice nejzamračenější snímky sám vynechá, jenže i zbylý mrak může ležet zrovna nad vaší obcí. Použitelných snímků proto může být málo.
+Projděte raději víc měsíců, ne jen jeden. Které snímky z prvních let u vás najdete, ukáže až samotné vyhledávání. A když rok 2015 nevyjde, zkuste 2016 nebo 2017. I tak uvidíte, co se za ty roky změnilo.
+Ukažte snímky doma i ve spolku
+Hotové porovnání můžete ukázat vnoučatům, přinést na schůzi spolku nebo si ho jen tak projít a srovnat s tím, co si sami pamatujete.
+Potřebujete k tomu jen počítač s internetem a pro všechny funkce bezplatný účet. Podrobnosti najdete v dokumentaci k družicím Sentinel-2 a v návodu k prohlížeči.
+Ověřeno z:
+- Evropská kosmická agentura – Sentinel-2 (cit. 30. 11. 2026)
+- Copernicus Data Space Ecosystem – dokumentace Browseru (cit. 30. 11. 2026)
+- Evropská kosmická agentura, vzdělávání – návod k Copernicus Browseru (9. 10. 2026)

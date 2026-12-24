@@ -1,0 +1,17 @@
+Image to 3D Model
+Nástroj promění fotografii nebo ilustraci v texturovaný 3D model s exportem do GLB či STL, vhodný pro indie vývojáře her a 3D tisk.
+O nástroji
+Image to 3D Model je webová aplikace, která z jednoho referenčního obrázku vygeneruje texturovaný 3D model. Uživatel nahraje soubor ve formátu JPG, PNG nebo WebP (do 6 MB), vybere generační model (např. Trellis nebo Hunyuan 3D 3.1 Pro) a výsledná síť se dá v prohlížeči otáčet, prohlížet ve wireframe režimu nebo v režimu pouze geometrie bez textur. Pro přesnější výsledek lze nahrát i více fotografií z různých úhlů, což pomáhá zachytit boky či zadní část objektu. Nástroj je určen především pro indie vývojáře her, kteří potřebují rychle vytvořit prototyp postavy nebo rekvizity, dále pro 3D tisk, interiérový design nebo výuku. Hotový model lze stáhnout jako GLB pro editaci v herním enginu, nebo jako STL pro tisk. K dispozici je také samostatný prohlížeč pro lokální GLB soubory do 50 MB. Nové účty získají 20 uvítacích kreditů na jednu generaci modelem Trellis, další generace se podle textu na webu platí dalšími kredity v hodnotě od 1 USD – jde tedy o placenou službu s omezeným bezplatným vyzkoušením. Informace o API nejsou v dostupných podkladech uvedeny a nástroj není open source.
+Klíčové vlastnosti
+- Export modelu do formátů GLB i STL
+- Generování z více fotografií pro boky a zadní část
+- Prohlížeč ve 3D s wireframe a geometry-only režimem
+- Volba generačního modelu Trellis nebo Hunyuan 3D 3.1 Pro
+Časté dotazy
+Co nástroj přesně umí?
+Z jedné nebo více fotografií vygeneruje texturovaný 3D model, který lze otáčet, prohlížet ve wireframe nebo bez textur, a stáhnout jako GLB pro herní engine nebo STL pro 3D tisk.
+Kolik to stojí?
+Nové účty dostanou 20 uvítacích kreditů na jednu generaci modelem Trellis zdarma, další generace se platí kredity v hodnotě od 1 USD.
+Pro koho je nástroj a jak začít?
+Je určen indie vývojářům her, lidem zabývajícím se 3D tiskem, interiérovým designem nebo výukou – stačí nahrát obrázek do 6 MB a zvolit generační model.
+Kategorie

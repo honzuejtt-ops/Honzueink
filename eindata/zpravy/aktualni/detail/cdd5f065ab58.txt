@@ -1,0 +1,17 @@
+Email Validation MCP
+MCP server pro validaci e-mailových adres přímo z AI asistentů, jako je Claude, ChatGPT, Cursor nebo VS Code.
+O nástroji
+Email Validation MCP je vzdálený MCP server (Model Context Protocol), který umožňuje AI asistentům a agentům ověřovat e-mailové adresy, číst zůstatek kreditů a spouštět hromadné úlohy přímo z chatu. Připojit ho lze ke klientům jako Claude, Claude Code, ChatGPT, Cursor, VS Code, Windsurf, Gemini CLI nebo Le Chat, buď pomocí API klíče, nebo přihlášením přes OAuth. Server běží na adrese https://api.email-validation.org/mcp, pro data v EU je k dispozici samostatná varianta s evropskou rezidencí dat. Nástroj využívá stejné kredity, limity a pravidla jako REST API dané služby – nerozpoznané výsledky a chyby jsou zdarma, testovací ověření adresy tedy nic nestojí. Nový účet získá 500 kreditů zdarma (100 při registraci s e-mailem od poskytovatelů jako Gmail, Outlook nebo Yahoo). Při vytváření API klíče lze nastavit oprávnění (validace adres, čtení zůstatku, hromadné seznamy) i denní strop kreditů, aby asistent nevyčerpal účet najednou. Podporovány jsou aktuální revize protokolu MCP (2026-07-28, 2025-11-25, 2025-06-18, 2025-03-26) a autentizace probíhá buď přes API klíč zasílaný jako Authorization Bearer token, nebo přihlášením v prohlížeči u klientů podporujících OAuth. Dokumentace popisuje připojení pro desítky klientů včetně Cline, Open WebUI nebo LibreChat, včetně konkrétních konfiguračních souborů jako mcp.json nebo librechat.yaml.
+Klíčové vlastnosti
+- Validace e-mailů přímo z chatu AI asistenta
+- Čtení zůstatku kreditů příkazem get_credits
+- Spouštění hromadných validací adres
+- Nastavení denního stropu kreditů pro API klíč
+Časté dotazy
+Co nástroj umí?
+Jde o MCP server, který umožní AI asistentům (Claude, ChatGPT, Cursor, VS Code a dalším) ověřovat e-mailové adresy, číst zůstatek kreditů a spouštět hromadné validace přímo z chatu.
+Kolik to stojí?
+Nástroj používá stejné kredity jako REST API – nerozpoznané výsledky a chyby jsou zdarma. Nový účet dostane 500 kreditů zdarma, případně 100 při registraci přes e-mail od poskytovatelů jako Gmail nebo Outlook.
+Jak začít?
+Stačí vytvořit API klíč v dashboardu (s nastavením oprávnění a denního limitu kreditů) a připojit ho do MCP klienta, jako je Claude, Cursor nebo VS Code, buď pomocí klíče, nebo přihlášením přes OAuth.
+Kategorie

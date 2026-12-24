@@ -1,0 +1,17 @@
+HZ AI
+API gateway, který vývojářům jedním klíčem a účtem zpřístupní desítky AI modelů (Claude, GPT, Gemini, DeepSeek a další) bez nutnosti spravovat více účtů.
+O nástroji
+HZ AI řeší roztříštěnost účtů a klíčů při práci s více AI modely – nabízí jednotný gateway s root endpointem api.hzapi.vip a autentizací přes HZAPI_API_KEY, který nativně prochází tři standardní protokoly (Anthropic Messages, OpenAI Responses, OpenAI Chat Completions). Katalog zahrnuje desítky modelů od Anthropic (Claude Fable, Opus, Sonnet, Haiku), OpenAI (GPT-6.2 Astra, Sol, Luna), Google (Gemini 4 Carbon/Neon/Argon), DeepSeek, xAI Grok, Qwen, Kimi, čínských poskytovatelů (Zhipu GLM, Doubao Seed, MiniMax, Tencent Hunyuan) i obrazových a video modelů (GPT Image 2, FLUX.3 Pro, Midjourney V8.2, Kling 4.0, Sora 2 Pro). Služba je určena vývojářům a nabízí nativní napojení na nástroje jako Claude Code, OpenAI Codex, Cursor, Dify, Cline, Roo Code, Zed, Windsurf, VS Code, Cherry Studio, LobeChat či LangGraph, přičemž jeden klíč stačí pro všechny podporované nástroje bez samostatné konfigurace pro každý z nich. Veřejný katalog modelů a jejich sazeb je k dispozici na stránce Model Plaza (hziai.cc/model-plaza). Jde o placenou službu bez bezplatné varianty – fakturace je podle webu založená na skutečném využití (jednotkové ceny vynásobené sazbou dané skupiny modelů, včetně slevy při zásahu cache), bez uvedeného skrytého měsíčního poplatku. Konkrétní ceníkové sazby ani minimální výše dobití nejsou z dodaných podkladů webu zřejmé. Konzole dále poskytuje přehled spotřeby tokenů a stav dostupnosti modelů v reálném čase (redundance v rámci skupiny). Samotný gateway není open source, k dispozici jsou jen veřejné ukázkové repozitáře s příklady volání API pod MIT licencí.
+Klíčové vlastnosti
+- Jeden klíč pro desítky modelů (Claude, GPT, Gemini, DeepSeek)
+- Podpora tří protokolů: Anthropic Messages, OpenAI Responses, OpenAI Chat Completions
+- Nativní napojení na Claude Code, Cursor, Dify, VS Code a další
+- Automatické přepnutí na záložní model při výpadku ve skupině
+Časté dotazy
+Co HZ AI vlastně dělá?
+Je to API gateway, který jedním klíčem a účtem zpřístupní desítky AI modelů od Anthropic, OpenAI, Google, DeepSeek, xAI a dalších, takže není potřeba spravovat účty u každého poskytovatele zvlášť.
+Kolik HZ AI stojí?
+Jde o placenou službu bez bezplatné varianty, fakturace je podle skutečného využití jednotlivých modelů včetně slevy při zásahu cache; konkrétní sazby jsou uvedeny na stránce Model Plaza.
+Pro koho je HZ AI určené a jak začít?
+Je určené vývojářům, kteří chtějí napojit nástroje jako Claude Code, Cursor, Dify nebo VS Code na více AI modelů jedním klíčem – stačí se zaregistrovat, vygenerovat HZAPI_API_KEY a nastavit base_url na api.hzapi.vip.
+Kategorie

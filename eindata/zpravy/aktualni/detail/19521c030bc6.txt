@@ -1,0 +1,17 @@
+BoostPDF PDF Translator
+AI překladač PDF do 37 jazyků, který zachová původní rozvržení stránky a umožní číst překlad vedle originálu.
+O nástroji
+BoostPDF PDF Translator přeloží text PDF souboru pomocí AI do 37 jazyků (včetně češtiny) a zachová přitom rozložení stránky – nadpisy, sloupce, tabulky, barvy i obrázky zůstávají na svém místě. Překlad se zobrazuje hned vedle originálu, stránka po stránce, takže je možné je snadno porovnávat. Nástroj umí zpracovat i naskenované PDF díky vestavěnému OCR, které nejprve přečte text ze skenu a překlad pak vloží zpět v barvách dané stránky. Před stažením lze zvolit typ dokumentu (právní, lékařský, technický, finanční, obchodní nebo akademický), aby AI použila odpovídající terminologii oboru. Výsledek je možné ještě upravit přímo v editoru BoostPDF – opravit libovolné slovo, podepsat nebo komprimovat soubor. Stáhnout lze přeložené PDF, PDF se srovnáním originálu a překladu vedle sebe na každé stránce, soubor Word (.docx), nebo prostý text. Bezplatná verze umožňuje přeložit 2 PDF denně, každé do 10 stran, bez nutnosti registrace. Nahrát lze jeden soubor najednou o velikosti až 50 MB. Dokumenty jsou podle uvedených informací ze serveru automaticky smazány po zavření překladu, text a překlad pak do 24 hodin. Z důkazu nevyplývá existence placeného tarifu ani API.
+Klíčové vlastnosti
+- Zachová rozvržení stránky, sloupce, tabulky i barvy
+- Zobrazení překladu vedle originálu stránku po stránce
+- OCR pro naskenované PDF s dosazením barev pozadí
+- Volba oboru (právní, lékařský, technický, finanční, akademický)
+Časté dotazy
+Co BoostPDF PDF Translator umí?
+Přeloží text PDF do 37 jazyků (včetně češtiny) pomocí AI a zachová přitom původní rozložení stránky – nadpisy, sloupce, tabulky i obrázky. Překlad se zobrazuje vedle originálu a zvládne i naskenované PDF díky OCR.
+Kolik to stojí?
+Z dostupných informací nevyplývá existence placeného tarifu – nástroj lze používat zdarma v rámci denního limitu.
+Jak začnu a pro koho je nástroj vhodný?
+Stačí nahrát PDF bez registrace, zvolit jazyk a typ dokumentu (např. právní nebo lékařský) a do pár sekund se zobrazí první přeložená stránka vedle originálu. Hodí se pro kontrolu smluv, studium textů i sdílení obou verzí kolegům.
+Kategorie

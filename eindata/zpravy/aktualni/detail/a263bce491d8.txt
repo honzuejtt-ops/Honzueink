@@ -1,0 +1,17 @@
+TuneMV Online Audio Visualizer
+Online nástroj, který v prohlížeči promění MP3, WAV či jiný audio soubor na vizualizér s reaktivním spektrem pro TikTok nebo YouTube.
+O nástroji
+TuneMV Online Audio Visualizer zpracovává audio soubory přímo v prohlížeči – nahrání MP3, WAV, M4A, AAC, FLAC nebo OGG nevyžaduje žádný upload na server, veškeré zpracování probíhá lokálně na zařízení uživatele. Nástroj umí vytvořit video s pěti styly vizualizace (Spectrum Bars, Oscilloscope, Radial Ring, Bass Pulse a Headbop), přičemž lze zvolit poměr stran 16:9 nebo 9:16 pro export na YouTube, TikTok, Instagram Reels nebo YouTube Shorts. Výstupem je video v rozlišení 720p při 30 fps bez vodoznaku, s vloženým stereo zvukem, ve formátu MP4 (H.264/AAC) nebo WebM podle podpory prohlížeče. Podporovány jsou soubory do 20 minut délky nebo do 100 MB, bez nutnosti registrace a bez denního limitu exportů. Podle dostupných informací je nástroj zcela zdarma – bez vodoznaku, účtu či poplatků. Hodí se například pro producenty hudby, podcastery nebo sound designéry, kteří potřebují rychle vytvořit krátké promo klipy, audiogramy nebo náhledy skladeb pro sociální sítě.
+Klíčové vlastnosti
+- 5 stylů vizualizace: Spectrum Bars, Oscilloscope, Radial Ring, Bass Pulse, Headbop
+- Export 720p při 30 fps bez vodoznaku
+- Poměr stran 16:9 nebo 9:16 pro YouTube i TikTok
+- Zpracování zcela lokálně v prohlížeči bez uploadu
+Časté dotazy
+Jak vytvořím audio vizualizér video online?
+Nahrajete MP3, WAV, M4A, AAC, FLAC nebo OGG soubor, vyberete jeden z pěti stylů (Spectrum Bars, Oscilloscope, Radial Ring, Bass Pulse nebo Headbop), zvolíte poměr 16:9 nebo 9:16 a kliknete na Export Video. Prohlížeč video vyrenderuje a stáhne lokálně bez nutnosti uploadu.
+Kolik stojí TuneMV Audio Visualizer a je ve videu vodoznak?
+Nástroj je zcela zdarma, bez vodoznaku, bez nutnosti účtu a bez denního limitu exportů.
+Pro koho je tento nástroj vhodný a jaké jsou limity souborů?
+Hodí se pro hudební producenty, podcastery a sound designéry na tvorbu promo klipů či audiogramů. Podporuje soubory do 20 minut délky nebo do 100 MB, výstup je 720p MP4/WebM při 30 fps.
+Kategorie

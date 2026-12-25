@@ -1,0 +1,17 @@
+Image Text Editor
+Online AI nástroj pro úpravu textu přímo v JPG, PNG nebo WebP obrázcích – vyberete slova, zadáte nové znění a stáhnete výsledek.
+O nástroji
+Image Text Editor je online nástroj, který pomocí AI mění slova již vložená do obrázku, aniž by byl potřeba původní zdrojový soubor. Po nahrání JPG, PNG nebo WebP obrázku nástroj detekuje viditelný text, uživatel vybere konkrétní blok k úpravě, zadá nové znění a nechá jej vygenerovat. Výsledek lze porovnat s originálem pomocí posuvníku před stažením finálního PNG. Nástroj je určen pro úpravu plakátů, letáků, sociálních grafik, screenshotů a UI maker, bannerových reklam i produktových fotek – tedy situací, kdy je potřeba změnit jen jeden textový prvek bez přepracování celého designu. Editor využívá původní písmo a okolní design jako vizuální referenci, autoři však doporučují před publikováním zkontrolovat pravopis a detaily v okolí textu. Nové účty po přihlášení přes Google získávají jeden kredit zdarma, další použití je zpoplatněné (cena od 8 USD). Dostupnost API ani open source kódu není v dostupných informacích zmíněna, nástroj je v angličtině.
+Klíčové vlastnosti
+- Detekce viditelného textu v nahraném obrázku
+- Výběr konkrétního textového bloku k úpravě
+- Generování nového textu s využitím původního písma a okolního designu
+- Porovnání výsledku s originálem pomocí posuvníku
+Časté dotazy
+Co přesně Image Text Editor umí?
+Umožňuje nahrát JPG, PNG nebo WebP obrázek, vybrat konkrétní viditelný text, zadat nové znění a nechat AI vygenerovat upravenou verzi se zachováním původního písma a okolního designu. Před stažením lze výsledek porovnat s originálem pomocí posuvníku.
+Kolik stojí používání nástroje?
+Nové účty po přihlášení přes Google získají jeden kredit zdarma, další úpravy jsou zpoplatněné s cenou od 8 USD.
+Pro koho je nástroj určený a jak začít?
+Hodí se pro úpravu plakátů, letáků, sociálních grafik, screenshotů, UI maker, bannerů i produktových fotek. Stačí se přihlásit přes Google, nahrát obrázek, vybrat text k úpravě a vygenerovat novou verzi.
+Kategorie

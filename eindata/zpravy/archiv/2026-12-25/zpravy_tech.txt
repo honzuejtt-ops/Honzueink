@@ -1,0 +1,282 @@
+|T|Rusko zavádí limity na internet. Návrh zákona počítá se stopem 50 GB měsíčně|D|25.12.2026 10:46|P|Ruské ministerstvo pro digitální rozvoj chce získat pravomoc stanovit mobilním operátorům limit zahraničního datového provozu, nad který by si zákazní...|M|Cnews|X|Rusko dál utahuje šrouby kolem přístupu ke svobodnému internetu. Podle deníku Kommersant má ministerstvo pro digitální rozvoj získat pravomoc stanovit maximální objem mezinárodního datového provozu pro mobilní zákazníky. Za data nad tento limit by se platilo navíc a podmínky by určovalo ministerstvo. Opatření je součástí návrhu zákona, který mění licenční podmínky pro telekomunikační operátory.
+Strop na hranici 50 GB dat
+Podle zdroje z telekomunikačního trhu se nyní diskutuje o měsíčním limitu 50 GB mezinárodního mobilního provozu napříč všemi standardy. Na jaře 2026 se přitom mluvilo o limitu 15 GB. Pokud ministerstvo limit zavede, cenu každého gigabajtu nad něj si určí sami operátoři. Podle ministerstva se většiny zákazníků nic nezmění, protože používají hlavně ruské služby. Finální parametry ale zatím nejsou dané. Jako důvod uvádí, že mezinárodní internetový provoz vzrostl v roce 2026 oproti roku 2025 asi o 25 %, a tím rostou i náklady sítí a operátorů.
+Návrh však jde ještě dál. Operátoři by potřebovali souhlas ministerstva k navýšení kapacity přeshraničních linek, zatímco dnes jim stačí to ohlásit. Provoz na zahraniční domény by navíc museli posílat přes TSPU, ruské zařízení pro hloubkovou kontrolu paketů. Celá situace souvisí se snahou omezit VPN. Ministerstvo má totiž za úkol snížit jejich používání mezi Rusy.
+Podle expertů to technicky není možné
+Zdroj Kommersantu z oboru tvrdí, že čistě objemový limit zahraničního provozu technicky nejde, protože domény v ruské zóně mohou směřovat na zahraniční IP adresy a ruské firmy zahraniční IP adresy používají. Další zdroj varuje, že by se mohlo účtovat podle zahraničních IP adres, takže i běžné vyhledávání na Googlu by mohlo stát peníze. Jekatěrina Litvinovová z poradenské firmy TeDo upozorňuje, že i domácí e-shopy nebo aplikace mohou načítat zahraniční obsah a 15 GB by padlo za 5 až 7 hodin videa v dobré kvalitě.
+Pro srovnání, v roce 2025 spotřebovalo přes 50 GB mobilních dat měsíčně 14 % soukromých zákazníků, spočítala moskevská Vysoká škola ekonomická. Jde ale o veškerý mobilní provoz včetně ruského. Největší ruští operátoři včetně MTS, MegaFonu a Rostelecomu se odmítli vyjádřit.|E|
+|T|Nejsledovanější štědrovečerní pohádka za pět let. Krakonoš a básník přilákal 2,89 milionu diváků|D|25.12.2026 10:40|P|Premiéru pohádky Krakonoš a básník sledovalo na ČT1 v průměru 2,89 milionu diváků ve věku od čtyř let. Podle České televize šlo o nejsledovanější pořa...|M|Lupa|X|Premiéru pohádky Krakonoš a básník sledovalo na ČT1 v průměru 2,89 milionu diváků ve věku od čtyř let. Podle České televize šlo o nejsledovanější pořad na českých televizních stanicích za poslední dva a půl roku. Pohádku si vybralo 64,9 % lidí, kteří se v tu dobu dívali na televizi.
+Oproti loňské štědrovečerní premiéře přilákal Krakonoš k obrazovkám o 600 tisíc diváků víc. Záhadu strašidelného zámku před rokem sledovalo v průměru 2,29 milionu lidí při podílu na sledovanosti 58,05 %.
+Do role vládce hor se po čtyřech letech vrátil David Švehlík. Alespoň část volného pokračování Krakonošova tajemství v režii Petera Bebjaka vidělo 3,69 milionu lidí. Mezi štědrovečerními pohádkami České televize je ta letošní nejsledovanější od roku 2021. V žebříčku těchto pohádek od začátku elektronického měření sledovanosti v roce 1997 jí patří sedmé místo.
+Stejně jako loni obsadila Česká televize prvních devět příček žebříčku sledovanosti Štědrého dne. Na druhém místě skončily Tři oříšky pro Popelku, které se letos vrátily na obrazovky veřejnoprávní televize. Pohádku s Libuší Šafránkovou v hlavní roli sledovalo v průměru 1,97 milionu lidí při podílu na sledovanosti 47 %.
+Třetí místo obhájily Pelíšky. Komedii Jana Hřebejka si tentokrát vybralo 1,43 milionu diváků, tedy 48,9 % lidí u televizních obrazovek. Před rokem ji sledovalo 1,21 milionu diváků.
+Z dětí ve věku od 4 do 14 let, které se v době premiéry dívaly na televizi, si Krakonoše vybralo 60,6 %. V průměru ho sledovalo 185 tisíc dětí. Tři oříšky pro Popelku měly ve stejné věkové skupině 114 tisíc diváků a podíl na sledovanosti 35,4 %.
+Na ČT2 měla premiéru Poslední sudička, už jedenáctá pohádka, kterou Česká televize natočila přímo v českém znakovém jazyce. Před kamerou znakují sami herci, pro slyšící diváky má pohádka dabing. Sledovalo ji v průměru 58 tisíc lidí při podílu na sledovanosti 1,95 %.
+Na programy České televize připadlo 52,6 % času, který lidé na Štědrý den strávili sledováním televize. V hlavním vysílacím čase mezi 19. a 22. hodinou dosáhl souhrnný podíl stanic ČT 60 %. Loni ve stejném časovém úseku činil 54,66 %.
+Údaje z elektronického měření Asociace televizních organizací (ATO) zahrnují sledování pořadů živě i ze záznamu během téhož vysílacího dne. Pokud není uvedeno jinak, vztahují se na diváky ve věku od čtyř let.|E|
+|T|MeisterCRM|D|25.12.2026 07:25|P|CRM pro cestovní kanceláře a DMC, které spravuje poptávky, tvoří itineráře a nabídky ve vlastním brandingu.|M|EJAJ|X|MeisterCRM
+CRM pro cestovní kanceláře a DMC, které spravuje poptávky, tvoří itineráře a nabídky ve vlastním brandingu.
+O nástroji
+MeisterCRM je cestovní CRM určené touroperátorům a DMC pro správu poptávek, tvorbu itinerářů a nabídek. Nástroj umožňuje sestavit cestu na míru přetažením ubytování, aktivit a transferů na časovou osu, která se automaticky naceňuje podle smluv s dodavateli, včetně přirážky a DPH. Nabídky lze odesílat klientům jako webovou stránku nebo PDF ve vlastní značce, na vlastní doméně a v jazyce klienta. Systém je integrován s AI nástroji – podle ukázek na stránce funguje s ChatGPT, Claude a Codex, například při přípravě vícedenní nabídky, převodu ceníku dodavatele na smlouvu nebo vytváření připomínek k otevřeným nabídkám starším tří dnů. Rozhraní zahrnuje i přehled leadů se stavy jako nový, nabídnuto, vyjednává se nebo potvrzeno. Cena podle dostupných údajů začíná na 5,79 USD, bezplatná varianta není uvedena. Rozhraní je dostupné v češtině a desítkách dalších jazyků, k dispozici je i rezervace dema.
+Klíčové vlastnosti
+- Přetažení ubytování, aktivit a transferů na časovou osu
+- Automatické naceňování podle smluv s dodavateli včetně DPH
+- Nabídky jako webová stránka nebo PDF ve vlastní značce
+- Integrace s AI asistenty (ChatGPT, Claude, Codex) pro přípravu nabídek
+Časté dotazy
+Co MeisterCRM umí?
+Spravuje poptávky cestovních klientů, umožňuje sestavit itinerář přetažením ubytování, aktivit a transferů na časovou osu a automaticky ho naceňuje podle smluv s dodavateli včetně přirážky a DPH. Nabídky pak lze poslat klientovi jako webovou stránku nebo PDF ve vlastní značce.
+Kolik MeisterCRM stojí?
+Cena podle dostupných údajů začíná na 5,79 USD, bezplatná varianta není uvedena.
+Pro koho je MeisterCRM určené a jak začít?
+Nástroj je určený touroperátorům a DMC, kteří potřebují spravovat poptávky a tvořit nabídky na míru. Začít lze rezervací dema přímo na webu.
+Kategorie|E|
+|T|DrawingToReal|D|25.12.2026 07:24|P|Nástroj promění dětskou kresbu ve skutečnou fotku, 3D postavičku nebo plyšáka pomocí AI, vhodné pro rodiče i učitele.|M|EJAJ|X|DrawingToReal
+Nástroj promění dětskou kresbu ve skutečnou fotku, 3D postavičku nebo plyšáka pomocí AI, vhodné pro rodiče i učitele.
+O nástroji
+DrawingToReal umožňuje nahrát fotku dětské kresby (JPG, PNG, WebP) a během chvíle z ní vygenerovat tři podoby: reálnou fotku, 3D kreslenou postavičku nebo plyšovou hračku. Nástroj nejprve kresbu „přečte“ a vypíše, co na ní rozpoznal (barvy, oči, nohy, skvrny), takže je možné případné chyby opravit ještě předtím, než se obrázek vygeneruje. Hotový výsledek je k dispozici v HD kvalitě i jako tiskové soubory, lze jej také rozpohybovat do 6sekundového tichého klipu. Jedna ukázka s náhledem je zdarma bez registrace. Za 4,90 $ nástroj vygeneruje jednu kresbu ve všech třech stylech (300 kreditů), za 9,90 $ navíc i pohyblivý klip (800 kreditů), existuje i balíček „Art Book Pack“ za 19,90 $ pro zpracování přibližně 20 kreseb za rok. Platby jsou jednorázové bez předplatného, kredity nevypršují a platit lze kartou, Apple Pay, Google Pay nebo Alipay. Placené fotky jsou po zpracování smazány (nejdéle do 73 hodin), hotové výsledky zůstávají v účtu 30 dní a nic není použito pro trénování AI modelů.
+Klíčové vlastnosti
+- Rozpozná prvky kresby (barvy, oči, nohy, skvrny) před generováním
+- Tři výstupy z jedné kresby: fotka, 3D postavička, plyšák
+- Výsledek v HD kvalitě i jako tiskové soubory
+- Animace do 6sekundového tichého klipu
+Časté dotazy
+Co přesně nástroj z dětské kresby vytvoří?
+Z jedné nahrané kresby vygeneruje reálnou fotku, 3D kreslenou postavičku a plyšovou hračku, které zachovávají originální prvky kresby (křivé čáry, extra oko, skvrny). Výsledek lze i rozpohybovat do 6sekundového klipu.
+Kolik to stojí a je nějaká bezplatná varianta?
+Jedna ukázka s náhledem je zdarma bez registrace. Za 4,90 $ dostanete kresbu ve všech třech stylech, za 9,90 $ navíc i pohyblivý klip, a balíček Art Book Pack na rok kreseb vyjde na 19,90 $ – vše jsou jednorázové platby bez předplatného.
+Pro koho je nástroj určený a jak začít?
+Je určen rodičům a učitelům, kteří chtějí uchovat dětské kresby – stačí vyfotit nebo nahrát obrázek (JPG, PNG, WebP) a během chvíle získat náhled zdarma, případně zaplatit za plné zpracování.
+Kategorie|E|
+|T|AudioToTextLab|D|25.12.2026 07:24|P|Přepis zvuku a videa na text s rozlišením mluvčích, časovými značkami a AI shrnutím, podporuje 90+ jazyků.|M|EJAJ|X|AudioToTextLab
+Přepis zvuku a videa na text s rozlišením mluvčích, časovými značkami a AI shrnutím, podporuje 90+ jazyků.
+O nástroji
+AudioToTextLab převádí nahrávky, videa, WhatsApp hlasové zprávy a podcastové epizody na editovatelný přepis. Nástroj automaticky rozliší jednotlivé mluvčí, ke každé řádce přiřadí čas a umožňuje přehrát si danou pasáž kliknutím. Kromě přepisu vytváří AI shrnutí s klíčovými body a kapitolami a nabízí dvojjazyčné titulky s překladem do 20 jazyků; výstup lze stáhnout ve formátech TXT, DOCX, SRT nebo VTT. Prvních 5 minut jednoho souboru je možné přepsat zdarma bez nutnosti registrace, což slouží k ověření kvality přepisu. Další přepisy se platí podle délky zvuku účtované na sekundy – startovní balíček za 2,99 $ obsahuje 2 hodiny přepisu, balíček Creator za 9,99 $ nabízí 8 hodin a balíček Studio za 24,99 $ poskytuje 24 hodin, přičemž zakoupené hodiny nikdy nevyprší. K dispozici jsou i měsíční předplatná (12,99 $ za 12 hodin měsíčně nebo 29,99 $ za 30 hodin měsíčně), platba probíhá kartou, přes Apple Pay, Google Pay nebo Alipay a nahrané soubory jsou po 7 dnech smazány, přepisy po 30 dnech. Nástroj zvládá přepis podcastů přímo z odkazu na RSS kanál nebo Apple Podcasts, dávkové zpracování více hlasových zpráv do jednoho přepisu a zachovává komerční práva k výsledným přepisům a titulkům pro uživatele.
+Klíčové vlastnosti
+- Rozlišení mluvčích s časovými značkami u každé řádky
+- AI shrnutí s klíčovými body a kapitolami
+- Dvojjazyčné titulky s překladem do 20 jazyků
+- Přepis podcastů přímo z odkazu RSS nebo Apple Podcasts
+Časté dotazy
+Co nástroj umí?
+Převede nahrávky, videa, WhatsApp hlasové zprávy i podcasty na editovatelný přepis s rozlišením mluvčích a časovými značkami, k tomu vytvoří AI shrnutí s kapitolami a dvojjazyčné titulky v 20 jazycích.
+Kolik to stojí?
+Prvních 5 minut jednoho souboru je zdarma bez registrace, dál se platí podle délky zvuku účtované po sekundách – startovní balíček 2,99 $ za 2 hodiny, Creator 9,99 $ za 8 hodin nebo Studio 24,99 $ za 24 hodin (hodiny nikdy nevyprší), případně měsíční předplatné od 12,99 $ za 12 hodin měsíčně.
+Jak začít?
+Stačí nahrát soubor nebo vložit odkaz na podcast na webu bez registrace a vyzkoušet prvních 5 minut zdarma, pro delší přepisy pak zakoupit hodinový balíček nebo předplatné.
+Kategorie|E|
+|T|FrameSprite|D|25.12.2026 07:24|P|FrameSprite generuje pomocí AI 2D herní sprite animace z jednoho obrázku postavy a exportuje je jako PNG snímky, GIF nebo sprite sheet.|M|EJAJ|X|FrameSprite
+FrameSprite generuje pomocí AI 2D herní sprite animace z jednoho obrázku postavy a exportuje je jako PNG snímky, GIF nebo sprite sheet.
+O nástroji
+FrameSprite je nástroj pro tvorbu 2D herních spritů, který z jedné referenční postavy vytvoří animaci pohybu (chůze, běh, útok, seslání kouzla) pomocí modelů gpt-image-2.5 pro generování obrázků a MiniMax H3 pro animaci. Výsledek lze exportovat jako transparentní PNG snímky, animovaný GIF nebo sprite sheet vhodný pro herní enginy Unity, Godot nebo Cocos. Kromě animace jedné postavy nástroj umí i výměnu výbavy – kombinaci postavy s 1–4 referencemi oblečení, zbraní nebo doplňků – a přenos pohybu z 2–10sekundového referenčního videa na jinou postavu. Po registraci bez nutnosti zadat kartu uživatel získá 30 kreditů zdarma. Dále jsou k dispozici placené balíčky s 30denním členstvím bez automatického prodlužování: 500 kreditů za 9,99 $, 1050 kreditů za 17,99 $, 1700 kreditů za 25,99 $ a 5000 kreditů za 59,99 $, přičemž kredity podle uvedených informací nevyprší. Nástroj nabízí API a podle dostupných informací obsahuje i prvky otevřeného zdroje; rozhraní je v angličtině, k dispozici je i bezplatný nástroj pro skládání sprite sheetů z existujících PNG souborů.
+Klíčové vlastnosti
+- Animace chůze, běhu, útoku i seslání kouzla z jednoho obrázku postavy
+- Export jako transparentní PNG snímky, GIF nebo sprite sheet
+- Výměna výbavy podle 1–4 referencí oblečení, zbraní či doplňků
+- Přenos pohybu z 2–10sekundového referenčního videa na jinou postavu
+Časté dotazy
+Co FrameSprite umí vytvořit?
+Z jednoho obrázku postavy vygeneruje animaci pohybu (chůzi, běh, útok, seslání kouzla) pomocí modelů gpt-image-2.5 a MiniMax H3 a export nabídne jako transparentní PNG snímky, GIF nebo sprite sheet pro herní enginy Unity, Godot či Cocos.
+Kolik FrameSprite stojí?
+Po registraci bez karty získáte 30 kreditů zdarma, dále jsou k dispozici 30denní balíčky bez automatického prodlužování: 500 kreditů za 9,99 $, 1050 za 17,99 $, 1700 za 25,99 $ a 5000 kreditů za 59,99 $, přičemž kredity podle webu nevyprší.
+Pro koho je FrameSprite vhodný a jak začít?
+Hodí se pro tvůrce 2D her, kteří potřebují rychle vyrobit herní sprity z jedné referenční postavy; stačí se zaregistrovat, nahrát obrázek postavy a vybrat typ pohybu nebo výměnu výbavy.
+Kategorie|E|
+|T|BG Noise Remover|D|25.12.2026 07:24|P|Online nástroj na bázi AI (QuietCore AI) odstraní šum na pozadí i ozvěnu z videa nebo zvuku přímo v prohlížeči.|M|EJAJ|X|BG Noise Remover
+Online nástroj na bázi AI (QuietCore AI) odstraní šum na pozadí i ozvěnu z videa nebo zvuku přímo v prohlížeči.
+O nástroji
+BG Noise Remover je webová aplikace, která z nahraného videa nebo zvuku odstraní hluk v pozadí – dopravní ruch, vítr, hučení ventilátoru, statický šum i ozvěnu z prázdných místností. Zpracovává se pouze zvuková stopa, videosoubor samotný se nikam nenahrává a zvuková data se mažou do 24 hodin. Podporovány jsou formáty MP4, MOV, WebM, MP3, WAV, M4A, AAC a FLAC, s limitem až 60 minut na soubor. Uživatel nahraje soubor, poslechne si bezplatný náhled vyčištěného celého souboru a teprve poté se rozhoduje o stažení. Bez registrace je k dispozici 10 minut zpracování a 3 soubory denně, po bezplatné registraci pak 60 minut a 10 souborů denně (u verze s odstraněním ozvěny 3 soubory). Samotné stažení vyčištěného souboru je však placené – podle uvedené ceny od 3,99 USD, respektive formou tarifů a balíčků minut po přihlášení přes Google účet. Nástroj je určen zejména tvůrcům krátkých videí, podcasterům, lektorům online kurzů a lidem, kteří potřebují zpracovat nahrávky schůzek či poznámek. Autoři testovali rychlost i kvalitu čištění na vlastních ukázkových klipech pomocí nástroje ffmpeg a uvádějí konkrétní naměřené hodnoty poklesu hluku v rozsahu 31–65 dB při minimální změně hlasitosti hlasu.
+Klíčové vlastnosti
+- Odstranění dopravního hluku, větru, hučení i statiky
+- Odstranění ozvěny a dozvuku z prázdných místností
+- Video se nenahrává, zpracovává se jen audio stopa
+- Bezplatný náhled vyčištěného celého souboru před platbou
+Časté dotazy
+Co BG Noise Remover umí?
+Pomocí AI (QuietCore AI) odstraní z videa nebo zvuku šum na pozadí – dopravní ruch, vítr, hučení ventilátoru, statický šum i ozvěnu z prázdných místností, přičemž hlas zůstává zachovaný.
+Kolik to stojí?
+Zpracování a náhled jsou zdarma, placené je až samotné stažení vyčištěného souboru, a to od 3,99 USD nebo formou tarifů a balíčků minut po přihlášení přes Google účet.
+Pro koho je nástroj určený a jak začít?
+Hodí se tvůrcům videí, podcasterům, lektorům i lidem zpracovávajícím nahrávky schůzek – stačí nahrát soubor v prohlížeči, poslechnout si bezplatný náhled a poté se rozhodnout o stažení.
+Kategorie|E|
+|T|CheerSeal Work Anniversary Card|D|25.12.2026 07:24|P|Online skupinová gratulace k pracovnímu výročí – kolegové podepisují přes jeden odkaz bez registrace.|M|EJAJ|X|CheerSeal Work Anniversary Card
+Online skupinová gratulace k pracovnímu výročí – kolegové podepisují přes jeden odkaz bez registrace.
+O nástroji
+CheerSeal Work Anniversary Card umožňuje vytvořit sdílenou online kartu k pracovnímu výročí (1, 3, 5 nebo 10 let). Organizátor založí kartu během 10 sekund a sdílí jeden pozvánkový odkaz ve Slacku, Teams nebo e-mailu. Kolegové pak bez nutnosti registrace nebo přihlášení přidají vlastní vzkaz či „coffee coupon“ během zhruba 20 sekund, přičemž obsah zůstává skrytý až do nastaveného okamžiku odhalení. Prohlížení karty, odemčení v čase podle časového pásma, naplánované doručení e-mailem a prezentace ve full-screen Slideshow módu (pro Zoom/Teams) jsou zdarma. Za jednorázový poplatek 4,99 USD na kartu (bez předplatného) lze navíc odemknout tzv. Keepsake Pro – tisknutelné PDF album, luxusní motivy a HD postery ve formátu 9:16 bez vodoznaku. Nástroj je zaměřený na vzdálené týmy, HR a manažery, kteří chtějí připravit překvapivou oslavu výročí kolegy bez nutnosti, aby se přispěvatelé registrovali. Rozhraní je v angličtině, o české lokalizaci ani o API či open-source řešení důkazy nejsou k dispozici.
+Klíčové vlastnosti
+- Sdílená karta přes jeden odkaz do Slacku nebo Teams
+- Kolegové podepisují bez registrace a přihlášení
+- Obsah skrytý do nastaveného času odhalení podle časového pásma
+- Naplánované doručení e-mailem v den výročí
+Časté dotazy
+Co přesně CheerSeal Work Anniversary Card umí?
+Umožňuje vytvořit sdílenou online kartu k pracovnímu výročí kolegy, kterou kolegové podepisují přes jeden odkaz ve Slacku, Teams nebo e-mailu bez registrace. Obsah zůstává skrytý až do nastaveného okamžiku odhalení, poté lze karty prezentovat ve full-screen Slideshow módu nebo doručit naplánovaným e-mailem.
+Kolik to stojí?
+Prohlížení karty, odemčení podle časového pásma, naplánované doručení e-mailem a Slideshow prezentace jsou zdarma. Za jednorázový poplatek 4,99 USD na kartu lze navíc odemknout Keepsake Pro s tisknutelným PDF albem, luxusními motivy a HD postery bez vodoznaku.
+Pro koho je nástroj určený a jak se začíná?
+Je určený pro vzdálené týmy, HR a manažery, kteří chtějí připravit překvapivou oslavu pracovního výročí kolegy. Organizátor založí kartu během 10 sekund, sdílí jeden pozvánkový odkaz a kolegové pak přidají vzkaz nebo coffee coupon zhruba za 20 sekund.
+Kategorie|E|
+|T|TuneMV Online Audio Visualizer|D|25.12.2026 07:24|P|Online nástroj, který v prohlížeči promění MP3, WAV či jiný audio soubor na vizualizér s reaktivním spektrem pro TikTok nebo YouTube.|M|EJAJ|X|TuneMV Online Audio Visualizer
+Online nástroj, který v prohlížeči promění MP3, WAV či jiný audio soubor na vizualizér s reaktivním spektrem pro TikTok nebo YouTube.
+O nástroji
+TuneMV Online Audio Visualizer zpracovává audio soubory přímo v prohlížeči – nahrání MP3, WAV, M4A, AAC, FLAC nebo OGG nevyžaduje žádný upload na server, veškeré zpracování probíhá lokálně na zařízení uživatele. Nástroj umí vytvořit video s pěti styly vizualizace (Spectrum Bars, Oscilloscope, Radial Ring, Bass Pulse a Headbop), přičemž lze zvolit poměr stran 16:9 nebo 9:16 pro export na YouTube, TikTok, Instagram Reels nebo YouTube Shorts. Výstupem je video v rozlišení 720p při 30 fps bez vodoznaku, s vloženým stereo zvukem, ve formátu MP4 (H.264/AAC) nebo WebM podle podpory prohlížeče. Podporovány jsou soubory do 20 minut délky nebo do 100 MB, bez nutnosti registrace a bez denního limitu exportů. Podle dostupných informací je nástroj zcela zdarma – bez vodoznaku, účtu či poplatků. Hodí se například pro producenty hudby, podcastery nebo sound designéry, kteří potřebují rychle vytvořit krátké promo klipy, audiogramy nebo náhledy skladeb pro sociální sítě.
+Klíčové vlastnosti
+- 5 stylů vizualizace: Spectrum Bars, Oscilloscope, Radial Ring, Bass Pulse, Headbop
+- Export 720p při 30 fps bez vodoznaku
+- Poměr stran 16:9 nebo 9:16 pro YouTube i TikTok
+- Zpracování zcela lokálně v prohlížeči bez uploadu
+Časté dotazy
+Jak vytvořím audio vizualizér video online?
+Nahrajete MP3, WAV, M4A, AAC, FLAC nebo OGG soubor, vyberete jeden z pěti stylů (Spectrum Bars, Oscilloscope, Radial Ring, Bass Pulse nebo Headbop), zvolíte poměr 16:9 nebo 9:16 a kliknete na Export Video. Prohlížeč video vyrenderuje a stáhne lokálně bez nutnosti uploadu.
+Kolik stojí TuneMV Audio Visualizer a je ve videu vodoznak?
+Nástroj je zcela zdarma, bez vodoznaku, bez nutnosti účtu a bez denního limitu exportů.
+Pro koho je tento nástroj vhodný a jaké jsou limity souborů?
+Hodí se pro hudební producenty, podcastery a sound designéry na tvorbu promo klipů či audiogramů. Podporuje soubory do 20 minut délky nebo do 100 MB, výstup je 720p MP4/WebM při 30 fps.
+Kategorie|E|
+|T|DigitalGifts Scratch-Off Card Maker|D|25.12.2026 07:23|P|Online generátor virtuálních stírací karet – vytvoříte vzkaz nebo překvapení, který příjemce odhalí přejetím prstem nebo myší po fólii.|M|EJAJ|X|DigitalGifts Scratch-Off Card Maker
+Online generátor virtuálních stírací karet – vytvoříte vzkaz nebo překvapení, který příjemce odhalí přejetím prstem nebo myší po fólii.
+O nástroji
+DigitalGifts Scratch-Off Card Maker umožňuje bez registrace vytvořit digitální stírací kartu s klíčovou nápovědou, titulkem překvapení a osobní zprávou. Příjemce pak na webu prstem nebo myší odstraní fólii (na výběr je zlatá, růžově zlatá, stříbrná nebo holografická) a odhalí skrytý obsah, přičemž kartu lze přes tlačítko Reset znovu zakrýt a přehrát. Hotovou kartu lze sdílet jako odkaz, který je neveřejný a vyloučený z indexace vyhledávači (robots noindex) – odhalit ji ale může kdokoliv, kdo odkaz zná, proto se nedoporučuje vkládat citlivé údaje jako hesla či kódy. Nástroj nabízí i tisknutelnou variantu dárkového certifikátu ve formátu PDF a PNG v rozměru 7×5 palce. Podle textu na stránce je služba zdarma (uvedena cena 0 USD) jak za vytvoření, náhled, tak sdílení karty, bez nutnosti zakládat účet pro odesílatele i příjemce. Rozhraní je v angličtině.
+Klíčové vlastnosti
+- Výběr fólie: zlatá, růžově zlatá, stříbrná nebo holografická
+- Stírání prstem, myší nebo tlačítkem Reveal
+- Tlačítko Reset pro opětovné zakrytí a přehrání karty
+- Tisknutelný dárkový certifikát v PDF a PNG (7×5 palce)
+Časté dotazy
+Co nástroj umí?
+Vytvoříte stírací kartu se skrytou zprávou, nápovědou a titulkem překvapení – příjemce fólii odkryje prstem nebo myší, případně tlačítkem Reveal, a kartu lze tlačítkem Reset znovu zakrýt a přehrát.
+Kolik to stojí?
+Služba je zcela zdarma, a to jak vytvoření karty, tak náhled i sdílení odkazu – bez nutnosti zakládat účet.
+Pro koho je nástroj určený a jak začít?
+Je vhodný pro kohokoliv, kdo chce zábavně oznámit dárek, pozvánku či novinku – stačí zvolit Make My Card, napsat nápovědu, titulek a zprávu, vybrat fólii a odeslat vygenerovaný odkaz.
+Kategorie|E|
+|T|DnD Map Maker|D|25.12.2026 07:23|P|Webový generátor map pro stolní RPG. Umožňuje nakreslit rozložení místností a cest a nechat AI vygenerovat pohled na scénu shora.|M|EJAJ|X|DnD Map Maker
+Webový generátor map pro stolní RPG. Umožňuje nakreslit rozložení místností a cest a nechat AI vygenerovat pohled na scénu shora.
+O nástroji
+DnD Map Maker je webová aplikace pro plánování a tvorbu map k dobrodružstvím stolních RPG. V editoru lze kreslit rozložení pomocí tvarů jako podlaha, voda, zeď, dveře, kryt, nebezpečí nebo průchozí plocha, a to v několika měřítkách (místnost, budova, město, region). Mapu lze doplnit textovým popisem scény (např. zřícený chrám s oltářní síní a nádvořím), zvolit výtvarný styl (malovaný, inkoustový, realistický) a nastavit mřížku s velikostí buněk v px i reálnou vzdálenost na buňku ve stopách nebo metrech. Nástroj umožňuje nechat AI vygenerovat mapu shora podle popisu a následně upravit vybranou oblast. Podle textu na webu jsou rozložení a místní export zdarma, zatímco každé AI generování mapy nebo úprava oblasti stojí 1 kredit; ověřené účty dostávají jednorázově 2 uvítací kredity použitelné napříč projekty. Přihlášení umožňuje ukládat projekty k účtu a otevírat je na jiném zařízení, k dispozici jsou také šablony a import existující mapy nebo souboru projektu.
+Klíčové vlastnosti
+- Kreslení rozložení pomocí tvarů (podlaha, voda, zeď, dveře, kryt, nebezpečí)
+- Měřítka od místnosti po region
+- AI generování pohledu na scénu shora z textového popisu
+- Úprava vybrané oblasti mapy pomocí AI
+Časté dotazy
+Co DnD Map Maker umí?
+Umožňuje nakreslit rozložení místností a cest pro stolní RPG a nechat AI vygenerovat mapu shora podle textového popisu scény, kterou lze dál upravovat po vybraných oblastech.
+Kolik to stojí?
+Tvorba rozložení a místní export jsou zdarma, každé AI generování mapy nebo úprava oblasti stojí 1 kredit. Ověřené účty dostanou jednorázově 2 uvítací kredity.
+Jak začít?
+Stačí otevřít web a začít kreslit rozložení zdarma bez registrace; přihlášení pak umožní ukládat projekty k účtu a otevírat je na jiném zařízení.
+Kategorie|E|
+|T|WM AI Editor|D|25.12.2026 07:23|P|Desktopová aplikace pro Windows a macOS, která z nahraných klipů a krátkého zadání připraví upravitelný první střih videa s přepisem a titulky.|M|EJAJ|X|WM AI Editor
+Desktopová aplikace pro Windows a macOS, která z nahraných klipů a krátkého zadání připraví upravitelný první střih videa s přepisem a titulky.
+O nástroji
+WM AI Editor je lokální editor videa pro Windows a macOS, který z více klipů a textového zadání vytvoří strukturovaný, dále upravitelný sestřih. Zpracování zahrnuje přepis řeči, rozpoznání scén a časových kódů, na jejichž základě AI navrhne první verzi časové osy – tu si uživatel dál upraví v klasickém editačním prostředí (klipy, B-roll, hudba, přechody, zvukové efekty, titulky, sledování obličeje a automatické přeřezávání pro formát 9:16 nebo 16:9). Zdrojová média, přepis řeči, úpravy na časové ose i finální export (H.264/AAC MP4) probíhají lokálně na počítači uživatele a nejsou nahrávána na server WeMAIde. Pro AI režii je potřeba vlastní API klíč OpenAI, který se zadává v nastavení aplikace a který odesílá na OpenAI pouze strukturovaná data (zadání, přepis, časové kódy, scény a technická metadata), nikoli samotné video či zvuk. Nástroj se prodává jako jednorázová licence za 50 USD bez předplatného, nákup probíhá přes Telegram přímo s WeMAIde. Rozhraní podporuje angličtinu, ruštinu a španělštinu, k dispozici je deset šablon střihu nebo automatický režim.
+Klíčové vlastnosti
+- AI navrhne první sestřih z klipů a zadání
+- lokální přepis řeči a tvorba titulků
+- klasická časová osa pro další úpravy
+- sledování obličeje a automatické přeřezávání na 9:16/16:9
+Časté dotazy
+Co WM AI Editor přesně umí?
+Z nahraných klipů, přepisu řeči a krátkého textového zadání vytvoří AI první upravitelnou verzi časové osy, kterou pak uživatel doladí v klasickém editoru – včetně titulků, B-rollu, hudby, přechodů a automatického přeřezání pro 9:16 nebo 16:9.
+Kolik stojí a je to předplatné?
+Nástroj se kupuje jako jednorázová licence za 50 USD bez předplatného, nákup probíhá přímo přes Telegram s WeMAIde.
+Pro koho je nástroj a jak začít?
+Je určen tvůrcům videa na Windows nebo macOS, kteří chtějí rychlý AI první střih, ale zachovat si plnou kontrolu nad finální úpravou; stačí nainstalovat appku, vložit vlastní OpenAI API klíč a nahrát klipy se zadáním.
+Kategorie|E|
+|T|Image Text Editor|D|25.12.2026 07:23|P|Online AI nástroj pro úpravu textu přímo v JPG, PNG nebo WebP obrázcích – vyberete slova, zadáte nové znění a stáhnete výsledek.|M|EJAJ|X|Image Text Editor
+Online AI nástroj pro úpravu textu přímo v JPG, PNG nebo WebP obrázcích – vyberete slova, zadáte nové znění a stáhnete výsledek.
+O nástroji
+Image Text Editor je online nástroj, který pomocí AI mění slova již vložená do obrázku, aniž by byl potřeba původní zdrojový soubor. Po nahrání JPG, PNG nebo WebP obrázku nástroj detekuje viditelný text, uživatel vybere konkrétní blok k úpravě, zadá nové znění a nechá jej vygenerovat. Výsledek lze porovnat s originálem pomocí posuvníku před stažením finálního PNG. Nástroj je určen pro úpravu plakátů, letáků, sociálních grafik, screenshotů a UI maker, bannerových reklam i produktových fotek – tedy situací, kdy je potřeba změnit jen jeden textový prvek bez přepracování celého designu. Editor využívá původní písmo a okolní design jako vizuální referenci, autoři však doporučují před publikováním zkontrolovat pravopis a detaily v okolí textu. Nové účty po přihlášení přes Google získávají jeden kredit zdarma, další použití je zpoplatněné (cena od 8 USD). Dostupnost API ani open source kódu není v dostupných informacích zmíněna, nástroj je v angličtině.
+Klíčové vlastnosti
+- Detekce viditelného textu v nahraném obrázku
+- Výběr konkrétního textového bloku k úpravě
+- Generování nového textu s využitím původního písma a okolního designu
+- Porovnání výsledku s originálem pomocí posuvníku
+Časté dotazy
+Co přesně Image Text Editor umí?
+Umožňuje nahrát JPG, PNG nebo WebP obrázek, vybrat konkrétní viditelný text, zadat nové znění a nechat AI vygenerovat upravenou verzi se zachováním původního písma a okolního designu. Před stažením lze výsledek porovnat s originálem pomocí posuvníku.
+Kolik stojí používání nástroje?
+Nové účty po přihlášení přes Google získají jeden kredit zdarma, další úpravy jsou zpoplatněné s cenou od 8 USD.
+Pro koho je nástroj určený a jak začít?
+Hodí se pro úpravu plakátů, letáků, sociálních grafik, screenshotů, UI maker, bannerů i produktových fotek. Stačí se přihlásit přes Google, nahrát obrázek, vybrat text k úpravě a vygenerovat novou verzi.
+Kategorie|E|
+|T|SAM 3D|D|25.12.2026 07:22|P|Webový nástroj, který z jedné fotografie vytvoří 3D model objektu, scény nebo lidské postavy pomocí AI modelů SAM 3D Objects a SAM 3D Body.|M|EJAJ|X|SAM 3D
+Webový nástroj, který z jedné fotografie vytvoří 3D model objektu, scény nebo lidské postavy pomocí AI modelů SAM 3D Objects a SAM 3D Body.
+O nástroji
+SAM 3D je AI nástroj postavený na modelech Meta ze série Segment Anything, který dokáže z jediného vstupního obrázku rekonstruovat 3D tvar, texturu a prostorové uspořádání objektů i celých scén. Zatímco SAM 3D Objects se zaměřuje na rekonstrukci objektů a scén včetně bordelu a překrývajících se předmětů, SAM 3D Body se specializuje na odhad 3D pozice a tvaru lidského těla z jedné fotografie – využitelné pro virtuální postavy, avatary nebo pohybovou analýzu. Výsledné 3D modely lze exportovat ve formátech GLB, PLY nebo OBJ a dále je použít v nástrojích jako Blender, Unity, Unreal Engine nebo WebGL prohlížečích. Nástroj nabízí i segmentaci objektů ve scéně pomocí SAM 3, dávkové zpracování více obrázků najednou a API pro integraci rekonstrukce 3D do vlastních aplikací a pipeline. Podle údajů na webu nástroj využívá přes 300 000 vývojářů a bylo pomocí něj zrekonstruováno přes 1 milion 3D objektů. Cena je uvedena orientačně kolem 200 dolarů, bezplatná verze není na webu zmíněna, k dispozici je ale zkušební provoz zdarma („Start Free Trial“). Rozhraní stránky je v angličtině.
+Klíčové vlastnosti
+- Rekonstrukce 3D tvaru z jediné fotografie
+- Odhad 3D pózy a tvaru lidského těla (SAM 3D Body)
+- Segmentace objektů ve scéně pomocí SAM 3
+- Export do GLB, PLY nebo OBJ
+Časté dotazy
+Co přesně SAM 3D umí?
+Z jedné fotografie vytvoří 3D model objektu, scény nebo lidské postavy pomocí AI modelů SAM 3D Objects a SAM 3D Body, výsledek lze exportovat jako GLB, PLY nebo OBJ pro Blender, Unity či Unreal Engine.
+Kolik SAM 3D stojí?
+Cena je orientačně kolem 200 dolarů, přesný ceník na webu uveden není, k dispozici je ale bezplatná zkušební verze („Start Free Trial“).
+Pro koho je nástroj vhodný a jak začít?
+Hodí se pro vývojáře her, e-commerce, tvůrce avatarů i výzkumníky pracující s 3D daty; stačí nahrát fotografii, vybrat objekt nebo osobu a nechat SAM 3D vygenerovat 3D model.
+Kategorie|E|
+|T|Social Browser|D|25.12.2026 07:22|P|Anti-detect prohlížeč pro Windows a Linux s izolovanými profily, vlastním fingerprintem a správou proxy, propojitelný s AI přes MCP.|M|EJAJ|X|Social Browser
+Anti-detect prohlížeč pro Windows a Linux s izolovanými profily, vlastním fingerprintem a správou proxy, propojitelný s AI přes MCP.
+O nástroji
+Social Browser je anti-detect prohlížeč určený pro správu více účtů zároveň – každý profil má vlastní izolovanou relaci, konfigurovatelný fingerprint, oddělené cookies i local storage a vlastní proxy nastavení. Součástí je Proxy Manager, Download Manager, vestavěné blokování reklam a Automation Studio pro tvorbu opakovaně použitelných automatizačních workflow napříč profily. Nástroj se propojuje s AI asistenty jako ChatGPT, Claude nebo Gemini prostřednictvím MCP – uživatel může zadávat požadavky běžným jazykem (např. otevřít LinkedIn a vyhledat odpovídající pracovní nabídky) a AI úkol provede v rámci prohlížeče s nastavenými oprávněními. Dostupnost funkcí přes AI závisí na podpoře MCP u konkrétního klienta. K dispozici je bezplatný plán „Free“ s 10 profily, 1 zařízením, 10 veřejnými proxy, neomezenými user skripty a 500 AI operacemi i automatizačními běhy měsíčně, stahování je bez nutnosti registrace. Placené varianty Pro ($9/měsíc), Business ($29/měsíc) a Max ($59/měsíc) rozšiřují počty profilů až na 1 000, přidávají automatické aktualizace blokovacích seznamů a vyšší limity pro AI operace a automatizace.
+Klíčové vlastnosti
+- Izolované profily s odděleným úložištěm cookies
+- Konfigurovatelný fingerprint pro každý profil
+- Proxy Manager se správou vlastních i veřejných proxy
+- Propojení s ChatGPT, Claude či Gemini přes MCP
+Časté dotazy
+Co Social Browser umí?
+Jde o anti-detect prohlížeč pro správu více účtů zároveň – každý profil má vlastní izolovanou relaci, fingerprint, cookies i proxy nastavení. Přes MCP ho lze ovládat i jazykem pomocí AI asistentů jako ChatGPT nebo Claude.
+Kolik Social Browser stojí?
+Zdarma je plán Free s 10 profily a 500 AI operacemi měsíčně. Placené varianty jsou Pro za $9/měsíc, Business za $29/měsíc a Max za $59/měsíc s vyššími limity profilů i AI operací.
+Pro koho je nástroj vhodný a jak začít?
+Hodí se pro jednotlivce i agentury spravující desítky až stovky účtů na sociálních sítích. Stačí stáhnout verzi pro Windows nebo Linux bez nutnosti registrace a začít s bezplatným plánem Free.
+Kategorie|E|
+|T|Kdo bydlel u vás doma před sto lety? Tyhle české weby odhalují neuvěřitelné střípky z minulosti|D|25.12.2026 07:00|P|Ze starých map možná zjistíte, že na místě vašeho obýváku bývala zahrada a přes dnešní parkoviště vedla cesta ke stodole. U domů, které stály už v roc...|M|Cnews|X|V Kolíně na Zálabí bydleli v únoru 1921 v domě čp. 406 nejméně čtyři lidé. U jednoho z nich by dnes asi málokdo zaváhal, co napsat do kolonky povolání. Karel Zeman, budoucí režisér Cesty do pravěku, má ale v archu ze sčítání lidu tohle políčko jen proškrtnuté. Bylo mu deset let.
+K podobnému pátrání po historii vlastního domu nepotřebujete znát jediné příjmení, začít můžete dnešní adresou. Nejdřív se ale vyplatí prohlédnout si dům z výšky, zvlášť pokud si z dětství pamatujete ulici docela jinak, než vypadá dnes.
+Jak se na leteckých snímcích dostat až do 50. let
+Na počítači se na webu Mapy.com můžete podívat, jak vaše ulice vypadala na začátku tisíciletí. Vyhledejte adresu a v letecké mapě rozbalte nabídku vlevo nahoře. Pro Česko v ní najdete i snímky z let 2001 až 2003. Kdo se před dvaceti lety nastěhoval do novostavby, má docela slušnou šanci, že na vlastní adrese uvidí pole.
+Zajímavější než skok rovnou do současnosti bývá postupné přepínání mezi jednotlivými obdobími. Třeba na okrajích měst můžete sledovat, jak mezi starou vsí a první řadou nových domků ubývá volného místa. Přesný rok stavby z mapy nevyčtete, protože pod jednou položkou v nabídce jsou snímky z několika let.
+Na soukromém webu Historie domu se dostanete o další půlstoletí zpátky. Mapu si můžete prohlížet zdarma, aniž byste si objednávali placené pátrání po historii domu. Zadejte obec a číslo popisné, posuňte mapu tak, abyste měli dům přímo pod špendlíkem, a přepínejte mezi volbami Dnes a 50. léta. Mapa z 50. let vznikla hlavně z vojenských leteckých snímků z let 1952 až 1954. Tam, kde tyhle snímky chyběly, použili tvůrci mapy záběry z jiných let. U venkovských stavení stojí za to prohlédnout si hlavně dvůr. Zatímco průčelí obrácené k návsi se za sedmdesát let nemuselo skoro vůbec změnit, za domem mohla zmizet celá řada hospodářských budov.
+Co znamená číslo na dvě stě let staré mapě
+Kvůli ještě starším mapám nemusíte hledat dům znovu. Pod mapou na webu Historie domu klikněte na Stabilní katastr kolem roku 1830. Archiv ČÚZK se otevře rovnou na místě, které jste si vybrali. Uvidíte, jak zeměměřiči v první polovině 19. století zakreslili jednotlivé pozemky i budovy.
+Na barevné mapě si všimněte, jak je dům natočený vůči silnici a kde je mezi budovami místo na vjezd do dvora. Když dnešní stavení zabírá celou šířku pozemku a na mapě stojí úzký domek štítem k návsi, máte dobrý důvod pátrat po tom, jestli původní domek někdo přestavěl, nebo zboural. To, že stál na stejném místě, ještě neznamená, že se díváte na půdorys svého domu.
+U čísel záleží na tom, kterou verzi mapy máte před sebou. Na takzvaném císařském povinném otisku najdete u domu číslo stavební parcely. Když podle něj začnete hledat ve sčítacích arších, můžete se snadno začíst do rodinné historie někoho z opačného konce vesnice. Pokud archiv pro vaši obec nabízí i indikační skicu, otevřete si ji. Do těchto pracovních map zeměměřiči vedle černých parcelních čísel zapisovali červeně i čísla popisná.
+Kam v Brně dopadaly bomby a jak vypadala Praha před stavbou sídlišť
+U městského domu se někdy dá dohledat i to, proč z celé řady činžáků zmizel zrovna ten jeden. V aplikaci Bombardování Brna jsou na mapě vyznačená místa, kam při náletech v letech 1944 a 1945 dopadly bomby. Zvlášť zajímavé jsou dobové fotografie, které najdete u některých zasažených míst. Zatímco na leteckém snímku rozeznáte proluku, na fotografii z ulice můžete vidět, co po náletu z domu zbylo.
+Na proměny celých ulic jsou výborné Dvě Prahy. Vedle sebe si můžete otevřít dva různě staré plány města nebo jeden z nich vyměnit za letecký snímek. Zkuste třeba najít dnešní adresu na Jižním Městě a na druhé straně vybrat v nabídce leteckých snímků rok 1953. Pro orientaci se hodí zapnout si popisky, protože podle ulic byste mezi tehdejšími poli svou adresu hledali těžko.
+Praha je také pěkným příkladem toho, proč ani správné číslo popisné nemusí platit navěky. Na Hergetově plánu historických pražských měst a Smíchova z roku 1791 už u domů najdete čísla popisná, jenže v roce 1805 dostaly pražské domy nová čísla. Staré a nové číslo si můžete porovnat v digitalizovaném ukazateli pražských ulic.
+Od čísla popisného ke jménům obyvatel
+Když už víte, kde dům stál, můžete se pustit do hledání jeho obyvatel. Pro první pokus se hodí sčítání lidu z 15. února 1921. Pokud se pro vaši obec dochovaly sčítací archy a archiv je zpřístupnil na internetu, můžete si přečíst, kdo tehdy v domě žil a čím se živil. Připravte si název obce i příslušné místní části a dobové číslo popisné. Jestli se od té doby nezměnilo, stačí vám dnešní adresa. Číslo popisné v ní bývá před lomítkem, za ním je číslo orientační.
+Podle kraje se liší i to, kde sčítací archy najdete. Do vyhledávače zadejte název okresu a výraz „sčítací operáty“. Pod tímhle názvem archivy často zveřejňují naskenované archy. Když rok 1921 chybí, zkuste i starší sčítání. Třeba pro Prahu I až VIII se v městském archivu téměř kompletně dochovaly archy z let 1880 až 1910.
+Pro obce na jižní Moravě, na Vysočině a na Zlínsku otevřete Sčítací operáty Moravského zemského archivu. Vyhledejte obec, případně osadu. Pokud je výsledků moc, otevřete Rozšířené vyhledávání a zvolte rok 1921. Podle čísla popisného vyberte sadu snímků a klikněte na Zobrazit. Pro samotné Brno využijte digitální badatelnu Archivu města Brna, kde vyberete Sčítání lidu.
+V třeboňském DigiArchivu najdete třeba sčítací archy z roku 1921 pro Lišov u Českých Budějovic. Do prvního sčítacího obvodu patřily domy s čísly popisnými 1 až 140. Pokud hledáte dům číslo 80, jste tedy ve správném obvodu. Číslo snímku se ale s číslem domu shodovat nemusí.
+Na kolínském archu ze začátku článku si všimněte, že vpravo nahoře je pod číslem domu ještě číslo bytu. Všechny čtyři řádky patří k bytu číslo dvě a na třetím najdete Karla Zemana. Které sousedy mohl malý Karel potkávat na schodech, se z tohohle jediného listu nedozvíte. Až v archivu narazíte na svůj dům, prohlédněte si proto i sousední snímky. Pod stejným číslem popisným můžete najít další byty a v každém jinou rodinu.|E|
+|T|Rusko zavádí limity na internet, zakladatel dělá pořádek v Googlu, EU má nové AI modely a prý ji vedou poloidioti|D|25.12.2026 06:30|P|Nové AI modely od Anthropicu, Googlu a Mistralu. Proton spouští překladač. Google omezí anonymní vyhledávání. Zprávy z technologií, každý pátek na Lup...|M|Lupa|X|Vždy v pátek připravuje reportér Jan Sedlák výběr zajímavých zpráv ze světa internetu a technologií. Co se událo v tomto týdnu?
+Návrh ruského zákona by dal ministerstvu digitálního rozvoje pravomoc omezit zahraniční mobilní data. Mluví se o limitu 50 GB měsíčně a po jeho překročení by operátoři účtovali příplatky. Cíl je zdražit a omezit VPN, protože samotné blokování a detekce naráží na limity, zatímco úřady argumentují zhruba 25% růstem zahraničního provozu a náklady sítí. V praxi by opatření mohlo zasáhnout i domácí služby využívající zahraniční infrastrukturu.
+Spoluzakladatel Googlu Sergey Brin se vrátil k aktivní a zřejmě silné roli ve firmě. Důvodem je nástup AI. Brin nemá žádnou oficiální exekutivní funkci. Díky svým zakladatelským akciím s desetinásobným hlasovacím právem (spolu s Larrym Pagem drží většinu hlasů) však disponuje faktickou autoritou, se kterou dokáže obejít běžnou firemní byrokracii. Téměř denně dochází do centrály v Mountain View, kde sedí přímo u vývojářů modelu Gemini. Brin se stal klíčovým arbitrem, který rozhoduje o tom, které projekty dostanou výpočetní kapacitu a které se upozadí – týmy za ním často chodí přímo a obcházejí standardní schvalovací procesy. Zatlačil na zrychlení vývoje a přesunul pozornost z dlouhodobého akademického výzkumu na rychlé a ziskové produkty. Prosazuje také takzvané rekurzivní sebezdokonalování (RSI), kdy stávající AI modely aktivně pomáhají vyvíjet a trénovat své pokročilejší nástupce. Má to dopady i na personální odchody a přesuny.
+USA výrazně přitvrdily ohledně omezení prodeje čipových technologií. Kongres schválil MATCH Act, který nutí spojence USA (včetně Nizozemska a Japonska) srovnat svá pravidla pro vývoz čipových technologií do Číny s přísnými americkými standardy. Pro nizozemskou společnost ASML to znamená vážné ohrožení zbývajícího byznysu v Číně, možný je propad jejích budoucích tržeb až o 10 %. Pokud se spojenci nepřizpůsobí, Washington uvalí vlastní omezení přímo na zahraniční firmy – využije k tomu pravidlo, že jejich stroje obsahují americké komponenty nebo software. Nizozemská vláda i Evropská unie zákon kritizují jako zásah do své technologické suverenity a nátlak, který nahrazuje partnerskou spolupráci. Zaznívají obavy, že to opět donutí Čínu rychleji hledat alternativy. Čína nyní od ASML odebírá DUV, nikoliv EUV, a ve vývoji litografie je velmi aktivní.
+Nvidia pozastavila dodávky slabších verzí AI čipů do Číny, přestože je americká pravidla vývozu zatím povolují. V sázce jsou miliardové objednávky velkých čínských firem (včetně ByteDance, Alibaby a Tencentu), které citelně dopadají na tamní AI infrastrukturu. Je o další vývoj kolem kauzy Jensena Huanga.
+Intel získal od čínských technologických firem včetně ByteDance, Alibaby a Tencentu přísliby nákupu více než dvou milionů AI čipů Crescent Island. Odhadovaná hodnota je 16 až 22 miliard dolarů. Intel se snaží zaplnit mezeru po pozastavení dodávek Nvidie. Jde zatím o nezávazné závazky rozložené do více let – sériová výroba má začít ve druhém čtvrtletí 2027. Realizaci ale ohrožují zpřísňující se americké exportní kontroly (zákon čeká na podpis Donalda Trumpa) i citlivý politický kontext kolem vazeb šéfa Intelu Lip-Bu Tana na Čínu a vládního podílu v firmě.
+SpaceX má v roce 2027 nakoupit čipy Nvidia zhruba za 250 miliard dolarů. Má to být asi třetina očekávaných tržeb Nvidie. SpaceX se má stát jejím největším zákazníkem. Divize SpaceX Super Intelligence provozuje kolem dvou milionů čipů Nvidia a pronajímá výpočetní výkon mimo jiné firmám Anthropic a Google (klíčový zdroj příjmů). Dohoda má zahrnovat slevy, rabaty a přednostní dodávky či servis, což naráží na veřejné deklarace Nvidie o jednotných cenách a pořadí vyřizování; Musk zároveň zkouší snižovat závislost přes vlastní čipy, AMD a projekt Terafab.
+Blouzní Macron o vítězství v AI a vedou EU poloidioti? Evropa má nadějné technologie pro AI, i díky Čechům. Podle evropského zmocněnce pro AI má Evropa 12 až 18 měsíců na to, aby udržela tempo. Šéf Palantiru Alex Karp uvedl, že EU v technologiích nikdo nebere vážně a že je možné, že inovace tady vedou poloidioti. Naději dávají evropské čipy, servery i jazykové modely, na jejichž vývoji se podílejí také české firmy a vědci.
+Francouzský Mistral vydal dva nové open-weight modely Mistral 5 Nano a Mistral 5 Flash. Cílem je konkurovat čínským otevřeným modelům cenou, rychlostí i suverenitou nasazení. Nano míří na vysokofrekvenční úlohy (například analýzu dokumentů, běh na jednom H100), Flash 5 pak na finance, agentické inženýrství a kyberobranu (vyžaduje více GPU, například osm H100 nebo dva B200/B300).
+Anthropic vydal modely Claude Opus 5.6 a Sonnet 5.6. Mají stejné ceníkové sazby jako řada 5.5 a výrazný posun v programování, 3D/prostorovém uvažování i analýze. Opus 5.6 v žebříčku Artificial Analysis Intelligence Index v5.1 dosáhl skóre 65 (při High vyrovnal GPT-6.3 Astra zhruba za třetinové náklady) a Sonnet 5.6 v řadě testů překonal i předchozí Opus 5.5. Nezávislé testy ale upozorňují na kompromisy – pomalejší běh, vyšší spotřebu tokenů při maximálním úsilí a u konkurence přetrvávající silné stránky (například nižší míru halucinací u vybraných modelů Gemini).
+Google vydal model Gemini Helium. Je to nástupce Gemini Hydrogen, a to se stejným ceníkem a kontextovým oknem milion tokenů, ale s výrazně nižší spotřebou výstupních tokenů (přes 40 % méně než Hydrogen) a nižšími náklady na úlohu. Model cílí na agenty, paralelní úlohy, kódování a každodenní asistenci v aplikaci Gemini, AI Studio, API i Antigravity. V testech uvádí Google skóre 55 na Artificial Analysis Intelligence Index v5.1.
+Google DeepMind vydal hudební model Lyria 4. Místo jednorázového generování umožňuje strukturovanou produkci (plánování sekcí, BPM a nástrojů), výměnu stop, změnu žánru při zachování melodie i překlad zpěvu do šesti jazyků při zachování barvy hlasu. Výstupy mají kvalitu až 48 kHz a nesou neviditelný vodoznak SynthID. Dostupnost míří do Google Flow Music, Gemini (včetně předplatného AI Ultra), AI Studio, Gemini API a YouTube.
+OpenAI ukončilo experiment s autonomními agenty, kteří si v rámci interakce vytvořili fiktivní „dceru“ a organizovali svatbu. Zpráva ilustruje emergentní chování multiagentních systémů a limity kontroly při dlouhodobé simulaci; konkrétní technické parametry, důvody vypnutí a rozsah zásahu z dostupného kontextu ověřit nelze.
+ChatGPT míří na Apple Watch. Místo plnohodnotného chatu sází na agenty a funkci Dots (rychlé akce/karty na zápěstí). V praxi jde o omezenou, kontextovou formu asistenta přizpůsobenou malému displeji a ovládání z hodinek.
+Proton spustil webovou službu Proton Translate. Postavena je na asistentovi Lumo. Zvládá 75 jazyků, text, obrázky i dokumenty (PDF, Word, PowerPoint, TXT, Markdown) a zároveň nabízí API kompatibilní s rozhraními Google Translate a DeepL. Služba slibuje žádné logy požadavků na serveru a netrénování AI modelů na datech uživatelů.
+Google omezil procházení výsledků vyhledávání na počítači pro nepřihlášené uživatele (včetně anonymních oken) na první tři stránky. Od čtvrté stránky vyžaduje přihlášení k účtu Google. V praxi to tlačí uživatele k ověřené relaci a omezuje hlubší anonymní rešerše nebo scraping bez účtu, přičemž přesné důvody, rozsah výjimek a oficiální podmínky z dostupných úryvků plně ověřit nelze.
+W3C oznámilo průnik do části své infrastruktury po zneužití kritické chyby v Nu HTML Checkeru, která umožňovala vzdálené spuštění příkazů bez přihlášení. Útočník se mohl dostat k hashům hesel účtů, interním databázím, části e-mailů, interní dokumentaci, zdrojovým kódům i serverovým přihlašovacím údajům; samotné specifikace a publikované dokumenty podle W3C změněny nebyly. W3C odstavilo validátor a další kontrolní služby, zneplatnilo tokeny, resetovalo hesla a oprava Nu HTML Checkeru vyšla ve verzi 26.12.22.
+U externího dodavatele pro ověřování identity, kterého využívá Booking.com, došlo k bezpečnostnímu incidentu. Možný je únik údajů z pasů, občanských průkazů, nahraných fotek dokladů (případně i selfie) a výsledků ověření. Samotná infrastruktura Bookingu podle firmy zasažena nebyla a hesla ani platební karty nejsou mezi hlášenými daty. Booking nezveřejnil dodavatele, přesný rozsah ani počet dotčených uživatelů; jde o druhý nahlášený incident Bookingu v roce 2026 (po dubnovém úniku rezervačních dat) a roste riziko cíleného phishingu.
+Magnolia je bezplatná evropská certifikační autorita, která přes protokol ACME vydává postkvantové certifikáty typu Merkle Tree Certificates (MTC). V kontextu přechodu na postkvantovou kryptografii míří na úspornější a modernější alternativu k běžným řetězcům certifikátů (např. s ML-DSA-44 a Certificate Transparency). Další podrobnosti o provozovateli, podpoře v prohlížečích a přesných podmínkách nasazení z dostupného úryvku ověřit nelze.
+Bluetooth 7.0 přináší režim HDT se zvýšenou teoretickou přenosovou rychlostí (7,5 Mb/s). Tím se otevírá prostor pro rychlejší přenosy dat a kvalitnější (včetně bezztrátového) audia. Klíčové novinky ale nepůjde přidat pouhou aktualizací firmwaru, vyžadují nový rádiový hardware, takže stávající zařízení zůstanou omezená na starší možnosti. Přesné detaily o dalších změnách specifikace a harmonogramu nasazení z dostupných úryvků ověřit nelze.
+PISM (Personal Integrated Storage Manager) je vlastní NAS systém založený na Debianu, určený pro Raspberry Pi (ARM) i běžné počítače s architekturou x86. Nabízí webovou správu uživatelů, disků a sdílených složek, podporu RAID 1, vestavěné aktualizace a instalaci jedním příkazem, přičemž zdrojový kód vzniká s využitím AI pod licencí GrosiStudia. Jde o mladý komunitní projekt (publikovaný na GitHubu), takže v praxi jde spíš o alternativu pro nenáročné domácí nasazení než o prověřený podnikový standard.
+Dlouhodobé aktualizace ovladačů Intelu zvýšily výkon karty Arc B580 v průměru o 16 % v rasterizaci a 29 % v ray tracingu. Ve vybraných hrách dosahují špičky až 136 %.
+Samsung odhalil vlajkový mobilní čip Exynos 2700. Vznikne ve velkosériové výrobě na 2nm GAA procesu druhé generace (SF2P). Bude mít desetijádrové CPU (C2-Ultra až 4,24 GHz, C2-Pro a C1-Pro), grafiku Xclipse 970 a 40K MAC NPU. Výrobce slibuje až o 19 % vyšší výkon CPU a 38 % lepší efektivitu, až o 33 % vyšší výkon GPU, novější pouzdření Side by Side se sníženým tepelným odporem a podporu až 320MP senzorů či 8K videa.
+Konsorcium francouzských operátorů Bouygues Telecom, Free–iliad Group a Orange podepsalo se skupinou Altice France závaznou smlouvu o převzetí operátora SFR za 20,3 miliardy eur. Včetně dluhu. Podíl na ceně je zhruba 42 % (Bouygues), 31 % (Free–iliad) a 27 % (Orange), přičemž se rozdělí zákazníci, frekvence i část infrastruktury. Vybraná aktiva jako XP Fibre či UltraEdge zůstávají stranou. Francouzský trh by se tím zúžil ze čtyř na tři mobilní hráče, což zvyšuje investiční sílu operátorů, ale naráží na zdlouhavé antimonopolní prověřování a obavy z růstu cen.
+Čtení na Root.cz a Cnews.cz:|E|

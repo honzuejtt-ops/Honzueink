@@ -1,0 +1,17 @@
+WM AI Editor
+Desktopová aplikace pro Windows a macOS, která z nahraných klipů a krátkého zadání připraví upravitelný první střih videa s přepisem a titulky.
+O nástroji
+WM AI Editor je lokální editor videa pro Windows a macOS, který z více klipů a textového zadání vytvoří strukturovaný, dále upravitelný sestřih. Zpracování zahrnuje přepis řeči, rozpoznání scén a časových kódů, na jejichž základě AI navrhne první verzi časové osy – tu si uživatel dál upraví v klasickém editačním prostředí (klipy, B-roll, hudba, přechody, zvukové efekty, titulky, sledování obličeje a automatické přeřezávání pro formát 9:16 nebo 16:9). Zdrojová média, přepis řeči, úpravy na časové ose i finální export (H.264/AAC MP4) probíhají lokálně na počítači uživatele a nejsou nahrávána na server WeMAIde. Pro AI režii je potřeba vlastní API klíč OpenAI, který se zadává v nastavení aplikace a který odesílá na OpenAI pouze strukturovaná data (zadání, přepis, časové kódy, scény a technická metadata), nikoli samotné video či zvuk. Nástroj se prodává jako jednorázová licence za 50 USD bez předplatného, nákup probíhá přes Telegram přímo s WeMAIde. Rozhraní podporuje angličtinu, ruštinu a španělštinu, k dispozici je deset šablon střihu nebo automatický režim.
+Klíčové vlastnosti
+- AI navrhne první sestřih z klipů a zadání
+- lokální přepis řeči a tvorba titulků
+- klasická časová osa pro další úpravy
+- sledování obličeje a automatické přeřezávání na 9:16/16:9
+Časté dotazy
+Co WM AI Editor přesně umí?
+Z nahraných klipů, přepisu řeči a krátkého textového zadání vytvoří AI první upravitelnou verzi časové osy, kterou pak uživatel doladí v klasickém editoru – včetně titulků, B-rollu, hudby, přechodů a automatického přeřezání pro 9:16 nebo 16:9.
+Kolik stojí a je to předplatné?
+Nástroj se kupuje jako jednorázová licence za 50 USD bez předplatného, nákup probíhá přímo přes Telegram s WeMAIde.
+Pro koho je nástroj a jak začít?
+Je určen tvůrcům videa na Windows nebo macOS, kteří chtějí rychlý AI první střih, ale zachovat si plnou kontrolu nad finální úpravou; stačí nainstalovat appku, vložit vlastní OpenAI API klíč a nahrát klipy se zadáním.
+Kategorie

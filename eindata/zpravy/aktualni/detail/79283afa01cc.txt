@@ -1,0 +1,17 @@
+SAM 3D
+Webový nástroj, který z jedné fotografie vytvoří 3D model objektu, scény nebo lidské postavy pomocí AI modelů SAM 3D Objects a SAM 3D Body.
+O nástroji
+SAM 3D je AI nástroj postavený na modelech Meta ze série Segment Anything, který dokáže z jediného vstupního obrázku rekonstruovat 3D tvar, texturu a prostorové uspořádání objektů i celých scén. Zatímco SAM 3D Objects se zaměřuje na rekonstrukci objektů a scén včetně bordelu a překrývajících se předmětů, SAM 3D Body se specializuje na odhad 3D pozice a tvaru lidského těla z jedné fotografie – využitelné pro virtuální postavy, avatary nebo pohybovou analýzu. Výsledné 3D modely lze exportovat ve formátech GLB, PLY nebo OBJ a dále je použít v nástrojích jako Blender, Unity, Unreal Engine nebo WebGL prohlížečích. Nástroj nabízí i segmentaci objektů ve scéně pomocí SAM 3, dávkové zpracování více obrázků najednou a API pro integraci rekonstrukce 3D do vlastních aplikací a pipeline. Podle údajů na webu nástroj využívá přes 300 000 vývojářů a bylo pomocí něj zrekonstruováno přes 1 milion 3D objektů. Cena je uvedena orientačně kolem 200 dolarů, bezplatná verze není na webu zmíněna, k dispozici je ale zkušební provoz zdarma („Start Free Trial“). Rozhraní stránky je v angličtině.
+Klíčové vlastnosti
+- Rekonstrukce 3D tvaru z jediné fotografie
+- Odhad 3D pózy a tvaru lidského těla (SAM 3D Body)
+- Segmentace objektů ve scéně pomocí SAM 3
+- Export do GLB, PLY nebo OBJ
+Časté dotazy
+Co přesně SAM 3D umí?
+Z jedné fotografie vytvoří 3D model objektu, scény nebo lidské postavy pomocí AI modelů SAM 3D Objects a SAM 3D Body, výsledek lze exportovat jako GLB, PLY nebo OBJ pro Blender, Unity či Unreal Engine.
+Kolik SAM 3D stojí?
+Cena je orientačně kolem 200 dolarů, přesný ceník na webu uveden není, k dispozici je ale bezplatná zkušební verze („Start Free Trial“).
+Pro koho je nástroj vhodný a jak začít?
+Hodí se pro vývojáře her, e-commerce, tvůrce avatarů i výzkumníky pracující s 3D daty; stačí nahrát fotografii, vybrat objekt nebo osobu a nechat SAM 3D vygenerovat 3D model.
+Kategorie

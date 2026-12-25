@@ -1,0 +1,17 @@
+FrameSprite
+FrameSprite generuje pomocí AI 2D herní sprite animace z jednoho obrázku postavy a exportuje je jako PNG snímky, GIF nebo sprite sheet.
+O nástroji
+FrameSprite je nástroj pro tvorbu 2D herních spritů, který z jedné referenční postavy vytvoří animaci pohybu (chůze, běh, útok, seslání kouzla) pomocí modelů gpt-image-2.5 pro generování obrázků a MiniMax H3 pro animaci. Výsledek lze exportovat jako transparentní PNG snímky, animovaný GIF nebo sprite sheet vhodný pro herní enginy Unity, Godot nebo Cocos. Kromě animace jedné postavy nástroj umí i výměnu výbavy – kombinaci postavy s 1–4 referencemi oblečení, zbraní nebo doplňků – a přenos pohybu z 2–10sekundového referenčního videa na jinou postavu. Po registraci bez nutnosti zadat kartu uživatel získá 30 kreditů zdarma. Dále jsou k dispozici placené balíčky s 30denním členstvím bez automatického prodlužování: 500 kreditů za 9,99 $, 1050 kreditů za 17,99 $, 1700 kreditů za 25,99 $ a 5000 kreditů za 59,99 $, přičemž kredity podle uvedených informací nevyprší. Nástroj nabízí API a podle dostupných informací obsahuje i prvky otevřeného zdroje; rozhraní je v angličtině, k dispozici je i bezplatný nástroj pro skládání sprite sheetů z existujících PNG souborů.
+Klíčové vlastnosti
+- Animace chůze, běhu, útoku i seslání kouzla z jednoho obrázku postavy
+- Export jako transparentní PNG snímky, GIF nebo sprite sheet
+- Výměna výbavy podle 1–4 referencí oblečení, zbraní či doplňků
+- Přenos pohybu z 2–10sekundového referenčního videa na jinou postavu
+Časté dotazy
+Co FrameSprite umí vytvořit?
+Z jednoho obrázku postavy vygeneruje animaci pohybu (chůzi, běh, útok, seslání kouzla) pomocí modelů gpt-image-2.5 a MiniMax H3 a export nabídne jako transparentní PNG snímky, GIF nebo sprite sheet pro herní enginy Unity, Godot či Cocos.
+Kolik FrameSprite stojí?
+Po registraci bez karty získáte 30 kreditů zdarma, dále jsou k dispozici 30denní balíčky bez automatického prodlužování: 500 kreditů za 9,99 $, 1050 za 17,99 $, 1700 za 25,99 $ a 5000 kreditů za 59,99 $, přičemž kredity podle webu nevyprší.
+Pro koho je FrameSprite vhodný a jak začít?
+Hodí se pro tvůrce 2D her, kteří potřebují rychle vyrobit herní sprity z jedné referenční postavy; stačí se zaregistrovat, nahrát obrázek postavy a vybrat typ pohybu nebo výměnu výbavy.
+Kategorie

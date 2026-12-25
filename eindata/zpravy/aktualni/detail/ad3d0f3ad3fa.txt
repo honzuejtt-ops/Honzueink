@@ -1,0 +1,17 @@
+Social Browser
+Anti-detect prohlížeč pro Windows a Linux s izolovanými profily, vlastním fingerprintem a správou proxy, propojitelný s AI přes MCP.
+O nástroji
+Social Browser je anti-detect prohlížeč určený pro správu více účtů zároveň – každý profil má vlastní izolovanou relaci, konfigurovatelný fingerprint, oddělené cookies i local storage a vlastní proxy nastavení. Součástí je Proxy Manager, Download Manager, vestavěné blokování reklam a Automation Studio pro tvorbu opakovaně použitelných automatizačních workflow napříč profily. Nástroj se propojuje s AI asistenty jako ChatGPT, Claude nebo Gemini prostřednictvím MCP – uživatel může zadávat požadavky běžným jazykem (např. otevřít LinkedIn a vyhledat odpovídající pracovní nabídky) a AI úkol provede v rámci prohlížeče s nastavenými oprávněními. Dostupnost funkcí přes AI závisí na podpoře MCP u konkrétního klienta. K dispozici je bezplatný plán „Free“ s 10 profily, 1 zařízením, 10 veřejnými proxy, neomezenými user skripty a 500 AI operacemi i automatizačními běhy měsíčně, stahování je bez nutnosti registrace. Placené varianty Pro ($9/měsíc), Business ($29/měsíc) a Max ($59/měsíc) rozšiřují počty profilů až na 1 000, přidávají automatické aktualizace blokovacích seznamů a vyšší limity pro AI operace a automatizace.
+Klíčové vlastnosti
+- Izolované profily s odděleným úložištěm cookies
+- Konfigurovatelný fingerprint pro každý profil
+- Proxy Manager se správou vlastních i veřejných proxy
+- Propojení s ChatGPT, Claude či Gemini přes MCP
+Časté dotazy
+Co Social Browser umí?
+Jde o anti-detect prohlížeč pro správu více účtů zároveň – každý profil má vlastní izolovanou relaci, fingerprint, cookies i proxy nastavení. Přes MCP ho lze ovládat i jazykem pomocí AI asistentů jako ChatGPT nebo Claude.
+Kolik Social Browser stojí?
+Zdarma je plán Free s 10 profily a 500 AI operacemi měsíčně. Placené varianty jsou Pro za $9/měsíc, Business za $29/měsíc a Max za $59/měsíc s vyššími limity profilů i AI operací.
+Pro koho je nástroj vhodný a jak začít?
+Hodí se pro jednotlivce i agentury spravující desítky až stovky účtů na sociálních sítích. Stačí stáhnout verzi pro Windows nebo Linux bez nutnosti registrace a začít s bezplatným plánem Free.
+Kategorie

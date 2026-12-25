@@ -1,0 +1,17 @@
+AudioToTextLab
+Přepis zvuku a videa na text s rozlišením mluvčích, časovými značkami a AI shrnutím, podporuje 90+ jazyků.
+O nástroji
+AudioToTextLab převádí nahrávky, videa, WhatsApp hlasové zprávy a podcastové epizody na editovatelný přepis. Nástroj automaticky rozliší jednotlivé mluvčí, ke každé řádce přiřadí čas a umožňuje přehrát si danou pasáž kliknutím. Kromě přepisu vytváří AI shrnutí s klíčovými body a kapitolami a nabízí dvojjazyčné titulky s překladem do 20 jazyků; výstup lze stáhnout ve formátech TXT, DOCX, SRT nebo VTT. Prvních 5 minut jednoho souboru je možné přepsat zdarma bez nutnosti registrace, což slouží k ověření kvality přepisu. Další přepisy se platí podle délky zvuku účtované na sekundy – startovní balíček za 2,99 $ obsahuje 2 hodiny přepisu, balíček Creator za 9,99 $ nabízí 8 hodin a balíček Studio za 24,99 $ poskytuje 24 hodin, přičemž zakoupené hodiny nikdy nevyprší. K dispozici jsou i měsíční předplatná (12,99 $ za 12 hodin měsíčně nebo 29,99 $ za 30 hodin měsíčně), platba probíhá kartou, přes Apple Pay, Google Pay nebo Alipay a nahrané soubory jsou po 7 dnech smazány, přepisy po 30 dnech. Nástroj zvládá přepis podcastů přímo z odkazu na RSS kanál nebo Apple Podcasts, dávkové zpracování více hlasových zpráv do jednoho přepisu a zachovává komerční práva k výsledným přepisům a titulkům pro uživatele.
+Klíčové vlastnosti
+- Rozlišení mluvčích s časovými značkami u každé řádky
+- AI shrnutí s klíčovými body a kapitolami
+- Dvojjazyčné titulky s překladem do 20 jazyků
+- Přepis podcastů přímo z odkazu RSS nebo Apple Podcasts
+Časté dotazy
+Co nástroj umí?
+Převede nahrávky, videa, WhatsApp hlasové zprávy i podcasty na editovatelný přepis s rozlišením mluvčích a časovými značkami, k tomu vytvoří AI shrnutí s kapitolami a dvojjazyčné titulky v 20 jazycích.
+Kolik to stojí?
+Prvních 5 minut jednoho souboru je zdarma bez registrace, dál se platí podle délky zvuku účtované po sekundách – startovní balíček 2,99 $ za 2 hodiny, Creator 9,99 $ za 8 hodin nebo Studio 24,99 $ za 24 hodin (hodiny nikdy nevyprší), případně měsíční předplatné od 12,99 $ za 12 hodin měsíčně.
+Jak začít?
+Stačí nahrát soubor nebo vložit odkaz na podcast na webu bez registrace a vyzkoušet prvních 5 minut zdarma, pro delší přepisy pak zakoupit hodinový balíček nebo předplatné.
+Kategorie

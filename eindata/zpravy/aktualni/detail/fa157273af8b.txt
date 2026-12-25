@@ -1,0 +1,17 @@
+DnD Map Maker
+Webový generátor map pro stolní RPG. Umožňuje nakreslit rozložení místností a cest a nechat AI vygenerovat pohled na scénu shora.
+O nástroji
+DnD Map Maker je webová aplikace pro plánování a tvorbu map k dobrodružstvím stolních RPG. V editoru lze kreslit rozložení pomocí tvarů jako podlaha, voda, zeď, dveře, kryt, nebezpečí nebo průchozí plocha, a to v několika měřítkách (místnost, budova, město, region). Mapu lze doplnit textovým popisem scény (např. zřícený chrám s oltářní síní a nádvořím), zvolit výtvarný styl (malovaný, inkoustový, realistický) a nastavit mřížku s velikostí buněk v px i reálnou vzdálenost na buňku ve stopách nebo metrech. Nástroj umožňuje nechat AI vygenerovat mapu shora podle popisu a následně upravit vybranou oblast. Podle textu na webu jsou rozložení a místní export zdarma, zatímco každé AI generování mapy nebo úprava oblasti stojí 1 kredit; ověřené účty dostávají jednorázově 2 uvítací kredity použitelné napříč projekty. Přihlášení umožňuje ukládat projekty k účtu a otevírat je na jiném zařízení, k dispozici jsou také šablony a import existující mapy nebo souboru projektu.
+Klíčové vlastnosti
+- Kreslení rozložení pomocí tvarů (podlaha, voda, zeď, dveře, kryt, nebezpečí)
+- Měřítka od místnosti po region
+- AI generování pohledu na scénu shora z textového popisu
+- Úprava vybrané oblasti mapy pomocí AI
+Časté dotazy
+Co DnD Map Maker umí?
+Umožňuje nakreslit rozložení místností a cest pro stolní RPG a nechat AI vygenerovat mapu shora podle textového popisu scény, kterou lze dál upravovat po vybraných oblastech.
+Kolik to stojí?
+Tvorba rozložení a místní export jsou zdarma, každé AI generování mapy nebo úprava oblasti stojí 1 kredit. Ověřené účty dostanou jednorázově 2 uvítací kredity.
+Jak začít?
+Stačí otevřít web a začít kreslit rozložení zdarma bez registrace; přihlášení pak umožní ukládat projekty k účtu a otevírat je na jiném zařízení.
+Kategorie

@@ -1,0 +1,17 @@
+BG Noise Remover
+Online nástroj na bázi AI (QuietCore AI) odstraní šum na pozadí i ozvěnu z videa nebo zvuku přímo v prohlížeči.
+O nástroji
+BG Noise Remover je webová aplikace, která z nahraného videa nebo zvuku odstraní hluk v pozadí – dopravní ruch, vítr, hučení ventilátoru, statický šum i ozvěnu z prázdných místností. Zpracovává se pouze zvuková stopa, videosoubor samotný se nikam nenahrává a zvuková data se mažou do 24 hodin. Podporovány jsou formáty MP4, MOV, WebM, MP3, WAV, M4A, AAC a FLAC, s limitem až 60 minut na soubor. Uživatel nahraje soubor, poslechne si bezplatný náhled vyčištěného celého souboru a teprve poté se rozhoduje o stažení. Bez registrace je k dispozici 10 minut zpracování a 3 soubory denně, po bezplatné registraci pak 60 minut a 10 souborů denně (u verze s odstraněním ozvěny 3 soubory). Samotné stažení vyčištěného souboru je však placené – podle uvedené ceny od 3,99 USD, respektive formou tarifů a balíčků minut po přihlášení přes Google účet. Nástroj je určen zejména tvůrcům krátkých videí, podcasterům, lektorům online kurzů a lidem, kteří potřebují zpracovat nahrávky schůzek či poznámek. Autoři testovali rychlost i kvalitu čištění na vlastních ukázkových klipech pomocí nástroje ffmpeg a uvádějí konkrétní naměřené hodnoty poklesu hluku v rozsahu 31–65 dB při minimální změně hlasitosti hlasu.
+Klíčové vlastnosti
+- Odstranění dopravního hluku, větru, hučení i statiky
+- Odstranění ozvěny a dozvuku z prázdných místností
+- Video se nenahrává, zpracovává se jen audio stopa
+- Bezplatný náhled vyčištěného celého souboru před platbou
+Časté dotazy
+Co BG Noise Remover umí?
+Pomocí AI (QuietCore AI) odstraní z videa nebo zvuku šum na pozadí – dopravní ruch, vítr, hučení ventilátoru, statický šum i ozvěnu z prázdných místností, přičemž hlas zůstává zachovaný.
+Kolik to stojí?
+Zpracování a náhled jsou zdarma, placené je až samotné stažení vyčištěného souboru, a to od 3,99 USD nebo formou tarifů a balíčků minut po přihlášení přes Google účet.
+Pro koho je nástroj určený a jak začít?
+Hodí se tvůrcům videí, podcasterům, lektorům i lidem zpracovávajícím nahrávky schůzek – stačí nahrát soubor v prohlížeči, poslechnout si bezplatný náhled a poté se rozhodnout o stažení.
+Kategorie

@@ -1,0 +1,17 @@
+MCThumb
+AI generátor Minecraft miniatur pro YouTube – podle popisu videa vytvoří 16:9 HD náhledový obrázek bez Photoshopu.
+O nástroji
+MCThumb je nástroj pro tvorbu YouTube miniatur (thumbnailů) k Minecraft videím pomocí umělé inteligence. Uživatel popíše námět videa (např. 100 Days Hardcore, souboj s Ender Dragonem, Bedwars PvP) nebo nahraje referenční obrázek svého Minecraft skinu či screenshot ze hry, a nástroj vygeneruje náhled v poměru 16:9 s dramatickým osvětlením a výraznými pózami postav. K referenci lze nahrát až 8 obrázků, díky čemuž nástroj zachová vzhled postavy i náladu prostředí. Výsledný obrázek lze dále upravovat formou chatu – stačí popsat požadovanou změnu (jiný výraz obličeje, jasnější zbroj, přidání moba v pozadí) a nástroj úpravu provede bez nutnosti začínat od začátku. Hotové miniatury se exportují jako PNG v rozlišení 1K, 2K nebo 4K, připravené k nahrání na YouTube. Po registraci získá uživatel 15 kreditů měsíčně zdarma, přičemž jedno generování v rozlišení 1K stojí 5 kreditů. Nad rámec zdarma dostupných kreditů je možné dokoupit kreditové balíčky nebo přejít na placený tarif. Jde o neoficiální nástroj, který není spojen s Mojangem ani Microsoftem.
+Klíčové vlastnosti
+- Generování 16:9 HD náhledu z textového popisu videa
+- Nahrání až 8 referenčních obrázků skinu či screenshotu
+- Zachování vzhledu postavy a nálady prostředí
+- Úpravy výsledku formou chatu bez nutnosti začínat znovu
+Časté dotazy
+Co MCThumb přesně umí vytvořit?
+Z popisu Minecraft videa (např. 100 Days Hardcore nebo souboj s Ender Dragonem) nebo nahraného skinu/screenshotu vygeneruje dramatickou 16:9 HD miniaturu pro YouTube. Výsledek lze dál upravovat chatem, například změnit výraz obličeje nebo přidat moba do pozadí.
+Kolik MCThumb stojí?
+Po registraci dostane uživatel 15 kreditů měsíčně zdarma, přičemž jedno generování v 1K stojí 5 kreditů. Nad rámec zdarma kreditů lze dokoupit kreditové balíčky nebo přejít na placený tarif.
+Pro koho je MCThumb vhodný a jak začít?
+Je určen YouTuberům a SMP týmům tvořícím Minecraft obsah, kteří chtějí miniatury bez Photoshopu či Blenderu. Stačí se zaregistrovat, popsat námět videa nebo nahrát referenční obrázek a nechat AI vygenerovat náhled.
+Kategorie

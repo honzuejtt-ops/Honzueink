@@ -1,0 +1,17 @@
+Expose AI
+Mobilní aplikace pro iOS a Android, která během pár sekund odhadne, zda je fotka, video nebo GIF vytvořené pomocí AI – analýza probíhá přímo v telefonu.
+O nástroji
+Expose AI je aplikace pro detekci AI generovaného obsahu, která pracuje přímo na zařízení uživatele – fotky, videa, screenshoty ani odkazy se nikam nenahrávají a vše funguje i v režimu letadlo. Nejprve zkontroluje metadata (Content Credentials, C2PA, XMP a generátor tagy od nástrojů jako Firefly, Midjourney, Stable Diffusion, DALL·E nebo Google Imagen) a následně spustí buď rychlý Standard model, nebo přesnější Deep Scan, který analyzuje celý obrázek, výřezy a obličeje zvlášť. Výsledkem je verdikt (Likely real, Uncertain, Possibly AI-generated, Likely AI-generated) s procentuální mírou jistoty a vysvětlením, jaký signál rozhodl. U videí a GIFů aplikace rozebírá klip po jednotlivých snímcích (přibližně jeden snímek za dvě sekundy, 4 až 8 snímků na klip) a dává jeden souhrnný verdikt i detail pro každý snímek zvlášť. Podle popisu je ve zdarma verzi k dispozici Standard model na všech snímcích, zatímco placená Pro verze (od 3,99 USD) spouští Deep Scan na každém snímku. Aplikace navíc umí přes Google Lens, Bing nebo TinEye dohledat, kde se obrázek na webu poprvé objevil, a podporuje i kontrolu odkazů, například X postů nebo novinových článků.
+Klíčové vlastnosti
+- Analýza fotek, videí a GIFů přímo v telefonu bez nahrávání na server
+- Kontrola metadat Content Credentials, C2PA, XMP a generátor tagů
+- Standard model zdarma nebo přesnější Deep Scan v Pro verzi
+- U videí rozbor 4–8 snímků na klip s verdiktem pro každý zvlášť
+Časté dotazy
+Co přesně Expose AI dokáže?
+Z fotky, videa, GIFu nebo odkazu během pár sekund odhadne, zda byl obsah vytvořen AI, a to analýzou metadat i obrazu přímo v telefonu. Výsledkem je verdikt (Likely real, Uncertain, Possibly AI-generated, Likely AI-generated) s mírou jistoty a vysvětlením rozhodnutí.
+Kolik Expose AI stojí?
+Základní verze s rychlým Standard modelem je zdarma pro iOS i Android. Placená Pro verze od 3,99 USD navíc spouští přesnější Deep Scan na každém snímku i u videí.
+Pro koho je aplikace vhodná a jak začít?
+Hodí se pro každého, kdo chce rychle ověřit profilovku, inzerát nebo virální příspěvek – stačí nahrát aplikaci, vybrat nebo vložit fotku, video či odkaz a během pár sekund dostat verdikt bez nutnosti registrace.
+Kategorie

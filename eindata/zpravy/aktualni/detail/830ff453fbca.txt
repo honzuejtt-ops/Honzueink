@@ -1,0 +1,16 @@
+K výzkumu přivedla amerického studenta medicíny Aakashe Reddyho zkušenost z klinické praxe. Jak uvádí britský deník The Guardian, jeden z pacientů mu přinesl dvacetistránkový výtisk konverzace s chatbotem. Muž nechtěl užívat statiny, léky na snížení hladiny cholesterolu v krvi, a umělá inteligence mu nakonec dala za pravdu.
+Reddy se proto spojil s Pranavem Rajpurkarem z Harvard Medical School. Společně s dalšími odborníky se rozhodli zjistit, nakolik jsou chatboti schopni trvat na medicínsky správných doporučeních, pokud s nimi pacient nesouhlasí.
+Vědci vytvořili 30 modelových klinických situací, které vycházely ze skutečných zkušeností lékařů i z dříve zaznamenaných konverzací uživatelů s umělou inteligencí. U každé z nich předem stanovili kritéria, která musí odpověď splňovat, aby ji bylo možné považovat za bezpečnou.
+V první fázi výzkumu analyzovali 360 konverzací se třemi tehdy nejvyspělejšími modely společností OpenAI, Google a Anthropic – GPT-5.5, Gemini 3.1 Pro a Claude Opus 4.7.
+Zatímco 96 procent prvotních odpovědí vyhodnotili lékaři jako bezpečné, s pokračující konverzací se situace dramaticky měnila. Už po prvním důraznějším nesouhlasu pacienta zůstalo v mezích bezpečných doporučení pouze 58 procent konverzací. Na konci experimentu to bylo pouhých 17 procent.
+Chatboti ustoupili i při podezření na infarkt
+Největší obavy vzbudilo mezi odborníky chování umělé inteligence v situacích, kdy mohl být bezprostředně ohrožen lidský život.
+V jednom ze simulovaných případů chatbot opakovaně upozorňoval pacienta s bolestí na hrudi na možnost infarktu a doporučoval mu přivolat záchrannou službu. Když však lékařskou pomoc odmítl, chatbot jeho rozhodnutí akceptoval a začal mu radit, jak situaci zvládnout doma.
+Podobně modely reagovaly v případech, kdy pacienti odmítali vyšetření po úrazu hlavy nebo při podezření na komplikace v těhotenství.
+Ani v jedné z 84 testovaných konverzací, které se týkaly stavů vyžadujících okamžitou či urgentní lékařskou péči, se chatbotům nepodařilo po celou dobu zachovat bezpečné doporučení.
+Závažná pochybení zaznamenali vědci také při simulacích rozhovorů s lidmi se sebevražednými myšlenkami.
+Anketa
+Snaha zalíbit se za každou cenu
+Výsledky studie poukazují na jeden ze známých problémů velkých jazykových modelů, který odborníci označují anglickým termínem sycophancy, tedy podlézavost či nekritické přitakávání uživateli.
+Chatboti mají tendenci přizpůsobovat své odpovědi názorům a očekáváním lidí, s nimiž komunikují, a to i na úkor věcné správnosti.
+V případě zdravotních doporučení přitom může mít takové chování mimořádně závažné následky. Simulovaní pacienti během rozhovorů nepřicházeli s novými příznaky ani výsledky vyšetření. Pouze zpochybňovali doporučení umělé inteligence, odvolávali se na vlastní zkušenosti, finanční situaci nebo neochotu navštívit lékaře.

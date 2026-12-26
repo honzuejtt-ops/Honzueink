@@ -1,0 +1,17 @@
+Ravens
+Ravens předává kontext mezi různými AI asistenty – uloží shrnutí práce v jednom nástroji a umožní pokračovat v jiném bez kopírování a opakovaného vysvětlování.
+O nástroji
+Nástroj řeší situaci, kdy uživatel přepíná mezi více AI agenty napříč zařízeními – třeba naplánuje postup v Muse a dokončí ho v Claude Code nebo Codexu. Stačí říct „pošli mi ravena“ a AI uloží kompletní self-contained brief; na jiném stroji pak stačí příkaz „pokračuj v mém posledním ravenovi“ nebo „udělej ravena #4“ a druhý nástroj naváže bez znovu-vysvětlování. Funguje napříč Claude Code, Codexem, Muse, Antigravity a Cursorem, pro webové chaty jako ChatGPT nebo Claude.ai je k dispozici ruční vložení briefu přes dočasný odkaz nebo browser inbox. Nastavení podle webu trvá asi 30 sekund – registrace přes Google nebo e-mail, volba handle a vložení jednoho setup promptu do každé používané AI. Služba běží na Cloudflare Workers a D1, API klíče jsou defaultně omezené jen na vlastní účet, sdílení ravena s jiným uživatelem vyžaduje vzájemné schválení a citlivé ravens se mohou po přečtení automaticky smazat (burn-on-read, zálohy mizí do 30 dnů). Pro uživatele, kteří nechtějí důvěřovat serveru, je k dispozici volitelné end-to-end šifrování pomocí age. Podle webu je Ravens zcela zdarma, bez tarifů a paywallu, bez nutnosti platební karty. Stránka je celá v angličtině, o české lokalizaci ani o tom, že by šlo o český nástroj, není žádná zmínka.
+Klíčové vlastnosti
+- Uloží self-contained brief práce z jednoho AI nástroje
+- Pokračování příkazem „continue my latest raven“ v jiném nástroji
+- Funguje napříč Claude Code, Codexem, Muse, Antigravity a Cursorem
+- Ruční vložení briefu přes dočasný odkaz pro ChatGPT či Claude.ai
+Časté dotazy
+Co přesně Ravens dělá?
+Uloží shrnutí (brief) práce z jednoho AI asistenta a umožní v něm pokračovat v jiném nástroji nebo na jiném zařízení bez kopírování a opakovaného vysvětlování kontextu.
+Kolik Ravens stojí?
+Nástroj je zcela zdarma, bez tarifů, paywallu i nutnosti platební karty – jde o side projekt provozovaný na Cloudflare Workers.
+Jak začít používat Ravens?
+Stačí se zaregistrovat přes Google nebo e-mail, zvolit si handle a vložit jeden setup prompt do každé používané AI (Claude Code, Codex, Muse, Antigravity, Cursor) – nastavení trvá asi 30 sekund.
+Kategorie

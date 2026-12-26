@@ -1,0 +1,17 @@
+Grokifie
+Grokified je nezávislá předplacená AI API brána kompatibilní s OpenAI, nabízí textové, obrazové a video modely Grok za poloviční cenu.
+O nástroji
+Grokified je nezávislá, prepaid AI API brána, kterou lze napojit na jakéhokoli OpenAI-kompatibilního klienta stačí přesměrovat base URL na https://api.grokified.com/v1. Nástroj nabízí textové, obrazové a video modely Grok za polovinu standardní ceníkové ceny – například model grok-4.7 vychází na 1,00 $ / 3,00 $ za 1M tokenů místo standardních 2,00 $ / 6,00 $, generování obrázků modelem grok-imagine-image-2.0 stojí 0,03 $ za obrázek a video grok-imagine-video 0,025 $ za sekundu. Na stejný klíč lze doplňkově zapojit i modely Claude (např. claude-sonnet-5-6) rovněž s 50% slevou, přičemž tento doplněk stojí 9,99 $ za 30 dní a jeho obnovování lze kdykoli vypnout. Nové účty získávají 10 USD kredit zdarma bez nutnosti zadávat platební kartu. Nástroj podporuje práci přes webové playground rozhraní, příkazovou řádku, rozšíření pro editory jako VS Code, Cursor nebo Claude Code a vzdálený MCP server.
+Klíčové vlastnosti
+- OpenAI-kompatibilní API – stačí změnit base URL
+- Grok textové, obrazové i video modely za 50 % ceny
+- Doplňkově Claude modely za 50 % s předplatným 9,99 $/30 dní
+- Webový playground, CLI i rozšíření pro VS Code, Cursor, Claude Code
+Časté dotazy
+Co přesně Grokified nabízí?
+Jde o prepaid AI API bránu kompatibilní s OpenAI, která zpřístupňuje textové, obrazové a video modely Grok za poloviční cenu oproti standardnímu ceníku, například grok-4.7 za 1,00 $/3,00 $ za 1M tokenů.
+Kolik Grokified stojí?
+Platí se formou prepaid kreditu, který se čerpá podle spotřeby (např. 0,03 $ za obrázek, 0,025 $ za sekundu videa); doplňkově lze za 9,99 $ na 30 dní aktivovat i Claude modely se stejnou 50% slevou.
+Jak mohu začít nástroj používat?
+Stačí se zaregistrovat bez platební karty, získat 10 USD kredit zdarma a přesměrovat base URL klienta na https://api.grokified.com/v1, případně použít playground, CLI nebo rozšíření pro editory.
+Kategorie

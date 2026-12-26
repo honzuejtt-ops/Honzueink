@@ -1,0 +1,17 @@
+OneTradeJournal
+Obchodní deník pro indické trejdery na NSE a BSE se synchronizací z Zerodha, Dhan, Upstox nebo Angel One a analýzou podle stylu obchodování.
+O nástroji
+OneTradeJournal je obchodní deník určený indickým trejdrům obchodujícím F&O, intraday, swing či pozičně na NSE a BSE. Umožňuje synchronizovat obchody přímo z brokerů Zerodha, Dhan, Upstox nebo Angel One, případně nahrát tradebook soubor od jiného brokera (např. Groww nebo Fyers), a zisky či ztráty se zobrazují v rupiích. Volný plán nabízí neomezený počet obchodů, deník i analytiku zdarma. Nástroj počítá s indickými specifiky jako velikosti lotů na NSE, termíny expirace, STT a GST. Nabízí samostatné stránky analýzy pro různé obchodovací styly (scalping, intraday, swing, poziční), upozornění na revenge trading a přetrh obchodování, přehled klíčových úrovní indexů Nifty, Bank Nifty a Sensex, a modul „Market Intelligence“ s pozicemi FII/DII. Placený tarif Pro stojí 299 rupií měsíčně nebo 1 999 rupií ročně a přidává funkce jako AI Mentor, „Ask Your Journal“ a čtení grafů. Nástroj vyvinula společnost Softscotch.
+Klíčové vlastnosti
+- Synchronizace obchodů ze Zerodha, Dhan, Upstox nebo Angel One
+- Výpočet velikosti lotů, expirací, STT a GST pro NSE
+- Samostatná analýza pro scalping, intraday, swing a poziční obchody
+- Upozornění na revenge trading a přetrh obchodování
+Časté dotazy
+Co OneTradeJournal umí?
+Je to obchodní deník pro indické trejdery na NSE a BSE, který synchronizuje obchody z brokerů Zerodha, Dhan, Upstox nebo Angel One, případně umožňuje nahrát tradebook od jiného brokera. Zisky a ztráty počítá v rupiích a nabízí analýzu podle stylu obchodování (scalping, intraday, swing, poziční).
+Kolik stojí OneTradeJournal?
+Volný plán nabízí neomezený počet obchodů, deník i analytiku zdarma navždy. Placený tarif Pro stojí 299 rupií měsíčně nebo 1 999 rupií ročně a přidává AI Mentora, funkci „Ask Your Journal“ a čtení grafů.
+Pro koho je nástroj určený a jak začít?
+Je určený indickým trejdrům obchodujícím F&O, intraday, swing či pozičně na NSE a BSE. Stačí se zaregistrovat, propojit účet s podporovaným brokerem nebo nahrát tradebook soubor a začít zapisovat obchody.
+Kategorie

@@ -1,0 +1,6 @@
+Pokud si chcete vyzkoušet řízení tramvaje v českých městech, máte virtuální možnost. Vyšly dva simulátory, které tento zážitek zprostředkovávají z Prahy a Brna.
+Šalina Simulator je vytvořený za výrazné asistence umělé inteligence, současná podoba, která je k dispozici zdarma, trvala asi měsíc.
+Simulátor dává podle serveru Lupa.cz k dispozici dvanáct tramvajových linek v Brně včetně reálných zastávek nebo významné architektury. Vozidla Tatra T3 jsou rovněž dle skutečnosti. Trasy a zastávky vycházejí z reálných mapových a dopravních dat (OpenStreetMap a IDS JMK), přičemž město a jízdní doby jsou pro potřeby hry částečně zjednodušené a upravené. Hra simuluje nástup cestujících na zastávkách, včetně situací, kdy se část fronty přesune od plných dveří k volným dveřím vedle.
+A pak je zde Simulátor pražské tramvaje, jehož autorem je Jaroslav Knápek. S vývojem za asistence AI začal letos v září. Současná verze stojí 640 korun.
+“Projeď se klasickou T3, kloubovou KT8, moderní 14T, 15T a 52T, nebo třeba historickým Ringhofferem. Na výběr máš 37 pražských linek, od legendární dvaadvacítky po obyčejnou jízdu na sedmičce,” inzeruje pražský simulátor.
+zdroje: Lupa.cz

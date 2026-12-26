@@ -1,0 +1,17 @@
+PNGTuber
+Webový nástroj pro tvorbu animovaných PNG avatarů (PNGTuberů), kteří reagují na mikrofon a lze je exportovat do OBS či Discordu.
+O nástroji
+PNGTuber je online studio pro vytváření streamovacích avatarů z PNG obrázků přímo v prohlížeči, bez nutnosti instalace. Uživatel si může vybrat z připravených postav (např. Lavender Neko, Ember Fox, Pixel Bot) nebo nahrát vlastní transparentní PNG a následně avatara otestovat pomocí mikrofonu – nástroj měří hlasitost zvuku (RMS) a podle úrovně přepíná mezi zavřenými, pootevřenými a dokořán otevřenými ústy. K dispozici je dvanáct přednastavených emocí (např. Happy, Wink, Love, Angry, Cry) a editor nabízí klasický i pokročilý režim animace s odděleným vrstvením oka a úst, případně 2,5D animaci s jemným pohybem hlavy a dýcháním ramen. Hotového avatara lze exportovat jako statický PNG obrázek nebo jako HTML přehrávač s průhledným pozadím pro použití v OBS, případně sdílet vyskakovací okno v hovoru na Discordu. Podle webu je základní editor, výběr postav, test mikrofonu a export do OBS zdarma bez vodoznaku a bez nutnosti registrace. Tvorba originální grafiky pomocí AI, úprava outfitu nebo generování nových výrazů obličeje naopak využívá kredity, jejichž cenu studio zobrazí před potvrzením akce.
+Klíčové vlastnosti
+- Reakce úst na hlasitost mikrofonu přes RMS analýzu
+- Dvanáct přednastavených emocí (Happy, Wink, Love, Angry, Cry…)
+- Klasický i pokročilý režim s odděleným vrstvením oka a úst
+- 2,5D animace s pohybem hlavy a dýcháním ramen
+Časté dotazy
+Co PNGTuber umí?
+Vytváří animované PNG avatary, kteří reagují na hlasitost mikrofonu otevíráním úst a mají přednastavené emoce jako Happy, Wink nebo Angry. Hotového avatara lze exportovat pro OBS nebo sdílet v Discordu.
+Kolik PNGTuber stojí?
+Základní editor, výběr postav, test mikrofonu a export do OBS jsou zdarma bez vodoznaku a bez registrace. Tvorba originální grafiky pomocí AI nebo úprava outfitu a výrazů obličeje spotřebovává kredity, jejichž cenu nástroj zobrazí předem.
+Pro koho je PNGTuber a jak začít?
+Je určen streamerům, kteří chtějí rychle rozjet vysílání s animovaným avatarem bez instalace software. Stačí vybrat postavu nebo nahrát vlastní PNG, otestovat mikrofon v prohlížeči a poté exportovat do OBS či Discordu.
+Kategorie

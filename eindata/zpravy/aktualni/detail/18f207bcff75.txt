@@ -1,0 +1,17 @@
+Jobicy Remote Jobs MCP
+Veřejný MCP server Jobicy umožňuje AI asistentům zdarma vyhledávat a číst nabídky vzdálené práce bez nutnosti účtu či API klíče.
+O nástroji
+Jobicy Remote Jobs MCP je oficiální Model Context Protocol server, který propojuje AI asistenty jako Claude Code, Cursor nebo Cline s databází nabídek vzdálené práce Jobicy. Poskytuje přístup k tisícům pozic od firem z celého světa napříč více než 20 profesními obory a nabízí 15 veřejných nástrojů určených pouze pro čtení – lze tak vyhledávat nabídky, číst jejich celé znění, porovnávat zveřejněné mzdy, ověřovat aktuálnost inzerátu nebo procházet zaměstnavatele a kariérní průvodce. Server je dostupný na endpointech jobicy.com/mcp, jobicy.com/.well-known/mcp.json a jobicy.com/mcp/sse (pro starší klienty). Autentizace ani API klíč se nevyžadují, server i veřejné Jobs API jsou zdarma. Kromě MCP serveru nabízí Jobicy také REST API se strukturovaným JSON a filtrované RSS feedy. Nástroj je vydán pod licencí MIT, zdrojový kód je dostupný na GitHubu v repozitáři Jobicy/remote-jobs-mcp-server a existuje i npm balíček @jobicy/mcp.
+Klíčové vlastnosti
+- 15 veřejných nástrojů pouze pro čtení
+- Vyhledávání nabídek napříč 20+ obory
+- Čtení celého znění inzerátu
+- Porovnání zveřejněných mezd
+Časté dotazy
+Co Jobicy Remote Jobs MCP umí?
+Propojuje AI asistenty (Claude Code, Cursor, Cline) s databází Jobicy a umožňuje vyhledávat nabídky vzdálené práce, číst jejich celé znění, porovnávat mzdy, ověřovat aktuálnost inzerátu a procházet zaměstnavatele i kariérní průvodce.
+Kolik stojí používání tohoto MCP serveru?
+Server i veřejné Jobs API jsou zcela zdarma, bez nutnosti autentizace nebo API klíče.
+Jak nástroj začít používat?
+Stačí v AI asistentovi připojit endpoint jobicy.com/mcp (nebo jobicy.com/.well-known/mcp.json, případně jobicy.com/mcp/sse pro starší klienty) – žádný účet ani klíč se nevyžaduje.
+Kategorie

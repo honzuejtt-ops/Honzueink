@@ -1,0 +1,17 @@
+Vocal Remover Online
+Online nástroj pro oddělení vokálů a instrumentální hudby ze skladby – vytvoří karaoke podklad nebo izolovaný zpěv bez nutnosti instalace.
+O nástroji
+Vocal Remover Online rozdělí nahrávku ve formátu MP3, WAV, M4A, FLAC nebo AAC na vokální a instrumentální stopu. V kompatibilních desktopových prohlížečích probíhá separace přímo v zařízení uživatele a výsledek se stáhne jako WAV soubor bez registrace; při prvním spuštění se stahuje model pro zpracování. Na mobilních zařízeních a tabletech se používá cloudové zpracování. Cloudová separace nabízí jeden bezplatný náhled v délce do 30 sekund, který je sdílený napříč podporovanými nástroji na desktopu i mobilu. Odemknutí celého souboru do délky 10 minut stojí 1,99 USD, případně lze využít placené kredity (10 kreditů na minutu vstupního záznamu). Kromě základního oddělení vokálů nabízí web i navazující úpravy – změnu tóniny, zpomalení či zrychlení tempa, oříznutí a smyčkování pasáže pro nácvik. Součástí je i řada souvisejících nástrojů, například Karaoke Maker, Instrumental Maker, Stem Splitter, Instrument Separator, Pitch Changer nebo Audio Speed Changer.
+Klíčové vlastnosti
+- Oddělení vokálů a instrumentálu z MP3, WAV, M4A, FLAC, AAC
+- Zpracování přímo v prohlížeči bez nahrávání na server
+- Změna tóniny a rychlosti pro nácvik zpěvu
+- Oříznutí a smyčkování vybrané pasáže skladby
+Časté dotazy
+Co přesně Vocal Remover Online umí?
+Rozdělí nahrávku na vokální a instrumentální stopu, kterou lze dál upravit – změnit tóninu, zpomalit nebo zrychlit tempo, oříznout a smyčkovat pasáž pro nácvik.
+Kolik to stojí?
+V kompatibilních desktopových prohlížečích je separace přímo v zařízení neomezená a zdarma bez registrace. Cloudové zpracování (na mobilu nebo pro delší soubory) nabízí jeden bezplatný náhled do 30 sekund, celý soubor do 10 minut lze odemknout za 1,99 USD nebo pomocí kreditů (10 kreditů na minutu nahrávky).
+Pro koho je nástroj vhodný a jak začít?
+Hodí se pro zpěváky, kteří si chtějí připravit karaoke podklad nebo nacvičit píseň ve vlastní tónině, i pro remixéry hledající izolovaný vokál. Stačí nahrát soubor MP3, WAV, M4A, FLAC nebo AAC a zvolit zpracování v prohlížeči nebo v cloudu, registrace není potřeba.
+Kategorie

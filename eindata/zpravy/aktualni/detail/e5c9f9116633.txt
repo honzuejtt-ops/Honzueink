@@ -1,0 +1,21 @@
+Zveřejněnou cifru 42 000 tedy nelze automaticky zaměňovat za počet poškozených, jedna karta mohla být použita opakovaně. I tak ale vše nasvědčuje tomu, že se únik týká desítek tisíc subjektů.
+„Dne 10. prosince jsme zaznamenali neoprávněný přístup do jednoho z našich systémů,“ uvedla Nexi ve svém oznámení. Následné vyšetřování podle společnosti s vysokou mírou jistoty potvrdilo odcizení dat.
+Firma přijala podle agentury Reuters opatření k omezení incidentu a posílila sledování podvodných operací.
+Firma zdůrazňuje omezený rozsah
+V dodatečném vyjádření z 25. prosince se Nexi snažila zákazníky uklidnit. „Incident zasáhl mimořádně omezený počet transakcí a zákazníků,“ sdělila společnost.
+Přibližně 42 000 dotčených plateb podle ní představuje 0,0001 procenta ze zhruba 42 miliard transakcí, které skupina zpracuje ročně. Jde však o porovnání s celoročním objemem plateb celé skupiny. Při průměrném tempu zpracování odpovídá tento počet pouhé půlminutě provozu celé skupiny.
+Společnost zároveň oznámila, že informovala všechny své zákazníky dotčené incidentem i příslušné karetní společnosti. V původním oznámení uvedla také vyrozumění úřadů, včetně italského úřadu pro ochranu osobních údajů.
+Potvrzení v aplikaci chrání jen některé platby
+Nexi zdůrazňuje význam silného ověření plateb, například prostřednictvím mobilní aplikace či biometrie. Samotná znalost odcizených údajů podle ní nestačí k dokončení transakcí, které tomuto ověření podléhají.
+Na internetu je nesčetně možností plateb bez ověření, v takovém případě mohou útočníci doslova vysát všechny prostředky na kartě.
+Sama společnost proto zákazníkům doporučuje kontrolovat pohyby na platební kartě a neznámé transakce neprodleně řešit s jejím vydavatelem. Varuje rovněž před otevíráním podezřelých odkazů, poskytováním citlivých údajů přes e-mail, SMS či telefon a schvalováním plateb, které zákazník nepoznává.
+Skupina má zastoupení také v Česku prostřednictvím společnosti Nexi Czech Republic se sídlem v Praze. Zveřejněná vyjádření ale neobsahují seznam zasažených zemí, bank ani obchodníků. Zda incident postihl i české držitele karet, tak zatím není potvrzeno.
+Nezodpovězené zůstávají také otázky, jak útočníci do systému pronikli, jak dlouho měli přístup a zda již byly odcizené údaje zneužity. Tyto podrobnosti firma v obou oznámeních neuvedla.
+Jak chránit kartu po úniku dat?
+- Kontrolujte platby a zapněte upozornění. V bankovní aplikaci sledujte i drobné neznámé částky.
+- Při podezření kartu dočasně zamkněte. Neznámou transakci ihned řešte se svou bankou. Pokud se potvrdí únik údajů vaší karty, domluvte se na jejím zablokování a výměně.
+- Nepotvrzujte platby, které jste nezadali. Před schválením ověřte částku i obchodníka.
+- Nesdělujte PIN, CVV ani ověřovací kódy. Nenechte se přimět k jejich předání údajnému bankéři či pracovníkovi podpory.
+- Na výzvy k „zabezpečení karty“ nereagujte přes odkazy. Banku kontaktujte sami prostřednictvím její aplikace nebo čísla na kartě.
+- Omezte možnosti zneužití. Nastavte přiměřené limity a vypněte internetové platby, pokud je nepoužíváte.
+Samotná změna hesla do bankovnictví uniklé údaje z platební karty nezmění.

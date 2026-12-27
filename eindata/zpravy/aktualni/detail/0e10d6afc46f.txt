@@ -1,0 +1,21 @@
+Lora Pro
+Tvorba AI fotek a videí na webu i v Telegramu: vyberete šablonu od některého z tvůrců a nahrajete vlastní fotku, bez psaní promptu.
+O nástroji
+Lora Pro je nástroj pro tvorbu fotek a videí pomocí AI, který funguje na webu i v Telegramu. Stačí si vybrat šablonu od některého z tvůrců a nahrát vlastní fotku, prompt psát nemusíte. Kdo chce, může si zadání upravit v editoru. V Telegramu zvládnete celý postup od nahrání fotky přes výběr stylu až po hotový výsledek a používáte stejný účet jako na webu. Platí se tokeny, bez předplatného. Fotka stojí 2 až 26 tokenů podle zvoleného modelu, video se počítá za sekundu. Balíčky začínají na 200 rublech za 200 tokenů. Po registraci a propojení s Telegramem dostanete startovní tokeny na první generování. Služba je podle podmínek určená lidem od 18 let.
+Klíčové vlastnosti
+- Šablony od tvůrců místo psaní promptu
+- Fotky i videa z vlastní nahrané fotky
+- Stejný účet na webu i v Telegramu
+- Editor pro vlastní úpravu zadání
+- Platba za tokeny bez předplatného
+Časté dotazy
+Musím umět psát prompty?
+Ne. Vyberete si šablonu od některého z tvůrců a nahrajete vlastní fotku.
+Kolik Lora Pro stojí?
+Platí se tokeny bez předplatného. Nejmenší balíček stojí 200 rublů za 200 tokenů, fotka vyjde na 2 až 26 tokenů podle modelu a video se počítá za sekundu.
+Dá se nástroj vyzkoušet zdarma?
+Po registraci a propojení s Telegramem dostanete startovní tokeny na první generování.
+Kde nástroj funguje?
+Na webu lora.pro a v Telegramu přes bota @lora_app. Účet je pro obojí stejný.
+Kategorie
+Sociální sítě

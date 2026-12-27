@@ -1,0 +1,19 @@
+Bitpont Agent API a MCP
+Agent API a MCP nástroje, přes které AI asistent zjišťuje kurzy a připravuje onchain směny a správu digitálních aktiv na platformě Bitpont.
+O nástroji
+Bitpont je platforma pro onchain směnu a správu digitálních aktiv. Pro externí AI asistenty nabízí vlastní Agent API a MCP nástroje, přes které si asistent vyžádá kurz, najde trh, ověří zůstatek peněženky nebo sleduje transakci až do vypořádání. Připojení funguje přes adresu https://www.bitpont.com/api/v1/mcp nebo přes REST. Dokumentace popisuje mimo jiné připojení pro Codex CLI, Gemini CLI, Perplexity a OpenAI Responses API, k dispozici je i lokální MCP server ke stažení. Transakce se podepisují vlastní peněženkou. Veřejné API jde používat bez klíče, výchozí limit je 30 jednotek požadavků za minutu na jednu IP adresu. Za samotné směny se platí poplatky podle trasy: u většiny z nich si Bitpont účtuje 0,40 %, k tomu se mohou přičíst poplatky sítě a dalších poskytovatelů. Obchodování s digitálními aktivy je rizikové, každou transakci si před podpisem zkontrolujte.
+Klíčové vlastnosti
+- Vzdálený MCP server na jedné adrese
+- REST API použitelné bez klíče
+- Lokální MCP server ke stažení
+- Kurzy, směny a přesuny mezi sítěmi
+- Kontrola peněženky a sledování transakcí
+- Podepisování vlastní peněženkou
+Časté dotazy
+Co Bitpont Agent API umí?
+AI asistent si přes něj vyžádá kurz, najde trh, zkontroluje peněženku, připraví směnu nebo přesun mezi sítěmi a sleduje transakci až do vypořádání.
+Kolik používání stojí?
+Veřejné API jde používat bez klíče. Za směny se platí poplatek podle trasy, u většiny z nich si Bitpont účtuje 0,40 %, a k tomu se mohou přičíst poplatky sítě a dalších poskytovatelů.
+Jak AI asistenta připojit?
+Do klienta s podporou vzdáleného MCP vložíte adresu https://www.bitpont.com/api/v1/mcp. Další možnosti jsou REST API nebo lokální MCP server ke stažení.
+Kategorie

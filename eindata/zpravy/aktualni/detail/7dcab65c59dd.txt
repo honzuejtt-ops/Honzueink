@@ -1,0 +1,17 @@
+VesAPI-AI API Relay
+VesAPI je relay/proxy služba zprostředkovávající přístup k GPT modelům přes jednotný endpoint vesapi.com/v1 pro vývojáře.
+O nástroji
+VesAPI je GPT API relay – prostředník k OpenAI GPT API, nikoli oficiální poskytovatel modelů. Služba na adrese vesapi.com/v1 nabízí přístup k devíti GPT modelům a zvýhodněné skupině „GPT-nedegradovaná cache“ s multiplikátorem 0.12. Oficiální stránka popisuje nástroj jako unified API gateway, který umožňuje propojit více upstream služeb a spravovat modely, klíče, kvóty, logy a směrovací politiky na jednom místě. Dokumentace pro rychlý start je dostupná na vesapi.com/docs/quick-start, ceník na vesapi.com/pricing. Bezplatná verze není uvedena. Podpora probíhá přes čínskou komunikační platformu QQ (kontakt 3312386571), což naznačuje zacílení primárně na čínsky mluvící vývojáře. Jde o menší komerční relay/reseller službu typu „AI API proxy“, která přeprodává přístup k API pod vlastním endpointem – přesný původ napojení na GPT modely není ze zdrojů ověřen.
+Klíčové vlastnosti
+- Jednotný endpoint vesapi.com/v1 pro GPT modely
+- Přístup k devíti GPT modelům
+- Zvýhodněná skupina „GPT-nedegradovaná cache“ s multiplikátorem 0.12
+- Správa modelů, klíčů a kvót na jednom místě
+Časté dotazy
+Co VesAPI vlastně umí?
+Je to relay/proxy služba, která zprostředkovává přístup k GPT modelům přes jednotný endpoint vesapi.com/v1, včetně správy klíčů, kvót, logů a směrovacích politik.
+Kolik VesAPI stojí?
+Jde o placenou službu, přesný ceník je uveden na vesapi.com/pricing, bezplatná verze není k dispozici.
+Pro koho je VesAPI určené a jak začít?
+Nástroj je určen především vývojářům, kteří chtějí jednotné API k více GPT modelům; rychlý start najdete v dokumentaci na vesapi.com/docs/quick-start.
+Kategorie

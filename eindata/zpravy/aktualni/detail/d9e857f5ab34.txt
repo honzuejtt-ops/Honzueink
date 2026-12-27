@@ -1,0 +1,17 @@
+Pepys Transcribe
+Přepisuje audio a video na text bez předplatného – platí se jen za skutečně přepsané hodiny.
+O nástroji
+Pepys Transcribe je nástroj pro přepis dlouhých nahrávek – schůzek, rozhovorů, podcastů i právních záznamů – do textu. Umí rozpoznat jednotlivé mluvčí a k přepisu přidává užitečné poznámky. Zvládá nahrát soubory ve formátech MP3, M4A, WAV, MP4, MOV a dalších, případně stáhnout obsah přímo z YouTube, TikToku, Instagramu, Facebooku, Spotify, Apple Podcasts, Zoomu, Google Drive, OneDrive, Dropboxu nebo Boxu. Místo měsíčního předplatného funguje na principu pay-as-you-go – uživatel platí pouze za přepsané hodiny a zakoupené kredity nevypršují. Po registraci (bez nutnosti zadávat platební kartu) je k dispozici 60 minut přepisu zdarma. Nástroj nabízí také API a MCP propojení pro vývojáře a deklaruje soulad s GDPR s tím, že nahrané audio se nepoužívá k trénování modelů. Podle uváděných čísel službu využívá přes 100 tisíc uživatelů ve více než 160 zemích s hodnocením 4,9 z 5, mezi cílovou skupinu patří výzkumníci, tvůrci obsahu, novináři, studenti a profesionálové.
+Klíčové vlastnosti
+- Rozpoznání jednotlivých mluvčích v nahrávce
+- Automatické poznámky k přepisu
+- Podpora formátů MP3, M4A, WAV, MP4, MOV a dalších
+- Import přímo z YouTube, TikToku, Instagramu, Spotify a dalších
+Časté dotazy
+Co Pepys Transcribe umí?
+Přepisuje audio a video nahrávky (schůzky, rozhovory, podcasty) do textu, rozpoznává jednotlivé mluvčí a přidává poznámky. Soubory lze nahrát ručně nebo stáhnout přímo z YouTube, Spotify, Zoomu a dalších služeb.
+Kolik to stojí?
+Nástroj nefunguje na předplatné, ale na principu pay-as-you-go – platí se jen za skutečně přepsané hodiny a zakoupené kredity nevypršují.
+Pro koho je nástroj a jak začít?
+Využívají ho výzkumníci, tvůrci obsahu, novináři, studenti i profesionálové. Stačí se zaregistrovat bez platební karty a získat 60 minut přepisu zdarma.
+Kategorie

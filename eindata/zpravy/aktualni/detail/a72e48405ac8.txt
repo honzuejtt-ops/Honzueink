@@ -1,0 +1,17 @@
+GradWiser
+GradWiser je AI pracovní prostor pro čtení a pochopení vědeckých článků z arXiv, s dvojjazyčným čtením zdarma bez registrace.
+O nástroji
+GradWiser je výzkumný prostor určený badatelům, kteří potřebují efektivně číst a chápat odborné články z arXiv. Nabízí dvojjazyčné čtení, AI vysvětlení složitých myšlenek a propojování poznámek napříč jednotlivými články. Dvojjazyčné čtení lze používat zdarma bez nutnosti registrace, podrobnosti o cenách případných prémiových funkcí ale na webu uvedeny nejsou. Součástí je „Conference Radar“ – přehled nadcházejících termínů pro odevzdání příspěvků a oznámení o přijetí na konferencích ACL, IJCAI, BIS, SIGIR, WWW, ALT, ICASSP a AISTATS. Na hlavní stránce nástroj dále prezentuje vybrané významné práce (například oceněné příspěvky z NeurIPS 2025, CVPR 2025 a ACL 2026) rozdělené podle výzkumných oblastí – velké jazykové modely, zpracování přirozeného jazyka, počítačové vidění a doporučovací systémy, u každé s krátkým shrnutím přínosu a odkazem na čtení přímo v GradWiseru. Nástroj je dostupný v angličtině a čínštině. Z dostupných informací není jasné, zda existuje API pro vývojáře ani zda je kód otevřený; bezplatná verze je potvrzena, podrobnosti o placeném tarifu v důkazech chybí.
+Klíčové vlastnosti
+- Dvojjazyčné čtení článků z arXiv
+- AI vysvětlení složitých myšlenek v textu
+- Propojování poznámek napříč články
+- Conference Radar s termíny odevzdání a přijetí
+Časté dotazy
+Co GradWiser umí?
+Umožňuje dvojjazyčné čtení vědeckých článků z arXiv, AI vysvětlení složitých pasáží a propojování poznámek napříč články. Navíc nabízí Conference Radar s termíny pro odevzdání a přijetí příspěvků na konferencích jako ACL, IJCAI či SIGIR.
+Kolik GradWiser stojí?
+Dvojjazyčné čtení je zdarma bez nutnosti registrace. Podrobnosti o cenách případných prémiových funkcí nejsou na webu uvedeny.
+Pro koho je GradWiser určený a jak začít?
+Je určený badatelům a studentům, kteří potřebují efektivně číst a chápat odborné články z arXiv. Stačí otevřít libovolný článek přímo na webu bez registrace.
+Kategorie

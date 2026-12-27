@@ -1,0 +1,17 @@
+Image to Image Hub
+Online AI studio pro úpravu obrázků, které umožňuje transformovat fotky, skici i produktové snímky pomocí šesti AI modelů v jednom rozhraní.
+O nástroji
+Image to Image Hub je webová aplikace pro přeměnu obrázků pomocí umělé inteligence. Uživatel nahraje fotografii, architektonickou skicu nebo produktový snímek ve formátu JPG, PNG či WebP a zvolí styl transformace – nabízeny jsou například varianty Sketch to Photo, Anime, Film Studio Product, Room Redesign, Oil Painting, Transparent Cutout nebo Coloring Page. Výsledný obrázek lze stáhnout v rozlišení 1K bez vodoznaku. Nástroj umožňuje porovnávat šest modelů v rámci jednoho studia: Nano Banana 2 Lite a Seedream 5.5 (každý za 1 kredit), dále Nano Banana 2.1, Nano Banana 3, FLUX.2 Pro a GPT Image 2 (každý za 2 kredity). Každý model má jiné silné stránky – například Seedream 5.5 cílí na fotorealistické textury a osvětlení, Nano Banana 3 na přesné úpravy a práci s textem, FLUX.2 Pro na věrné zachování produktu či předmětu. Bez registrace je k dispozici jedno bezplatné spuštění denně. Další generování vyžaduje dokoupení kreditů, přičemž balíčky začínají na 6,99 USD a zakoupené kredity nemají expiraci. Rozhraní je v angličtině, nejedná se o český nástroj ani o open-source řešení a informace o API chybí.
+Klíčové vlastnosti
+- Šest AI modelů v jednom studiu ke srovnání
+- Styly Sketch to Photo, Anime, Room Redesign, Oil Painting a další
+- Export ve 1K rozlišení bez vodoznaku
+- Nahrání fotky, skici i produktového snímku (JPG, PNG, WebP)
+Časté dotazy
+Co Image to Image Hub umí?
+Transformuje nahranou fotku, skicu nebo produktový snímek podle zvoleného stylu (např. Sketch to Photo, Anime, Room Redesign) pomocí šesti různých AI modelů a umožňuje porovnat jejich výsledky v jednom rozhraní.
+Kolik to stojí?
+Jedno spuštění denně je zdarma bez registrace, další generování stojí 1–2 kredity podle zvoleného modelu a kreditové balíčky začínají na 6,99 USD, přičemž kredity neexpirují.
+Pro koho je nástroj a jak začít?
+Hodí se pro každého, kdo chce rychle upravit fotku, vizualizovat produkt nebo přeměnit skicu na realistický obrázek – stačí nahrát snímek, vybrat styl a model a spustit generování bez nutnosti registrace.
+Kategorie

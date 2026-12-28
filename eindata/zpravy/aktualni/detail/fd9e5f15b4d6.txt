@@ -1,0 +1,17 @@
+Labnana
+Generátor AI obrázků kombinující modely Nano Banana, GPT-Image-2 a Seedream 5.0 Pro s podporou 4K rozlišení a knihovnou promptů k remixování.
+O nástroji
+Labnana umožňuje vytvářet obrázky pomocí umělé inteligence s výběrem z několika konkurenčních modelů – řady Nano Banana (Pro, 2, 2.1, 3), GPT-Image-2 (včetně variant 2.5 Flare, 2.5 Sunburst a 2.6) a Seedream (5.0 Pro, 5.5). Uživatel zadá textový prompt, může přidat referenční obrázky a zvolit rozlišení výstupu, k dispozici je i varianta 4K a různé poměry stran. Nástroj podporuje také editaci vybrané oblasti hotového obrázku beze změny zbytku snímku. Součástí platformy je knihovna trendujících promptů s reálnými ukázkami generovaných děl, které lze kopírovat nebo přímo remixovat jako základ vlastní tvorby. Registrace je zdarma a generování funguje na kreditním systému – k dispozici jsou denní bonusové kredity zdarma, další se dokupují přes funkci „Topup“ pro neomezené používání; konkrétní ceník kreditů ale není uveden. Platforma nabízí i dávkové generování (batch), přístup přes API a podporu takzvaných „Skills“, je tedy použitelná i pro automatizovanější nebo vývojářské workflow. Rozhraní je v angličtině, dostupná je i čínština, a vzhledem k obsahu promptů v čínském jazyce je zřejmé využití i mimo anglicky mluvící komunitu. Informace o otevřeném zdrojovém kódu nejsou k dispozici, jde o komerční službu provozovanou nad uzavřenými modely třetích stran.
+Klíčové vlastnosti
+- Výběr z modelů Nano Banana, GPT-Image-2 a Seedream
+- Generování ve 4K rozlišení a různých poměrech stran
+- Editace vybrané oblasti bez zásahu do zbytku obrázku
+- Knihovna trendujících promptů k remixování
+Časté dotazy
+Co přesně Labnana umí vygenerovat?
+Nástroj vytváří obrázky z textového promptu pomocí modelů Nano Banana (Pro, 2, 2.1, 3), GPT-Image-2 a Seedream, podporuje přidání referenčních obrázků, výběr rozlišení včetně 4K a editaci vybrané oblasti hotového snímku.
+Kolik stojí používání Labnany?
+Registrace je zdarma a generování funguje na kreditním systému – denně jsou k dispozici bonusové kredity zdarma, další se dokupují přes funkci „Topup“, konkrétní ceník ale uvedený není.
+Pro koho je Labnana vhodná a jak začít?
+Hodí se pro tvůrce obrázků i vývojáře díky podpoře API, batch generování a „Skills“; stačí se zdarma zaregistrovat, vybrat model a zadat prompt, případně remixovat některý z promptů z knihovny.
+Kategorie

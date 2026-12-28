@@ -1,0 +1,17 @@
+Audio Stickers
+Bezplatný nástroj pro tvorbu zvukových samolepek – z fotky, GIFu nebo videa vytvoří 512×512 MP4 sticker se zvukem pro WhatsApp a Telegram.
+O nástroji
+Audio Stickers je webová aplikace, která promění libovolnou fotku, GIF nebo krátké video v audio sticker ve formátu 512×512 MP4 se zvukem, připravený k použití ve WhatsAppu nebo Telegramu. Celé zpracování probíhá přímo v prohlížeči (lokální MP4 enkódování), takže není potřeba nic instalovat ani se registrovat. Ke zvukové stopě lze použít původní zvuk z videa, nahrát vlastní hlas, vybrat z knihovny meme zvukových efektů (např. Vine Boom, Dun Dun Dun, Bruh Drop a desítky dalších) nebo nahrát a oříznout vlastní MP3/WAV soubor na délku 1–10 sekund. Nástroj automaticky ořeže obrázek nebo video na čtvercové plátno 512×512 px. Export probíhá ve formátu H.264/AAC MP4 bez vodoznaku, podle webu je nástroj „free forever“ a nevyžaduje přihlášení. Kromě MP4 je možné exportovat i statický PNG formát.
+Klíčové vlastnosti
+- Export zvukového stickeru 512×512 MP4 bez vodoznaku
+- Zpracování a enkódování přímo v prohlížeči
+- Nahrání vlastního hlasu nebo MP3/WAV s oříznutím 1–10 s
+- Knihovna meme zvuků jako Vine Boom nebo Dun Dun Dun
+Časté dotazy
+Co nástroj Audio Stickers umí?
+Promění fotku, GIF nebo krátké video v audio sticker ve formátu 512×512 MP4 se zvukem, připravený pro WhatsApp nebo Telegram. Ke zvuku lze použít originální stopu z videa, vlastní nahraný hlas, meme efekt z knihovny nebo vlastní MP3/WAV soubor.
+Kolik stojí používání Audio Stickers?
+Nástroj je podle webu „free forever“ a export MP4 i PNG je zcela zdarma bez vodoznaku.
+Jak začít nástroj používat?
+Stačí nahrát fotku, GIF nebo video, vybrat či nahrát zvuk a oříznout ho na 1–10 sekund, poté exportovat MP4. Není potřeba registrace ani instalace, vše běží přímo v prohlížeči.
+Kategorie

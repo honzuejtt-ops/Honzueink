@@ -1,0 +1,17 @@
+FunVideo
+Nahraďte osobu ve videu podle referenční fotky nebo animujte fotografii podle vzorového pohybu – generování je zpoplatněné kredity.
+O nástroji
+FunVideo je webová aplikace pro nahrazení postavy ve videu pomocí jedné referenční fotografie. Uživatel buď nahraje vlastní klip, nebo si vybere z připravených scén (tanec, performance, animace fotografie) a doplní fotku osoby, která se má ve videu objevit. Nástroj nabízí desítky předpřipravených scén, například Garden dance, Street dance, Window scene nebo Duo hand dance, přičemž některé scény pracují s jednou fotkou a jiné (duety) vyžadují fotky dvě. Délka výsledných videí se u jednotlivých scén pohybuje kolem 5 až 6 sekund. Před samotným generováním si uživatel může prohlédnout ukázku originálu a výsledku u konkrétní scény a zkontrolovat potřebný počet kreditů. Hotové výsledky, originální klipy i použité referenční fotografie se ukládají do soukromé knihovny v rámci účtu. Podle dostupných informací nástroj nenabízí bezplatnou verzi ani API a není uveden jako open source.
+Klíčové vlastnosti
+- Desítky předpřipravených scén (tanec, performance, animace fotky)
+- Nahrazení osoby podle jedné referenční fotky
+- Scény pro duety vyžadující dvě fotky
+- Náhled originálu a výsledku před generováním
+Časté dotazy
+Co FunVideo přesně umí?
+Nahradí postavu ve videu podle jedné referenční fotky, nebo oživí statickou fotografii podle vzorového pohybu. Výsledná videa mají typicky kolem 5–6 sekund a vychází buď z vlastního nahraného klipu, nebo z připravených scén jako tanec, performance či reakce.
+Kolik to stojí?
+Generování je zpoplatněné kredity, jejichž počet si uživatel může zkontrolovat ještě před vytvořením videa u konkrétní scény. Bezplatná verze ani zkušební limit nejsou uvedeny.
+Jak začít a pro koho je nástroj určen?
+Stačí otevřít video studio, vybrat scénu (nebo nahrát vlastní klip) a doplnit jednu či dvě referenční fotky osob. Hodí se pro tvorbu zábavných klipů, reakcí a tanečních videí bez nutnosti natáčet vlastní záběry.
+Kategorie

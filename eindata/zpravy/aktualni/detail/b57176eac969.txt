@@ -1,0 +1,17 @@
+Unforbid
+Unforbid poskytuje přístup k necenzurovaným a „abliterovaným“ AI modelům přes API kompatibilní s OpenAI a Anthropic, nebo přímo v chatu v prohlížeči.
+O nástroji
+Unforbid je platforma nabízející necenzurované a tzv. abliterované AI modely (s upravenými váhami pro odstranění odmítání odpovědí), dostupné přes jednotné API kompatibilní s formáty OpenAI i Anthropic. K dispozici jsou tři typy modelů – abliterované (upravené váhy bez bezpečnostních omezení), necenzurované (dotrénované tak, aby méně odmítaly) a standardní (originální modely se standardním chováním). Mezi nabízené modely patří například Qwen 4 35B Abliterated, DeepSeek V4.1 Flash 1017 Abliterated nebo GLM 5.3 Flash Uncensored, s kontextovým oknem až 1 000 000 tokenů. Platba funguje formou předplaceného kreditu v USD, účtovaného podle skutečné spotřeby tokenů – například Qwen 4 35B Abliterated stojí 0,07 USD za milion vstupních a 0,25 USD za milion výstupních tokenů. Kredit lze dobíjet kryptoměnami (USDT, ETH, XRP a dalšími) přes hostovanou platební bránu, přičemž $10 dobití odpovídá $10 nákupní síly. Nástroj podporuje tři nativní protokoly (Chat Completions, Responses a Messages) streamované přes SSE, integraci s nástroji jako Claude Code, Codex CLI nebo SillyTavern, a umožňuje nastavit denní a měsíční limity útraty na jednotlivých API klíčích. Z hlediska soukromí Unforbid neukládá obsah promptů ani odpovědí a netrénuje na nich modely, registrace nevyžaduje ověření totožnosti (jen e-mail nebo přihlašovací klíč). Historie chatu zůstává uložena pouze v prohlížeči uživatele, pokud si ji sám zapne. Uchovávají se pouze záznamy o e-mailovém účtu, detailech požadavků (tokeny a časování po dobu 90 dní), platbách a bezpečnostních přihlašovacích logách.
+Klíčové vlastnosti
+- Abliterované, necenzurované i standardní modely
+- API kompatibilní s OpenAI i Anthropic formátem
+- Kontextové okno až 1 000 000 tokenů
+- Platba kreditem podle skutečné spotřeby tokenů
+Časté dotazy
+Co Unforbid vlastně nabízí?
+Přístup k necenzurovaným a abliterovaným AI modelům (např. Qwen 4 35B Abliterated, GLM 5.3 Flash Uncensored) přes API kompatibilní s OpenAI a Anthropic, nebo přímo v chatu v prohlížeči.
+Kolik to stojí?
+Platí se předplaceným kreditem v USD podle skutečné spotřeby tokenů, například Qwen 4 35B Abliterated stojí 0,07 USD za milion vstupních a 0,25 USD za milion výstupních tokenů. Kredit lze dobít kryptoměnami jako USDT, ETH nebo XRP.
+Jak začít a je potřeba ověřovat totožnost?
+Stačí se zaregistrovat e-mailem nebo přihlašovacím klíčem bez ID dokladů, získat API klíč a napojit ho přes OpenAI nebo Anthropic SDK, případně vyzkoušet chat přímo v prohlížeči.
+Kategorie

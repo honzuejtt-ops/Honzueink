@@ -1,0 +1,17 @@
+GMapsScraper
+Nástroj pro export firemních dat z Google Maps do CSV, Excelu nebo JSON – stačí zadat obor a lokalitu.
+O nástroji
+GMapsScraper slouží k hromadnému sběru veřejných firemních záznamů z Google Maps. Po zadání klíčových slov a lokality (např. „dentists in Austin, TX“) nástroj vyexportuje název firmy, kategorii, adresu, telefon, web, hodnocení i souřadnice do CSV, Excelu nebo JSON – export obsahuje až 34 datových polí na řádek. Vyhledávání probíhá na serverech nástroje, takže není potřeba prohlížečové rozšíření ani vlastní proxy a IP adresa uživatele se při scrapování nepoužívá. Nástroj umožňuje prohledat celé město, okres nebo poštovní směrovací číslo po částech a získat až 5 000 firem z jednoho zadání, přičemž duplicity se odstraňují podle Place ID. Výsledky lze před exportem filtrovat podle webu, telefonu, minimálního hodnocení nebo kategorie, a placené tarify navíc dohledávají kontaktní e-maily z firemních webů. K dispozici je také API pro napojení ve větším měřítku a MCP server pro propojení s nástroji jako Claude, Cursor nebo VS Code. Podle dostupných informací je možné nástroj vyzkoušet zdarma bez nutnosti zadávat platební kartu, s limitem 1 000 výsledků měsíčně a maximálně 120 výsledky na jedno vyhledávání. Placené plány začínají na 35 dolarech a nabízejí vyšší limity vyhledávání i export e-mailů z webů.
+Klíčové vlastnosti
+- Export až 34 datových polí na řádek
+- Hromadný sběr celého města nebo PSČ až 5000 firem
+- Odstranění duplicit podle Place ID
+- Filtrování podle webu, telefonu, hodnocení či kategorie
+Časté dotazy
+Co GMapsScraper přesně umí?
+Po zadání oboru a lokality (např. „dentists in Austin, TX“) vyexportuje firemní údaje z Google Maps – název, kategorii, adresu, telefon, web, hodnocení i souřadnice – do CSV, Excelu nebo JSON.
+Kolik GMapsScraper stojí?
+Zdarma lze získat 1 000 výsledků měsíčně (max. 120 na jedno vyhledávání) bez nutnosti zadávat kartu, placené plány s vyššími limity a exportem e-mailů začínají na 35 dolarech měsíčně.
+Pro koho je nástroj určený a jak začít?
+Hodí se pro sales týmy tvořící seznamy leadů, agentury zkoumající konkurenci klientů i vývojáře potřebující lokační data – stačí zadat klíčová slova a lokalitu a spustit vyhledávání bez instalace rozšíření.
+Kategorie

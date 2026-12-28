@@ -1,0 +1,17 @@
+PrintReadySTL
+Prohlížečový generátor STL a 2barevných 3MF souborů pro 3D tisk – Gridfinity boxy, lithofany, Wi-Fi QR cedulky a základny pro figurky.
+O nástroji
+PrintReadySTL je webová aplikace běžící přímo v prohlížeči, která bez registrace generuje vodotěsné STL soubory a 2barevné 3MF modely pro slicery Bambu Studio, OrcaSlicer a PrusaSlicer. Obsahuje několik specializovaných nástrojů: generátor Gridfinity boxů a podložek s 42mm rastrem, 7mm výškovými kroky a otvory pro 6×2mm magnety, dále převod fotografie na podsvícený lithofan (plochý nebo zakřivený samostatně stojící panel) s volbou kvality detailu, generátor Wi-Fi QR cedulek s 1,2mm podkladem a 0,8mm vyvýšenými buňkami pro export jako 2barevné 3MF pro Bambu AMS, a nástroj na přidání základny k figurkám (podporuje vstupy STL, GLB, 3MF, OBJ, včetně modelů z Meshy, Tripo či MakerWorld), který model natočí osou Z nahoru a přivaří kruhovou nebo pedestalovou základnu. Základní generování a export STL souborů je zdarma a probíhá lokálně v prohlížeči bez nutnosti nahrávání souborů na server. Nástroj nabízí placenou komerční licenci za 9,99 USD a tzv. Batch Kit za 29 USD pro rozšířené možnosti využití. Rozhraní je v angličtině, o existenci API ani o otevřeném zdrojovém kódu se důkaz nezmiňuje.
+Klíčové vlastnosti
+- Generátor Gridfinity boxů s 42mm rastrem a magnetovými otvory
+- Převod fotografie na podsvícený lithofan, plochý i zakřivený
+- Export 2barevných 3MF souborů pro Bambu AMS
+- Generátor Wi-Fi QR cedulek s vyvýšenými buňkami
+Časté dotazy
+Co všechno PrintReadySTL umí vygenerovat?
+Nástroj vytváří Gridfinity boxy a podložky, podsvícené lithofany z fotek, Wi-Fi QR cedulky a základny pro nestabilní figurky – vše jako vodotěsné STL nebo 2barevné 3MF pro Bambu Studio, OrcaSlicer a PrusaSlicer.
+Kolik PrintReadySTL stojí?
+Základní generování a export STL je zdarma a běží přímo v prohlížeči bez registrace. Komerční licence vyjde na 9,99 USD a rozšířený Batch Kit na 29 USD.
+Jak začít a pro koho je nástroj určený?
+Stačí otevřít web, zadat rozměry nebo nahrát fotku a soubor hned stáhnout – hodí se pro majitele 3D tiskáren řešící úložné boxy, dekorace, QR cedulky nebo opravu modelů z Meshy či Tripo.
+Kategorie

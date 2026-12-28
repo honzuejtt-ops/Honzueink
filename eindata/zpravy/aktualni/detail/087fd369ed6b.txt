@@ -1,0 +1,17 @@
+Filmexo
+Cloudový generátor videí z textu, obrázků nebo referencí pomocí modelu MAGI-2, s nativním synchronizovaným zvukem v rozlišení 1080p.
+O nástroji
+Filmexo je cloudová platforma pro generování videí postavená na modelu MAGI-2 od Sand.ai – 480miliardovém Multi-Head Latent MoE modelu natrénovaném na 4 bilionech tokenů. Nástroj vytváří klipy o délce 4–30 sekund v rozlišení 1080p při 25 fps, a to ve třech režimech: text na video (prompt až 15 000 znaků), obrázek na video s nastavením prvního a posledního snímku, nebo tzv. omni-reference, kde lze kombinovat až 10 referenčních obrázků, 5 videí a 5 audio klipů najednou. Videa lze exportovat v šesti poměrech stran (16:9, 9:16, 1:1, 4:3, 3:4, 21:9). Součástí generování je nativní synchronizovaný zvuk zahrnující lip-sync dialogy, foley efekty i hudbu, který lze zapnout nebo vypnout bez dalšího poplatku. Výstupy jsou bez vodoznaku a určené i pro komerční použití, celý proces probíhá v prohlížeči bez nutnosti lokálního GPU nebo instalace. Podle FAQ nástroj neumožňuje bezplatné generování ani zkušební kredity zdarma – přístup vyžaduje zakoupení kreditového balíčku, cena začíná na 29,90 USD za 1 500 kreditů bez předplatného. Při selhání vykreslení je uveden automatický plný refund kreditů.
+Klíčové vlastnosti
+- Klipy 4–30 s v 1080p při 25 fps
+- Nativní synchronizovaný zvuk – dialogy, foley, hudba
+- Omni-reference: až 10 obrázků, 5 videí, 5 audio klipů
+- Nastavení prvního a posledního snímku videa
+Časté dotazy
+Co Filmexo umí vygenerovat?
+Generuje 4–30sekundová videa v 1080p při 25 fps z textového promptu, obrázku nebo kombinace až 20 referencí (obrázky, videa, audio), včetně nativního synchronizovaného zvuku s lip-syncem, foley efekty a hudbou.
+Kolik Filmexo stojí a je k dispozici zdarma varianta?
+Nástroj nenabízí bezplatné generování ani zkušební kredity – přístup vyžaduje zakoupení kreditového balíčku, cena začíná na 29,90 USD za 1 500 kreditů bez nutnosti předplatného.
+Pro koho je Filmexo určené a jak se začíná?
+Je určené tvůrcům filmových scén, reklam i dlouhých jednozáběrových videí – stačí v prohlížeči zadat textový prompt, nahrát obrázek nebo reference a po zakoupení kreditů spustit generování bez nutnosti lokálního GPU.
+Kategorie

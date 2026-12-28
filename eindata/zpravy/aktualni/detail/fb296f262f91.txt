@@ -1,0 +1,17 @@
+Tiny STT
+Mobilní aplikace pro offline převod řeči na text přímo v telefonu, bez nutnosti účtu či nahrávání zvuku na server.
+O nástroji
+Tiny STT je mobilní aplikace, která nahraný hlas nebo importovaný zvukový soubor převede na text přímo v zařízení – pro přepis není potřeba připojení k internetu ani registrace účtu. Rozpoznávání řeči běží lokálně díky open-source modelu Whisper od OpenAI, takže nahrávky ani přepisy neopouští telefon a aplikace funguje i v režimu letadlo. Jazyk se detekuje automaticky, aplikace podporuje více než 90 jazyků (u některých jsou výsledky označeny jako beta nebo experimentální). Hotový přepis lze zkopírovat, sdílet nebo exportovat jako prostý text, časovaný text či titulky ve formátu SRT nebo VTT. Aplikace nabízí několik modelů přepisu (Rychlý, Vyvážený, Přesný, Nejlepší), přičemž sama navrhne vhodnou variantu podle dostupné paměti telefonu a před stažením zobrazí velikost modelu. Tiny STT je zdarma s reklamami, případný jednorázový nákup v aplikaci reklamy trvale odstraní. Žádné předplatné se nevyžaduje.
+Klíčové vlastnosti
+- Offline přepis řeči přímo v telefonu
+- Žádný účet ani registrace
+- Automatická detekce jazyka u 90+ jazyků
+- Export do TXT, SRT nebo VTT titulků
+Časté dotazy
+Funguje Tiny STT bez internetu?
+Ano, řečový model se stáhne jednou a poté přepis funguje i v režimu letadlo, protože běží přímo v telefonu.
+Kolik Tiny STT stojí?
+Aplikace je zdarma s reklamami, žádné předplatné se nevyžaduje. Jednorázový nákup v aplikaci reklamy trvale odstraní.
+Pro koho je aplikace vhodná a jak začít?
+Je vhodná pro každého, kdo chce soukromý přepis řeči bez nahrávání na server – stačí stáhnout aplikaci z App Store nebo Google Play a začít mluvit bez registrace.
+Kategorie

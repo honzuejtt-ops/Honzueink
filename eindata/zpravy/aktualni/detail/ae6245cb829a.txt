@@ -1,0 +1,17 @@
+CamFaceSwap
+Nástroj pro živou výměnu obličeje z webkamery přímo v prohlížeči bez nutnosti GPU, určený pro streamery, VTubery a tvůrce obsahu.
+O nástroji
+CamFaceSwap umožňuje v reálném čase měnit obličej ve video streamu z webkamery, a to přímo v prohlížeči bez instalace software nebo vlastní GPU – veškeré zpracování probíhá na cloudových GPU přes šifrované WebRTC s latencí pod 500 ms. K dispozici jsou čtyři režimy (Live Face Swap, Character Swap, Live Try-On, Live Restyle) ve formátech 720p a 1080p HD a poměrech stran 16:9, 9:16, 1:1, 4:3 a 3:4. Nahrávání videa podporuje synchronizaci zvuku z mikrofonu s obrazem a obsahuje i jednoduché OBS Clean Window pro použití v Zoomu, Google Meet, Teams nebo Discordu. Po přihlášení přes Google je k dispozici 15sekundová bezplatná zkouška, poté se platí formou kreditů bez expirace – 1 kredit odpovídá 1 minutě v 720p nebo 30 sekundám v 1080p. Nejlevnější balíček Starter Pack stojí 9,90 USD za 25 kreditů, Creator Pack 19,90 USD za 60 kreditů a Studio Pack 49 USD za 200 kreditů. Výrobce uvádí, že živý obraz z kamery se na serverech neukládá a zpracovává se pouze v paměti.
+Klíčové vlastnosti
+- Živá výměna obličeje z webkamery bez GPU
+- Zpracování na cloudových GPU přes WebRTC pod 500 ms
+- Čtyři režimy: Face Swap, Character Swap, Try-On, Restyle
+- 720p a 1080p HD v poměrech 16:9, 9:16, 1:1, 4:3, 3:4
+Časté dotazy
+Co CamFaceSwap umí?
+V reálném čase mění obličej ve video streamu z webkamery přímo v prohlížeči bez instalace software a vlastní GPU, s latencí pod 500 ms. Nabízí čtyři režimy (Face Swap, Character Swap, Try-On, Restyle) a nahrávání videa se synchronizovaným zvukem.
+Kolik CamFaceSwap stojí?
+Po 15sekundové bezplatné zkoušce po přihlášení přes Google se platí kredity bez expirace – 1 kredit odpovídá 1 minutě v 720p nebo 30 sekundám v 1080p. Starter Pack vyjde na 9,90 USD za 25 kreditů, Creator Pack na 19,90 USD za 60 kreditů a Studio Pack na 49 USD za 200 kreditů.
+Pro koho je nástroj určený a jak začít?
+Je určený streamerům, VTuberům a tvůrcům obsahu, kteří chtějí měnit obličej na kameře bez výkonného GPU. Stačí se přihlásit přes Google, vybrat referenční obličej, otevřít webkameru a spustit živý přenos nebo nahrávku přímo v prohlížeči.
+Kategorie

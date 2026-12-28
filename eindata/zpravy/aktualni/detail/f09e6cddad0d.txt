@@ -1,0 +1,17 @@
+Headbop
+Bezplatný tvůrce headbop videí: z 1–16 fotek vytvoří v prohlížeči 1080p video tančících hlav do rytmu, bez registrace.
+O nástroji
+Headbop je generátor krátkých „headbop“ videí – edity oblíbené na TikToku, kde vystřižené hlavy pokyvují do rytmu hudby. Stačí nahrát 1 až 16 fotek lidí, zvířat nebo postaviček (i transparentní PNG), nástroj hlavy automaticky vystřihne přímo v prohlížeči a sestaví 24úderovou choreografii v poměru 9:16 – tedy formát vhodný pro TikTok, Reels nebo Shorts. Fotky se nikdy nenahrávají na server, zpracování probíhá lokálně na zařízení uživatele, a fotky poslané z telefonu přes QR kód jsou šifrované. K dispozici jsou tři rozvržení (klasická řada, od malé po velkou, sólo), nastavitelné tempo 90–150 BPM (výchozích 120 BPM) a vlastní hudba ve formátu MP3 nebo WAV do 20 MB, u které nástroj sám najde tempo a první úder. Výsledné video má rozlišení 1080×1920 při 30 fps bez vodoznaku, který je volitelný jako malá značka headbop.me v rohu. Základní tvorba videí je zcela zdarma bez nutnosti registrace či e-mailu; volitelná AI varianta headbopu (reálný pohyb nebo postava s pokyvující hlavou) je placená od 1,99 USD.
+Klíčové vlastnosti
+- Vystřižení hlav z fotek přímo v prohlížeči
+- Export 1080×1920 při 30 fps bez vodoznaku
+- 1 až 16 fotek, tři rozvržení (řada, sólo, malé po velké)
+- Tempo nastavitelné 90–150 BPM s automatickou detekcí rytmu vlastní hudby
+Časté dotazy
+Co přesně Headbop umí vytvořit?
+Z 1 až 16 nahraných fotek vystřihne hlavy a sestaví 24úderovou choreografii tančících hlav ve formátu 9:16 vhodném pro TikTok, Reels nebo Shorts, včetně možnosti vlastní hudby s automatickou detekcí tempa.
+Kolik Headbop stojí?
+Základní tvorba videí v 1080p bez vodoznaku je zcela zdarma bez registrace; volitelná AI varianta headbopu (reálný pohyb nebo animovaná postava) je placená od 1,99 USD.
+Jak začít a pro koho je nástroj určený?
+Stačí v prohlížeči nahrát fotky lidí, zvířat nebo postaviček (i přes QR kód z telefonu), vybrat rozvržení a tempo a kliknout na vytvoření videa – není potřeba registrace ani e-mail, takže je vhodný pro kohokoliv, kdo chce rychle vytvořit trendy TikTok edit.
+Kategorie

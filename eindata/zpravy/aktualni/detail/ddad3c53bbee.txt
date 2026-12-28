@@ -1,0 +1,17 @@
+DogeSMS
+Dočasná a virtuální telefonní čísla pro příjem SMS ověřovacích kódů online ve 180+ zemích, platba jen za doručené kódy.
+O nástroji
+DogeSMS poskytuje dočasná a virtuální telefonní čísla pro příjem SMS ověřovacích kódů (OTP) bez nutnosti zveřejnit vlastní číslo. Služba nabízí jednorázová i delší pronajatá čísla ve více než 180 zemích, přičemž platba probíhá pouze za kódy, které skutečně dorazí – pokud kód nepřijde, lze požádat o vrácení peněz nebo proběhne automatický refund. Čísla lze využít pro ověření u populárních služeb jako WhatsApp, Telegram, TikTok, Instagram, Google, Discord, Facebook, X, Snapchat, Tinder, Uber, Spotify, PayPal, Viber, Netflix nebo Airbnb. Kódy se zobrazují v uživatelském dashboardu během několika sekund. Pro vývojáře a týmy je k dispozici SMS verification API s dokumentací, které umožňuje integraci ověřování do vlastních aplikací. Platby jsou možné kartou, přes Alipay nebo kryptoměnou USDT (TRC20). Bezplatná verze není v důkazu uvedena, ceny začínají např. na 0,38 $ za číslo dle služby a země.
+Klíčové vlastnosti
+- Dočasná i delší pronajatá čísla ve 180+ zemích
+- Platba jen za skutečně doručené SMS kódy
+- Podpora WhatsApp, Telegram, Google, Instagram a dalších
+- Kódy zobrazené v dashboardu během několika sekund
+Časté dotazy
+K čemu DogeSMS slouží?
+Poskytuje dočasná a virtuální telefonní čísla pro příjem SMS ověřovacích kódů u služeb jako WhatsApp, Telegram, Google či Instagram, aniž byste museli zveřejnit vlastní číslo.
+Kolik to stojí a platí se i za nedoručené kódy?
+Platí se pouze za kódy, které skutečně dorazí – ceny začínají už od 0,38 $ za číslo podle služby a země, a pokud kód nepřijde, následuje automatický refund nebo lze o vrácení peněz požádat.
+Jak začít a jde to napojit na vlastní aplikaci?
+Stačí vybrat službu a zemi, zaplatit kartou, přes Alipay nebo v USDT a číslo s kódem se zobrazí v dashboardu během pár sekund; pro vývojáře je k dispozici i SMS verification API s dokumentací.
+Kategorie

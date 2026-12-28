@@ -1,0 +1,17 @@
+Interoperia Project Handoff Personal
+Lokální nástroj pro předání souborů, rozhodnutí a omezení při práci s AI asistentem a kontrolu vrácených kopií podle verze zadání.
+O nástroji
+Interoperia Project Handoff Personal slouží k předání aktuálních souborů, rozhodnutí a omezení (restrictions) mezi uživatelem a jeho vlastním AI asistentem. Program sestaví ZIP balíček s briefem, manifestem a soubory aktuální verze (handoff.zip, brief.md, manifest.json), který uživatel vloží do chatu se svým AI nástrojem. Po obdržení odpovědi lze porovnat vrácené kopie podkladů s výchozí zadanou verzí a zjistit, které soubory chybí, přebývají nebo se liší. Nástroj pracuje offline bez AI, lokálně na jednom počítači, vyžaduje Node.js 20+ a prohlížeč Chrome nebo Edge, volitelně Git (čte pouze commity, kód se zobrazuje jen podle názvu). Podporuje textové, Markdown a DOCX soubory do 20 MB na verzi, u Gitu limit 100 dokumentů a 18 MB na verzi, až 500 cest a 20 commit subjects. Rozhraní je v angličtině a ruštině, návody v ruštině a italštině, instalační návod v angličtině. Osobní licence je určena pro 1 uživatele a 10 aktivních projektů, cena činí 72,60 € včetně 21% lotyšské DPH (60 € bez DPH) a zahrnuje 12 měsíců aktualizací a stahování; zakoupená verze funguje i po uplynutí této doby. Aktuální verze 1.1.3 (prosinec 2026) přidává oddělené zobrazení přeskočených dokumentů z Gitu s verzí a důvodem a rozpoznávání shodných unicode názvů souborů mezi Mac a Windows.
+Klíčové vlastnosti
+- Sestaví ZIP s briefem, manifestem a soubory aktuální verze
+- Porovná vrácené kopie s výchozí zadanou verzí
+- Zobrazí chybějící, přebývající a odlišné soubory
+- Funguje offline bez AI, lokálně na jednom počítači
+Časté dotazy
+Co nástroj umí?
+Sestaví ZIP balíček (handoff.zip, brief.md, manifest.json) s briefem, rozhodnutími a aktuálními soubory pro předání AI asistentovi a následně porovná vrácené kopie podkladů s výchozí verzí, aby bylo jasné, které soubory chybí, přebývají nebo se liší.
+Kolik to stojí?
+Osobní licence stojí 72,60 € včetně 21% lotyšské DPH (60 € bez DPH) a zahrnuje 12 měsíců aktualizací a stahování; zakoupená verze funguje i po uplynutí této doby.
+Pro koho je nástroj a jak začít?
+Je určen pro 1 uživatele a 10 aktivních projektů, pracuje lokálně na jednom počítači s Node.js 20+ a prohlížečem Chrome nebo Edge; spouští se z terminálu s podepsaným licensing-state.json, Git je volitelný.
+Kategorie

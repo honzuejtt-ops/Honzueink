@@ -1,0 +1,37 @@
+Český online prostor zasáhla vlna kybernetických útoků. S jejich následky se v posledních dnech musela vyrovnávat řada finančních institucí, včetně J&T Banky, skupiny Roklen, Penta Bank či Patria Finance ze skupiny ČSOB. Útoky se navíc nevyhnuly ani službám mimo bankovnictví. Incident ohlásila i vstupenková platforma GoOut, kde mohl útočník získat přístup ke jménům, příjmením, e-mailům a zašifrovaným heslům zákazníků.
+Rostoucí počet kyberútoků přitom podle spoluzakladatele bezpečnostní platformy Exaforce Jakuba Pavlíka není překvapením. „Žádosti o pomoc s běžícím útokem nám chodí každý den. Vidíme stále se opakující vzorec. Útočníci už plně využívají AI a řada firem se brání postaru,“ uvedl Pavlík pro ČTK.
+Kyberútoky se ale nedotýkají jen samotných firem a služeb, ale i jejich uživatelů: ohrožena mohou být jejich data i přihlašovací údaje. Co by měl člověk dělat v případě, že dostane z e-shopu, banky nebo jiné služby zprávu o kyberútoku nebo úniku dat?
+Unikla vaše data? Jak postupovat
+Šest základních kroků
+1. Neklikejte na odkazy
+Pravost varování ověřte přímo u provozovatele služby.
+2. Zjistěte, co uniklo
+Při podezření na únik platebních údajů ihned kontaktujte banku.
+3. Změňte hesla
+I u dalších služeb, kde používáte stejné či podobné heslo. Přednostně zabezpečte e-mail.
+4. Zabezpečte účty
+Zapněte dvoufázové ověření a ukončete ostatní aktivní přihlášení.
+5. Prověřte podezřelou aktivitu
+Zkontrolujte platby, historii přihlášení a změny nastavení účtů.
+6. Pozor na další podvody
+Útočníci mohou vaše údaje využít i za několik měsíců.
+Ověřte, že je zpráva pravá
+Nejzásadnějším pravidlem je nepanikařit a nejednat unáhleně. Pokud dostanete e-mail nebo SMS zprávu o kyberútoku nebo úniku dat z některé služby, neklikejte na žádná tlačítka ani odkazy ve zprávě. I když může být skutečná, na známých a medializovaných incidentech parazitují podvodníci, kteří rozesílají falešná varování a doufají, že tímto způsobem z uživatelů vylákají osobní údaje. Odkazy mohou vést na stránky, které vypadají opravdově, ale ve skutečnosti kradou zadaná data.
+Pravost zprávy si proto nezávisle ověřte. Vhodnými zdroji jsou oficiální web, aplikace nebo sociální sítě dané společnosti, ale i zpravodajské portály popisující incident. Důležité je si zapamatovat, že banky a další instituce po uživatelích nikdy samy od sebe nepožadují žádná hesla či autorizační kódy. Podezřelé jsou také zprávy, které vytvářejí časový nátlak, obsahují přílohy nebo hrozí smazáním účtu.
+Zjistěte, jaká data mohla uniknout
+Ne každý incident představuje stejné riziko. Důkladně si přečtěte oficiální prohlášení společnosti o tom, které typy údajů byly zasaženy. Například únik pouze e-mailů nebo přihlašovacího jména k nabourání účtu nestačí, přináší ale vyšší riziko cílených podvodných zpráv. Únik osobních a kontaktních údajů pak znamená především nebezpečí velmi přesvědčivých podvodů, například telefonátů využívajících informace, které o uživateli útočník získal.
+Závažná je pak situace ve chvíli, pokud unikla hesla, a to i v zašifrované podobě, protože útočníci mohou především slabší nebo běžná hesla automatizovaně uhodnout a prolomit.
+Nejzávažnějším scénářem je únik údajů o platebních kartách či přístupu do bankovnictví, který vyžaduje kontakt s bankou.
+Změňte hesla
+Heslo měňte vždy přes oficiální web služby, ne přes odkazy z e-mailů nebo SMS. Útočníci sázejí na to, že lidé používají stejnou kombinaci e-mailu a hesla u většího množství služeb, a je proto potřeba změnit heslo všude, kde jste ho (nebo jeho drobnou obměnu) použili.
+U každé služby byste měli mít unikátní a dostatečně dlouhé heslo. Pokud si větší množství různých hesel nechcete pamatovat, je možné používat ověřeného správce hesel, který si je uloží za vás.
+Zapněte dvoufázové ověření, odhlaste se ze všech zařízení
+Kromě změny hesla je třeba všude, kde to služba umožňuje, zapnout dvoufázové ověření. Typicky se používají ověřovací SMS zprávy nebo ověřovací aplikace v telefonu. Zabezpečení dvoufázovým ověřením je výrazně bezpečnější než samotné heslo a zabrání útočníkům v přístupu k účtu i ve chvíli, kdy unikne jeho heslo.
+V nastavení jednotlivých služeb je také potřeba využít možnosti odhlášení ze všech ostatních zařízení (někdy označovaná jako „správa aktivních relací“). Sice se budete muset na svých ostatních zařízeních znovu přihlašovat, zároveň tímto krokem ale odhlásíte i kohokoliv, kdo se do účtu případně dostal před změnou hesla.
+Zkontrolujte aktivitu na účtech
+Ujistěte se, že na vašich online účtech nedošlo k žádné aktivitě, kterou jste neprováděli vy sami. Může jít například o zprávy, které jste sami neposílali, nebo o změny bezpečnostního nastavení. Pokud se únik dat týká bankovnictví, je potřeba zkontrolovat historii posledních plateb i autorizované transakce, které ještě nebyly zaúčtovány, a případně je nahlásit bance, pokud některé platby nepoznáváte. Je vhodné také preventivně snížit limity pro online platby na nulu a dočasně zmrazit v aplikaci platební kartu.
+Banku vždy kontaktujte sami přes oficiální aplikaci nebo telefonní číslo na oficiálním webu. Skuteční zaměstnanci banky nikdy nechtějí, abyste své peníze někam převáděli, instalovali do svého počítače programy nebo diktovali ověřovací kódy.
+Počítejte s druhou vlnou útoků
+Uniklé údaje mohou útočníci použít proti vám s odstupem týdnů i měsíců. Podvodné zprávy i telefonáty dnes i díky zapojení umělé inteligence dokážou znít velmi věrohodně – v kombinaci s využitím některých uniklých osobních údajů se tak obětí může stát i zkušený uživatel.
+Obezřetnost je třeba především u nečekaných zpráv o zásilkách, přeplatcích, výhrách nebo naléhavých telefonátech od údajné podpory různých služeb.
+Můžete si také zkontrolovat, jestli byla vaše e-mailová adresa součástí některého úniku dat v minulosti.

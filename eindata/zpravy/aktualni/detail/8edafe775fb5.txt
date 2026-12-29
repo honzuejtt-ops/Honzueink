@@ -1,0 +1,19 @@
+Když lidé navštíví oficiální stránky spořitelny, zobrazí se jim stručná hláška o současném omezení: „Platby z účtu prostřednictvím online platebních bran jsou momentálně nedostupné. Online platby kartou nadále fungují bez omezení.“
+Problémy zasáhly banku již v pondělí večer, jak Novinky informovaly dříve.
+Platby spořitelna omezila záměrně. „Stávající nedostupnost plateb z účtu na účet v rámci platebních bran je důsledkem preventivního bezpečnostního opatření na straně naší mateřské společnosti Erste Group, která dočasně omezila dostupnost několika služeb, včetně API rozhraní pro poskytovatele služeb třetích stran,“ uvedl pro Novinky Hrubý.
+Takzvané API slouží k propojení banky s externími službami. Jeho omezení tak mohou klienti pocítit například při nákupu v e-shopu, pokud zvolí platbu přímo z bankovního účtu prostřednictvím platební brány.
+Peníze ani data podle banky ohroženy nejsou
+Spořitelna zdůrazňuje, že omezení nepostihuje všechny způsoby placení. „Online platby kartou i platby v rámci digitálního bankovnictví George fungují bez omezení. Data ani peníze klientů nejsou stávající technickou odstávkou žádným způsobem ohroženy,“ ujistil Hrubý.
+Vyvracel tak některé spekulace, které se v úterý šířily na sociálních sítích, že lidem nefungují ani platby z účtu na účet. Také Novinky vyzkoušely během dne hned několik plateb prostřednictvím aplikace George a všechny fungovaly bez problémů.
+Konkrétní datum ani čas nápravy však ani v úterý není znám. „Zprovoznění služeb je závislé na ukončení preventivních bezpečnostních opatření na straně Erste Group,“ doplnil mluvčí.
+Zatím tak není jasné, kdy se provoz dotčených služeb vrátí do normálu a zda půjde o hodiny, dny či dokonce týdny.
+Co podle České spořitelny funguje a co ne
+- Dočasně nedostupné: Platby přímo z bankovního účtu prostřednictvím dotčených online platebních bran.
+- Bez omezení: Online platby kartou a platby zadané v digitálním bankovnictví George.
+- Peníze a data: Podle banky nejsou odstávkou ohroženy.
+- Obnovení služeb: Termín banka nezveřejnila. Závisí na ukončení preventivních bezpečnostních opatření mateřské skupiny Erste Group.
+Tink hlásí potíže také u dalších bank
+Platforma Tink, která zajišťuje propojení bankovních účtů s externími službami, v úterý nadále eviduje problémy u České spořitelny i UniCredit Bank. U spořitelny se týkají načítání údajů o účtech a zadávání plateb, u UniCredit ručního načítání transakcí přes propojení Tinku.
+Nově Tink v úterý ve 12:30 zveřejnil také hlášení o částečném výpadku propojení s Fio bankou. Podle jeho popisu mají potíže dopadat na většinu nově vytvářených propojení s účty, konkrétně při udělování či ověřování souhlasu s přístupem k údajům. Začátek těchto problémů platforma datuje do pondělí v 11:33.
+Dřívější incident u Air Bank označil Tink za vyřešený již v pondělí ve 13:14. Propojení s ČSOB, Komerční bankou, mBank, Monetou a Raiffeisenbank vedl v úterý jako provozní.
+Je nutné zdůraznit, že hlášení Tinku se týkají propojení účtů s externími službami. Nepotvrzují výpadek samotného bankovnictví ani plateb kartou. Zda potíže dalších bank souvisejí s opatřeními Erste Group, není v tuto chvíli jasné.

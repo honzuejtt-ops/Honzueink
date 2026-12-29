@@ -1,0 +1,18 @@
+Útok se odehrál 24. a 25. prosince. Pachatel využil zranitelnost související s přihlašovacím údajem zaměstnance a dostal se do cloudového prostředí pro testování modelů. Získal tam kopie kódu z verzí Gemini 4 Hydrogen a Gemini 4 Carbon.
+„Naše bezpečnostní týmy zablokovaly útočníkův přístup do testovacího prostředí,“ uvedl Google na svém blogu. Firma spolupracuje s orgány činnými v trestním řízení na vyšetřování a zjištění totožnosti pachatele.
+Data uživatelů podle Googlu zasažena nebyla
+Podle společnosti nejsou známky pozměnění modelů, zapojení člověka zevnitř ani neoprávněného přístupu k zákaznickým, uživatelským nebo trénovacím datům.
+Co útočník získal a co zatím nevíme
+- Co odcizil: Kopie kódu z verzí dvou modelů umělé inteligence – Gemini 4 Hydrogen a Gemini 4 Carbon.
+- Kam pronikl: Do samostatného cloudového testovacího prostředí Googlu. Útok proběhl 24. a 25. prosince 2026.
+- Co Google nezjistil: Známky neoprávněného přístupu k zákaznickým, uživatelským či trénovacím datům ani pozměnění modelů.
+- Co zůstává nejasné: Přesný rozsah krádeže a zda pachatel získal také váhy modelů, tedy parametry získané během trénování. Není potvrzeno, že může provozovat vlastní funkční kopii Gemini.
+- Fungují služby dál? Podle Googlu ano, bez omezení souvisejících s incidentem.
+Google nezaznamenal ani přístup k dalším, dosud nevydaným modelům. Služby podle agentury Reuters fungují normálně.
+Rozsah krádeže společnost neupřesnila. Nepotvrdila ani odcizení vah modelů. To jsou číselné parametry, které si umělá inteligence osvojí během trénování. Určují, jak zpracovává zadání a vytváří odpovědi. Z oznámení proto nelze dovozovat, že pachatel získal vše potřebné ke spuštění vlastní plnohodnotné kopie Gemini.
+Hydrogen Google představil 12. listopadu jako rychlý model pro každodenní práci, programování a úkoly vykonávané AI agenty. Dostupný je mimo jiné v aplikaci Gemini, vyhledávání a vývojářských službách. Carbon firma zaměřuje na složitější uvažování a řešení dlouhých úkolů.
+Oba patří mezi modely, které již zákazníci mohou používat. Veřejná dostupnost služby ale neznamená, že Google zveřejňuje její kód.
+Terčem jsou i další firmy
+Google v souvislosti s incidentem upozornil, že zaznamenal více pokusů o získání kódu či napodobení modelů umělé inteligence. Podobné snahy podle něj míří také na další společnosti vyvíjející AI. Konkrétní případy ani jejich pachatele však v oznámení nepopsal.
+Vedle přímých krádeží firma zmínila také takzvanou destilaci. Při ní lze odpovědi pokročilého modelu využívat k trénování jiného systému, který se učí jeho schopnosti napodobovat. Takový postup tedy nemusí vyžadovat průnik do interních systémů.
+Google podle svého vyjádření kombinuje automatické odhalování podezřelé činnosti, opatření proti zneužívání modelů k destilaci a rychlé zásahy proti účtům, které porušují pravidla.

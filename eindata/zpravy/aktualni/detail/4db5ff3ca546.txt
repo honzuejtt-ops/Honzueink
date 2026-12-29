@@ -1,0 +1,17 @@
+Elip
+AI kariérní agent, který uchazečům hledá práci podle jejich preferencí a vysvětluje, proč se jim daná pozice hodí. Pro firmy vyhledává vhodné kandidáty.
+O nástroji
+Elip funguje jako AI agent pro hledání zaměstnání. Uchazeč začíná nahráním životopisu a krátkým rozhovorem o tom, co od další pozice očekává. Nástroj si pamatuje preference a dealbreakery, průběžně vyhledává nové nabídky, u každé vysvětluje důvod shody a nabízí úpravu životopisu pro konkrétní roli. Pro uchazeče je služba podle webu zdarma. Pro firmy Elip funguje opačně – na základě popisu role vyhledává vhodné kandidáty a u každého uvádí důvody, proč by mohl na pozici sednout a proč by o ni mohl mít zájem. Přístup pro firmy začíná domluvením hovoru, platba je popsána jako účtovaná až po reálném najmutí kandidáta. Za projektem stojí akcelerátor Y Combinator. Informace o API, open source variantě ani podpoře češtiny nejsou na stránce uvedeny.
+Klíčové vlastnosti
+- Nahrání životopisu a vstupní rozhovor o preferencích
+- Průběžné vyhledávání nových pracovních nabídek
+- Zohlednění dealbreakerů při filtrování rolí
+- Vysvětlení důvodu shody u každé nabídky
+Časté dotazy
+Co přesně Elip dělá?
+Funguje jako AI kariérní agent – na základě životopisu a rozhovoru o preferencích vyhledává vhodné pracovní nabídky, u každé vysvětlí důvod shody a umí upravit životopis pro danou pozici. Firmám naopak vyhledává kandidáty a vysvětluje, proč by mohli na roli sednout.
+Kolik Elip stojí?
+Pro uchazeče o práci je služba zdarma. Firmy začínají domluvením hovoru a platí až ve chvíli, kdy přes Elip skutečně najmou kandidáta.
+Jak začít Elip používat?
+Uchazeči stačí nahrát životopis a odpovědět na pár otázek o tom, jakou pozici hledají. Firmy místo toho rezervují úvodní hovor s týmem.
+Kategorie

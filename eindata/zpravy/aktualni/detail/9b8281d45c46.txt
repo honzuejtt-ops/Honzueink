@@ -1,0 +1,17 @@
+FitCheck
+Bezplatná online kalkulačka, která podle vaší GPU spočítá, které lokální LLM i image/video modely vám poběží, s jakým kvantováním a jak dlouhým kontextem.
+O nástroji
+FitCheck je bezplatný nástroj běžící přímo v prohlížeči, který odhaduje paměťové nároky (váhy modelu + KV cache + režie) a rychlost pro 20 populárních lokálních modelů – Qwen3.6 35B-A3B, Qwen3, Llama 3.x, Gemma 3, gpt-oss, Mistral, Phi-4, DeepSeek distills – na 30 různých GPU, od RTX 3050 po 5090, včetně AMD, Arc a Apple Silicon. Pro každou kombinaci ukáže nejlepší kvantování, které se celé vejde na GPU, maximální kontext před přetečením do RAM, upozorní na MoE offload (--cpu-moe) a umožní volbu kvantizace KV cache (f16/q8_0/q4_0). Kromě textových modelů pokrývá i obrazové a video modely jako SDXL, FLUX, SD 3.5, Qwen-Image, Wan 2.2 či LTX. Výsledky jsou odhadnuté pro llama.cpp/Ollama/LM Studio (GGUF) s přesností zhruba na 10 %, lze je jedním kliknutím zkopírovat jako markdown tabulku pro Reddit nebo Discord. Samotný FitCheck je plně zdarma a bez instalace funguje přímo v prohlížeči. Autor k němu nabízí volitelné placené doplňky, které s touto bezplatnou kalkulačkou nesouvisí přímo – FitCheck Pro za 19 € (multi-GPU plánovač offloadu, hotové příkazy pro llama-server/Ollama, offline) a osobní službu „Local LLM Tune-Up“ za 29 € (vyladění konfigurace llama.cpp na míru podle zaslaného výstupu nvidia-smi, bez vzdáleného přístupu a bez garance rychlosti).
+Klíčové vlastnosti
+- Odhad paměti pro 20 lokálních modelů na 30 GPU
+- Doporučí nejlepší kvantování, které se vejde na GPU
+- Spočítá maximální kontext před přetečením do RAM
+- Upozorní na MoE offload (--cpu-moe)
+Časté dotazy
+Co přesně FitCheck umí spočítat?
+Podle zvolené GPU a modelu odhadne nároky na paměť (váhy modelu, KV cache a režii) a rychlost běhu pro 20 populárních lokálních textových modelů i obrazové a video modely jako SDXL, FLUX nebo Wan 2.2. Ukáže nejlepší kvantování, které se celé vejde na GPU, a maximální možný kontext.
+Kolik FitCheck stojí?
+Samotná kalkulačka je zcela zdarma a funguje přímo v prohlížeči bez instalace. Autor k ní nabízí volitelné placené doplňky – FitCheck Pro za 19 € a osobní konzultaci Local LLM Tune-Up za 29 €, které ale s bezplatným nástrojem přímo nesouvisí.
+Pro koho je FitCheck vhodný a jak začít?
+Je určen pro každého, kdo chce před stahováním modelu zjistit, zda mu poběží na jeho GPU – stačí otevřít nástroj v prohlížeči, vybrat grafickou kartu a model. Výsledky jsou odhadnuté pro llama.cpp/Ollama/LM Studio s přesností zhruba na 10 %.
+Kategorie

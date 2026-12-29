@@ -1,22 +1,429 @@
-|T|Vozík i starší auto na chalupu: Na co nezapomenout u pojistek techniky kolem domu|D|29.12.2026 00:00|P|Kolik věcí s motorem nebo koly vlastně máte kolem domu? Rodinné auto, vozík na cesty do sběrného dvora, traktůrek na trávník a možná ještě staré auto,...|M|Blesk|X|Starší auto, které většinu roku stojí
-U druhého auta, se kterým se jezdí jen pár týdnů v roce, lidé pojistku často odkládají. Přitom se vyplatí ověřit, jaká je aktuální cena povinného ručení právě pro starší vůz. Například ČSOB Pojišťovna v kalkulačce doplní údaje o autě podle registrační značky a za sjednání online dává slevu 20 %.
-Cenu ovlivňuje výkon a objem motoru a typ auta, ale také váš věk, bydliště a dosavadní historie jízd bez nehod. Starší auto se slabším motorem tak může vyjít jinak než nové rodinné SUV.
-Pozor ale na častý omyl. Každé auto zapsané v registru musí mít povinné ručení po celou dobu, i když jen stojí pod plachtou na dvoře. Pokud ho nemá, Česká kancelář pojistitelů po vás bude chtít příspěvek do garančního fondu za každý den bez pojištění.
-Od ledna 2026 se tyto denní sazby zvýšily v průměru o 30 %. Kdo auto opravdu nepoužívá, může ho dočasně vyřadit z provozu a odevzdat registrační značky do depozitu. Vyřazení pak stačí nahlásit pojišťovně, která vrátí nespotřebované pojistné. Při návratu auta do provozu jen počítejte s tím, že dostanete jiné značky.
-Vozík za auto není jen příslušenství
-Hodně lidí bere přívěsný vozík jako součást auta. Zákon to ale vidí jinak. Přívěs s vlastní SPZ je samostatné vozidlo, a potřebuje proto vlastní povinné ručení, technický průkaz i pravidelnou STK.
-Bez sjednaného povinného ručení vám vozík ani nezaregistrují. Pojistka má přitom smysl i v praxi, protože kryje třeba škodu, kterou vozík napáchá, když se za jízdy utrhne.
-Při té příležitosti se vyplatí zkontrolovat i technický stav vozíku: závěsné zařízení, bezpečnostní lanko a světla. V technickém průkazu si ověřte také nejvyšší technicky přípustnou hmotnost, abyste vozík při stěhování nebo cestě pro dřevo nepřetížili.
-Traktůrek: dokud zůstane za plotem, je v klidu
-Nový zákon o povinném ručení se týká i strojů, na které dřív nikdo nepomyslel. Rozhoduje konstrukční rychlost nad 25 km/h, případně u strojů těžších než 25 kg rychlost nad 14 km/h.
-Hmotnostní hranici běžný traktůrek překoná několikanásobně a potřebnou rychlost zvládá část modelů. Záleží ale hlavně na tom, kde jezdíte. Dokud traktůrek nevyjede z oploceného pozemku, povinné ručení mít nemusí.
-Jakmile ale přejede na cestu, třeba když vezete posekanou trávu na kompost za plotem nebo pomáháte sousedovi, stává se vozidlem a pojištění potřebuje. Kdo by v takové chvíli bez pojistky způsobil nehodu, riskuje pokutu až 50 000 Kč. Pojištění přitom vyjde ročně jen na několik stovek korun. Starší traktůrek se pojišťuje stejně jako nový, podle parametrů stroje.
-Rychlá kontrola techniky kolem domu
-Než přijde jaro a sezona na zahradě, projděte si, co doma máte:
-- Auto, se kterým jezdíte: zkontrolujte, kdy má smlouva výročí a jestli cena odpovídá dnešním nabídkám.
-- Auto, které jen stojí: buď pojistit, nebo dočasně vyřadit z provozu.
-- Přívěsný vozík: vlastní pojistka a platná STK.
-- Zahradní traktůrek: pojištění, pokud vyjíždí mimo pozemek.
-- Elektrokoloběžka: lehké městské modely s rychlostí do 25 km/h povinné ručení obvykle nepotřebují, výkonnější a těžší ano.
-Pár minut papírování ušetří tisíce
-Pojistky na techniku kolem domu nejsou velká položka, ale chyba v nich umí nepříjemně překvapit. Stačí si jednou ročně sednout k papírům a projít, co máte pojištěné a co ne. Ušetřené peníze se pak dají vložit do něčeho příjemnějšího, třeba do nové sekačky.|E|
+|T|Rybář Jakub Vágner (45): Druhá svatba! Nikdo o ní neměl tušení...|D|29.12.2026 14:30|P|To je ale tajnůstkář! Světoznámý rybář Jakub Vágner během křtin své druhé dcery v kostele poklekl před svou manželkou Claudií a požádal ji o církevní ...|M|Blesk|X|Kuba se s kaprářkou Claudií oženil už v roce 2021, a to na Vltavě. Přesně tak, jak to milovníci vody a vodních tvorů mají v krvi. Krátce nato se jim narodila dcera Kaya (4). Ta druhá Lily přišla na svět letos v únoru.
+„Zrovna nedávno jsme v jednom krásném kostele křtili druhou holčičku mého syna Jakuba a zažili absolutní šok,“ prozradil v rozhovoru pro denik.cz hudebník Karel Vágner (84).
+„Jakub má za ženu poloviční Němku a poloviční Polku, která navíc pochází z takové česko-polské rodiny. Je slavná německá rybářka a před pár lety měli svatbu. Teď si ale na nás Jakub vymyslel takovou věc… V kostele v Červených Janovicích u Kutné Hory se odehrál křest jeho mladší dcery Lily (má i starší Kayu), po něm pozval všech padesát přítomných, mezi nimiž byli i zahraniční hosté a členové rodiny, aby se spolu vyfotografovali. No a po focení si Jakub klekl, vyndal krabičku s diamantovým prstýnkem a požádal svou ženu o církevní sňatek,“ popisuje událost, která se nedávno odehrála v kostele, úspěšný muzikant.
+„Rozplakala se, bylo to velmi emotivní. Ale potom se Jakuba ptala, kdy tu svatbu chce udělat a on jasně odpověděl: teď hned! Vedle kostela už stálo auto, které naložilo nevěstu, odvezlo do módního salonu, kde ji oblékli a načančali. Pak jsme jeli sto dvacet kilometrů do dalšího kostela, kde čekal můj kamarád farář, a ten je oddal. Bylo to nádherné! Ve druhém kostele tedy proběhla církevní svatba a potom jsme jeli dál do nádherného mlýna uprostřed lesů, kde byla svatební hostina a kde jsme i spali,“ dodal Vágner.|E||T|Motoristé v průšvihu: Úřad shledal pochybení kvůli volbám! Co jim hrozí?|D|29.12.2026 14:26|P|Úřad pro dohled nad hospodařením politických stran a politických hnutí (ÚDHPSH) uvedl, že se Motoristé v souvislosti s volební kampaní před loňskými s...|M|Blesk|X|Motoristé v průšvihu: Úřad shledal pochybení kvůli volbám! Co jim hrozí?
+Úřad pro dohled nad hospodařením politických stran a politických hnutí (ÚDHPSH) uvedl, že se Motoristé v souvislosti s volební kampaní před loňskými sněmovními volbami dopustili několika pochybení. Vyplývá to ze zveřejněného protokolu o kontrole, podle kterého strana ve zprávě o financování kampaně neuvedla některé výdaje nebo bezúplatná plnění za nejméně 280.839 korun. O pokutě úřad zatím nerozhodl. Strana se se závěry kontroly ztotožňuje.
+„Obecně platí, že pokud kontrola zjistí porušení zákona, které je přestupkem, následuje po ukončení kontroly správní řízení. To obvykle končí uložením pokuty,“ řekl ČTK člen dohledového úřadu Jan Outlý.
+„Hlavním důvodem, proč zpráva o financování kampaně vzbudila pozornost úřadu a proč se rozhodl prověřit ji kontrolou, byla skutečnost, že ze zprávy ani z volebního účetnictví nebyly patrné výdaje ani bezúplatná plnění spojené s řadou předvolebních akcí strany, o nichž strana sama informovala na sociálních sítích a které úřad zaznamenal v rámci monitoringu kampaně,“ uvádí protokol.
+Dohledový úřad podle protokolu dospěl k závěru, že strana opakovaně nevykazovala plnění, která jí v souvislosti s volebními akcemi poskytli kandidáti, jejich společnosti a další podporovatelé. Ve zprávě o financování kampaně například neuvedla bezúplatné plnění spočívající v úhradě nákladů na vypravení zvláštního vlaku na volební akci, chybělo třeba uvedení výdaje na zábor veřejného prostranství.
+Motoristé uznali chybu
+„Kontrolovaná osoba sama většinu těchto pochybení v průběhu kontroly uznala. K jejich objasnění však bylo zpravidla třeba součinnosti povinných osob, jejichž vyjádření se v řadě případů rozcházela s původními tvrzeními kontrolované osoby,“ píše se v protokolu.
+Mluvčí Motoristů Lukáš Koutník uvedl, že v kontextu celé volební kampaně jde o dílčí záležitosti, jejichž dosud vyčíslená hodnota představuje půl procenta celkových nákladů kampaně. „Zákonný limit výdajů jsme nepřekročili,“ doplnil Koutník.
+Volby do Poslanecké sněmovny se konaly loni v říjnu. Motoristé v nich kandidovali samostatně ve všech 14 volebních krajích. Strana získala 6,77 procenta hlasů a 13 mandátů. Spolu s hnutím ANO a SPD jsou Motoristé součástí vládní koalice.|E||T|Smrtelná nehoda v Letňanech: Neznámé vozidlo srazilo muže v Toužimské ulici. Policie hledá svědky|D|29.12.2026 14:01|P|Policisté se zabývají smrtelnou nehodou, při které v pondělí večer srazilo neznámé vozidlo muže v ulici Toužimská v pražských Letňanech. Hledají svědk...|M|Blesk|X|Sraženého muže nalezli kolemjdoucí u přechodu pro chodce v ulici Toužimská v pondělí večer. Dosud neztotožněný muž podle policie utrpěl při střetu devastující poranění, kterým na místě podlehl. „Podle dosud zjištěných informací a provedeného šetření došlo s největší pravděpodobností ke střetu chodce a neznámého vozidla na přesně nezjištěném místě," uvedla Kropáčová.
+Policie zjišťují okolnosti pohybu chodce i vozidla, které ho srazilo. Prosí o pomoc veřejnost a řidiče, kteří v pondělí od přibližně 18:50 hodin do 19:05 hodin projížděli v obou směrech ulicí Toužimská poblíž křižovatky Beranových, nebo v okolí nedalekého průmyslového areálu a Lesoparku Letňany a měli zapnuté palubní kamery. Případní svědci se mohou obrátit na linku 158.
+„Podle dosud zjištěných informací a provedeného šetření došlo s největší pravděpodobností ke střetu chodce a neznámého vozidla na přesně nezjištěném místě," uvedla Kropáčová.
+Policie zjišťují okolnosti pohybu chodce i vozidla, které ho srazilo. Prosí o pomoc veřejnost a řidiče, kteří v pondělí od přibližně 18:50 hodin do 19:05 hodin projížděli v obou směrech ulicí Toužimská poblíž křižovatky Beranových, nebo v okolí nedalekého průmyslového areálu a Lesoparku Letňany a měli zapnuté palubní kamery. Případní svědci se mohou obrátit na linku 158|E||T|Ráno na brněnském nádraží: Cizinec spal na schodech, nadýchal 4,6 promile!|D|29.12.2026 13:31|P|Brněnské nádraží si nadále udržuje nálepku nejproblematičtějšího místa Brna, kterému nemůže ani zdaleka konkurovat proslulý Cejl. Strážníci tam našli ...|M|Blesk|X|Strážníci kontrolovali v osm ráno situaci na a před brněnským hlavním nádražím, když si všimli muže, který udělal provizorní postel ze schodů. „Jakmile se přiblížili, pochopili, že hlavním důvodem bude nejspíš silná opilost,“ řekl mluvčí strážníků Václav Kadraba.
+Když muže probudili, normálně s nimi komunikoval a bez problémů se legitimoval cestovním pasem. Problém nastal, když se měl postavit na nohy. Ty ho totiž nedokázaly bezpečně udržet.
+„Strážníci ho proto nechali podstoupit dechovou zkoušku a ta vykázala hodnotu 4,6 promile alkoholu,“ pokračoval mluvčí strážníků. Okamžitě proto zavolali záchranku. Překvapen byl i přivolaný lékař, který řekl, že mladík nepotřebuje nemocniční péči, ale že mu bude plně stačit vyspání. Opilec tak zamířil na záchytku.
+VIDEO: Policejní zásah v Brně proti opilci s revolverem (20. 11. 2026).|E||T|Renne Dang skončil v nemocnici: Děsivý úraz na horách!|D|29.12.2026 13:29|P|V závěru roku si zpěvák Renne Dang (32) připsal na konto nečekaný adrenalinový zážitek. Zimní radovánky se mu totiž šeredně vymstily, a tak se ocitl v...|M|Blesk|X|Jakožto velký milovník sportů vyrazil hudebník na běžky, a právě ty mu, jak se zdá, zajistily několikatýdenní trápení. Na sérii snímků a videí, které umístil na sociální sítě, si to totiž nejdříve štráduje zasněženou krajinou a hned poté následuje okamžik, kdy bezmocně leží v sanitce.
+„Závěr roku hodně v hrotu,“ okomentoval celou situaci Renne. Přímo z nemocniční čekárny pak svým sledujícím poslal pozdrav s pravou nohou v sádře sahající téměř až po koleno. Ani s berlemi v rukou si ale, soudě podle úsměvu na jeho rtech, veselou náladu okolo svátků zkazit nenechal.
+Kdo by si ovšem myslel, že ho zranění usadí na gauč, ten by se spletl. Dang už se stihl pochlubit i návštěvou posilovny, kde s červeně obalenou sádrou klečí na bedně a bez ohledu na hendikep dál poctivě dře na trenažéru.
+Ostatně svou nezlomnou vůli a si už v minulosti otestoval v drsné reality show Survivor 2025, kde se mu podařilo vydržet celých 73 dní a skončit na krásném 6. místě.|E||T|Ukradl z auta vzácnou bibli za desítky tisíc! Kriminalisté dopadli zloděje, hrozí mu dva roky|D|29.12.2026 13:18|P|Kriminalisté dopadli pětačtyřicetiletého muže, který podle nich v listopadu v Praze odcizil ze zaparkovaného vozidla napodobeninu historické Velislavo...|M|Blesk|X|Krádež se odehrála na konci listopadu ve večerních hodinách na Puškinově náměstí v Praze 6. Pachatel využil nepozornosti řidičky, přistoupil k zavazadlovému prostoru zaparkovaného auta a odcizil z něj kopii Velislavovy bible z roku 2008 včetně certifikátu pravosti a doprovodné publikace. Poté kufr zavřel a utekl pryč. „Tímto jednáním způsobil dle odborného vyjádření škodu za více než 12.000 korun, ale tržní hodnota bývá v řádech několika desítek tisíc," uvedla policie.
+Kriminalisté následně zjistili, že odcizený výtisk se někdo pokoušel prodat v okolních antikvariátech a zastavárnách. Kvůli nízké výkupní ceně si ale prodej rozmyslel. Kniha se poté objevila na jednom internetovém portále. Detektivové na inzerát zareagovali a se souhlasem státního zastupitelství využili takzvaného předstíraného převodu. S prodávající se domluvili na ceně 20.000 korun a sjednali si osobní předání. Schůzka se uskutečnila 17. prosince v poledne ve vestibulu stanice metra Hradčanská. Mladá žena předala knihu policistce v civilu a převzala sjednanou hotovost. Krátce poté ji zadržela policie.
+Výslechem devatenáctileté dívky kriminalisté zjistili, že ji o prodej požádala její maminka. Ani jedna z nich přitom netušila, že jde o kradený výtisk. „Jednalo se totiž o dar, a když detektivové zjistili, od koho tuto vzácnou bibli dostala, tak muže následně vypátrali a zadrželi," uvedla policie. Vypátraný muž, recidivista, dříve odsouzený za majetkovou trestnou činnost, se k činu přiznal. Publikace se vrátila zpět původní majitelce.
+Velislavova bible je unikátní český středověký obrazový rukopis ze 14. století. Originál je uložen v Národní knihovně v Praze. Nakladatelství Archa 90 ve spolupráci s Národní knihovnou vydalo v roce 2008 limitované faksimile tohoto rukopisu. Šlo o 69 číslovaných výtisků, které jsou tištěny na speciálním ručním papíře, aby co nejvěrněji napodobovaly středověký pergamen. Mají celokoženou vazbu s kováním.|E||T|Přelom roku Dany Morávkové: Z tepla na brusle|D|29.12.2026 13:16|P|Načerpat síly před začátkem nového roku, kdy ji čeká účast v taneční show na ledě, vyrazila do Egypta. Dana Morávková (55) s manželem Petrem Maláskem ...|M|Blesk|X|Manželé se do luxusního resortu vrátili po roce. Poprvé byli velmi nadšeni servisem, prostředím a hlavně teplem.
+„Zasloužený týden volna mezi ledem a lednem,“ pochlubila se Dana, která bude jednou z účastnic show na ledě. Na rozdíl od většiny má s bruslením zkušenosti, protože je dvojnásobnou juniorskou mistryní republiky v krasobruslení – tancích na ledě.
+Každopádně je Morávková připravena do toho dát vše, protože je nejstarší účastnicí show, od které si televize Nova hodně slibuje.|E||T|Paparazzi tentokrát předběhl: Fotbalista Mbappé ukázal, jak si užívá v ráji s krásnou herečkou. Takhle jim to sluší|D|29.12.2026 13:00|P|Francouzský fotbalista Kylian Mbappé (28) si po Vánocích naordinoval zasloužený odpočinek. Se svou přítelkyní, španělskou herečkou Ester Expósito (26)...|M|Super|X|Francouzský fotbalista Kylian Mbappé (28) si po Vánocích naordinoval zasloužený odpočinek. Se svou přítelkyní, španělskou herečkou Ester Expósito (26), vyrazil na Maledivy a fanouškům tentokrát dopřál i malou sondu do svého soukromí. Na Instagramu se poprvé pochlubil snímkem, na němž svou krásnou partnerku líbá.
+Mezi fotografiemi luxusního ubytování nad vodou a tyrkysového moře se vyjímalo selfie, na němž Kylian při západu slunce vtiskl Ester polibek na tvář. K příspěvku přidal emotikon žraloka, herečka mu do komentářů napsala prosté „Mňááám“ a připojila stejného žraloka. „Láska je ve vzduchu,“ radoval se jeho spoluhráč z Realu Madrid Antonio Rüdiger.
+Fotbalista a představitelka Carly z netflixového seriálu Elita tvoří zřejmě pár už několik měsíců. Fotografové je letos zastihli v Paříži, na Ibize i v Itálii. Ester svého partnera podporovala také během fotbalového mistrovství světa. V létě se herečka musela ohradit proti nepravdivým informacím kvůli jejich společným fotomontážím vytvořeným umělou inteligencí. Oficiálně svůj vztah ale nikdy nepotvrdili.
+Takhle si teď užívají na Maledivách:
+Oba dva si své soukromí dlouho střežili, v posledních týdnech jsou ale ke svým fanouškům o něco sdílnější. Ester se pochlubila fotbalistou na své sociální síti u příležitosti jeho osmadvacátých narozenin, které oslavil 20. prosince. Teď jí to její slavný partner oplatil.|E||T|Překvapení ve Vatikánu: Papež po letech přivítal zvířecího mazlíčka!|D|29.12.2026 12:55|P|Vatikán má papežského psa. Lev XIV. ho dostal darem před svou listopadovou cestou do Jižní Ameriky a rozhodl si ho ponechat v domácnosti, uvedla dnes ...|M|Blesk|X|Překvapení ve Vatikánu: Papež po letech přivítal zvířecího mazlíčka!
+Vatikán má papežského psa. Lev XIV. ho dostal darem před svou listopadovou cestou do Jižní Ameriky a rozhodl si ho ponechat v domácnosti, uvedla dnes vatikánská média. Jedná se o štěně plemena čau-čau, které má jméno Max. Vatikán však dodal, že Max není osobním psem papeže.
+Podle agentury ANSA je to poprvé od dob Pavla VI., který vládl do roku 1978, co v papežských apartmánech žije pes. Na zvíře v uplynulých dnech upozornila italská média. Jejich reportéři Maxe viděli v papežově doprovodu při cestě do venkovského sídla v Castel Gandolfo u Říma.
+Vatikán dnes zveřejnil o Maxovi první informace a fotografie, které ho zachycují v zahradách a v bytě papeže. Papež zvíře dostal darem od osoby, která si nepřála zveřejnit svou totožnost. „Svatý otec souhlasil s tím, aby si členové jeho domácnosti štěně ponechali,“ uvedl Vatikán. Max se stal tak součástí nejbližšího okolí papeže. To tvoří dvojice tajemníků a několik jeptišek, které se starají o provoz domácnosti. „Max není osobním domácím mazlíčkem papeže a Svatý otec ho tak ani nevnímá,“ dodal Vatikán.
+Papež Pavel VI. byl známý svým vstřícným postojem k domácím zvířatům a prohlásil, že ráj je otevřen všem stvořením. Papež Benedikt XVI. byl milovníkem koček, které měl, když byl kardinálem. Papež František za svého pontifikátu v letech 2013 až 2025 několikrát kritizoval, že domácí mazlíčci nahrazují mladým lidem děti.|E||T|Sušický popelář Adam pobodal náhodného kolemjdoucího: Během svátků se oběsil ve vězení|D|29.12.2026 12:45|P|Agresora Adama Chmuru (†27) loni v Sušici popadl amok. Na ulici se vrhl na náhodného kolemjdoucího a zasadil mu šest bodných ran do hrudníku a krku. M...|M|Blesk|X|Letos v únoru si sušický popelář u Krajského soudu v Plzni vyslechl trest 17 let vězení za pokus o vraždu. Za mřížemi ale strávil pouhých deset měsíců. Během vánočních svátků se podle zjištění Novinek oběsil na cele plzeňské věznice na Borech.
+Chtěl do vězení
+Krvavý útok se odehrál loni v červnu přímo v centru Sušice. Chmura tehdy zevloval u výlohy obchodu a pod oblečením ukrýval nůž. Prodavačce se dokonce svěřil, že chce skončit ve vězení. Své kamarádce pak poslal hlasovou zprávu, ze které běhá mráz po zádech. „Dneska jdu sedět, s**u na to, jdu zabít člověka. Mám u sebe nůž.“
+Netrvalo dlouho a děsivá slova proměnil v realitu. Zezadu se připlížil k nicnetušícímu muži. Vzápětí do něj začal zuřivě bodat, jakoby ho popadl ďábel. Útok byl mimořádně brutální. Muži zasadil čtyři rány do krku a další dvě do hrudníku. Oběť přežila jen díky rychlému zásahu lékařů.
+Vinu sváděl na hlasy
+U soudu Chmura prohlásil vinu. K vysvětlení, proč se vrhl na nevinného člověka a pokusil se ho připravit o život, se ale příliš neměl. Tvrdil, že původně chtěl ukončit vlastní život. Pak ale prý zaslechl tajemné hlasy. Ty ho navedly, aby připravil o život někoho jiného. Podle znalců netrpěl žádnou duševní chorobou a v době útoku byl příčetný. Jeho smrt ve věznici potvrdila Vězeňská služba. Bližší okolnosti ale s ohledem na probíhající vyšetřování komentovat odmítla.
+Pokud se někdo ocitne v psychické krizi, může se obrátit na odbornou pomoc. Linka bezpečí poskytuje anonymní podporu pro děti a mládež na čísle 116 111. Linka důvěry pomáhá lidem v těžkých situacích na čísle 1212. Krizové centrum RIAPS v Praze je dostupné na telefonním čísle 222 580 697.|E||T|Rekordní Krakonoš! Štědrovečerní pohádku vidělo přes 3,5 milionu lidí|D|29.12.2026 12:35|P|Hned po Štědrém večeru měl Krakonoš a básník, kterého odvysílala Česká televize, 2,89 milionu diváků. Jenže pak si ho přes svátky pouštěli další a dal...|M|Blesk|X|Rekordní Krakonoš! Štědrovečerní pohádku vidělo přes 3,5 milionu lidí
+Hned po Štědrém večeru měl Krakonoš a básník, kterého odvysílala Česká televize, 2,89 milionu diváků. Jenže pak si ho přes svátky pouštěli další a další lidé ze záznamu i na internetu a číslo vyskočilo na 3,54 milionu. Aspoň kousek příběhu vidělo dokonce 4,14 milionu lidí.
+Je to nejsledovanější pořad na českých televizních stanicích za poslední dva a půl roku.
+Vládce hor si v pohádce znovu zahrál David Švehlík a jako sběratel pověstí Jiráček se vrátil i Ondřej Sokol. Básníka ztvárnil Vojtěch Franců, jeho milou Doru Lucie Ducháčková a v dalších rolích se objevili Táňa Pauhofová nebo Martin Finger.
+A jak si Krakonoš stojí vedle nejúspěšnějších štědrovečerních premiér z let 1997–2024?
+Princezna ze mlejna 2 (2001) – 4,099 mil.
+Anděl Páně 2 (2017) – 3,637 mil.
+Krakonoš a básník (2026) – 3,54 mil.
+O vánoční hvězdě (2020) – 3,326 mil.
+Tajemství staré bambitky 2 (2022) – 3,278 mil.
+Jak si nevzít princeznu (2021) – 3,245 mil.
+O nové pohádky je pořád obrovský zájem. Chystají se ale až tři roky dopředu a právě teď se řeší, zda je bude z čeho platit. Premiér Andrej Babiš chce televizní poplatky zrušit a České televizi místo nich posílat pevnou částku z daně, kterou platí firmy. Kolik to bude, zatím neřekl.
+„O pohádky občané nepřijdou,“ slíbil v Deníku. Budeme tedy doufat, že nám štědrovečerní pohádky zůstanou.|E||T|Tragédie a šok pro fanoušky slavného fotbalisty: Náhle zemřela jeho krásná žena. Na Vánoce sdílela fotky plné lásky|D|29.12.2026 11:55|P|Fotbalovým světem otřásla šokující zpráva o nečekaném úmrtí Any Gabriely Amato, půvabné influencerky a manželky mexického fotbalisty Juliána Quiñonese...|M|Super|X|Fotbalovým světem otřásla šokující zpráva o nečekaném úmrtí Any Gabriely Amato, půvabné influencerky a manželky mexického fotbalisty Juliána Quiñonese. Smutnou událost potvrdil v pondělí 28. prosince 2026 saúdskoarabský klub Al-Qadsiah, za který fotbalista hraje.
+Oficiální příčina smrti dosud nebyla zveřejněna, zahraniční média ovšem přinášejí informace o okolnostech, které se měly dít v době smrti krásné Any. Podle zpráv mexického deníku El Norte vyrazila rodina během zimní ligové přestávky oslavit vánoční svátky do mexického Monterrey. Právě tam měla Ana Gabriela v sobotu náhle zkolabovat a po omdlení byla urychleně převezena do nemocnice v obci San Pedro Garza García, kde však v neděli navzdory snaze lékařů zemřela.
+Celá událost působí o to děsivěji, že ještě na Boží hod, v pátek 25. prosince, sdílela modelka a fitness tvůrkyně na svém Instagramu dojemné rodinné snímky u vánočního stromečku s přáním, ať Ježíš vždy žije v srdcích jejích sledujících.
+V rodině se navíc nedávno konaly dvě oslavy. Dvaadvacátého prosince pár oslavil čtvrté výročí svatby a o čtyři dny později, 26. prosince, měla jejich společná dcerka Alanna třetí narozeniny. Sám fotbalista si svůj instagramový profil těsně před oficiálním oznámením tragédie uzamkl před veřejností.
+Ana sdílela vánoční fotky plné lásky a štěstí. Pak se stala neskutečná tragédie.
+Podporu vyjadřuje rodině celý svět. Julián Quiñones, který se letos zapsal do historie mexického fotbalu svými góly na mistrovství světa, prožívá nejtěžší chvíle života a zůstává sám na péči o malou Alannu. Oba partneři navíc vychovávali i děti z předchozích vztahů.
+Fanoušci se sice na sociálních sítích dohadují, co mohlo být příčinou smrti Any, a v komentářích hovoří o nevydařené plastické operaci nebo o autonehodě, dokud ovšem rodina nebo lékaři nevydají oficiální prohlášení, zůstávají přesné zdravotní příčiny její náhlé smrti zahaleny tajemstvím.|E||T|Kateřina Brožová smutně bilancovala před koncem roku: Nedostává se jí všeho, po čem touží. Silvestry tráví sama|D|29.12.2026 11:05|P|Koho jiného vybrat v kalendáři pro měsíc prosinec než Kateřinu Brožovou. Již brzy se začnou otáčet stránky kalendáře, který vznikl ze snímků z předsta...|M|Super|X|Koho jiného vybrat v kalendáři pro měsíc prosinec než Kateřinu Brožovou (58). Již brzy se začnou otáčet stránky kalendáře, který vznikl ze snímků z představení uváděných v Divadle Radka Brzobohatého. S herečkou jsme probrali její vztah k přelomu roku, který je trochu rozporuplný.
+„Je to zvláštní, protože už několik let, už když se blíží Vánoce, tak cítím radost a štěstí jako všichni. Ale na druhou stranu také zvláštní druh nostalgie. Cítím, že ten čas nějak strašně rychle utíká a čím jsem starší, tím to utíká víc,“ míní herečka. „Předsevzetí si nedávám, Silvestry jsem v posledních pár letech trávila i sama poklidně se svými zvířaty. Ale vždycky se šampaňským,“ dodala.
+„Vždycky, když se ten konec roku blíží, mám pocit, že skončí, je ten Silvestr a pak bude nějaké vakuum, doba, kdy není nic. A teprve pak začíná všechno nanovo. Ono to tak samozřejmě není, protože se probudíme do 1. ledna a už se na nás valí spousta další práce a všech možných plánů, které máme. Ale tenhle pocit vždycky mám,“ prozradila Brožová.
+Plánů má Kateřina opravdu hodně. „Hned v lednu začneme zkoušet v mojí produkci krásné představení Nebezpečné vztahy, kde budu tou hlavní potvorou, markýzou de Merteuil, a hned na jaře slavný muzikál Limonádový Joe, kde si opět zahraju Tornado Lou,“ vypočítala.
+Zajímalo nás, zda se Brožové dostává všeho, po čem touží, a to jak v profesním, tak v soukromém životě. „Úplně ne. Třeba bych se moc těšila na nějakou krásnou filmovou nebo větší seriálovou roli,“ zasnila se. A co láska? „Ta v mém životě nechybí, takže jsem v úplné pohodě,“ uzavřela.|E||T|Čistý majetek typické dvoučlenné domácnosti stoupl na 4,5 milionu|D|29.12.2026 10:32|P|Porovnejte svůj čistý majetek podle počtu členů domácnosti, čtyři a více mají společný řádek. Typický majetek v Česku po odečtení dluhů stoupl mezi ro...|M|PozZpr|X|Čistý majetek typické dvoučlenné domácnosti stoupl na 4,5 milionu
+Porovnejte svůj čistý majetek podle počtu členů domácnosti, čtyři a více mají společný řádek. Typický majetek v Česku po odečtení dluhů stoupl mezi roky 2023 a 2025 asi o půl milionu korun. Nejvíc v něm váží bydlení, uvádějí Český statistický úřad a Česká národní banka.
+Zkuste si odhadnout, za kolik by se dnes prodal váš byt nebo dům. Přidejte auto, úspory a třeba i chatu a odečtěte, co ještě zbývá splatit. Vyjde vám číslo, kterému se odborně říká čisté jmění. A to se za dva roky zvedlo ve všech čtyřech sledovaných velikostních skupinách domácností. Někde hodně, jinde pomaleji, než rostly ceny.
+Najděte si svou domácnost
+Částky v tabulce jsou v milionech korun, po odečtení dluhů a za celou domácnost, ne na osobu. Ukazují domácnost přesně uprostřed: polovina má víc, polovina míň.
+Největší skok v tabulce patří domácnosti o dvou lidech. Prostřední hodnota jejího čistého majetku stoupla mezi roky 2023 a 2025 přibližně o 800 tisíc korun.
+Spotřebitelské ceny podle údajů o inflaci stouply za dva roky asi o pět procent. I po jejich započtení má typická česká domácnost podle našeho přepočtu zhruba o desetinu víc, dvoučlenná asi o 16 procent.
+U lidí, kteří žijí sami, rostl majetek zhruba stejně rychle jako ceny. Domácnostem se čtyřmi a více členy přibylo o něco méně, než kolik ukrojilo zdražování. U pětiny domácností s nejnižšími čistými příjmy na osobu se typický majetek dokonce mírně snížil, přibližně o 16 tisíc korun.
+Na malém městě přibylo nejvíc
+Najděte si i řádek podle toho, kde bydlíte. Částky jsou znovu v milionech korun.
+V obcích s 2 000 až 9 999 obyvateli se typický majetek zvedl o víc než třetinu a dotáhl se na velká města. V těch naopak rostl pomaleji než ceny.
+Berte to jako dobrý odhad, ne jako účetnictví na korunu. Pro výsledek za rok 2025 statistici spojili odpovědi 3 138 domácností z let 2024 a 2025 a starší odhady cen nemovitostí a aut přepočítali podle vývoje cen. Cenu majetku lidé sami odhadovali. U menších skupin proto výsledky mezi roky trochu poskakují.
+💡 Zajímavost: Skoro osm z deseti českých domácností v roce 2025 neuvedlo žádnou hypotéku ani půjčku.
+Hlavní díl tvoří střecha nad hlavou
+Nejvíc záleží na tom, jestli domácnosti patří byt nebo dům, ve kterém žije. V roce 2025 bydlelo ve vlastním nebo družstevním bytě či domě téměř 73 procent domácností. U domácností bez hypotéky na toto bydlení činil typický čistý majetek 5,1 milionu korun. U těch, které hypotéku ještě splácely, to bylo 4,7 milionu.
+Když byty a domy zdraží, zvedne se i tohle číslo. A zdražovaly rychle. Jen v roce 2025 stouply ceny bytů o 10,6 procenta a jejich svižný růst popsala i Česká národní banka. Kdo ve svém dál bydlí, na účtu to nepozná.
+Lidem ale přibyly i úspory. Na jednu domácnost v roce 2025 i s investicemi připadalo průměrně 608 tisíc korun. Proti roku 2023 je to asi o sto tisíc víc. Pozor, tohle je průměr, který zvedají lidé s velkými úsporami. Dluhy se mezitím nezmenšily, v průměru mírně stouply.
+Když bydlíte v nájmu
+Kdo bydlí v nájmu, tomu se do součtu nepočítá hodnota bytu, u ostatních obvykle největší položka. Typický majetek proto v roce 2025 vycházel na 180 tisíc korun. O tom, kolik kdo vydělává nebo jak hezky se mu doma žije, to neříká nic. Do stejné skupiny se navíc počítají i další způsoby bydlení mimo vlastní byt či dům.
+Mezi roky 2023 a 2025 se tahle částka zvedla o devět procent, tedy víc než ceny. O stálém růstu se ale mluvit nedá, v roce 2022 byla o něco vyšší.
+Pro rodinný rozpočet v nájmu je užitečnější jiné číslo: kolik se ve vaší obci přibližně žádá za nový nájem. Ukáže ho cenová mapa ministerstva financí, kterou úřad obnovuje čtyřikrát ročně. Nejsou v ní stávající smlouvy, vychází z nabídek nových nájmů. Jak v ní hledat, jsme popsali v článku o tom, kolik stojí nájem ve vaší obci.
+Jak si spočítat vlastní číslo
+Stačí papír a tužka. Do jednoho sloupce napište odhad prodejní ceny nemovitostí a cenností, které vám patří, a vlastního auta. Firemní či služební auto ani auto na leasing nezapočítávejte. Pokud podnikáte, přidejte hodnotu svého podílu v podniku. Mezi dluhy nepočítejte leasingové splátky. Připište úspory, i ty v penzijním spoření nebo investicích. Do druhého sloupce patří zbytek hypotéky a dalších půjček. Druhý součet odečtěte od prvního. Počítejte za celou domácnost dohromady, jinak výsledek nepůjde s tabulkou srovnat. Dnešní odhad navíc s údaji za rok 2025 srovnáte jen orientačně.
+Když vám vyjde méně než v tabulce, nejste v tom sami. Přibližně polovina domácností ve vaší skupině má stejně nebo méně, než uvádí tabulka.
+Ověřeno z:
+- Český statistický úřad a Česká národní banka – Finanční situace domácností za roky 2023 až 2025 (30. 11. 2026) a za roky 2021 až 2023
+- Český statistický úřad – Průměrná roční míra inflace 2000 až 2025 (13. 1. 2026)
+- Český statistický úřad – Ceny nemovitostí, údaje za rok 2025 (červenec 2026)
+- Česká národní banka – Zpráva o finanční stabilitě, podzim 2025
+- Ministerstvo financí – Cenová mapa nájemného, základní informace (stav 29. 12. 2026)|E||T|Kolika let se dožívá váš pes a jak mu zlepšit a prodloužit život|D|29.12.2026 10:32|P|V přehledu více než 30 plemen a kříženců nejspíš najdete i svého psa. K číslům z britské studie organizace Dogs Trust z roku 2024 přidáváme šest rad, ...|M|PozZpr|X|Kolika let se dožívá váš pes a jak mu zlepšit a prodloužit život
+V přehledu více než 30 plemen a kříženců nejspíš najdete i svého psa. K číslům z britské studie organizace Dogs Trust z roku 2024 přidáváme šest rad, aby se mu žilo lépe. Jedna z nich mu může život i prodloužit.
+Jestli má váš pes přiměřenou váhu, můžete orientačně poznat i doma. Žebra byste měli snadno nahmatat a při pohledu shora by měl být vidět pas. S posouzením kondice vám pomůže veterinář. A pro psa toho uděláte hodně i na procházce, při hře a pár drobnostmi doma.
+Od papillona po bernského salašnického psa
+Čísla pocházejí ze studie, která pracovala s údaji o více než 584 tisících psů z Británie. Vybrali jsme z ní plemena, která můžete potkat i u nás, a seřadili je od nejdelšího věku. U každého je takzvaný medián. Je to věk, kterého se podle odhadu výzkumníků dožije přibližně polovina psů daného plemene. Jezevčíky studie sledovala ve dvou skupinách, proto jsou v tabulce dvakrát.
+V létě 2025 patřili k nejoblíbenějším psům v Česku němečtí ovčáci a jezevčíci. Právě jezevčíci jsou v přehledu vysoko, trpasličí i ti ostatní.
+Čísla berte jako orientaci, ne jako předpověď pro svého psa. Platí jen pro psy z Británie. Jiná britská studie počítala věk odlišně a čísla v ní vyšla celkově nižší. Z plemen v tabulce se nejvíc lišila u bígla a čivavy, proto mají hvězdičku. Čivavy se navíc v délce života hodně liší i mezi sebou.
+Šest rad pro psa: nejvíc zmůžete u misky
+1. Držte psa štíhlého a porce odměřujte. Z našich šesti rad má právě tahle nejsilnější oporu pro delší život. Ve výzkumu se 48 labradory dostávala polovina psů od štěněcího věku o čtvrtinu méně stejného krmiva než jejich sourozenci. Méně krmení psi se obvykle dožili 13 let, ti druzí 11,2 roku. Výzkum zaplatil výrobce krmiv, opírají se o něj ale i americká veterinární doporučení. Naopak obezita psí život často zkracuje.
+Neznamená to ubrat každému psovi čtvrtinu misky. Kolik má jíst ten váš, proberte s veterinářem. Doma pomůže jednoduchá věc: odměrku plňte po rysku, ne vrchovatě. Na pamlsky by mělo připadnout nejvýš deset procent denního příjmu kalorií. Odměnou může být i pár granulí odložených z denní dávky nebo hrášek.
+Procházka každý den, hra k tomu
+2. Dopřejte mu pohyb, který zvládne. I staršímu psovi prospívá pohyb každý den. Šetrná je chůze nebo plavání, při hubnutí pomáhají udržet svaly a pohyblivé klouby. Psovi, který delší dobu spíš odpočíval, přidávejte pohyb pomalu.
+💡 Zajímavost: Žijí déle kříženci, nebo čistokrevní psi? Ani britské studie se neshodnou. Ve velké studii z roku 2024 vyšli o něco lépe čistokrevní psi, v jiné analýze z roku 2023 zase kříženci.
+3. Zaměstnejte mu hlavu. Zkuste hračku s úkolem, schovávanou po bytě nebo nový povel. Učit se může i starší pes. Ve studii se 72 staršími psy trval program tři měsíce. Vedle hodinové lekce týdně dostávali majitelé se psy také domácí úkoly. Po hlavolamech byli psi zvídavější, po pohybových cvičeních přátelštější. Jestli také žili déle, studie nezjišťovala.
+Kartáček, kontrola a koberec
+4. Čistěte mu zuby. Veterináři považují kartáček za nejlepší domácí péči. Zuby psovi čistěte ideálně každý den a na kartáček ho zvykejte postupně. Malému psovi často padne dětský kartáček. Pasta určená pro zvířata pomůže, aby si na čištění snáz zvykl.
+5. Choďte na prohlídky, i když je pes ve formě. Starším psům se vyplatí preventivní prohlídka každého půl roku. Co přesně prohlédnout, navrhne veterinář podle věku a kondice.
+6. Upravte staršímu psovi domov. Na kluzkou podlahu položte koberec nebo podložku, která drží na místě. Potěší ho i dobře vypolstrovaný pelíšek. Ke schodům se může hodit rampa.
+U pohybu, hry, zubů, prohlídek a úprav bytu neslibujeme roky navíc. Jsou to doporučení, díky kterým se psovi může žít lépe.
+Začít můžete hned dnes u misky a zítra přidat novou hru. A jestli vás zajímá, kolik by vašemu parťákovi bylo, kdyby byl člověk, podívejte se do našeho přehledu psích a lidských let.
+Ověřeno z:
+- Scientific Reports – McMillan a kol., délka života psích plemen v Británii (1. 2. 2024)
+- British Journal of Nutrition – dlouhodobé krmení labradorů (přehled druhé dekády studie, 2008)
+- WSAVA – Global Dental Guidelines, doporučení pro péči o zuby psů a koček (2026)
+- Cornell University, veterinární fakulta – obezita a hubnutí psů (ověřeno 29. 12. 2026)
+- AAHA – doporučení pro péči o starší psy a kočky (2023)|E||T|Toxická láska ho srazila na dno: Slavný dramatik (†46) propadl půvabnému šlechtici, ten svého milence přežil o 45 let|D|29.12.2026 09:30|P|Únorové odpoledne roku 1895 v londýnském Albemarle Clubu zažehne rozbušku, již už nikdo neuhasí. Markýz z Queensberry zanechá u vrátného vizitku určen...|M|Super|X|Únorové odpoledne roku 1895 v londýnském Albemarle Clubu zažehne rozbušku, již už nikdo neuhasí. Markýz z Queensberry zanechá u vrátného vizitku určenou Oscaru Wildovi (1854 – 1900) s urážlivým obviněním, čímž odstartuje pád geniálního irského dramatika.
+Jeho vášnivý vztah s mladým aristokratem lordem Alfredem Douglasem (1870 – 1945) promění oslavovanou hvězdu divadel v psance.
+Okouzlující setkání roztočí vír
+V létě 1891 přivede společný známý do Wildova londýnského domu mladého studenta z Oxfordu, jenž nosí přezdívku Bosie. Wilde má po čtyřicítce za sebou úspěchy z přednáškových turné i pověst břitkého glosátora. Zatímco urostlý aristokrat vnáší do jeho života dravost, okouzlení i neklid.
+Jejich blízkost rychle přeroste v intenzivní pouto plné společných večeří, cest a citového pnutí, přičemž Wilde obdivuje mladíkův veršotepecký šarm i jeho bezstarostnou povahu. Večírky, nóbl restaurace i drahé dary se stanou denním chlebem dvojice, jež se chová, jako by jí prudérní viktoriánská pravidla nemohla ublížit. Mladý lord si zvykne na velkorysý životní styl a čeká, že dramatik bude neustále krýt jeho rozmary i finanční propady.
+Na konci roku 1892 usedne Wilde v londýnském podniku Café Royal ke stolu s Bosieho otcem, markýzem z Queensberry. Výbušný šlechtic dokáže v tu chvíli podlehnout kouzlu konverzace, doutníků i pití. Netrvá ale dlouho a nálada zhoustne. „Do svých děl jsem vložil jen svůj talent, do života jsem vložil svého génia,“ prozradí Wilde. Podle dobových svědectví o rok dříve, než se už v roce 1893 dostanou jeho dopisy Douglasovi do cizích rukou díky darovanému obleku. A spustí nepříjemné vyjednávání s vyděrači o finančním vyrovnání.
+Sláva na jevišti, krach v soukromí
+Právě v letech společného okouzlení i prvních varovných signálů dodá Wilde divadlům a čtenářům díla, jež z něj udělají nejvýraznější postavu londýnské kultury.
+Jeho tvorbu shrnují pohádkové povídky Šťastný princ a jiné pohádky (1888) plné citlivých podobenství o soucitu a oběti, jediný román Obraz Doriana Graye (1890 časopisecky, knižně 1891) sledující morální úpadek mladíka pod vlivem hedonismu a stárnoucího portrétu. Či břitké společenské komedie jako Vějíř lady Windermerové (1892) či Jak je důležité míti Filipa (1895) odhalující pokrytectví vyšší společnosti. A nakonec syrová báseň Balada o žaláři v Readingu (1898) čerpající z kruté vězeňské zkušenosti.
+Jenže ostrý vtip na jevišti nedokáže uchránit autora před tím, co se chystá v zákulisí jeho vlastního života. Zatímco publikum tleská jeho hrám, rodinné napětí kolem Bosieho přerůstá v otevřenou válku.
+Vizitka rozpoutá soudní bouři
+V roce 1894 markýz otevřeně zaútočí na syna a pohrozí mu odebráním apanáže. Douglas mu odpoví vzpurným telegramem. Markýz z Queensberry zuří, že ztratil nad mladým lordem vliv, a dává jasně najevo, že se nezastaví před žádným skandálem. „Nedovolím, aby se z mého syna stal váš nástroj a ostuda celé rodiny,“ vyštěkne markýz při ostré roztržce, jíž se brzy chytí celé londýnské zákulisí.
+V únoru 1895 pak otec položí na pult v Albemarle Clubu osudný vzkaz mířený přímo na Wilda, v němž ho napadne z toho, že se předvádí jako sodomita. Pod Bosieho tlakem podá dramatik žalobu na pomluvu, přestože přátelé varují před nevyzpytatelností soudní síně. Odmítne přitom rozumné cesty ústupu a vsadí vše na jediný souboj před zraky celé veřejnosti.
+Jen o dva měsíce později se u soudu náhle obrátí situace v neprospěch žalobce. „Když se pokusíte o takový krok, musíte počítat s tím, že se před veřejností otevře úplně všechno,“ zazní z okruhu lidí, již sledují blížící se zkázu. Právníci markýze předloží svědectví o Wildově soukromém životě, vytáhnou otázku veršů z Douglasovy básně o „lásce, která se neodvažuje vyslovit své jméno“, a dramatik nakonec žalobu stáhne. Tím si fakticky podepíše ortel – ještě téhož dne následuje zatčení pro hrubou nemravnost.
+Procesy zničí slávu i domov
+Jaro 1895 přinese trojici napjatých líčení na Old Bailey, jež denně plní stránky novin. První porota se nedohodne na verdiktu, ovšem v květnu 1895 vynese další proces tvrdý ortel: dva roky vězení s nucenými pracemi. Reputace slavného autora her i románů se zhroutí během několika týdnů a jeho jméno zmizí z divadelních plakátů.
+Pozdější komentátoři i současníci se v hodnocení viny často rozcházejí. Dramatik George Bernard Shaw přičte velkou část zhoubného vlivu mladému Douglasovi, zatímco Bosie později obrací vinu na prostředí i na samotného Wilda.
+„Když nejste na svém podstavci, nejste zajímavý,“ zní krutá poznámka, již Wilde uloží v paměti jako doklad bezohlednosti svého někdejšího milence. Soudní výlohy přivedou domácnost na buben a exekutoři zabaví vybavení londýnského domu.
+Manželství s Constance Wilde se rozpadne a žena se syny odjede do ciziny, aby unikla tlaku okolí. Spisovatelka Ada Leverson mezitím při pohledu na strhaného muže podotkne: „Všichni viděli jen skandál a ostré titulky v novinách, málokdo si ale všiml, jak osamělý a bezradný dokázal být muž, kterému dříve tleskal celý Londýn.“
+Na samotce napíše srdceryvnou zpověď
+Po přesunech mezi věznicemi zakotví Wilde v Reading Gaol, kde ho tvrdý režim, hlad a samota fyzicky i psychicky vyčerpají. Dny se tam vlečou v nekonečné monotónnosti, chladu a tichu, v němž se ztrácí pocit času i dřívějšího postavení.
+V prvních měsících roku 1897 tam sepíše rozsáhlý dopis De Profundis adresovaný Bosiemu. Vedení věznice mu rukopis nedovolí odeslat, ale smí si ho odnést při propuštění. Na stránkách, psaných po částech na přídělový vězeňský papír, rozebere Wilde celou svou životní tragédii. Vyúčtuje společné roky i Bosieho chování a pokusí se pochopit, co zničilo jeho život i tvorbu.
+Spisovatel a kritik Frank Harris při pohledu na dramatický rozklad celého osudu glosuje: „Oscar nikdy neuměl couvnout, když mu do ucha šeptal pyšný mladý lord. Stačila jediná cizí urážka a celá ta brilantní mysl vsadila svou svobodu na kartu, kterou nemohla vyhrát.“
+„Nenávist ve vás byla vždy silnější než láska,“ vytkne Wilde v bolestné zpovědi Douglasovi a popíše, jak jejich otevřený střet s markýzem dovedl celý jeho život i dílo ke zkáze. Spisovatel Arthur Conan Doyle později při úvahách o poměrech za mřížemi připomene: „Soud může odsoudit člověka na dva roky těžké práce, ale nikdo už nevrátí zpět to, co se zlomí uvnitř jeho hlavy. Způsob, jakým s vězni zacházíme, řekne o naší civilizaci víc než všechny vznešené řeči v parlamentu.“
+Návrat do ciziny zpečetí tichý konec
+V květnu 1897 opustí Wilde brány vězení a okamžitě odjíždí do Francie. Do Anglie se už nikdy nevrátí. Markýz z Queensberry v tu dobu dál sází na tvrdý postoj a ani po rozpadu celého příběhu neuhne ze své bojovnosti. „Kdo si zahrává s ohněm, ať se nediví, že shoří i s celým domem,“ prohlásí markýz, když se v okolí znovu připomene osud muže, jenž kdysi vládl londýnským premiérám.
+Právě v cizině zůstává po Wildově boku věrný přítel Robert Ross, jenž spravuje jeho záležitosti, po propuštění ho finančně podporuje a připraví zkrácené vydání dopisu De Profundis v roce 1905. Dne 30. listopadu 1900 umírá Wilde v Paříži ve věku 46 let na meningitidu spojenou se zánětem středního ucha. Douglas přežije svého někdejšího milence o pětačtyřicet let.
+Pýcha a cizí účty spočítají cenu
+Příběh Oscara Wilda a lorda Alfreda Douglase připomíná, jak snadno člověk zamění vlastní svobodu a klid za cizí ješitnost i potlesk okolí. Kdo sází svůj život na rozmary druhých a nedokáže včas couvnout ze slepé uličky, zaplatí účet, jenž za něj už nikdo nikdy nevyrovná.|E||T|Na stromku v nemocnici visel netopýr, sestřičky ho daly „na pokoj“|D|29.12.2026 08:34|P|Pobavený strážník se v plzeňské nemocnici hned ptal, jestli má netopýr vlastní pokoj. Na Štědrý večer si pak stromeček v jednom bytě vyhlédl druhý net...|M|PozZpr|X|Na stromku v nemocnici visel netopýr, sestřičky ho daly „na pokoj“
+Pobavený strážník se v plzeňské nemocnici hned ptal, jestli má netopýr vlastní pokoj. Na Štědrý večer si pak stromeček v jednom bytě vyhlédl druhý netopýr. Oba teď počkají na jaro v záchranné stanici, píše Plzeňská Drbna. Poradíme také, co dělat, když netopýra v zimě najdete doma.
+Ve středu 16. prosince večer dostali plzeňští strážníci nezvyklý úkol. Na lůžkovém oddělení fakultní nemocnice na Lochotíně měli neohlášenou návštěvu. Ve větvích nazdobeného stromečku tam visel netopýr hvízdavý.
+Netopýr hvízdavý ve větvích nemocničního stromečku. Foto: Městská policie Plzeň / Plzeňská Drbna
+„On má vlastní pokoj?“
+„Tak kde ho máte?“ zeptali se strážníci po příchodu. „My jsme ho dali na pokoj,“ odpověděla jedna ze sestřiček. „On má vlastní pokoj?“ pokračoval pobavený strážník.
+Netopýra si převzala plzeňská záchranná stanice živočichů. Ještě předtím strážníci sestřičkám nabídli fotky s netopýrem na památku a ty nadšeně souhlasily.
+Druhá živá ozdoba přišla na Štědrý den
+O osm dní později se příběh zopakoval, tentokrát v jednom plzeňském bytě. Na Štědrý večer si stromeček vyhlédl další netopýr hvízdavý. Tento druh patří k našim nejmenším netopýrům.
+„Jako vánoční ozdobička se chtěl na stromeček pověsit,“ popsal šéf záchranné stanice Karel Makoň. Majitel bytu netopýra odchytil a odvezl ho do záchranné stanice.
+Tam už měl společnost. „Zazimovali jsme ho k ostatním spícím netopýrům a společně v klidu počkají na jarní počasí u nás,“ řekl Makoň. Oba prosincoví hosté tak mají o zbytek zimy postaráno.
+Netopýra může probudit i topení
+Netopýři se do domů nestěhují kvůli vánoční výzdobě. Někteří zimují zvenku ve stěnách budov. Když se v domě topí, prohřejí se i stěny a sem tam se některý netopýr probudí a proleze dovnitř.
+Přesně to se podle Karla Makoně stalo i v plzeňské nemocnici. Netopýr tedy nehledal lidi ani dárky, jen ho uprostřed zimního spánku probudilo teplo.
+💡 Zajímavost: Jak vypadá netopýří zimní ubytovna? Předčasně probuzení netopýři dospávají zimu v plzeňské stanici v polystyrenové krabici.
+Našli jste netopýra doma? Stačí krabice a telefon
+Česká společnost pro ochranu netopýrů má pro zimní nález jednoduchý postup. Většinu věcí k němu nejspíš máte po ruce.
+Návod platí pro netopýra v bytě, který nepůsobí zmateně a může létat. Pokud leží na zemi, nemůže létat, je dezorientovaný, neschovává se nebo se chová jinak nezvykle, nesahejte na něj a rovnou zavolejte záchrannou stanici.
+- Netopýra opatrně podeberte krabicí a víkem. Můžete ho také uchopit hadrem nebo silnější rukavicí. Holýma rukama na něj nesahejte.
+- Krabice ať je papírová, s víkem a dýchacími otvory, ale bez štěrbin. Přidejte kousek hadru, aby se měl kam schovat, a trochu vody ve víčku od zavařovací sklenice.
+- Krabici zavřete a postavte do přítmí. Stačí jí běžná pokojová teplota.
+- Ozvěte se záchranné stanici. Právě tam se o netopýra v zimě umějí postarat.
+Možná vás napadne pustit netopýra rovnou ven. V zimě to ale nedělejte, ani když je zrovna tepleji. O netopýra nalezeného od listopadu do února se má postarat záchranná stanice.
+A když narazíte na spícího netopýra třeba ve sklepě, kde zimuje, zbytečně ho nerušte.
+Kdyby vás přece jen kousl nebo škrábl, ránu hned vymyjte vodou a mýdlem a použijte 70% alkoholovou nebo jodovou dezinfekci. Potom vyhledejte infekční oddělení nejbližší nemocnice, i když je poranění drobné.
+Komu zavolat
+Záchrannou stanici ve svém okolí najdete na webu Zvíře v nouzi. Lidé z Plzně mohou volat přímo tamní záchranné stanici na číslo 777 145 960.
+Když si nebudete vědět rady, má Česká společnost pro ochranu netopýrů také poradenskou linku 737 121 672. Číslo si můžete uložit do telefonu už teď.
+Ověřeno z:
+- Plzeňská Drbna – zpráva o netopýrech ve vánočních stromcích (26. 12. 2026)
+- Plzeň.cz – zprávy o netopýrech v nemocnici a v bytě (20. a 27. 12. 2026)
+- Česká společnost pro ochranu netopýrů – Našli jste netopýra? (stav k 29. prosinci 2026)
+- Ministerstvo zdravotnictví – doporučení pro občany při nálezu netopýra (27. 12. 2024)
+- Záchranná stanice živočichů Plzeň – tiskové zprávy (18. a 25. 12. 2026)|E||T|Poslední roky jsme se asi zklamali navzájem: Eva Burešová v slzách, zemřel muž, který jí změnil život|D|29.12.2026 08:11|P|Zpěvačka a herečka Eva Burešová prožívá nesmírně bolestné chvíle. Zpráva o úmrtí uznávaného choreografa, režiséra a jejího někdejšího prvního manažera...|M|Super|X|Zpěvačka a herečka Eva Burešová (33) prožívá nesmírně bolestné chvíle. Zpráva o úmrtí uznávaného choreografa, režiséra a jejího někdejšího prvního manažera Pavla Strouhala ji naprosto zdrtila. Právě jemu totiž vděčí za své začátky na prknech Hudebního divadla Karlín i za tvrdou školu, která ji profesně posunula dál.
+„Díky Tobě jsem se snažila víc a víc, jen abys mě pochválil. Díky za večery v prázdném sále, kdy jsi mě doučoval choreografie. Díky za mého prvního padáka, protože jsem se potřebovala vrátit zpátky na zem,“ napsala se slzami v očích.
+Ve svém otevřeném dopise do nebe Burešová neskrývala, jak zásadní stopu v jejím životě Pavel Strouhal zanechal, a to navzdory jejich typickému škádlení. „Byl jsi můj první manažer. Ale taky první člověk z branže, ke kterému jsem opravdu vzhlížela a kterého jsem nechtěla zklamat. Díky za narozeninová rande u čokoládových pohárů. Díky za každé ‚blbko‘, ‚Evino‘, ‚proboha, proč tě obsadili‘.“
+O to bolestnější je pro ni skutečnost, že se jejich vztah v posledních letech zřejmě ochladil a ona už nedostala příležitost říct mu to, co chtěla.
+„Poslední roky jsme se asi zklamali navzájem. Teď sedím, čumím do blba, nemůžu zastavit slzy a doufám, že už jsi poslední, komu jsem nestihla říct ‚děkuji, mám tě ráda‘. Ale ty mi napíšeš zase za týden, že ses jen na chvíli zase ztratil, viď? Sbohem,“ dodala zdrcená Eva Burešová.|E||T|Kolik selfie jsi zvládla za jediný den? Vánoční vzkaz JLo o lásce k sobě samé u fanoušků krutě narazil|D|29.12.2026 07:43|P|Jak už se mezi celebritami stalo téměř tradicí, tu a tam chtějí mezi své podporovatele šířit nějaké to životní moudro. Vánoční svátky k tomu přímo vyb...|M|Super|X|Jak už se mezi celebritami stalo téměř tradicí, tu a tam chtějí mezi své podporovatele šířit nějaké to životní moudro. Vánoční svátky k tomu přímo vybízejí a Jennifer Lopez (57) nechtěla zůstat pozadu. Před pár dny tak připojila na sociální sítě příspěvek s několika fotografiemi sebe samé, v němž se hodlala podělit o své poselství, a to o vděčnosti, lásce a laskavosti. U mnohých fanoušků ale krutě narazila.
+Její vánoční příspěvek na sociálních sítích u nezanedbatelné části sledujících totiž vyvolal spíš vlnu sarkasmu než dojetí. Popová i herecká hvězda první kategorie sdílela 26. prosince sérii svátečních fotografií, na kterých pózuje u vánočního stromečku, s dozlatova upečeným krocanem i na zrcadlové selfie. Ke snímkům pak připojila dojemný text o tom, jak má plné srdce, děkovala fanouškům za podporu a připomněla, že láska je tím největším darem, který bychom neměli zapomínat dávat především sami sobě. Do nového roku navíc vstupuje s prohlášením, že prožívá opět šťastné období.
+Zatímco skalní příznivci zpěvačku v komentářích zahrnuli srdíčky, pod příspěvkem se rychle začala šířit i řada rýpavých reakcí. Mnoho uživatelů totiž nabylo dojmu, že slova o lásce k sobě samému vzala JLo až příliš doslovně. Celý příspěvek pak podle nich působí spíš jako oslava vlastního ega než jako pokorné vánoční poděkování.
+Pozornost přitom upoutal zejména fakt, že na většině snímků je Lopez úplně sama. Jen ona, dokonalý make-up a pečený krocan. „Jo… Jen ona a krocan = štěstí,“ rýpla si v komentářích jedna ze sledujících a připojila emotikon chytající se za hlavu. Další uživatelé se pak zaměřili přímo na její pózování a množství vlastních fotek, které sváteční sérii dominovaly. „Kolik selfie jsi zvládla udělat za jediný den?!“ ptala se nechápavě komentující Lois. „Je zamilovaná sama do sebe,“ zaznělo také opakovaně.
+„Je tak zahleděná do sebe. Kdo takhle pózuje na vánočních fotkách?“ nebrala si servítky další z diskutujících. Podobně ostře reagovala i uživatelka Andrea, která zpěvačce vzkázala: „Je naprosto jasné, že máš o Vánocích všechno, co potřebuješ a co si zasloužíš – sebe samu. Užij si to, zlato.“|E||T|Historii statku i chalupy po předcích můžete zkoumat zdarma online|D|29.12.2026 07:32|P|Ve starých pozemkových knihách můžete zjistit, kdo převzal rodinný statek a komu vyplácel dědický podíl. Někdy v nich najdete i jména hospodářových dě...|M|PozZpr|X|Historii statku i chalupy po předcích můžete zkoumat zdarma online
+Ve starých pozemkových knihách můžete zjistit, kdo převzal rodinný statek a komu vyplácel dědický podíl. Někdy v nich najdete i jména hospodářových dětí. Část knih zpřístupnily na internetu archivy v Opavě, Praze a Třeboni.
+Někde se lidem říkalo po chalupě, i když se jmenovali jinak. Když vám tedy v rodokmenu nesedí příjmení, vysvětlení může čekat právě v pozemkové knize. Hledat v ní začnete podle obce, odkud rodina pocházela.
+Co se z knih dozvíte navíc
+Matriky a pozemkové knihy se dobře doplňují. V knihách můžete najít to, co v matrice chybí, a proto se vyplatí oba zápisy porovnat. Radil to v roce 2016 v Českém rozhlase ředitel Státního oblastního archivu v Třeboni.
+1. Zjistěte, odkud rodina pocházela
+V digitálním archivu se hledá podle míst. Nejdřív tedy potřebujete vědět, ve které obci váš předek hospodařil. U starších knih pomůže i název panství, ke kterému obec patřila. Pokud místo neznáte, zkuste ho dohledat ve starých matrikách. Jak s nimi začít, popisuje náš článek Rodokmen začnete snadno a zdarma, staré matriky pomůže přečíst umělá inteligence.
+Znáte i číslo popisné domu nebo číslo parcely? Poznamenejte si je. Budou se hodit, až budete katastrální úřad žádat o novější zápisy.
+2. Předci ze severní Moravy a Slezska? Začněte v Opavě
+Pozemkové knihy z Olomouckého a Moravskoslezského kraje najdete na internetu v digitální badatelně Zemského archivu v Opavě. Jsou tam i soupisy toho, co museli poddaní odvádět a jaké měli povinnosti. V nabídce typů záznamů vyberte „Poz.knihy“, tedy pozemkové knihy. Do políčka „Místo / Lokalita“ pak napište svou obec.
+Opavský archiv 27. prosince 2026 upozornil na omezený provoz digitální badatelny. Naskenované stránky se mohou zobrazovat chybně a aplikace může reagovat pomalu. Archiv na nápravě pracuje.
+Opavský archiv 27. prosince 2026 upozornil, že badatelna má dočasně omezený provoz. Může být pomalá a naskenované stránky se nemusí zobrazit správně. Když se vám to stane, zkuste to za pár dní znovu.
+Jestli tam vaše obec bude, zjistíte jen zkusmo. Pro jižní Moravu zkuste digitální archiv Moravského zemského archivu v Brně. Pro předky z jiné části země zkoušejte badatelnu tamního oblastního archivu.
+3. Předci z Čech? Zkuste pražskou eBadatelnu a jihočeský archiv
+Pokud rodina pocházela ze středních Čech, začněte podle rady Státního oblastního archivu v Praze v jeho eBadatelně. Jsou v ní hlavně naskenované matriky, v menší míře ale i pozemkové knihy. Prohlížet je může každý bez registrace.
+Z písemností velkostatků měl archiv k červenci 2024 naskenováno asi 900 svazků. Jsou to pozemkové knihy a soupisy poddaných, tedy seznamy lidí, kteří patřili pod panství. Svazky dál přibývají, 27. listopadu 2026 například knihy dalších velkostatků. Počítejte ale s tím, že ne u každé obce něco najdete.
+💡 Zajímavost: Pražský archiv zveřejnil 212 pozemkových knih a soupisů poddaných z velkostatku Karlštejn. Pokrývají skoro tři století, od roku 1608 do roku 1882.
+Jižní Čechy má na starosti archiv v Třeboni. Na jeho webu digi.ceskearchivy.cz jsou podle vyjádření ředitele z roku 2016 pozemkové knihy, soupisy poddaných i záznamy ze sčítání lidu. Obec vyhledáte v zeměpisném rejstříku a ten vám pomůže zjistit, ke kterému panství patřila. Například pro Břilice najdete v katalogu třeboňského panství pozemkovou knihu z let 1602–1724.
+Pro západní Čechy zkuste portál Porta fontium. Plzeňský archiv na něm v květnu 2026 oznámil, že zveřejnil všechny pozemkové knihy velkostatků až na několik málo. Nejstarší z nich založili už v roce 1558.
+4. Podívejte se na obec na staré mapě
+Když víte, ve které obci grunt stál, můžete si ji prohlédnout na mapě z 19. století. Podle Zeměměřického úřadu je to v jeho prohlížeči archivních map zdarma. Hledejte císařské povinné otisky stabilního katastru, tak se ty mapy jmenují. Víc o nich píšeme v článku Svou obec z 19. století uvidíte na ručně kolorované mapě.
+Narazit můžete také na zemské desky. Do nich si ale už od počátku 14. století zapisovala svůj majetek šlechta, takže selské grunty hledejte spíš v pozemkových knihách. Pokud vás desky přesto zajímají, Národní archiv v listopadu 2017 zpřístupnil online prvních 260 knih z 1 397 ve fondu Desky zemské větší.
+5. O mladší zápisy požádejte katastrální úřad
+Některé mladší zápisy najdete ještě zdarma v digitálních archivech. Například pozemková kniha třeboňského předměstí a Břilic sahá až do roku 1881. Hledáte, komu patřil majetek po roce 1850 a v archivu jste neuspěli? Základní informace o tom, jak přecházel z jednoho majitele na druhého, mají podle pražského archivu katastrální úřady. Mají i pozemkové knihy a sbírku listin, tedy doklady k zápisům. Obraťte se na ten úřad, pod který vaše obec patří.
+Do nových pozemkových knih se v Čechách podle zákona z roku 1874 zapisovaly domy a pozemky a také práva a povinnosti, které k nim patřily. Výjimkou byly například veřejné cesty a majetek zapsaný v zemských deskách. Od roku 1951 už se vlastnictví do pozemkové knihy zapisovat nemuselo.
+Do těchto knih se sami podívat nemůžete a nesmíte si z nich ani nic opisovat, i kdyby u toho byl úředník. Úřad vám ale na požádání udělá výpis, opis nebo kopii, pokud to dovolí stav knihy. Hledáte-li i dřívější majitele, řekněte si o kopii. Ve výpisu totiž zápisy, které už přestaly platit, nenajdete. Většinou je dostanete na počkání. Žádost můžete poslat i písemně, třeba datovou schránkou. V žádosti uveďte své jméno a adresu, obec a název katastrálního území, tedy oblasti, pod kterou úřad nemovitost eviduje. Připište číslo parcely nebo domu a popište, co hledáte. U kopie ze sbírky listin musíte prokázat, kdo jste (Portál veřejné správy).
+Za výpis nebo opis zaplatíte podle sazebníku 100 Kč za každých započatých 20 jednotek v jednom katastrálním území. Jednou jednotkou je například parcela, budova nebo byt. Kopie stojí 50 Kč za každou započatou stránku formátu A4. Je-li zápis v cizím jazyce, může úřad za výpis nebo opis chtít dvojnásobek.
+Až budete mít zápis o gruntu v ruce, můžete pátrat dál. Kdo další bydlel v domě vašich předků, pomůže zjistit náš návod Kdo žil ve vašem domě před sto lety.
+Ověřeno z:
+- Portál veřejné správy – Poskytnutí údajů z katastru nemovitostí a dřívějších pozemkových evidencí (stav 18. 12. 2026)
+- Státní oblastní archiv v Plzni – Nové pozemkové knihy na portálu Porta fontium (11. 5. 2026)
+- ČÚZK – Sazebník správních poplatků (stav 18. 12. 2026)
+- ČÚZK – Historie pozemkových evidencí
+- Státní oblastní archiv v Praze – eBadatelna, časté dotazy a novinky (stav 27. 11. 2026)
+- Zemský archiv v Opavě – Digitální badatelna
+- Národní archiv – Desky zemské (digitální badatelna)
+- Český rozhlas České Budějovice – rozhovor s ředitelem SOA Třeboň (12. 8. 2016)
+- ČÚZK, Ústřední archiv zeměměřictví a katastru – aktuality|E||T|Kdo zpíval hity z filmů i pohádek? Zkuste kvíz s 9 hádankami|D|29.12.2026 07:21|P|Kvíz připomene české písničky z filmů i slavné pěvecké dvojice. Vzpomenete si, kdo zpíval v pohádce o Popelce a pro který festival vznikla Lady Carnev...|M|PozZpr|X|Kdo zpíval hity z filmů i pohádek? Zkuste kvíz s 9 hádankami
+Foto: Сокіл Sokil / Pexels
+Kvíz připomene české písničky z filmů i slavné pěvecké dvojice. Vzpomenete si, kdo zpíval v pohádce o Popelce a pro který festival vznikla Lady Carneval? Odpovědi jsme ověřili mimo jiné v pořadech Českého rozhlasu a České televize.
+U každé hádanky vyberte jednu ze tří možností. Hned se ukáže, jestli jste se trefili, a k tomu malý příběh o písničce nebo o lidech kolem ní. Na konci uvidíte, kolik odpovědí jste uhodli.
+Hádanka 1
+Kdo v pohádce Tři oříšky pro Popelku zpívá píseň Kdepak, ty ptáčku, hnízdo máš?
+- Václav Neckář
+- Karel Gott
+- Waldemar Matuška
+Popelčinu písničku nazpíval Karel Gott. Slova napsal Jiří Štaidl a hudbu k celé pohádce složil Karel Svoboda. Pohádka měla premiéru v roce 1973.
+Chcete více pozitivních zpráv?
+Přidejte si Pozitivní zprávy mezi oblíbené zdroje. Google vám pak naše články ukáže častěji.
+Se kterým zpěvákem tvořila Yvetta Simonová dlouhá léta slavný pěvecký tandem?
+- Josef Zíma
+- Waldemar Matuška
+- Milan Chladil
+K Yvettě Simonové patřil hlas Milana Chladila. Byl o něco mladší než ona a společně zpívali přes čtvrt století. K jejich známým duetům patří O nás dvou.
+Hádanka 4
+S kým nazpívala Eva Pilarová v divadle Semafor duet Ach, ta láska nebeská?
+- Waldemar Matuška
+- Karel Štědrý
+- Milan Chladil
+Byl to Waldemar Matuška. Evu Pilarovou si k duetu vybral sám. Původně měl píseň zpívat s Hanou Hegerovou, ale při zkoušce navrhl, že by ji rád zkusil s Pilarovou.
+Hádanka 5
+Které dva hlasy slyšíme v písni Milenci v texaskách z filmu Starci na chmelu?
+- Karel Gott a Waldemar Matuška
+- Josef Zíma a Karel Štědrý
+- Jiří Suchý a Jiří Šlitr
+Zpívají Josef Zíma a Karel Štědrý. Ve filmu je uslyšíte i v úvodní písni Ten příběh, který uvidíte. Na plátně byste je ale hledali marně. Při Milencích tam místo nich stojí tři kytaristé s nepřístupným výrazem. Melodii složil Jiří Bažant a film je z roku 1964.
+Hádanka 6
+Kdo s Martou Kubišovou a Helenou Vondráčkovou tvořil trio Golden Kids?
+- Václav Neckář
+- Jiří Korn
+- Karel Štědrý
+Třetím do party byl Václav Neckář. Trio založili 1. listopadu 1968, v den narozenin Marty Kubišové.
+Hádanka 7
+Který zpěvák začal sólovou dráhu v roce 1971 písní Yvetta?
+- Petr Spálený
+- Václav Neckář
+- Jiří Korn
+S Yvettou se jako sólista představil Jiří Korn. Zazpíval ji na soutěži Intertalent v tehdejším Gottwaldově, dnešním Zlíně, kde obsadil druhé místo. Hudbu složil Karel Svoboda a text napsal Zdeněk Rytíř. Působil také v rockových kapelách Rebels, Shut Up a Olympic.
+Hádanka 8
+Ve kterém městě se konal festival, pro který vznikla Gottova píseň Lady Carneval?
+- Sopoty
+- Rio de Janeiro
+- Bratislava
+Lady Carneval mířila až do Brazílie. Karel Gott o ni v roce 1968 požádal Karla Svobodu a Jiřího Štaidla, aby měl s čím soutěžit na velkém festivalu v Riu de Janeiru. Skladatel později vzpomínal, že si sedl ke klavíru a za deset minut bylo hotovo.
+Hádanka 9
+Kdo nazpíval hit Sbohem, lásko, já jedu dál a sám k němu napsal slova?
+- Josef Laufer
+- Pavel Bobek
+- Petr Spálený
+Nazpíval ji i otextoval Josef Laufer. Podle jeho vyprávění ho věta z názvu napadla za volantem a text pak doma rychle dopsal. Řidiči kamionů ji berou jako svou neoficiální hymnu.
+Hraje vám teď některá z písniček v hlavě? Pusťte si ji nahlas a zavolejte k tomu rodinu. Děti a vnoučata můžou hádat, kdo zpívá. A vy jim třeba povíte, kde jste ji slyšeli poprvé nebo s kým jste na ni tančili.
+Ověřeno z:
+- Český rozhlas – seriál Hit of the Century (díly 1969 a 1971) a pořad Šíleně smutná princezna
+- Česká televize (ČT24) – recenze alba Kdyby tisíc klarinetů / Starci na chmelu a profil Waldemara Matušky
+- Český rozhlas – Simonová a Chladil, Ach, ta láska nebeská, Milenci v texaskách (ověřeno 22. 12. 2026)
+S dohledáním zdrojů, strukturou textu a jazykovou korekturou pomohla umělá inteligence. Výběr tématu, ověření faktů a konečnou podobu zajistila redakce Pozitivních zpráv.
+Potěšil vás článek? Pošlete ho dál!
+Dobrá zpráva udělá radost dvakrát – vám i tomu, komu ji pošlete.|E||T|Vesmírný kalendář 2027 si stáhnete zdarma, ukáže i fáze Měsíce|D|29.12.2026 07:12|P|Evropská kosmická agentura ESA připravila kalendář s dvanácti měsíčními listy, na kterých jsou mlhoviny, hvězdokupy a galaxie. Je v angličtině a můžet...|M|PozZpr|X|Vesmírný kalendář 2027 si stáhnete zdarma, ukáže i fáze Měsíce
+Evropská kosmická agentura ESA připravila kalendář s dvanácti měsíčními listy, na kterých jsou mlhoviny, hvězdokupy a galaxie. Je v angličtině a můžete si ho vytisknout i poslat dál.
+Kalendář vyšel 17. prosince 2026. Střídají se v něm snímky dvou slavných kosmických dalekohledů, Hubbleova a Webbova, které jejich týmy zveřejnily během roku.
+Který soubor si vybrat
+Na výběr jsou tři soubory. Na doma se hodí ten nejmenší, který má zhruba 5 MB. Můžete si ho prohlédnout v mobilu, přeposlat i vytisknout.
+Větší soubor má asi 100 MB. Třetí je připravený přímo pro tiskárny a hodí se spíš do copycentra. Počítejte s tím, že má přes 500 MB.
+Odkaz můžete rovnou poslat vnoučatům nebo kamarádovi, který rád kouká na hvězdy. Vytištěný kalendář vám ale ESA domů nepošle, o papír se musí postarat každý sám.
+Co na vás čeká od ledna do prosince
+Na obálce je oblast, kde se rodí nové hvězdy. Zachytil ji Webbův dalekohled a na vesmírné poměry je docela blízko, asi 1 000 světelných let od nás.
+Leden patří spirální galaxii ze souhvězdí Panny, vzdálené 65 milionů světelných let. V dubnu se objeví mlhovina s pěkným jménem Kočičí oko v souhvězdí Draka, na jejímž snímku se vedle Hubbleova dalekohledu podílel i dalekohled Euclid. Červen rozzáří hvězdokupa přezdívaná Lustr, ve které se třpytí nespočet světýlek.
+Dva objekty zkuste najít i na nebi
+Kalendář může posloužit i jako pozvánka ven. Dva z vyfocených objektů jde totiž hledat i s docela obyčejnou výbavou.
+Říjnový list zdobí Krabí mlhovina. Leží v souhvězdí Býka a podle NASA ji lze najít malým dalekohledem. Nejlépe se pozoruje v lednu, takže na ni nemusíte čekat do podzimu.
+💡 Zajímavost: V roce 1054 si čínští astronomové všimli nové „hvězdy“, která byla téměř měsíc vidět i ve dne. Byl to výbuch hvězdy a zbyla po něm právě Krabí mlhovina.
+Krabí mlhovina na snímku z Hubbleova dalekohledu. V kalendáři patří k říjnu. Foto: NASA, ESA, STScI, W. Blair (JHU). Image Processing: J. DePasquale (STScI) / ESA/Hubble, CC BY 4.0
+Zářijová galaxie M82 má svůj nejlepší čas v dubnu. Hledejte ji v souhvězdí Velké medvědice. Na tmavé obloze ji můžete zahlédnout i dalekohledem na obě oči, kterému se říká triedr. Uvidíte světlou skvrnku, a to v jednom záběru s galaxií M81.
+Galaxie M82 na snímku z dalekohledů Webb a Hubble. V kalendáři patří k září. Foto: NASA, ESA, CSA, A. Smercina (STScI), T. Williams (University of Manchester). Image processing: A. Pagan (STScI) / ESA/Webb, CC BY 4.0
+Barvy a podrobnosti jako v kalendáři ovšem nečekejte. Na jádro galaxie M82 je potřeba větší dalekohled. I tak je hezké vědět, že ta bledá skvrnka je celá galaxie, vzdálená 12 milionů světelných let.
+Než zapnete tiskárnu
+Česká jména ani svátky v kalendáři nenajdete. Dny jsou pod snímkem v jedné dlouhé řadě, ne v obvyklé tabulce po týdnech. Poslouží tedy spíš jako obraz s daty než jako plánovač na poznámky. Najdete v něm i fáze Měsíce, jen se řídí světovým časem, ne naším. Třeba únorový úplněk tak v kalendáři vychází na 20. února, v Česku ale nastane až krátce po půlnoci 21. února.
+Stránky jsou na šířku a větší než běžný kancelářský papír. V nastavení tisku proto zvolte orientaci na šířku a přizpůsobení velikosti papíru. Kromě dvanácti měsíčních listů jsou v souboru ještě čtyři další strany. Když vám jde jen o měsíce, zadejte před tiskem v menším souboru rozsah stran 3 až 14.
+Stránky mají černé pozadí. Domácí tiskárna na ně spotřebuje hodně inkoustu, a tak může být pohodlnější odnést soubor na flashce do copycentra. Nebo si pro začátek vytiskněte jediný list, třeba měsíc, ve kterém máte narozeniny.
+Ověřeno z:
+- ESA/Webb – Announcement of the 2027 ESA Hubble and Webb Calendar (17. 12. 2026)
+- ESA/Hubble a ESA/Webb – kalendář na rok 2027, soubor PDF
+- NASA Science – Hubble Messier Catalog: M1 (Krabí mlhovina)
+- NASA Science – Hubble Messier Catalog: M82|E||T|Kolik za vás pojišťovna zaplatila lékařům, zjistíte zdarma online|D|29.12.2026 07:00|P|Jednou za rok si můžete říct své zdravotní pojišťovně o písemný výpis toho, co za vás za posledních 12 měsíců uhradila, a dostanete ho zdarma.|M|PozZpr|X|Kolik za vás pojišťovna zaplatila lékařům, zjistíte zdarma online
+Jednou za rok si můžete říct své zdravotní pojišťovně o písemný výpis toho, co za vás za posledních 12 měsíců uhradila, a dostanete ho zdarma. Podle zákona o veřejném zdravotním pojištění na něj má nárok každý pojištěnec.
+#zdravotní pojištění#zdraví#peníze
+Od lékaře obvykle odcházíte bez účtenky, a tak nejspíš vůbec nevíte, kolik za vás pojišťovna zaplatila. Přitom si to můžete dohledat, a to i u operace nebo pobytu v nemocnici. Třeba největší tuzemská Všeobecná zdravotní pojišťovna (VZP) uvádí u jednotlivých položek částku, kterou za vás zaplatila.
+Preventivní prohlídka i operace, řádek po řádku
+Nejste si jistí, jestli jste za poslední rok byli na preventivní prohlídce? S tím vám pomůže výpis od VZP. Kromě zaplacené částky v něm u každé položky najdete i datum, druh péče a to, kdo se o vás staral.
+Do písemného výpisu patří podle zákona také regulační poplatky a ty doplatky za léky, které se počítají do ročního ochranného limitu. V lékárně jste tak mohli zaplatit víc, než výpis ukáže. U VZP si o přehled doplatků řekněte v žádosti zvlášť.
+Výpis vychází z osobního účtu, který vede svým pojištěncům každá zdravotní pojišťovna. Internetové přehledy ale vypadají u každé trochu jinak.
+Papír jednou za rok, na internetu podle potřeby
+O písemný výpis můžete požádat z domova e-mailem, datovou schránkou nebo přes portál své pojišťovny. Jde to i poštou nebo osobně. Podle Portálu veřejné správy vám ho obvykle pošlou doporučeně domů, nebo si ho vyzvednete na pobočce. Pojišťovna ministerstva vnitra ho držitelům osobní datové schránky posílá přednostně do ní. Za tenhle jeden písemný výpis ročně nic neplatíte. U VZP můžete požádat i po telefonu na čísle 952 222 222, jen výpis nezletilého dítěte takhle nevyřídíte.
+Nechcete čekat na dopis? Pojišťovna vám na požádání musí zajistit také přístup k osobnímu účtu přes internet.
+Kde přehled hledat u své pojišťovny
+Zdravotních pojišťoven je v Česku sedm a online služby mají všechny. Stačí najít tu svou:
+- VZP: aplikace Moje VZP. Výpis si v ní prohlédnete bez cesty na pobočku. Chcete-li přehled za zvolené období v jednom dokumentu, přihlaste se na počítači, přepněte do služby VZP Point a požádejte o něj tam. Rodiče tu uvidí také údaje svých nezletilých dětí, pokud je mají u svého účtu zaregistrované.
+- Česká průmyslová zdravotní pojišťovna (ČPZP): E-přepážka, kde se dostanete až pět let zpátky. Kdo má raději telefon, použije aplikaci Zdraví v mobilu s přehledem za 24 měsíců.
+- Pojišťovna ministerstva vnitra: služba eKomunikace ukazuje, jaké výkony a léky za vás pojišťovna uhradila. Přihlásíte se třeba bankovní identitou.
+- Oborová zdravotní pojišťovna (OZP): portál a aplikace VITAKARTA s přehledem péče, kterou za vás lékaři vykázali.
+- RBP, zdravotní pojišťovna: aplikace my213 s historií vašich vyšetření a léků.
+- Vojenská zdravotní pojišťovna: Klientský portál VoZP.
+- Zaměstnanecká pojišťovna Škoda: Portál zdravotních pojišťoven nebo služba Karta mého srdce.
+Odkazy na služby všech sedmi pojišťoven má na jednom místě ministerstvo zdravotnictví.
+💡 Zajímavost: Pojišťovna platí vašemu praktikovi nebo zubaři, i když jste zdraví a do ordinace vůbec nepřijdete. Za registrované pacienty jim posílá pravidelnou platbu každý měsíc.
+Neznámá laboratoř ve výpisu bývá v pořádku
+Možná ve výpisu narazíte na místo, kde jste v životě nebyli. Často jde o laboratoř. Lékař vám odebere vzorek u sebe v ordinaci a pošle ho na rozbor jinam, takže se v přehledu objeví i zařízení, které neznáte.
+Jindy může naopak něco chybět, typicky nedávná návštěva. Lékař nebo nemocnice totiž mohou péči vykázat až s tříměsíčním odstupem. Čerstvé návštěvy se proto ve výpisu mohou objevit až později.
+A když u sebe najdete ošetření, které jste opravdu neměli? Podle VZP za tím nejspíš bude obyčejný překlep v čísle pojištěnce.
+Pojišťovně o tom dejte vědět. U VZP to jde v aplikaci, tam ale jen u péče z letošního a loňského roku. Další možností je napsat e-mailem, poštou či datovou schránkou, nebo zajít na pobočku. Závažné nedostatky pak prověřují revizní lékaři a další odborníci pojišťovny. Jste-li pojištěni jinde, obraťte se na svou pojišťovnu.
+U VZP si celý rok 2026 vyžádejte od poloviny března
+O bezplatný výpis si můžete říct kdykoli, ale jen jednou za rok. Pokud jste během posledních 12 měsíců změnili pojišťovnu, ta nová vám ukáže jen měsíce, kdy jste u ní pojištěni. Chcete-li mít pohromadě celý kalendářní rok, vyplatí se s ním chvíli počkat. VZP vydává přehled za předchozí rok zhruba od března.
+Jste klientem VZP a chcete celý rok 2026? Požádejte o přehled nejdříve v polovině března 2027. U jiné pojišťovny se při žádosti zeptejte, za jaké období výpis dostanete. Péči z předchozích měsíců si mezitím můžete projít v online přehledu své pojišťovny, jen ty nejnovější návštěvy v něm ještě mohou chybět.
+Ověřeno z:
+- Sbírka zákonů – zákon č. 48/1997 Sb., § 43 (znění platné v prosinci 2026)
+- Portál veřejné správy – Výpis z osobního účtu pojištěnce (stav prosinec 2026)
+- VZP – Přehled vykázané péče a nesrovnalosti (stav prosinec 2026)
+- ČPZP a ZP MV ČR – online přehledy vykázané péče (stav prosinec 2026)
+- Ministerstvo zdravotnictví – Rozcestník služeb zdravotních pojišťoven (9. 6. 2026)|E||T|Večerníčky můžete s vnoučaty zdarma hádat podle znělek i hlášek, hra do mobilu je zdarma|D|29.12.2026 06:52|P|Stačí vám pár tónů nebo jediná hláška, abyste poznali večerníček? Bezplatná hra Poznej večerníček od České televize to prověří u dětí, rodičů i prarod...|M|PozZpr|X|Večerníčky můžete s vnoučaty zdarma hádat podle znělek i hlášek, hra do mobilu je zdarma
+Stačí vám pár tónů nebo jediná hláška, abyste poznali večerníček? Bezplatná hra Poznej večerníček od České televize to prověří u dětí, rodičů i prarodičů. Večerníček se přitom pravidelně vysílá už od roku 1965.
+#Večerníček#Česká televize#rodina#pohádky
+Jeden pustí ukázku, ostatní zavřou oči a jen poslouchají. Kdo první řekne, ze které pohádky ukázka je, má bod. Takhle jednoduše se dá hrát u stolu a stačí vám k tomu jediný telefon. Body, pořadí i cenu pro vítěze si určete sami.
+Uši místo očí
+Hra Poznej večerníček od Déčka, dětského kanálu České televize, prověří, jak dobře si pohádky pamatujete, když nevidíte obrázek. Někdy zazní melodie, jindy hláška, a na vás je uhodnout, ze které pohádky je.
+Co vás může čekat, naznačuje popis aplikace: „Poznáš Rumcajse podle hlasu? A co znělku k Nejmenšímu slonovi na světě?“
+Jak se ke hře dostanete
+Hru si zdarma stáhnete jako aplikaci do chytrého telefonu. Podle popisu aplikace je hlavně pro děti od šesti do osmi let. S pomocí babičky nebo dědy ji ale mohou vyzkoušet i předškoláci.
+Před začátkem přidejte hlasitost, ať dobře slyší celý stůl. Pokud se sejde víc lidí, rozdělte se do smíšených družstev, v každém někdo malý a někdo velký. Prarodiče mohou po každé ukázce prozradit, u kterého večerníčku sami usínali. Děti na oplátku povědí, který mají nejradši teď.
+Kluk, který nestárne
+Jednu melodii pozná v rodině nejspíš každý: znělku s klukem v papírové čepici. První diváci ji přitom neznali. Když se Večerníček začal 2. ledna 1965 pravidelně vysílat, ještě ji neměl. Úplně prvním večerníčkem byla Pohádka o klukovi a kometě, jak připomíná Česká televize.
+💡 Zajímavost: Večerníček ve znělce vystoupá po 20 schodech a listů je celkem 21, uvádí Kudy z nudy. Dvacet jich rozhodí a poslední ukáže divákům.
+Znělka vznikla až v létě téhož roku a režíroval ji Václav Bedřich. Chlapce namaloval Radek Pilař, který dal později podobu i loupežníku Rumcajsovi. Kluka rozpohyboval Antonín Bureš a hudbu složil Ladislav Simon.
+„Dobrý večer“ a „dobrou noc“ namluvil malý Michal Citavý. Televizní pracovníci si pro něj přijeli v horkém létě na chatu blízko Prahy, kde byl s prarodiči na prázdninách. „Ve studiu jsme byli asi tři, pozdrav jsem několikrát opakoval a nakonec byl vybrán,“ vzpomínal po letech.
+Černobílou znělku časem nahradila barevná, hlas ale zůstal. Prarodiče i vnoučata tak znají stejný dětský pozdrav. Od sedmdesátých let se Večerníček vysílá každý den.
+Bonusové kolo u znělky
+Na závěr si s dětmi pusťte samotnou znělku a tentokrát se pozorně dívejte. Jeden počítá schody, po kterých kluk stoupá, druhý papírové listy, které rozhazuje, i ten poslední, který na konci ukáže. Nejdřív ať každý řekne svůj tip, teprve pak počítejte. Správné výsledky jsou v rámečku, takže ho dětem předem neukazujte.
+Když telefon zrovna není po ruce, hrajte bez něj. Jeden brouká melodii nebo řekne hlášku oblíbené postavy a ostatní hádají pohádku. Kdo uhodne, vymýšlí další ukázku. Nejmenším můžete napovědět, jestli je hrdinou člověk, nebo zvíře.
+Ověřeno z:
+- Déčko, Česká televize – hra Poznej večerníček (stav 23. 12. 2026)
+- Česká televize – popis aplikace Poznej večerníček v obchodech s aplikacemi (stav 23. 12. 2026)
+- ČT24 – Večerníček slaví šedesáté narozeniny (2. 1. 2025)
+- Kudy z nudy – Večerníček, nejdéle vysílaná znělka v České televizi (stav 23. 12. 2026)
+- Česká televize, Vyprávěj – Československá televize začala vysílat Večerníček|E||T|Zemědělec v sedmdesáti vyhrál německou soutěž v přesné jízdě autem|D|29.12.2026 06:41|P|Jaroslav Mikoláš z Lišan na Rakovnicku byl v roce 2025 v německé soutěži podle svých slov nejstarší ze všech jezdců a pro poháry si chodil s vnoučaty.|M|PozZpr|X|Zemědělec v sedmdesáti vyhrál německou soutěž v přesné jízdě autem
+Jaroslav Mikoláš z Lišan na Rakovnicku byl v roce 2025 v německé soutěži podle svých slov nejstarší ze všech jezdců a pro poháry si chodil s vnoučaty. O rok později v ní skončil v 71 letech pátý ze 43, píše Rakovnický deník.
+#sport#příběh#zemědělství#senioři
+Manželka Jaroslava Mikoláše chystala ceny do tomboly na ples v Postoloprtech. V jedné z krabic ležela cena, kterou na závodech získal on sám. Do té chvíle o ní nevěděl.
+„Tak jsem jednu otevřel a uvnitř byla nádherná cena za celkové páté místo v seriálu,“ vyprávěl v rozhovoru. „Kdybych ji tehdy neotevřel, možná by ji někdo vyhrál v tombole a já bych ani nevěděl, jak jsem dopadl,“ dodal.
+Nerozhoduje rychlost, ale vyrovnaná jízda
+Sešlápnout plyn až k podlaze tu nestačí. V seriálu závodů se hodnotí hlavně to, jak vyrovnaná kola jezdec zajíždí. Nejvyšší rychlost ani nejrychlejší kolo se nebodují.
+V roce 2026 měl seriál 43 účastníků a Mikoláš v celkovém hodnocení skončil pátý. A to čtyři závody z dvanácti vůbec nejel. Některé vynechal, protože ten rok kandidoval do Senátu.
+Rok 2025 mu vyšel ještě líp. Tehdy vyhrál sedm závodů z dvanácti a s nimi i celý seriál. „Byl jsem tam absolutně nejstarší závodník a pro poháry jsem si chodil i s vnoučaty,“ vzpomíná. Vnoučat má pět.
+Kdysi mu přitom za volantem velkou budoucnost nepředpovídali. „Řekli mi, že nemám talent, že nemám cit pro auto. Ať to radši nedělám,“ popsal. Nedal na ně a závodí dodnes.
+Dvě výhry na trati, kde býval sklad munice
+V sezoně 2026 se mu dařilo na německém okruhu Bilster Berg. Vyhrál tam oba závody.
+Dřív tu býval muniční sklad. Okruh na jeho místě otevřeli v roce 2013 a slouží k testování a předvádění aut.
+💡 Zajímavost: Svou první motorku si Jaroslav Mikoláš nechal před Vánocemi vynést do bytu. Zůstala tam s ním celou zimu.
+Na 4,2 kilometru je devatenáct zatáček a k tomu prudké kopce nahoru i dolů. V nejstrmějších místech má trať sklon až 26 procent.
+Tři sta kol ještě před odjezdem
+Na takovou trať Mikoláš nejezdí naslepo. Než vyrazí na skutečný okruh, chce mít najeto přibližně tři sta kol na simulátoru, tedy na zařízení, které jízdu jen napodobuje.
+Zatáčky si opakuje i večer v posteli. „Zavřu oči a přesně vidím, kde řadím, kde brzdím a kde jsou brzdné body,“ říká. Brzdné body jsou místa, kde musí jezdec před zatáčkou začít brzdit.
+K tomu hodně chodí, teď kolem jedenácti kilometrů denně. Před závodem na Bilster Bergu to bylo ještě o něco víc, průměrně 12,5 kilometru. Kondice se mu hodí. Za jeden závodní den ho čekají dva tréninky a dva závody, za volant tedy sedá čtyřikrát.
+Doma v obci jezdí podle předpisů
+Mimo okruh je Mikoláš zemědělec a předseda okresní i krajské agrární komory. V obci dodržuje povolenou rychlost a rychlou jízdu si nechává na trať. „Nechci nikoho ohrožovat. Proto mám závodní okruhy,“ vysvětluje.
+Na závody není sám. O auto se mu starají dva mechanici, Tomáš Novák a Míra Gebhart. Oporu má i doma. „Moje žena je poklad,“ říká o manželce.
+A už chystá další sezonu. Začít má v březnu 2027 ve Francii.
+Ověřeno z:
+- Rakovnický deník – rozhovor s Jaroslavem Mikolášem (18. 12. 2026)
+- Rakovnický deník – článek o vítězství v seriálu (16. 10. 2025)
+- Německý autoklub z regionu Allgäu – popis soutěže pravidelnosti (stav pro rok 2026)
+- Bilster Berg – článek o závodním okruhu (15. 3. 2023)|E||T|Rajče přežilo ránu kladivem, ochránila ho vrstva nového plastu|D|29.12.2026 06:32|P|Japonští vědci z institutu RIKEN vyrobili z oxidu uhličitého a dalších látek měkký plast, který při prudké ráně ztuhne. Jednou by mohl posloužit v och...|M|PozZpr|X|Rajče přežilo ránu kladivem, ochránila ho vrstva nového plastu
+Japonští vědci z institutu RIKEN vyrobili z oxidu uhličitého a dalších látek měkký plast, který při prudké ráně ztuhne. Jednou by mohl posloužit v ochranných pomůckách. Podobně překvapivě se chová i škrob s vodou.
+#věda#vynález#ekologie#Japonsko
+Na videu vědců dostanou ránu dvě cherry rajčata. Tomu odkrytému kladivo uškodí. To druhé, schované pod tenkou vrstvou nového plastu, ránu přežije bez úhony.
+Měkký v klidu, tuhý při ráně
+Vědci připravili několik druhů tohoto plastu a jeden z nich se chová nezvykle. V klidu je měkký, po prudkém nárazu ale výrazně ztuhne. Když na něj síla působila prudce, byl přibližně 122krát tužší, než když působila pomalu.
+Právě proto by se mohl hodit do ochranných pomůcek. Podobné materiály, které při nárazu tuhnou, se už prodávají. Vědci nový plast s jedním z nich porovnali. Při pomalém stlačování byl šestkrát tužší. Při rychlejším stlačování mu navíc tuhost narostla asi šestkrát víc.
+Zatím je to výsledek z laboratoře a koupit se nedá. Vědci se teď učí vyrobit ho víc a výroba má být také mnohem jednodušší. Zlepšit potřebují i to, jak plast snáší vlhkost a jak dlouho vydrží.
+Z plynu je plast během několika sekund
+Zvláštní je i to, z čeho se plast dělá. Jednou z jeho surovin je plyn oxid uhličitý. Plast se z něj vědci učí vyrábět už víc než padesát let. Často k tomu potřebovali vysoký tlak, zahřívání nebo zvláštní látky, které celou přeměnu rozběhnou.
+Tým, který vedl Takuzo Aida, to zvládl jednodušeji. Stačila mu směs dvou látek a pokojová teplota. V čistém oxidu uhličitém byl plast hotový během několika sekund. Povedlo se to i na obyčejném vzduchu, ve kterém je tohoto plynu jen málo. Tam to trvalo několik hodin.
+Nové plasty podle institutu RIKEN odolávají teplotě až 140 °C. Neznamená to ale, že by při takovém horku všechny držely tvar. Mnohé z nich teplem změknou a dají se znovu vytvarovat.
+💡 Zajímavost: Uhličitan vápenatý je hlavní složkou vápence a má nečekaně široké použití. Používá se při výrobě betonu i v některých lécích na pálení žáhy.
+Pokus se škrobem a vodou zvládnete v kuchyni
+Na nový plast si zatím nesáhnete. Něco podobného ale umí i obyčejný kukuřičný škrob s vodou. Je to zábava pro děti i dospělé a stačí k ní miska a lžíce. Pomalu smíchejte hrnek kukuřičného škrobu s půl hrnkem vody. Když je směs příliš řídká, přisypte trochu škrobu. Jestli se drobí, přilijte trochu vody. Po pokusu nechte směs vyschnout a vyhoďte ji do koše. Do dřezu ji nelijte, mohla by ucpat odpad.
+- Míchejte pomalu. Směs teče jako tekutina.
+- Přidejte na síle. Čím prudčeji mícháte, tím je směs hustší a tím víc se lžíci brání.
+- Povolte. Co se zdálo pevné, se hned vrátí do tekutého stavu.
+Silná rána dokáže směs ztvrdit okamžitě. Kladivo ale nechte v zásuvce, rozdíl poznáte i se lžící. Podobné směsi podle vědců houstnou hlavně proto, že se v nich drobné částečky o sebe třou.
+Neznamená to, že nový plast funguje stejně. Podobné je to, co vidíte: v klidu poddajná hmota, při prudkém pohybu tuhá.
+Plast se dá rozebrat a použít znovu
+Nový plast jde i recyklovat. Vědci ho dali do vody s hašeným vápnem a obě hlavní látky, ze kterých vznikl, se zase uvolnily. Stačilo přidat další oxid uhličitý a byl z nich znovu plast.
+Plyn, který byl v plastu původně, se přitom nevrátí do ovzduší. Spojí se s vápníkem a vznikne látka, ze které je hlavně vápenec. Chemici jí říkají uhličitan vápenatý.
+Ověřeno z:
+- RIKEN – tisková zpráva o plastu z oxidu uhličitého (18. 12. 2026)
+- Science – Supramolecular plastics from carbon dioxide (17. 12. 2026)
+- Cornell University – výzkum houstnoucích směsí (listopad 2015)
+- Science Friday – chování směsi škrobu a vody (ověřeno 23. 12. 2026)
+- The Society of Rheology – Oobleck 101, návod k pokusu se škrobem a vodou (ověřeno 23. 12. 2026)|E||T|Bujné vnady a vosí pas v leopardím kompletu! Lela Vémola ukázala svou povánoční figuru|D|29.12.2026 05:57|P|Také Lela Vémola si během vánočních svátků dopřála zasloužený odpočinek a na nějakou dobu hodila zdravý životní styl za hlavu. Maminka tří dětí se na ...|M|Super|X|Také Lela Vémola (37) si během vánočních svátků dopřála zasloužený odpočinek a na nějakou dobu hodila zdravý životní styl za hlavu. Maminka tří dětí se na sociálních sítích pochlubila několika snímky z domácí pohody a přiznala, že se letos v konzumaci cukroví rozhodně nešetřila.
+„Dnes se krmíme pořádně. Cukr už mám pomalu i v DNA. Takto přecukrovaná jsem dlouho nebyla,“ napsala ex Karlose Vémoly (41) k fotografii z gauče. Na dalším snímku v leopardím kompletu předvedla svůj útlý pas. Zdá se tak, že na její figuře se vánoční hodování nijak nepodepsalo.
+Přestože si Lela letos prošla v životě mnoha změnami, vánoční čas si i tak užila. „Ne všechno musí být zachycené na fotografii. To nejvzácnější si i tak nosíme v srdci. Připijme si na lásku, rodinu a společné chvíle. Protože být spolu je ten největší dar,“ uvedla Lela k fotografii u vánočního stromečku, která po několika letech nevznikla ve Vémolandu, kde žila s Karlosem Vémolou.
+Právě koncem listopadu se začal rozvod manželů řešit také u soudu, kde se jednalo i o dočasné úpravě péče o jejich společné děti. Lela se však jednání osobně nezúčastnila, protože skončila den před soudem kvůli zdravotním komplikacím na pohotovosti.
+Její právní zástupci tehdy Super.cz přiblížili výsledek jednání. „Ačkoliv zatím nemůžeme být úplně spokojeni s dosavadním výsledkem, jedná se pouze o dočasné rozhodnutí a my budeme pokračovat v práci a uděláme vše pro to, aby vše dopadlo ke spokojenosti klientky, a tedy i pro dobro dětí,“ uvedli právníci.|E||T|Dana Morávková odhodila stud i oblečení! V Egyptě předvedla postavu v plavkách a fanoušci žasnou|D|29.12.2026 05:56|P|Ani letos herečka Dana Morávková nezměnila svou povánoční tradici. Hned po skončení svátků sedla s rodinou na letadlo a odletěla do země faraonů. Práv...|M|Super|X|Ani letos herečka Dana Morávková (55) nezměnila svou povánoční tradici. Hned po skončení svátků sedla s rodinou na letadlo a odletěla do země faraonů. Právě tam totiž ráda každoročně tráví konec roku i začátek toho následujícího. Fanoušci jsou opět nadšení, protože se jim Dana ukázala v plavkách.
+„Zasloužený týden volna mezi ledem a lednem,“ napsala herečka k novým fotografiím. Zároveň prozradila, že je ráda, že se po roce mohla opět vrátit do svého oblíbeného hotelu v Hurghadě. Hned první fotografií všem vyrazila dech, když předvedla svou postavu v plavkách. Není proto divu, že se okamžitě dočkala řady lichotek.
+„Nádhera, paní Dano. Hned bych vyrazila za vámi. Moc vám to sluší,“ napsala herečce jedna z prvních obdivovatelek. „Sluší vám to jako vždy,“ zní v dalším pochvalném komentáři. „Máte tak krásné fotky,“ přidal se jeden z mužských fanoušků. „Děkuji,“ odpověděla všem hvězda seriálu Ordinace v růžové zahradě 2.
+Není to přitom letos poprvé, co s příchodem chladných měsíců Dana s manželem Petrem Maláskem vyrazila za teplem. Už před měsícem zamířili poprvé do západní Afriky, konkrétně na kapverdský ostrov Sal, který je proslulý dlouhými plážemi a tyrkysovým mořem. Také tam si stejně jako nyní v Egyptě dopřávali především zasloužený odpočinek.|E|

@@ -1,0 +1,17 @@
+VidBreak
+VidBreak analyzuje referenční video (nahrané nebo z YouTube/TikTok odkazu) a vytvoří z něj AI video prompt nebo scénář pro tvůrce videí.
+O nástroji
+VidBreak rozebere referenční video na jednotlivé časové bloky a ke každému vygeneruje popis kamery, akce, dialogu, zvuku i koncového záběru. Výsledkem může být AI video prompt zaměřený na postavy, akce a práci s kamerou, nebo rovnou příběhový scénář s dějem a dialogy, případně epizodický scénář rozdělený na scény. Vstupem je buď veřejný odkaz na YouTube či TikTok, nebo nahraný soubor; nástroj umí zpracovat scénáře v délce až 60 minut v angličtině nebo čínštině. Bez registrace je k dispozici náhled prvních 15 sekund u podporovaného veřejného odkazu, pouze pro zobrazení bez možnosti kopírování či stažení. Po bezplatné registraci uživatel získá 100 kreditů, což podle webu stačí na sedmiminutový scénář nebo čtyřminutový prompt. Pro další použití jsou k dispozici kreditové balíčky od 9 dolarů, přičemž první balíček má uvedenou slevu 50 %.
+Klíčové vlastnosti
+- Rozbor videa na časové bloky s kamerou, akcí a zvukem
+- Vstup z YouTube, TikToku nebo nahraného souboru
+- Výstup jako AI video prompt nebo příběhový scénář
+- Epizodické scénáře rozdělené na scény
+Časté dotazy
+Co VidBreak přesně umí?
+Analyzuje referenční video (nahrané nebo z odkazu na YouTube či TikTok) a rozdělí ho na časové bloky s popisem kamery, akce, dialogu, zvuku a koncového záběru. Z toho vygeneruje buď AI video prompt zaměřený na postavy a kameru, nebo scénář s dějem a dialogy, případně epizodický scénář.
+Kolik VidBreak stojí?
+Bez registrace lze zdarma zobrazit jen náhled prvních 15 sekund podporovaného veřejného odkazu bez možnosti kopírování či stažení. Po registraci získáte 100 kreditů zdarma (na cca 7minutový scénář nebo 4minutový prompt), další kredity se kupují v balíčcích od 9 dolarů, první balíček se slevou 50 %.
+Pro koho je VidBreak určený a jak začít?
+Je určený tvůrcům AI videí, autorům krátkých dramat a scenáristům, kteří vychází z referenčních záběrů. Stačí se zdarma zaregistrovat, vložit odkaz na video nebo nahrát soubor a zvolit, zda chcete prompt nebo scénář.
+Kategorie

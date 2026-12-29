@@ -1,0 +1,17 @@
+Fijom
+Sdílená schránka a live chat pro malé týmy, kde AI agent z vaší nápovědy sám odpoví na běžné dotazy a zbytek předá kolegům.
+O nástroji
+Fijom spojuje živý chat a e-mail do jednoho seznamu konverzací pro celý tým. AI agent odpovídá výhradně na základě článků a souborů, které mu nahrajete do nápovědy, u odpovědi uvádí použité zdroje a v nejasných případech se zeptá zpět nebo konverzaci rovnou předá člověku s poznámkou, co už zkusil. Tým pak může řešit případ v soukromých poznámkách přímo u zprávy, aniž by je zákazník viděl. Nástroj nabízí 14denní zkušební dobu bez nutnosti zadávat platební kartu, poté ceny začínají na 11,99 USD měsíčně za tarif Standard (2 agenti, 7 schránek, 3 000 konverzací a 500 AI kreditů měsíčně). Vyšší tarify Pro (29,99 USD) a Business (59,99 USD) přidávají například AI překlad, SLA, AI štítkování nebo auditní log. Extra agenti navíc stojí od 5,99 do 7,99 USD měsíčně podle počtu. Fijom se dá propojit i s Claude nebo ChatGPT, takže asistent umí zobrazit čekající konverzace, přečíst je a navrhnout odpověď přímo odtud. Nástroj také nabízí bezplatný přechod historie konverzací ze Zendesku, Freshdesku, Intercomu nebo Crisp při registraci do 31. 3. 2027. Rozhraní je v angličtině, dostupnost API ani open source variantu důkaz neuvádí.
+Klíčové vlastnosti
+- Sdílená schránka pro chat i e-mail v jednom seznamu
+- AI agent odpovídá jen z nahrané nápovědy a uvádí zdroje
+- Automatické předání konverzace člověku s poznámkou
+- Soukromé poznámky týmu neviditelné pro zákazníka
+Časté dotazy
+Co Fijom přesně umí?
+Spojuje živý chat a e-mail do jednoho seznamu konverzací pro celý tým a AI agent na základě nahraných článků sám odpoví na běžné dotazy, u nejasných případů se zeptá zpět nebo konverzaci předá kolegovi s poznámkou, co už zkusil.
+Kolik Fijom stojí?
+K dispozici je 14denní zkouška zdarma bez karty, poté ceny začínají na 11,99 USD měsíčně za tarif Standard (2 agenti, 3 000 konverzací, 500 AI kreditů), vyšší tarify Pro a Business stojí 29,99 a 59,99 USD měsíčně.
+Pro koho je Fijom vhodný a jak začít?
+Je určen malým support týmům, které chtějí sloučit chat a e-mail a nechat část dotazů vyřídit AI agentem; stačí se zaregistrovat na free trial a nahrát obsah nápovědy, ze kterého bude agent čerpat.
+Kategorie

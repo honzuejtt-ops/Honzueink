@@ -1,0 +1,13 @@
+Pokusy o napadení Anthropicu přišly přibližně ve stejné době jako průnik do Googlu. Agentuře Reuters to ve středu řekl člověk obeznámený se situací. Přesné datum ani technické podrobnosti těchto pokusů zpráva neuvádí.
+Podle zdroje Anthropic nezjistil zasažení zdrojového kódu, údajů zákazníků a zaměstnanců ani samotných modelů či jejich vah. Právě váhy představují číselné parametry, které si umělá inteligence osvojí při trénování a které určují, jak zpracovává zadání a vytváří odpovědi.
+Informace o odražených pokusech pocházejí od nejmenovaného zdroje Reuters. Agentuře se nepodařilo zjistit, zda na Anthropic a Google útočil stejný pachatel.
+U Googlu útočník uspěl
+Jak Novinky informovaly v úterý, do zázemí umělé inteligence Googlu útočník skutečně pronikl. Během 24. a 25. prosince se dostal do samostatného cloudového testovacího prostředí a odcizil kopie kódu z verzí modelů Gemini 4 Hydrogen a Gemini 4 Carbon.
+Využil přitom zranitelnost související s přihlašovacím údajem zaměstnance. Google následně jeho přístup zablokoval a začal spolupracovat s orgány činnými v trestním řízení.
+„Naše bezpečnostní týmy zablokovaly útočníkův přístup do testovacího prostředí,“ uvedl Google na svém blogu.
+Společnost podle svého vyjádření nezjistila známky neoprávněného přístupu k zákaznickým, uživatelským ani trénovacím datům. Nezaznamenala ani pozměnění modelů, zapojení člověka zevnitř či přístup k dalším, dosud nevydaným modelům. Služby fungují normálně.
+Přesný rozsah krádeže ale zůstává nejasný. Google nepotvrdil, že pachatel získal také váhy modelů. Z dosavadních informací proto nelze dovozovat, že má vše potřebné ke spuštění vlastní plnohodnotné kopie Gemini.
+O Clauda se zajímali už dříve
+Anthropic už ve své zářijové bezpečnostní zprávě popsal starší případ, kdy se útočník snažil získat přístup k dosud nevydanému modelu Claude. Šlo o ruskojazyčného, finančně motivovaného útočníka, kterého společnost označuje jako GTG-50020.
+Kampaň vedená ze stejné infrastruktury během přibližně čtyř dnů cílila na zhruba třicet AI společností. Útočník využíval také přístupové klíče odcizené z prostředí zákazníků.
+„Útočník přístup nikdy nezískal, všechny vyzkoušené cesty selhaly,“ uvedl Anthropic k pokusům dostat se k nevydanému Claudu. Zdůraznil také, že jeho vlastní systémy v tomto případě napadeny nebyly.

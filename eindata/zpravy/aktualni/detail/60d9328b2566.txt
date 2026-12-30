@@ -1,0 +1,25 @@
+Terčem útoku se stala společnost Xchanging Italy, která patří americké firmě DXC Technology. Počet přibližně 30 zasažených finančních firem uvedl jeden ze zdrojů Reuters.
+Přesné datum potvrzuje oficiální oznámení Saxo SIM: neoprávněný přístup do prostředí dodavatele pro výměnu dokumentů nastal mezi 30. zářím a 2. říjnem 2026. Útočníci z něj zkopírovali soubory s osobními údaji.
+„Únik zasáhl některé současné i bývalé klienty Saxo SIM,“ uvedla společnost na svém webu. Veřejné upozornění vydala také proto, že část někdejších zákazníků nedokázala zastihnout prostřednictvím dostupných kontaktů.
+Jména, adresy i čísla dokladů
+U klientů Saxo SIM mohly odcizené soubory obsahovat jméno a příjmení, italský daňový identifikátor, datum narození, adresu bydliště či typ a číslo dokladu totožnosti. Konkrétní rozsah se podle společnosti u jednotlivých lidí liší.
+Saxo SIM zároveň uvedla, že nezjistila důkazy neoprávněného přístupu do vlastních systémů. Incident přímo nezasáhl klientské účty ani přihlašovací údaje. Podle informací předaných dodavatelem nebyl přerušen provoz služby.
+K 21. prosinci společnost neměla důkazy, že by odcizená data byla zveřejněna nebo podvodně využita.
+Podrobnosti zveřejnil také Eurizon. V oznámení datovaném 16. prosince popsal útok na svého subdodavatele, kterého však jménem neoznačil. O problému se podle dokumentu dozvěděl od dodavatele administrativních služeb již 16. října.
+Veřejné oznámení Eurizonu uvádí mezi možnými odcizenými údaji jména, daňové identifikátory, data a místa narození či adresy. Reuters navíc získal individuální upozornění klientovi, zmiňující osobní údaje související s držením podílových fondů.
+Podle jednoho ze zdrojů Reuters informování zákazníků zdrželo jednání s italským úřadem pro ochranu osobních údajů o případném společném zveřejnění incidentu. Úřad nakonec společné oznámení nezvolil, tvrdí zdroj.
+Samotný úřad agentuře potvrdil, že o úniku ví a vyšetřuje jej. Jednání o koordinovaném zveřejnění však nekomentoval. DXC Technology na dotazy Reuters nereagovala a Deutsche Bank odmítla komentář. Intesa Sanpaolo uvedla, že její vlastní systémy napadeny nebyly.
+Anketa
+Odcizené údaje mohou pomoci podvodníkům
+Eurizon ve svém veřejném oznámení zdůrazňuje, že dotčená data neobsahují hesla, PINy ani přístupové či autorizační kódy. Sama o sobě tak nestačí k přístupu do bankovních služeb nebo k provádění operací s fondy.
+Rizikem jsou ale navazující podvody. Pachatel se může vydávat za pracovníka banky či investičního poradce a znalostí osobních údajů získat důvěru osloveného člověka.
+„Znalost vašeho jména nebo vašich finančních vztahů sama o sobě nepotvrzuje, že ten, kdo vás kontaktuje, je skutečně tím, za koho se vydává,“ varuje Eurizon.
+Společnost doporučuje ověřovat nečekané požadavky prostřednictvím oficiálních kontaktů. Podezření by měly vzbudit zejména žádosti o hesla, bezpečnostní kódy či naléhavé převody peněz. Eurizon incident oznámil příslušným úřadům a podal trestní oznámení na neznámé pachatele.
+Případ zapadá do širšího problému závislosti bank na externích technologických firmách. Člen Výkonné rady Evropské centrální banky Frank Elderson v prosincovém projevu uvedl, že přibližně 40 procent závažných incidentů hlášených významnými bankami podle evropského nařízení DORA má původ u externích poskytovatelů. Jediná událost přitom může zasáhnout několik institucí současně.
+Jak se bránit po úniku osobních údajů
+- Nenechte se přesvědčit znalostí vašich údajů. Jméno, adresa ani informace o investicích nedokazují, že skutečně komunikujete s bankou.
+- Nesdělujte hesla, PINy ani ověřovací kódy. Nepotvrzujte přihlášení či platby, které jste sami nezadali.
+- Požadavky ověřujte sami. Podezřelý hovor ukončete a zavolejte na oficiální číslo banky. Nepoužívejte kontakt zaslaný v podezřelé zprávě.
+- Neklikejte na odkazy v nečekaných zprávách. Bankovnictví otevřete přímo v aplikaci nebo přes vlastní záložku.
+- Nepřevádějte peníze na údajný „bezpečný účet“. Nátlak a požadavek na okamžitý převod jsou varovné signály.
+- Při podezření jednejte ihned. Pokud jste předali přístupové údaje nebo zaznamenali cizí platbu, kontaktujte banku. Podezření na zneužití identity oznamte také policii.

@@ -1,0 +1,17 @@
+Paper Animator
+Online nástroj, který z fotografie vytvoří papírovou animaci – rozkládání, trhání nebo skládání papíru, s exportem videa v 720p/1080p.
+O nástroji
+Paper Animator je webový editor, který nahranou fotografii promění v animaci v papírovém stylu – nabízí efekty rozkládání (origami), trhání, mačkání nebo skládání papíru, novinovou animaci, překrytí texturou a starý papírový efekt. Postup probíhá ve čtyřech krocích: nahrání a úprava obrázku (zoom, stín, pozadí, rozlišení), náhled animace s možností změny rychlosti nebo jejího vypnutí, úprava pozice a hran efektu a export výsledku jako PNG, PNG s průhledným pozadím nebo video. Export podporuje rozlišení 720p i 1080p ve formátech 16:9 a 9:16 včetně podpory zeleného pozadí, k dispozici je i chytré odstranění pozadí na fotkách. Nástroj dále obsahuje samostatnou bezregistrační funkci „Text Match Cut“ pro tvorbu textové animace ve stylu novinového výstřižku a doplňkové šablony – koláž z 5–8 fotek, scrapbookové video nebo narozeninové přání z jedné fotky a textu. Podle webu je k dispozici bezplatná verze pro základní papírové animace, jedno exportované video v 1080p lze bez účtu koupit zvlášť za 1,99 USD. Noví uživatelé dostanou 3 zkušební kredity; měsíční členství za 4,99 USD nabízí neomezené exporty v 720p a 1080p s 60 AI kredity měsíčně (bez převodu do dalšího měsíce), roční varianta vychází na 29,99 USD ročně.
+Klíčové vlastnosti
+- Efekty rozkládání, trhání, mačkání a skládání papíru
+- Export videa v 720p a 1080p ve formátech 16:9 a 9:16
+- Podpora zeleného pozadí a průhledného PNG
+- Chytré automatické odstranění pozadí z fotky
+Časté dotazy
+Co přesně Paper Animator umí vytvořit?
+Z nahrané fotografie vytvoří animaci v papírovém stylu – například rozbalování origami, trhání, mačkání nebo skládání papíru, a to i s novinovým efektem či texturou starého papíru. Výsledek lze exportovat jako PNG nebo video v 720p/1080p.
+Kolik Paper Animator stojí?
+Základní papírové animace jsou zdarma, nový uživatel navíc dostane 3 zkušební kredity. Jedno video v 1080p lze koupit samostatně za 1,99 USD, měsíční členství s neomezenými exporty a 60 kredity měsíčně vyjde na 4,99 USD, roční varianta na 29,99 USD.
+Pro koho je nástroj vhodný a jak začít?
+Hodí se pro tvorbu krátkých videí, intr, pozvánek nebo přání z jedné či více fotek bez nutnosti animátorských dovedností. Stačí nahrát fotku, vybrat styl animace, upravit rychlost a hrany a výsledek exportovat.
+Kategorie

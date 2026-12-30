@@ -1,0 +1,16 @@
+Na riziko upozornil britský deník The Guardian. Podle něj mohou potíže zasáhnout miliony televizorů v Británii, přesný počet však není znám. Chyby připomínají někdejší problém Y2K, kdy se počítače musely připravit na příchod roku 2000.
+„U mnoha televizorů, které už lidé mají doma nebo které se dnes prodávají, může v roce 2038 dojít k omezení funkčnosti kvůli dvěma různým problémům souvisejícím se způsobem, jakým jsou zaznamenávány datum a čas,“ vysvětlil podle Guardianu inženýr výzkumného a vývojového oddělení BBC Peter Cherriman.
+U většiny postižených televizorů podle něj přestane fungovat elektronický programový průvodce.
+Právě zde je důležitý rozdíl. Elektronický programový průvodce, označovaný zkratkou EPG, je nabídka, ve které si divák přečte, co právě běží a co jednotlivé stanice odvysílají večer nebo v dalších dnech.
+Jeho porucha tedy sama o sobě neznamená, že nepůjde sledovat televizní stanice. Podle výsledků testů BBC by obraz, zvuk a titulky měly fungovat dál. Ověřován byl ale jen malý vzorek britských přijímačů DVB-T a DVB-T2, takže výsledky nelze bez dalšího vztáhnout na všechny modely.
+Týká se to i Čechů
+Britská debata se soustředí na tamní pozemní službu Freeview, technická příčina však hranice země nerespektuje. Jedna z chyb souvisí se společnou specifikací DVB pro přenos informací o vysílání. Jde proto o mezinárodní problém, jehož dopady je nutné ověřovat také na dalších trzích.
+Souvislost s Českem dokládá D-Book zveřejněný Českým telekomunikačním úřadem. Dokument stanovující požadavky na přijímače pro tuzemský trh odkazuje u programového průvodce na stejnou normu EN 300 468, které se problém týká. Počítá rovněž s nastavováním vnitřních hodin podle údajů ve vysílání.
+Z toho vyplývá, že ani české DVB-T2 není vůči této chybě automaticky chráněné. Nejde ale o potvrzení, že selžou všechny televizory v Česku. V použitých podkladech není seznam postižených tuzemských modelů ani odhad jejich počtu.
+Televizor se splete v datu
+Pod označením „problém roku 2038“ se skrývají dvě odlišné potíže. První souvisí s omezeným rozsahem čísla, do kterého některé počítačové systémy ukládají čas. Druhá nastane 23. dubna 2038, kdy se přetočí číselný údaj používaný pro datum ve vysílání DVB. Nepřipravený přijímač pak může datum vyhodnotit chybně.
+Představit si to lze jako počítadlo, které po dosažení posledního čísla začne znovu od nuly. Zařízení musí vědět, že tím začíná další období.
+Organizace DVB už zveřejnila upravenou specifikaci, která správné zpracování data popisuje. Samotné vydání dokumentu ale software v domácích televizorech nezmění.
+Anketa
+Oprava existuje. Musí se ale dostat do přístroje
+U konkrétního modelu je potřeba ověřit, zda chybu obsahuje, a pokud ano, připravit a nainstalovat potřebnou aktualizaci.

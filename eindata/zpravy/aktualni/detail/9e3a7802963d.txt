@@ -1,0 +1,17 @@
+Volyant MediaFix
+Telegram bot, který opraví zvuk i video: odstraní šum, zesílí tichou nahrávku, stabilizuje chvějící se video nebo převede řeč na text.
+O nástroji
+Volyant MediaFix je bot pro Telegram, kterému stačí poslat audio nebo video soubor (do 20 MB a 30 minut). Bot nejprve diagnostikuje, co je se souborem špatně – měří šum, hlasitost, obraz i formát – a poté nabídne opravu. U zvuku umí odstranit šum na pozadí, síťový brum 50/60 Hz, zesílit tichou nebo nerovnoměrnou nahrávku či opravit zvuk pouze v jednom kanálu. U videa zvládá rozjasnění tmavého záběru, stabilizaci třesu, odstranění černých pruhů, opravu HDR i částečně poškozených souborů. K dispozici je také přepis řeči na text s titulky SRT, extrakce MP3 z videa, komprese na zvolenou velikost, rotace, odstranění zvuku, ořez pauz a vytvoření kulatého videa nebo hlasové zprávy pro Telegram. Funkce „Enhance sound“ pomocí neuronové sítě rekonstruuje hlas namísto pouhého filtrování šumu, což je určeno pro mluvené nahrávky do 3 minut; testováno bylo na ruštině, angličtině, španělštině, arabštině a perštině. Přepis řeči na text byl testován na ruštině, angličtině, španělštině, portugalštině a arabštině (u arabštiny je chybovost vyšší), zatímco němčina, francouzština, italština, ukrajinština a polština jsou rozpoznávány, ale bez měření přesnosti. Soubory se podle uvedených informací zpracovávají na vlastním serveru Volyant bez využití služeb třetích stran a bot je po 24 hodinách maže. Kontrola souboru je vždy zdarma, v rámci bezplatného provozu je navíc k dispozici 50 jednoduchých úkonů týdně a celkem 3 složité úkony (mezi které patří kompletní oprava, odstranění šumu, Enhance sound, přepis řeči na text a komprese). Tarif Pro pak stojí 50 Telegram Stars na 30 dní. Bot podle dodaných informací nestahuje soubory podle odkazu, nerozpoznává jednotlivé mluvčí a neopraví nahrávku, která byla přerušena ještě před uložením.
+Klíčové vlastnosti
+- Odstranění šumu, brumu 50/60 Hz a zesílení ztišené nahrávky
+- Enhance sound – rekonstrukce hlasu neuronovou sítí u nahrávek do 3 minut
+- Stabilizace chvějícího se videa a rozjasnění tmavého záběru
+- Přepis řeči na text s titulky SRT
+Časté dotazy
+Co MediaFix umí opravit?
+Zvládá odstranit šum a brum ze zvuku, zesílit tichou nahrávku, stabilizovat chvějící se video, rozjasnit tmavý záběr, opravit HDR i formát, přepsat řeč na text s titulky SRT a provést kompresi či oříznutí pauz.
+Je MediaFix zdarma?
+Kontrola souboru je vždy zdarma, k tomu je týdně k dispozici 50 jednoduchých úkonů a celkem 3 složité úkony zdarma; tarif Pro pak stojí 50 Telegram Stars na 30 dní.
+Jak nástroj začít používat?
+Stačí otevřít bota na Telegramu a poslat audio, video, hlasovou zprávu nebo kulaté video do 200 MB a 30 minut – bot nejprve sám diagnostikuje, co je se souborem špatně, a nabídne opravu.
+Kategorie

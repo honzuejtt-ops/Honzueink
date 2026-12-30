@@ -1,0 +1,33 @@
+S luštěním dopisů po babičce pomůže zdarma aplikace z Brna
+Ručně psané české dopisy, pohlednice i deníky převede do čitelného textu aplikace PERO z brněnské techniky. Podle tvůrců je pro osobní použití zdarma. Nejistý je výsledek u němčiny a u kurentu, starého písma, které se dnes ve školách neučí.
+#historie#rodina#umělá inteligence
+Hledáte v rodinných dopisech zmínku o vsi, odkud pocházel dědeček? Listy stačí vyfotit a umělá inteligence z nich vytáhne text. Ten si uložíte nebo pošlete příbuzným. Název vsi pak v přepisu vyhledáte jako v jiném textu. Pokud ho aplikace přečetla správně, nemusíte znovu pročítat každý list.
+Učila se i na starých českých dopisech
+Za aplikací stojí brněnská technika spolu s Moravskou zemskou knihovnou, peníze na vývoj dalo ministerstvo kultury. Podle tvůrců si poradí i s velmi špatně čitelným tiskem a přepíše také ručně psané listy, hlavně české.
+Pro rodinné dopisy je důležité, na čem se učila. Mezi texty, na kterých ji tvůrci cvičili, bylo i 2 000 českých dopisů z let 1902 až 2012. Uvedli to v prezentaci z roku 2022.
+Stejné nástroje už pomohly i s deníkem vojáka z 1. světové války s názvem „Můj Deňik“. Zpracoval ho s nimi Vojenský historický ústav v Praze. V internetové studovně ministerstva obrany se v deníku už od roku 2020 dá hledat slovo po slovu.
+Pět kroků od fotky k textu
+Aplikace je v angličtině, postup je ale jednoduchý. Anglické nápisy na tlačítkách uvádíme v uvozovkách, abyste je na obrazovce snadno poznali. Postup popisujeme podle zveřejněného programu aplikace, obrazovka se proto může v drobnostech lišit.
+- Registrace. Na stránce aplikace vyplníte jméno, příjmení, e-mail a dvakrát heslo. Formulář má i kolonku pro instituci.
+- Nová složka. Tlačítkem „Add New Document“ založíte složku, třeba pro dopisy jednoho člověka. Aplikace jí říká dokument.
+- Fotky a místa s textem. Nahrajete fotky dopisů, každá smí mít nejvýš asi 8 megabajtů. Pak klepnete na „Run layout analysis“. Vyberete jeden z nabízených způsobů, jak má aplikace stránku projít, a potvrdíte ho tlačítkem „Submit“. Aplikace pak na listu vyznačí místa s textem. Jednotlivé řádky hledá až při přepisu v dalším kroku.
+- Přepis. V seznamu klepnete u své složky na ikonu „Run OCR“ a vyberete z nabídky program, který text přepíše. Aplikace mu říká model. Zkontrolujete, jestli sedí nastavení řádků a jazyka, potvrdíte tlačítkem „Submit“ a chvíli počkáte.
+- Oprava a stažení. Chyby opravíte přímo v aplikaci a hotový přepis si stáhnete, i jako obyčejný text.
+Kdo radši kouká, než čte, najde na webu aplikace krátké videonávody. Ukazují, jak pracovat se složkami, jak upravit rozvržení stránky i jak opravit text. PERO je zdarma pro osobní použití a také pokaždé, když se přepis ručně opravuje.
+Než dopisy po předcích nahrajete
+V rodinných dopisech bývají osobní věci, a proto je dobré vědět, co se s fotkami děje. Tvůrci slibují, že nahrané snímky ani opravy nesdílejí s nikým mimo brněnskou techniku. Zároveň upozorňují, že je mohou použít k dalšímu učení svých programů. Kdo má v dopisech něco, co nechce pustit z rodiny, ať takové listy raději vynechá.
+💡 Zajímavost: V českých textech vystřídala kurent latinka už v 50. letech 19. století, v německých se starším písmem psalo až do roku 1941.
+Dokument jde v aplikaci také zveřejnit a pak ho vidí každý. U dopisů od příbuzných tuhle volbu nechte být.
+Počítejte také s tím, že PERO může některá slova přečíst jinak, než je pisatel napsal. Zkontrolujte proto hlavně jména, místa a data. Aplikace text nepřekládá, takže německý dopis zůstane německý.
+Když je list psaný kurentem
+Tvůrci PERO vyvinuli i zvláštní nástroj pro přepis českého a německého kurentu, v nabídce ho hledejte pod názvem Kurrent. Na úvodní stránce ale u rukopisů slibují hlavně češtinu. Přepis kurentu proto berte jako první nápovědu, ne jako hotový text.
+S luštěním pomůže web KURENT od řešitelů z České zemědělské univerzity. Napíšete do něj třeba své příjmení a uvidíte, jak by vypadalo v různých typech kurentu. Sám z fotky nepřepisuje. Automatický přepis je zatím teprve cílem výzkumu. Abecedu malých i velkých písmen vedle latinky najdete na genealogickém webu Rukověť genealoga.
+Kurz pro ty, kdo chtějí pátrat dál
+Masarykova univerzita v Brně chystá genealogický kurz pro veřejnost. Běží od 3. března do 5. května 2027, vždy ve středu odpoledne. Stojí 2 000 Kč a přihlásit se dá do 17. února. Otevře se, když se sejde aspoň 12 lidí. Součástí kurzu je i čtení kurentu. Učí se osobně v Brně, ve Veveří ulici 26, od 16 do 17 hodin. Přihláška je zatím jen rezervací, výzva k platbě přijde v lednu, pokud se sejde dost zájemců.
+Jak začít s rodokmenem a starými matrikami, jsme popsali v samostatném návodu.
+Ověřeno z:
+- VUT v Brně – aplikace PERO OCR, podmínky použití (stav 19. 12. 2026)
+- VUT v Brně a Moravská zemská knihovna – projekt PERO (stav 19. 12. 2026)
+- M. Hradiš, P. Žabička – prezentace o projektu PERO (2022)
+- Univerzita Palackého v Olomouci – Novověká paleografie (B. Kaňák, 2014)
+- Masarykova univerzita – nabídka kurzů (stav 19. 12. 2026)

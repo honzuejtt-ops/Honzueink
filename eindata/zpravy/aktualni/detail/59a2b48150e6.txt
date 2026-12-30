@@ -1,0 +1,17 @@
+BoatChapter
+Digitální deník údržby lodi – eviduje vybavení, servis a termíny údržby, s asistentem, který čte fotky štítků a faktur.
+O nástroji
+BoatChapter je webová aplikace pro majitele lodí, která slouží jako digitální deník lodě – zaznamenává technické údaje, vybavení, provedené práce a nadcházející termíny údržby. Bezplatný plán je bez časového omezení a bez nutnosti zadávat platební kartu: zahrnuje jednu loď, 10 položek vybavení, jednoho hosta, neomezený deník údržby, evidenci motorů a počtu hodin provozu, logbook, checklisty a 100 MB úložiště na dokumenty. Placený tarif Premium stojí 4,99 € měsíčně nebo 50,90 € ročně (s DPH), což při roční platbě vychází na 4,24 € měsíčně, tedy o 15 % méně. Premium rozšiřuje prostor až na 3 lodě s neomezeným počtem vybavení a hostů, přidává 2 GB úložiště, sledování záruk, plán údržby sestavený asistentem, automatické připomínky před termíny, evidenci náhradních dílů a rozpočtu sezóny i export přehledu pro další prodej lodi ve formátu PDF. Součástí Premium je také palubní asistent, který umí přečíst fotografie štítků, faktur a manuálů a na jejich základě připravit záznamy o vybavení, provedené práci nebo plánovaných úkonech – k dispozici až 100× měsíčně. Žádný záznam se neuloží bez souhlasu uživatele. Platby zpracovává Stripe, BoatChapter čísla karet nevidí ani neukládá; zrušení Premium nic nemaže, data zůstávají přístupná, jen se nově uplatní limity bezplatného plánu.
+Klíčové vlastnosti
+- Čtení fotek štítků, faktur a manuálů asistentem
+- Evidence motorů a počtu hodin provozu
+- Automatické připomínky před termíny údržby
+- Sledování záruk a plánování rozpočtu sezóny
+Časté dotazy
+Co BoatChapter umí?
+Je to digitální deník lodě – eviduje vybavení, servis, termíny údržby, motory a hodiny provozu. Asistent navíc umí přečíst fotky štítků, faktur a manuálů a připravit z nich záznamy, které si uživatel potvrdí.
+Kolik BoatChapter stojí?
+Základní plán je zdarma bez časového omezení a bez karty. Premium stojí 4,99 € měsíčně nebo 50,90 € ročně (tj. 4,24 €/měsíc, o 15 % méně).
+Pro koho je nástroj a jak začít?
+Je určen majitelům lodí, klidně i jen s jednou lodí – stačí si vytvořit bezplatný prostor bez karty a případně později přejít na Premium z obrazovky „Your plan“.
+Kategorie

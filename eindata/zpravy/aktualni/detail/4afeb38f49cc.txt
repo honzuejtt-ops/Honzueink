@@ -1,0 +1,17 @@
+CreateMeme
+AI generátor meme videí, který z jedné nahrané fotky vytvoří video v trendy formátu TikToku nebo Reels bez psaní promptů.
+O nástroji
+CreateMeme umožňuje nahrát jednu fotku (sebe, kamaráda nebo domácího mazlíčka) a vložit ji do předpřipravené šablony viralního videa z TikToku či Reels. Nabízí přes 70 trendů v kategoriích jako Pets, Dance, Couples, Birthday nebo Movie Scenes, přičemž každá šablona si drží původní zvuk a časování. Výsledné video je hotové do 8–15 minut a lze ho stáhnout v rozlišení 480p, 720p nebo 1080p bez vodoznaku. Služba je placená bez bezplatné varianty – ceny začínají od 0,99 USD za video a liší se podle délky klipu, verze a zvoleného rozlišení. Platbu lze provést jako host přes Stripe bez předplatného, nebo si pořídit kreditové balíčky či tvůrčí plány se slevou až 20 %. Pokud se generování videa nezdaří (např. kvůli zamítnuté fotce nebo chybě služby), kredity se automaticky vrací zpět. Nahrané fotky i vygenerovaná videa se automaticky mažou po 7 dnech a soukromé fotky nejsou nikdy použity k trénování AI modelů. Nástroj podporuje i originální anime postavy (OC), nikoliv však celebrity nebo postavy z existujících filmů či her – takové požadavky model odmítne a kredity se vrátí.
+Klíčové vlastnosti
+- Přes 70 šablon virálních trendů z TikToku a Reels
+- Stačí nahrát jednu fotku, žádné psaní promptů
+- Zachovává původní zvuk a časování šablony
+- Export v 480p, 720p nebo 1080p bez vodoznaku
+Časté dotazy
+Co CreateMeme umí a jak funguje?
+Z jedné nahrané fotky (sebe, kamaráda nebo mazlíčka) vytvoří video podle vybrané viralní šablony z TikToku či Reels, včetně původního zvuku a časování, bez psaní promptů.
+Kolik stojí vytvoření videa?
+Ceny začínají od 0,99 USD za video a liší se podle délky klipu, verze a rozlišení. Platí se jednorázově přes Stripe bez předplatného, nebo lze koupit kreditové balíčky či tvůrčí plány se slevou až 20 %.
+Jak začít a co když se video nepovede?
+Stačí vybrat trend, nahrát jednu jasnou fotku a zvolit rozlišení – video přijde e-mailem do 8–15 minut. Pokud generování selže, kredity se automaticky vrátí zpět.
+Kategorie

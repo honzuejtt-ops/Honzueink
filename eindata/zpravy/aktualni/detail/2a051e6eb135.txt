@@ -1,0 +1,17 @@
+Anime Studio
+Anime Studio je AI studio v prohlížeči, které z napsaného příběhu nebo scénáře vytvoří celou anime epizodu s postavami, hlasy a titulky.
+O nástroji
+Anime Studio funguje přímo v prohlížeči (testováno v Chrome) a slouží k tvorbě celých anime epizod z textového příběhu či scénáře. Uživatel napíše námět, který plánovač rozdělí na jednotlivé záběry (4–15 sekund, až 40 záběrů na epizodu), postavy si vytvoří v nástroji OC Maker a každé přiřadí jeden ze dvou nabídnutých hlasů v japonštině nebo angličtině. Před natočením videa lze zkontrolovat klíčové obrázky jednotlivých záběrů a každý samostatně předělat. Výsledkem je soubor MP4 (H.264 video, AAC zvuk) v rozlišení 1344×768 nebo volitelně 1920×1080 při 24 snímcích za sekundu, bez vodoznaku, s titulky vloženými do obrazu i jako samostatný soubor .srt. Nástroj nenabízí tvorbu hudby ani zvukových efektů a mezi jednotlivými záběry se může vzhled postav mírně lišit. Nový účet získá 100 uvítacích kreditů (bez nutnosti zadat kartu) a dalších 10 kreditů denně zdarma. Jeden klíčový obrázek stojí 4 kredity, sekunda videa 1 kredit; balíčky kreditů zatím nejsou v prodeji, orientační ceny jsou uvedeny od 500 kreditů za 5 dolarů. Soubory zůstávají soukromé a uložené, dokud je uživatel sám nesmaže, jednotlivé výstupy z nástroje Create se uchovávají 7 dní.
+Klíčové vlastnosti
+- Plánovač rozdělí příběh na záběry 4–15 s
+- Tvorba postav v nástroji OC Maker
+- Hlasy postav v japonštině nebo angličtině
+- Export MP4 bez vodoznaku v 1080p nebo 1344×768
+Časté dotazy
+Co přesně Anime Studio umí vytvořit?
+Z napsaného příběhu nebo scénáře vytvoří celou anime epizodu až s 40 záběry, postavami, jejich hlasy v japonštině nebo angličtině a titulky. Výsledkem je soubor MP4 v rozlišení až 1920×1080 bez vodoznaku.
+Kolik Anime Studio stojí a co je zdarma?
+Nový účet získá 20 uvítacích kreditů zdarma bez nutnosti zadat kartu a dalších 10 kreditů denně. Klíčový obrázek stojí 4 kredity, sekunda videa 1 kredit, orientační cena je od 500 kreditů za 5 dolarů.
+Jak začít a pro koho je nástroj určen?
+Stačí se zaregistrovat přes Google nebo e-mail, napsat příběh nebo nahrát scénář, vytvořit postavy v OC Makeru a přiřadit jim hlasy. Je určen pro každého, kdo chce bez animátorského týmu vytvořit vlastní anime epizodu.
+Kategorie

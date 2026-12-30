@@ -1,0 +1,17 @@
+Unblurfy
+Online nástroj, který pomocí AI zaostří rozmazané, roztřesené nebo pixelované fotografie i rozmazaný text přímo v prohlížeči.
+O nástroji
+Unblurfy je webová aplikace pro opravu rozmazaných fotografií – zvládá rozmazání způsobené pohybem, špatným zaostřením, pixelací nebo rozmazaným textem na screenshotech a dokumentech. Funguje v libovolném moderním prohlížeči na iPhonu, Androidu, Macu i Windows bez nutnosti instalace, výsledek je podle popisu hotový zhruba za 30 sekund. Nahrávat lze fotky ve formátech JPG, PNG, WebP a HEIC do velikosti 20 MB, a to jednotlivě nebo hromadně. Výstup je k dispozici v rozlišení 1K, 2K nebo 4K, přičemž 1K zpracování stojí 1 kredit, 2K dva kredity a 4K čtyři kredity – stejný systém platí i pro restaurování obličejů, starých fotek či textu. Bez registrace má uživatel k dispozici jedno bezplatné zpracování v 1K denně, po přihlášení dvě, výsledky jsou bez vodoznaku a nahrané soubory se automaticky mažou po 24 hodinách. Nástroj neumí obnovit záměrně skryté nebo cenzurované části obrázku (např. rozmazané náhledy či mozaiky) a u AI dokreslených detailů doporučuje ověřit shodu s originálem, zejména u textu a čísel.
+Klíčové vlastnosti
+- Rozpozná typ rozmazání (pohyb, neostrost, pixelace, komprese)
+- Zpracování fotky asi za 30 sekund
+- Výstup v rozlišení 1K, 2K nebo 4K
+- Funguje bez instalace v prohlížeči na mobilu i počítači
+Časté dotazy
+Co přesně Unblurfy umí opravit?
+Zaostří fotky rozmazané pohybem, špatným zaostřením, pixelací nebo kompresí a zčitelní rozmazaný text na screenshotech, dokumentech i účtenkách. Neumí ale obnovit záměrně skryté nebo cenzurované části obrázku, například mozaiky nebo rozmazané náhledy.
+Kolik to stojí a co je zdarma?
+Bez registrace je k dispozici jedno bezplatné zpracování v 1K denně, po přihlášení dvě, a to bez vodoznaku. Zpracování v 1K stojí 1 kredit, 2K dva kredity a 4K čtyři kredity, stejně i u restaurování obličejů, starých fotek či textu.
+Jak se Unblurfy používá a pro koho je určený?
+Stačí nahrát fotku (JPG, PNG, WebP, HEIC do 20 MB) přetažením nebo vložením, AI ji do cca 30 sekund zaostří a výsledek lze porovnat s originálem pomocí posuvníku. Hodí se pro kohokoliv, kdo potřebuje opravit rozmazané fotky, screenshoty nebo staré rodinné snímky bez instalace softwaru.
+Kategorie

@@ -1,0 +1,17 @@
+Otsukare Summer AI
+Nástroj vytvoří z jedné fotky psa krátké taneční video ve stylu „Otsukare Summer“ s hudbou a pozadím z originální předlohy.
+O nástroji
+Otsukare Summer AI promění jednu nahranou fotku psa do tanečního videa, které kopíruje pohyby, kameru a hudbu z referenční „Otsukare Summer“ předlohy. Stačí nahrát jasnou fotografii s viditelnou tváří a tělem zvířete, vlastní pozadí se nenahrává – cloudová scéna z předlohy zůstává součástí výsledného klipu. Výstupem je vertikální video se zvukem o délce přibližně 8 sekund, k dispozici v rozlišení 480p nebo 720p. Služba funguje bez psaní promptů – uživatel pouze nahraje fotku, zvolí rozlišení a spustí generování. Hotové video se ukládá v sekci „My creations“, odkud lze výsledek přehrát nebo stáhnout, a nástroj nabízí i opravu zvuku bez nutnosti nové generace videa. Cena se řídí jednorázovými balíčky „video pass“ bez předplatného: jeden pass stojí 6,90 USD, přičemž video v 480p spotřebuje 1 pass a 720p varianta 2 passy. Nástroj nenabízí bezplatnou verzi ani API, jde o webovou aplikaci v angličtině bez zmínky o otevřeném zdrojovém kódu.
+Klíčové vlastnosti
+- Z jedné fotky vytvoří taneční video psa
+- Kopíruje pohyby, kameru i hudbu z předlohy
+- Vertikální video se zvukem, délka cca 8 sekund
+- Volba rozlišení 480p nebo 720p
+Časté dotazy
+Co nástroj přesně umí?
+Z jedné nahrané fotky psa vytvoří krátké taneční video, které kopíruje pohyby, kameru i hudbu z originální „Otsukare Summer“ předlohy, včetně pastelového cloudového pozadí.
+Kolik to stojí?
+Platí se jednorázovými balíčky „video pass“ bez předplatného – jeden pass stojí 6,90 USD, video v 480p spotřebuje 1 pass, v 720p pak 2 passy.
+Jak začít a pro koho je nástroj určený?
+Stačí nahrát jasnou fotku psa s viditelnou tváří a tělem, zvolit rozlišení a spustit generování – hodí se pro majitele psů, kteří chtějí vtipné video na sociální sítě nebo jako dárek.
+Kategorie

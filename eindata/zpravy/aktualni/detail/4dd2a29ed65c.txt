@@ -1,0 +1,17 @@
+PNGMaker
+Bezplatný online nástroj, který přímo v prohlížeči vytváří transparentní PNG z fotek, log, textu, podpisů i kruhových výřezů bez nahrávání na server.
+O nástroji
+PNGMaker je webová aplikace pro tvorbu transparentních PNG obrázků, která běží výhradně lokálně v prohlížeči – podle popisu nástroje se při zpracování na server neodesílá žádný soubor (0 bytes uploaded) a export probíhá v plném původním rozlišení. Obsahuje několik režimů: AI odstranění pozadí z fotografií (s modely pro portréty/zvířata i obecné objekty), odstranění pozadí u log a jednobarevných obrázků pomocí flood-fill algoritmu, generátor transparentního textu s volbou fontů, obrysu a stínu, kruhový/zaoblený ořez pro avatary a dále nástroj pro skenování a čištění podpisů. Dále nabízí doplňkové funkce jako oříznutí prázdných okrajů, odstranění bílé svatozáře kolem objektů, export do formátů pro Discord, Slack či Twitch s limitem velikosti souboru, a konverzi formátů WebP, HEIC, AVIF, JPG, GIF či SVG do PNG s alfa kanálem. Podle dostupných informací je používání zdarma a bez nutnosti registrace, bez vodoznaků; export je neomezený. Informace o případném placeném tarifu, API nebo otevřeném zdrojovém kódu nejsou v podkladech uvedeny.
+Klíčové vlastnosti
+- AI odstranění pozadí z fotek – portréty, zvířata i objekty
+- Flood-fill odstranění pozadí u log a jednobarevných obrázků
+- Generátor transparentního textu s fonty, obrysem a stínem
+- Kruhový a zaoblený ořez s rámečkem pro avatary
+Časté dotazy
+Co PNGMaker přesně umí?
+Vytváří transparentní PNG z fotek (AI odstranění pozadí), log pomocí flood-fill algoritmu, generuje text jako PNG, oříznutí dokola nebo zaoblené pro avatary a čistí naskenované podpisy. Umí také oříznout prázdné okraje, odstranit bílou svatozář a konvertovat formáty jako WebP, HEIC či SVG do PNG.
+Kolik PNGMaker stojí?
+Nástroj je zdarma, bez nutnosti registrace a bez vodoznaků, export je neomezený. Informace o placeném tarifu nejsou v podkladech uvedeny.
+Pro koho je PNGMaker a jak začít?
+Hodí se pro každého, kdo potřebuje rychle vytvořit průhledný PNG – od tvůrců log a emotek po lidi upravující portréty či podpisy. Stačí přetáhnout obrázek, vložit ho ze schránky nebo napsat text přímo na webu, vše se zpracovává lokálně v prohlížeči bez nahrávání na server.
+Kategorie

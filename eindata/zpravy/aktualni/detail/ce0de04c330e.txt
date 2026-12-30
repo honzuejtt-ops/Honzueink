@@ -1,0 +1,14 @@
+Místo rozlehlé haly na okraji města plovoucí konstrukce s větrnou turbínou. Uvnitř servery, kolem voda, která pomáhá s jejich chlazením. Tak vypadá představa americké společnosti Aikido Technologies o jednom z možných domovů umělé inteligence.
+Firma patří mezi podniky, které chtějí přenést výpočty přímo ke zdroji obnovitelné energie. Elektřina by se tak spotřebovávala tam, kde vzniká. Servery by navíc využily moře jako přirozený chladič.
+Podle agentury AFP se Aikido chystá začátkem roku 2027 vyzkoušet u norského pobřeží plovoucí zařízení, které spojí větrnou turbínu s datovým centrem. Půjde o demonstrátor, na němž má firma ověřit fungování celého řešení.
+„Věříme, že jsme levnější než výstavba pozemního datového centra a nové plynové elektrárny vedle něj,“ řekl AFP spoluzakladatel a šéf společnosti Sam Kanner. Zatím jde o přesvědčení firmy, které bude muset obstát v praxi.
+Servery uvnitř plovoucí elektrárny
+Aikido na svém webu představuje větší platformu s větrnou turbínou o výkonu nejméně 15 megawattů a bateriovým úložištěm. Tři serverové sály by měly mít každý elektrický příkon tři až pět megawattů. Tyto parametry popisují zamýšlené větší řešení, nikoli už fungující norský demonstrátor.
+Teplo by ze serverů odváděl uzavřený chladicí okruh, který by ho předával okolnímu oceánu. Mořská voda by tak nepřicházela do přímého styku s elektronikou. Podle společnosti by tento způsob mohl snížit investiční i provozní náklady na chlazení o 70 procent.
+Firma však v technickém popisu počítá také s podmořským optickým spojením a připojením k elektrické síti. Vlastní turbína s bateriemi má zajistit většinu energetických potřeb. Úplná nezávislost na dodávkách z pevniny tedy není samozřejmostí.
+Na moře by pravidelně vyráželi i technici. Aikido plánuje servisní cesty jednou za dva týdny, při nichž by měnili servery a prováděli preventivní údržbu. Platforma má nabídnout také zázemí pro jejich případný delší pobyt.
+Sází na vlny a satelity
+Jinou cestou se vydala americká Panthalassa. Její plovoucí zařízení mají vyrábět elektřinu z pohybu mořských vln. Podle AFP nebudou ukotvena ke dnu a první komerční verzi chce podnik uvést v roce 2027.
+„Naším cílem je být nejlevnější výpočetní platformou a nejlevnější energetickou platformou na světě,“ uvedl pro agenturu spoluzakladatel a generální ředitel Garth Sheldon-Coulson.
+O projekt se zajímá také jihokorejská internetová společnost Naver, která v srpnu oznámila investici do Panthalassy. Popsala přitom zařízení, jež má na jednom místě vyrábět elektřinu, provádět výpočty pro umělou inteligenci a pomocí mořské vody chladit servery.
+Výsledky výpočtů mají putovat na pevninu přes družice na nízké oběžné dráze, například prostřednictvím Starlinku. Odpadla by tak potřeba připojovat každou jednotku podmořským datovým kabelem. Panthalassa podle AFP zvažuje také výrobu vodíku, který by odvážely lodě.

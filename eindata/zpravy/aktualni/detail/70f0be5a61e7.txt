@@ -1,0 +1,17 @@
+ThumbSpawn
+Nástroj pro tvorbu Roblox náhledů a ikon s lokálním inspektorem čitelnosti na 160 px, bez nutnosti registrace pro kontrolu.
+O nástroji
+ThumbSpawn je zaměřený na vývojáře Roblox her, kteří potřebují otestovat a vytvořit herní náhledy ve formátu 16:9 (1920×1080 nebo 2560×1440) a odpovídající ikony 512×512. Nástroj nabízí lokální kontrolu nahraného obrázku (PNG, JPG, WebP do 10 MB) přímo v prohlížeči – analyzuje poměr stran, kontrast, velikost objektu, hrany a čitelnost drobného textu, přičemž žádný soubor neopouští prohlížeč. Kontrolu lze provést bez registrace a zdarma. Pro generování nových náhledů stačí popsat scénu (až 600 znaků) a nahrát až 4 referenční obrázky; ThumbSpawn pak vytvoří tři odlišné kompozice (Action Close-Up, Dramatic Showdown, Bright Diorama) bez vodoznaku. K dispozici jsou modely Seedream 4.5 (až 4 reference) a Nano Banana 2 (až 2 reference), generování stojí kredity (1 kredit za 1080p, 2 kredity za 2K rozlišení). Po registraci získá uživatel 3 bezplatné rendery, další generování je již zpoplatněné. Mezi klíčové funkce patří i zobrazení náhledu ve třech velikostech (mobilní 160 px, desktop, detail), přepínače pro 8% bezpečnou zónu a masky rohových odznaků, a možnost přepnout mezi formátem 16:9 a 1:1 se zachováním stejné postavy a barevné palety. Nástroj je dostupný pouze v angličtině, API ani open source řešení nejsou zmíněny.
+Klíčové vlastnosti
+- Lokální kontrola čitelnosti náhledu na 160 px bez registrace
+- Generování tří kompozic: Action Close-Up, Dramatic Showdown, Bright Diorama
+- Přepínání mezi 16:9 náhledem a 1:1 ikonou se zachováním postavy
+- 5bodový audit: poměr stran, kontrast, velikost objektu, hrany, text
+Časté dotazy
+Co ThumbSpawn umí?
+Umí lokálně v prohlížeči zkontrolovat čitelnost nahraného Roblox náhledu nebo ikony na 160 px (ratio, kontrast, velikost objektu, hrany, drobný text) a také vygenerovat tři odlišné kompozice náhledu 16:9 i odpovídající ikonu 512×512 bez vodoznaku.
+Kolik ThumbSpawn stojí?
+Kontrola náhledu je zdarma a bez registrace. Generování nových náhledů stojí kredity (1 kredit za 1080p, 2 kredity za 2K), po registraci dostane uživatel 3 bezplatné rendery.
+Pro koho je ThumbSpawn a jak začít?
+Je určen vývojářům Roblox her, kteří chtějí otestovat nebo vytvořit herní náhledy a ikony – stačí nahrát obrázek pro okamžitou kontrolu, nebo popsat scénu a nahrát reference pro vygenerování nových kompozic.
+Kategorie

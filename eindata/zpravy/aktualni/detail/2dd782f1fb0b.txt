@@ -1,0 +1,17 @@
+AI Visibility
+Nástroj ověří, jak často ChatGPT, Gemini, Claude a Perplexity zmiňují vaši značku při doporučeních v daném oboru.
+O nástroji
+AI Visibility je bezplatný nástroj, který zjistí, jak si vaše značka stojí v odpovědích AI asistentů. Po zadání názvu značky a webu nástroj sestaví dotazy odpovídající reálným otázkám zákazníků a otestuje na nich ChatGPT, Gemini, Claude a Perplexity. Výsledkem je skóre viditelnosti v AI, přehled zvlášť pro každou platformu a seznam konkrétních dotazů, ve kterých se značka neobjevuje. Report dále ukazuje rozložení mezi platformami, podíl hlasu vůči konkurenci, weby citované jako zdroje odpovědí a přesnost toho, co o značce AI skutečně tvrdí (včetně případných chybných údajů). Nástroj doporučuje postup, jak viditelnost zlepšit – od zpřístupnění webu AI crawlerům a opravy robots.txt přes strukturovaná data až po získávání zmínek na oborových webech. Denně je k dispozici 3 kontroly zdarma, takže lze viditelnost sledovat pravidelně, například po publikování nového obsahu. Nástroj je dostupný i v češtině a odkazuje na doplňkové kontroly, jako je kontrola AI crawlerů, robots.txt tester, llms.txt checker nebo schema validator.
+Klíčové vlastnosti
+- Testuje viditelnost značky v ChatGPT, Gemini, Claude a Perplexity
+- Sestaví dotazy podle reálných otázek zákazníků
+- Skóre viditelnosti v AI a přehled po platformách
+- Seznam konkrétních dotazů, kde značka chybí
+Časté dotazy
+Co nástroj AI Visibility přesně zjistí?
+Ověří, jak často ChatGPT, Gemini, Claude a Perplexity zmiňují vaši značku při doporučeních v daném oboru, ukáže skóre viditelnosti, chybějící dotazy, konkurenci v odpovědích i citované zdroje a přesnost tvrzení o značce.
+Kolik stojí použití AI Visibility?
+Nástroj je zdarma, denně lze provést 3 kontroly bez nutnosti platby či karty.
+Jak mám začít a pro koho je nástroj vhodný?
+Stačí na aivisibility.pro zadat název značky a web, kontrola trvá asi minutu. Hodí se pro firmy a marketéry, kteří chtějí sledovat a zlepšovat svou viditelnost v odpovědích AI asistentů.
+Kategorie

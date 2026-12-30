@@ -1,0 +1,18 @@
+Oxynote
+Samoobslužná platforma pro technickou dokumentaci a monitorování IT infrastruktury, která propojuje klasickou firemní wiki s nástroji pro sledování provozu. Umožňuje vytvářet dokumentaci architektury systémů, API rozhraní, provozní postupy nebo kontrolní seznamy a přímo do jednotlivých stránek vkládat živé grafy a systémové logy.
+Data získává z nástrojů Prometheus a Loki nebo z databází. Podporuje také spolupráci více uživatelů v reálném čase, komentáře a integraci AI asistentů prostřednictvím protokolu MCP, například s Claude Code nebo Codex. Vestavěný AI asistent je volitelný a může využívat cloudové i lokální jazykové modely přes Ollama.
+oxynote.io, 0.14.0
+Eolie
+Obnovená verze webového prohlížeče, který původně vznikl v roce 2017 jako alternativa ke GNOME Web (Epiphany). Nový projekt vede Tomasz Joniak, který s pomocí umělé inteligence modernizoval původní zdrojový kód v Pythonu a převedl jej na GTK4, Libadwaita a WebKitGTK 6.0.
+Zachovává původní minimalistické rozhraní a nabízí například vertikální panely karet, hromadné stahování médií nebo funkci Spaces, která umožňuje používat několik účtů na stejném webu díky oddělenému ukládání cookies. Nechybí ztlumení jednotlivých karet ani možnost obnovení otevřených stránek po pádu aplikace. Oproti původní verzi již nepodporuje synchronizaci Firefox Sync.
+eolie.io, 0.13.3
+Detour
+SSH klient pro Linux, macOS a Windows, který kombinuje správu vzdálených serverů, přenos souborů a bezpečnou synchronizaci připojení mezi zařízeními. Nabízí přehledné terminálové rozhraní s kartami, rozdělenými panely, vyhledáváním a přizpůsobitelnými motivy. Součástí je integrovaný správce souborů SFTP, SSH tunelování, přesměrování portů a podpora více skokových serverů.
+Zajímavostí je synchronizace seznamu serverů, SSH klíčů a hesel prostřednictvím vlastního Git repozitáře nebo sdílené složky, například synchronizované pomocí Syncthingu. Veškerá synchronizovaná data jsou opatřena koncovým šifrováním a digitálními podpisy, takže není nutné vytvářet účet u provozovatele ani využívat jeho vlastní synchronizační server. Pro týmovou spolupráci nabízí podrobné řízení přístupových práv a historii změn s možností obnovení předchozích verzí. K dispozici je také samostatná konzolová verze pro správu serverů bez grafického prostředí.
+detourssh.com, 0.7.3
+YourFlix
+Multimediální přehrávač a správce filmové knihovny pro Linux, který nabízí podobný způsob organizace obsahu jako služby Netflix nebo Jellyfin, ale bez nutnosti provozovat vlastní mediální server. Stačí určit složky s filmy a seriály a aplikace automaticky rozpozná jednotlivé tituly, stáhne jejich plakáty, popisy, hodnocení, informace o hercích a další metadata z databáze TMDB.
+Knihovnu přehledně rozdělí do kategorií, jako jsou filmy, seriály, nově přidané položky nebo rozehrané pořady. Přehrávání zajišťuje MPV s podporou hardwarového dekódování, externích i vložených titulků a přepínání zvukových stop. U seriálů automaticky sleduje zhlédnuté epizody a po skončení jedné spustí další. Aplikace si pamatuje pozici přehrávání a po prvotním načtení knihovny funguje i bez připojení k internetu.
+github.com/itsfoss/yourflix, 0.1.3
+Blbinka
+Už jsme si docela zvykli na to, že se dnes komerční software už většinou neprodává, ale pronajímá. Microsoft v tomto samozřejmě není pozadu.

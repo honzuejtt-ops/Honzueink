@@ -1,0 +1,53 @@
+„Na tu hádanku jsem se nechal napřed nachytat, pak jsem si to ale znovu spočítal…,“ přiznal asi nejslavnější vědec v historii, rakouský fyzik Albert Einstein. Zvládnete to lépe? Přinášíme mírně upravenou variantu hádanky, princip je ale stejný.
+Ve 30. letech 20. století dostal Einstein tuto hádanku v dopise od psychologa Maxe Wertheimera, pražského rodáka. V odpovědi mu přiznal, že on i jeho kolega v této hádance napřed udělali chybu.
+Nelze se tomu až tolik divit. Einsteina i Wertheimera spojoval zájem o to, jak člověk o světě přemýšlí. A tato hádanka je navržená přesně tak, aby využila zkratek lidského myšlení a nechala mozek, aby nabídl jednoduchou, intuitivní… a špatnou… odpověď.
+Nechcete, aby vám přes vánoční svátky zamrzl mozek? Připravili jsme si pro vás sérii hádanek a rébusů.
+Na co se Einsteinův mozek nachytal
+Připomeňme, že – navzdory pověrám – Einstein opravdu nepropadl na základní ani střední škole z matematiky. Patřil k vynikajícím studentům a podle vlastních slov už v patnácti počítal derivace a integrály. Takže neznalostí základů matematiky to nebude.
+Tato hádanka ale ukazuje, že když mozku nabídneme jednoduché a rychlé řešení, sáhne po něm, aniž by si dal práci zapojit pomalé myšlení a skutečně úlohu spočítal.
+Zjednodušeně lze úlohu číst takto:
+- Průměrná rychlost cestou tam je 30 km/h.
+- Zpátky jedeme po stejné cestě.
+- Jaká musí být průměrná rychlost zpáteční cesty, aby celková průměrná rychlost byla dvojnásobná, tedy 60 km/h?
+Nevíme přesně, jakou chybu udělal Einsteinův mozek, ale většina lidí, kteří na tuto hádanku odpoví špatně, uvažují nějak takto:
+Chybná úvaha:
+Jedeme po stejné cestě, vzdálenost je stejná, takže se vzdáleností nemusím zabývat. Takže tady mám průměrnou rychlost tam, to je 30 km/h. A mám průměr, ke kterému se musím dostat.
+Průměr dvou čísel se počítá jako jejich součet vydělený dvěma. Takže počítám:
+(30 + x) ÷ 2 = 60
+30 + x = 120
+x = 90
+Dává to smysl i opticky: 60 leží přesně mezi 30 a 90. Takže zběžná kontrola člověka utvrdí, že stačí jet cestou zpátky 90 km/h a průměrná celková rychlost bude 60 km/h.
+Ale nebude. Kdybychom jeli tam 30 km/h a zpátky 90 km/h, průměrná rychlost nebude 60 km/h, ale pouhých 45 km/h. Zní to asi divně, ale je to tak.
+Spočítáme to od základu
+V chybném řešení výše jsou totiž schované dva nenápadné předpoklady, které znějí logicky. První se týká toho, že když je vzdálenost tam i zpátky stejná, tak se jí nemusíme zabývat. Skoro jako kdyby se vzdálenost lidově řečeno „vykrátila“. Jedeme tam a zase zpátky, tak je to jedno. Jenže tato úvaha nás pak může svést na scestí. Raději si tedy trasu představme jako jednu úsečku, která má délku rovnou dvojnásobku vzdálenosti S.
+Druhý omyl je pak skryt v předpokladu, že „průměr průměrných rychlostí“ je to samé jako „celková průměrná rychlost“. Pochopit, proč to tak není, vyžaduje buď velmi abstraktní úvahu, anebo naopak velmi konkrétní rozepsání. Uděláme obojí.
+Abstraktně se dá úloha rozepsat takto:
+- Automobil urazí vzdálenost s za čas t
+- Podíl s/t1 je 30 (tedy průměrná rychlost směrem tam je 30 km/h)
+- Poté automobil urazí vzdálenost s znovu, v čase t2
+- A my hledáme, jaké je t2 takové, aby (2 × s) ÷ (t1 + t2) = 60
+- Tedy, poté co obě strany vydělíme dvěma: s ÷ (t1 + t2) = 30
+- Ze zadání také víme, že s ÷ t1 = 30
+- Z toho získáváme, že t2 = 0
+- Jinými slovy, čas druhé cesty musí být nulový.
+- Správná odpověď tedy je: žádná rychlost nestačí.
+Ne každému vyhovuje uvažovat v obecné rovině. Pojďme si tam na zkoušku dosadit konkrétní čísla.
+Řekněme, že cesta tam je dlouhá 30 km, takže při rychlosti 30 km/h trvá přesně jednu hodinu. Celá cesta tam i zpátky měří 60 km. Hádanka se ptá, jak rychle bychom museli ujet těchto 60 kilometrů, abychom měli průměrnou rychlost 60 km/h.
+Odpověď je jasná: Muselo by nám to celé (tam i zpátky) trvat jednu hodinu. Jenže my už jsme hodinu strávili cestou tam. Pokud bychom měli dosáhnout průměrné rychlosti 60 km/h, museli bychom se teleportovat. Na cestu zpátky nám totiž zbylo nula sekund.
+Zkuste si to:
+Vidíme, že ani absurdní rychlost 1000 km/h by nám nestačila, abychom celkovou rychlost „zprůměrovali“ na 60 km/h.
+Když se mění čitatel i jmenovatel…
+Toto pozorování neušlo prakticky komukoli, kdo má v autě palubní počítač, který sleduje průměrnou rychlost. Jakékoli čekání vám průměrnou rychlost výrazně sráží dolů, zatímco „nahnat“ průměrnou rychlost je mnohem těžší.
+Průměrná rychlost se totiž nepočítá vůči tomu, jak daleko nějakou rychlostí ujedete, ale vůči tomu, jak dlouho tou rychlostí jedete. Pokud byste jeli deset minut rychlostí 50 km/h a deset minut rychlostí 150 km/h, vaše průměrná rychlost by skutečně byla oněch intuitivních 100 km/h. V obou případech jste totiž cestou strávili stejný čas.
+Ale pokud pojedete deset kilometrů rychlostí 50 km/h a deset kilometrů rychlostí 150 km/h, vaše průměrná rychlost bude pouhých 75 km/h. Druhý úsek vám totiž trval třikrát méně než první, a tak se započítá třikrát méně. Mohli bychom s přimhouřenýma očima mluvit o „váženém průměru“: padesátka se započítala třikrát a 150 jednou.
+Jednodušší je ale spočítat reálně ujetou vzdálenost: Rychlostí 50 km/h ujedete za hodinu 50 kilometrů. Deset kilometrů vám tedy zabere pětinu hodiny, 12 minut. Druhých deset kilometrů pojedete třikrát rychleji, takže vám to zabere třikrát méně času, tedy čtyři minuty. Dohromady jste tedy ujeli 20 kilometrů za 16 minut, což dává průměrnou rychlost 75 km/h.
+Souvisí s tím i neintuitivní fenomén, že rychlá jízda vám ušetří méně času, než se zdá. A čím rychleji jedete, tím méně času vám každé další zvýšení rychlosti ušetří.
+Čím rychleji jedete, tím méně času ušetříte dalším zrychlením:
+Když jedete 40 km/h, zrychlení na 50 km/h vám na 50km vzdálenosti ušetří celou půlhodinu. Když jedete stovkou, zrychlení o dalších 10 km/h vám ušetří jen pět a půl minuty.
+V obou případech jste zrychlili o stejných 10 km/h, ale rozdíl je nejen v čitateli, ale také ve jmenovateli. Čím rychleji jedete, tím méně času cesta trvá, a tak i zrychlení ušetří méně minut.
+Švédský psycholog Ola Svenson ve výzkumu z roku 2008 ukázal, že lidé tomuto rozdílu moc nerozumí. Většina dotázaných se domnívala, že zrychlení z 60 na 130 km/h ušetří více času než z 30 km/h na 50 km/h. Ve skutečnosti je to naopak.
+Můžeme se ale nechat povzbudit tím, že i Albert Einstein se na neintuitivní matematické hádanky nechal nachytat. Alespoň, jak psal, napoprvé. Pak si sedl, spočítal to a došel ke správné odpovědi. Z jeho sebraných dopisů vyplývá, že měl ze svého omylu radost.
+Takovou radost přeji i nám všem, co se nechali někdy nachytat na hádanku. Díky takovému omylu se totiž můžeme dozvědět něco nejen o tom, jak funguje svět. Poznáváme tak lépe i svoje poznávání světa jako takové – a učíme se lépe pracovat se svým vlastním mozkem. Ten nás občas láká ke kognitivním zkratkám, ale když mu dopřejeme – jako Einstein při řešení této hádanky – potřebný čas, dokáže si věci uspořádat a pochopit.
+K čemu nám jsou takové mozkolamy?
+Od slovních úloh chce mít většina lidí alespoň přes prázdniny pokoj. Ale rébusy – budeme jim říkat mozkolamy – jsou něco jiného. Je to hádanka, která má zdánlivě jednoduchou odpověď. Skutečné řešení je neintuitivní. Dokonce nás často naštve, náš mozek jej podvědomě odmítne jako nesmyslné. Minimálně třetinu hádanek, které společně prozkoumáme, jsem vyřešil špatně, když jsem se s nimi poprvé setkal.
+Existují dobré důvody, proč nám mozek pohotově nabízí rychlá, jednoduchá a chybná řešení. Chce nám pomoci se zorientovat ve světě, ale to občas znamená, že něco zjednoduší více, než je užitečné. Psycholog Daniel Kahneman tomu říkal rychlé myšlení: mentální zkratky, které nám pomáhají přežít. Ale občas vedou k tomu, že uklouzneme a budeme skálopevně přesvědčeni o špatné odpovědi.

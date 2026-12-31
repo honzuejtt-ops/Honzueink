@@ -1,0 +1,17 @@
+Kanti TTS
+Open-source neuronový text-to-speech engine pro mikrokontroléry a embedded zařízení – generuje anglickou řeč přímo na čipu bez internetu.
+O nástroji
+Kanti TTS je neuronový hlasový engine napsaný v čistém C99, dostupný pod licencí Apache-2.0, tedy zdarma i pro komerční použití. Základní hlas Kanti Tiny zabírá jen 254 KB včetně enginu, slovníku a pravidel a vystačí si s cca 0,5 MB paměti, díky čemuž běží i na slabých mikrokontrolérech – autoři jej demonstrují na desce ESP32-C3, kde vygenerování věty „Hello, I am Kanti.“ trvá přibližně 10 sekund. Chystá se i větší model Kanti Small o velikosti 5,4 MB. Výstup je 24 kHz mono, hlas je anglický a umí automaticky převádět čísla, ceny, časy, data i jednotky na mluvená slova. Integrace do firmwaru vyžaduje pouze dvě C API volání (kt_init a kt_say), k dispozici jsou také balíčky pro Python a Node/WebAssembly, takže engine lze spustit i v prohlížeči nebo v Node aplikaci. Pro přímé napojení na existující software nabízí Kanti AI speech server kompatibilní s OpenAI speech endpointem, který lze bez úprav použít například s Open WebUI. Na webu lze hlas vyzkoušet přímo v prohlížeči – model běží lokálně přes WebAssembly, takže zadaný text neopouští zařízení – a výsledek stáhnout jako WAV. Nástroj je určen vývojářům firmwaru a embedded zařízení, kteří potřebují, aby zařízení vyslovilo text neznámý předem (např. název zadaný při instalaci), takže nestačí přehrávat předem nahrané klipy. Stránka zároveň srovnává velikost dat a paměťovou náročnost Kanti Tiny s řešeními jako eSpeak NG, Flite SLT a KittenTTS Nano, přičemž Kanti Tiny vychází výrazně úsporněji. Celé rozhraní webu i dokumentace jsou v angličtině.
+Klíčové vlastnosti
+- Hlasový engine jen 254 KB včetně enginu a slovníku
+- Běží na mikrokontrolérech typu ESP32-C3 bez internetu
+- Automatický převod čísel, cen, časů a jednotek na slova
+- Integrace přes dvě C API volání (kt_init, kt_say)
+Časté dotazy
+Co Kanti TTS přesně umí?
+Jde o neuronový text-to-speech engine napsaný v C99, který generuje anglickou řeč přímo na čipu bez připojení k internetu. Hlas Kanti Tiny zabírá jen 254 KB a umí správně vyslovit i čísla, ceny, časy a jednotky.
+Kolik Kanti TTS stojí?
+Nástroj je open-source pod licencí Apache-2.0, takže je zdarma k použití i v komerčních projektech.
+Pro koho je Kanti TTS určený a jak začít?
+Je určen vývojářům firmwaru a embedded zařízení, kteří potřebují vyslovit text neznámý předem. Hlas lze vyzkoušet přímo v prohlížeči na webu nástroje a kód získat na GitHubu.
+Kategorie

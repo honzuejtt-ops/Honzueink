@@ -1,0 +1,17 @@
+HappyWan App
+Webová konzole pro generování 4–15s MP4 videí z textových briefů, referenčních fotek nebo klíčových snímků se zvukem.
+O nástroji
+HappyWan App je konzole pro tvorbu krátkých videoklipů pomocí modelu HappyWan (dostupného ve dvou úrovních – Standard a Prime). Z textového briefu, až 50 referenčních fotografií nebo počátečního a koncového klíčového snímku vytvoří MP4 video o délce 4 až 15 sekund, a to včetně syntetizované řeči, zvukových efektů a hudby v jednom průchodu bez příplatku. Výstup lze renderovat v rozlišení 480p, 720p nebo 1080p a v poměrech stran 21:9, 16:9, 4:3, 1:1, 3:4 nebo 9:16. Podle důkazu nástroj nabízí k dispozici veřejné API a ceny jsou uvedeny v kreditech – základní tarif začíná na 15 USD měsíčně, přičemž přihlášení přes Google účet je zdarma a render v defaultním nastavení (720p, nativní zvuk) stojí 9 kreditů za sekundu. Bezplatná verze samotného generování videí uvedena není. V rámci rozšířené verze /studio jsou navíc dostupné modely HappyWan Prime a alternativy Seedance 2.5 a Seedance 2.0, společně s podporou referenčních videí a audio klipů. Běžné zpracování pětisekundového klipu trvá podle uvedených informací několik minut, úlohy se zpracovávají asynchronně na cloudových GPU.
+Klíčové vlastnosti
+- MP4 video 4–15 s z textu, fotek nebo klíčových snímků
+- Až 50 referenčních fotografií pro identitu postavy či produktu
+- Syntetizovaná řeč, zvukové efekty a hudba v jednom průchodu
+- Rozlišení 480p, 720p nebo 1080p
+Časté dotazy
+Co HappyWan App přesně umí?
+Z textového briefu, referenčních fotek nebo počátečního a koncového klíčového snímku vygeneruje MP4 video o délce 4–15 sekund včetně řeči, zvukových efektů a hudby v jednom průchodu.
+Kolik HappyWan App stojí?
+Ceny jsou v kreditech, základní tarif začíná na 15 USD měsíčně, výchozí render (720p, nativní zvuk) stojí 9 kreditů za sekundu. Přihlášení přes Google účet je zdarma.
+Jak se s nástrojem začíná?
+Stačí se přihlásit přes Google účet, nahrát referenční fotky nebo zadat textový brief, nastavit délku, rozlišení a poměr stran a spustit render – úloha se zpracuje na cloudových GPU a hotové MP4 se uloží do knihovny.
+Kategorie

@@ -1,0 +1,17 @@
+VidHatch
+Rozšíření pro Chrome, Edge a Firefox, které z otevřené stránky stáhne videa, obrázky i GIFy bez reklam a vodoznaku.
+O nástroji
+VidHatch je prohlížečové rozšíření, které na otevřené stránce najde všechna videa, obrázky a GIFy a nabídne je ke stažení. Rozdělené video a zvukové stopy (např. u HLS či DASH streamů) spojí do jednoho souboru MP4, umí uložit i titulky ve formátu SRT nebo VTT a zvuk samostatně jako MP3 či M4A. Živé přenosy dokáže nahrávat až do ukončení a rozpracované stažení si ponechá i po zastavení. Bezplatná verze je podle výrobce kompletní – umožňuje neomezené stahování v plné kvalitě bez reklam a vodoznaku, včetně základního blokování reklam. Placená verze Pro za jednorázovou platbu 19,99 $ přidává rychlejší stahování (až 8 souběžných spojení), důkladnější blokování reklam, hromadné prohledávání a sledování stránek na nové příspěvky, výběr souborů a jejich uložení do jednoho ZIP archivu i řešení pro složitější weby. Nástroj běží lokálně v počítači uživatele, soubory se stahují přímo ze zdroje na disk bez průchodu přes servery VidHatch.
+Klíčové vlastnosti
+- Spojí rozdělené video a zvuk (HLS, DASH) do jednoho MP4
+- Stažení titulků ve formátu SRT nebo VTT
+- Export zvuku samostatně jako MP3 nebo M4A
+- Nahrávání živých přenosů až do zastavení
+Časté dotazy
+Co VidHatch umí stáhnout?
+Prohledá otevřenou stránku a najde videa, obrázky i GIFy, rozdělené streamy (HLS, DASH) spojí do jednoho MP4 včetně titulků a umí uložit i samotný zvuk jako MP3 nebo M4A.
+Kolik VidHatch stojí?
+Základní verze je zdarma a podle výrobce kompletní – neomezené stahování v plné kvalitě bez reklam a vodoznaku. Placená verze Pro stojí jednorázově 19,99 $ a přidává rychlejší stahování, hromadné prohledávání stránek a ukládání do ZIP.
+Jak se VidHatch používá a pro koho je určený?
+Stačí nainstalovat rozšíření do Chromu, Edge nebo Firefoxu, otevřít stránku s videem a kliknout na ikonu – nástroj sám najde dostupné soubory ke stažení. Hodí se jak pro příležitostné stahování jednotlivých videí, tak pro uživatele, kteří chtějí sledovat celé weby a stahovat nové příspěvky automaticky.
+Kategorie

@@ -1,0 +1,17 @@
+Zipline
+Zipline je CI runner pro GitHub Actions na Linuxu, který účtuje $0,001 za vCPU-minutu s milisekundovým vyúčtováním.
+O nástroji
+Zipline nahrazuje GitHub-hosted runnery pro joby GitHub Actions běžící na Linuxu (x86-64) – macOS, Windows a Arm joby zůstávají na GitHub-hosted runnerech. Přechod vyžaduje změnu jediného řádku ve workflow souboru (runs-on: zipline místo ubuntu-latest), stroje běží na Ubuntu 22.04, 24.04 nebo 26.04 s Dockerem (buildx, compose) a passwordless sudo. Nabízí velikosti od 2 do 64 vCPU, podle dokladovaného srovnání na čtyřech open-source projektech vyšel provoz 4,9× levněji a běhy byly 1,54× rychlejší než na GitHub-hosted runnerech. Účtování probíhá po milisekundách za $0,001 na vCPU-minutu, přičemž prvních 12 000 vCPU-minut měsíčně je zdarma u jakékoliv velikosti stroje; čekání ve frontě se neúčtuje. Součástí je CLI nástroj, kterým lze dohledat neúspěšný běh, prohledat log daného jobu (včetně filtru na konkrétní krok), znovu spustit neúspěšné joby a počkat na výsledek – příkazy podporují i výstup v JSON formátu, takže je může využít i kódovací agent. Služba je zmiňována s podporou API a jako open source.
+Klíčové vlastnosti
+- Přechod stačí jedním řádkem (runs-on: zipline)
+- Účtování po milisekundách, žádné zaokrouhlování na minuty
+- Velikosti strojů od 2 do 64 vCPU
+- CLI pro dohledání a opakované spuštění neúspěšných jobů
+Časté dotazy
+Co Zipline přesně dělá?
+Zipline nahrazuje GitHub-hosted runnery pro Linux (x86-64) joby v GitHub Actions – stačí v workflow změnit `runs-on: ubuntu-latest` na `runs-on: zipline`. Podle srovnání na čtyřech open-source projektech vyšel provoz 4,9× levněji a běhy byly 1,54× rychlejší.
+Kolik Zipline stojí?
+Účtuje se $0,001 za vCPU-minutu s milisekundovým vyúčtováním (žádné zaokrouhlování na celé minuty jako u GitHubu), čekání ve frontě se neúčtuje. Prvních 12 000 vCPU-minut měsíčně je zdarma u jakékoliv velikosti stroje.
+Pro koho je Zipline vhodný a jak začít?
+Je určen vývojářským týmům, které chtějí levněji a rychleji spouštět Linux CI joby v GitHub Actions. Stačí propojit GitHub repozitář, nástroj najde joby, které lze přesunout, a otevře pull request se změnou workflow souboru.
+Kategorie

@@ -1,0 +1,17 @@
+VeilAssist
+Neviditelný AI asistent, který během online pracovního pohovoru v reálném čase navrhuje odpovědi podle vašeho CV – skryt i při sdílení obrazovky.
+O nástroji
+VeilAssist je AI asistent určený uchazečům o zaměstnání pro online pracovní pohovory. Aplikace poslouchá otázky náboráře i odpovědi uchazeče a v reálném čase generuje návrhy odpovědí na základě životopisu a poznámek, které se zobrazují v soukromém panelu. Během sdílení obrazovky v Zoomu, Google Meet nebo Microsoft Teams není aplikace vidět a do hovoru se nepřipojuje žádný bot ani zvuk. Nástroj zvládá i řešení programovacích úloh přímo na obrazovce a následně vysvětluje postup řešení. Je dostupný jako aplikace pro macOS (Apple Silicon i starší Intel Mac), pro Windows (verze beta) i jako webová aplikace nebo rozšíření pro Chrome. Podporuje pohovory ve 63 jazycích a webové rozhraní je dostupné i v češtině. Bezplatně lze využít 1 hodinu pohovoru měsíčně bez nutnosti zadávat platební kartu. Konkrétní placené tarify nejsou v dostupných podkladech uvedeny.
+Klíčové vlastnosti
+- Neviditelný panel i při sdílení obrazovky v Zoomu, Meetu či Teams
+- Návrhy odpovědí podle CV a poznámek v reálném čase
+- Řešení programovacích úloh s vysvětlením postupu
+- Podpora pohovorů ve 63 jazycích
+Časté dotazy
+Co přesně VeilAssist umí?
+Poslouchá otázky náboráře i odpovědi uchazeče a v reálném čase generuje návrhy odpovědí podle životopisu a poznámek, přičemž zvládá i řešit a vysvětlit programovací úlohy na obrazovce.
+Kolik VeilAssist stojí?
+Zdarma je k dispozici 1 hodina pohovoru měsíčně bez nutnosti zadávat platební kartu. Konkrétní placené tarify nejsou v dostupných podkladech uvedeny.
+Pro koho je nástroj určený a jak začít?
+Je určen uchazečům o zaměstnání připravujícím se na online pohovory – stačí si založit účet a stáhnout aplikaci pro macOS, Windows, nebo použít webovou verzi či rozšíření pro Chrome.
+Kategorie

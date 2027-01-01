@@ -1,0 +1,17 @@
+artprompt
+Knihovna přes 500 ověřených promptů pro Midjourney, DALL·E, Stable Diffusion a další AI modely, každý s ukázkovým obrázkem.
+O nástroji
+ArtPrompt nabízí kurátorovanou knihovnu více než 500 profesionálně otestovaných promptů pro generování obrázků, roztříděných podle stylu, tématu i konkrétního AI modelu (Midjourney, DALL·E, Stable Diffusion a další). Prohlížení knihovny je zcela zdarma a nevyžaduje registraci – uživatelé si mohou prompty kopírovat, upravovat a ukládat do vlastních kolekcí. Součástí platformy je integrované AI Studio, kde lze prompty rovnou spustit a vygenerovat obrázek pomocí více AI modelů. Generování funguje na kreditovém systému: bezplatný plán nabízí 0 kreditů pouze pro procházení, placený plán Starter za 9,99 $ měsíčně poskytuje 100 kreditů a plán Creator za 24,99 $ měsíčně 250 kreditů včetně přednostní fronty generování. Jeden obrázek stojí 2–7 kreditů podle modelu a velikosti, kredity platí 30 dní a předplatné lze kdykoliv změnit či zrušit, refundace se však neposkytují. Platforma zahrnuje i komunitní funkci – uživatelé mohou přidávat vlastní prompty a procházet tvorbu ostatních. Rozhraní je v angličtině, dostupnost API ani otevřeného zdrojového kódu nebyla v podkladech zmíněna.
+Klíčové vlastnosti
+- Přes 500 ověřených promptů s ukázkovým obrázkem
+- Filtrování podle stylu, tématu i AI modelu
+- Integrované AI Studio pro přímé generování obrázků
+- Podpora Midjourney, DALL·E, Stable Diffusion a dalších
+Časté dotazy
+Co ArtPrompt nabízí?
+Kurátorovanou knihovnu přes 500 profesionálně otestovaných promptů pro generování obrázků, roztříděných podle stylu, tématu i AI modelu, s možností rovnou je spustit v integrovaném AI Studiu.
+Kolik ArtPrompt stojí?
+Procházení knihovny je zdarma bez registrace, ale samotné generování obrázků vyžaduje kredity – plán Starter za 9,99 $/měsíc nabízí 100 kreditů, plán Creator za 24,99 $/měsíc 250 kreditů, jeden obrázek stojí 2–7 kreditů podle modelu.
+Pro koho je ArtPrompt vhodný a jak začít?
+Hodí se pro každého, kdo chce rychle najít funkční prompty pro Midjourney, DALL·E či Stable Diffusion – stačí otevřít web, procházet knihovnu bez registrace a prompty si kopírovat nebo rovnou generovat v AI Studiu.
+Kategorie

@@ -1,0 +1,17 @@
+FITVYR Coach
+Aplikace, která přes kameru telefonu sleduje cvičení na kladkových strojích a pilates reformerech, počítá opakování a radí s technikou v reálném čase.
+O nástroji
+FITVYR Coach je mobilní aplikace pro domácí trénink na kladkových strojích (např. IMBODY Power S/C, Speediance Gym Monster, Tonal) a pilates reformerech (NordicTrack, Reform RX). Rozpoznávání pohybu probíhá pomocí kamery telefonu přímo na zařízení, bez nutnosti propojení se strojem, a aplikace podle vybraného přístroje nabízí jen cviky, které na něm lze provádět. Během série dává krátké hlasové pokyny k technice (např. „Go lower“, „Chest up“) a po jejím dokončení zobrazí počet opakování, rozsah pohybu a tempo. Součástí je tréninkový plán s více než 250 cviky a 30 programy, sledování silové křivky z váhy a počtu opakování, a modul výživy – uživatel vyfotí jídlo, naskenuje čárový kód nebo zadá údaje ručně, a AI odhadne nutriční hodnoty jako rozmezí, které lze dál upravit. Záznamy z kamery zůstávají podle popisu pouze na telefonu a nejsou nahrávány na server, zatímco data o sériích, plánu a stravě se zálohují na serveru v EU. Aplikace je dostupná pro iPhone a Android a nabízí čtyři předplatná: Form coach za 4,99 €/měsíc, Training za 12,99 €/měsíc, Nutrition za 7,99 €/měsíc a Complete za 19,99 €/měsíc (nebo 179 €/rok) se všemi funkcemi včetně beta hry Coin Hunt. Bezplatná verze není v důkazu uvedena, předplatné se automaticky obnovuje přes App Store nebo Google Play až do zrušení.
+Klíčové vlastnosti
+- Rozpoznání pohybu jen kamerou telefonu, bez propojení se strojem
+- Hlasové pokyny k technice během série („Go lower“, „Chest up“)
+- Po sérii zobrazí opakování, rozsah pohybu a tempo
+- Tréninkový plán s 250+ cviky a 30 programy
+Časté dotazy
+Co FITVYR Coach umí?
+Přes kameru telefonu sleduje cvičení na kladkových strojích a pilates reformerech, počítá opakování, hlídá techniku hlasovými pokyny a po sérii ukáže rozsah pohybu a tempo. K tomu nabízí tréninkový plán s 250+ cviky, sledování silové křivky a modul výživy s odhadem nutričních hodnot z fotky jídla.
+Kolik stojí FITVYR Coach?
+Aplikace nabízí čtyři předplatná: Form coach za 4,99 €/měsíc, Training za 12,99 €/měsíc, Nutrition za 7,99 €/měsíc a Complete za 19,99 €/měsíc nebo 179 €/rok se všemi funkcemi. Bezplatná verze není uvedena.
+Pro koho je aplikace a jak začít?
+Je určená majitelům domácích kladkových strojů (např. IMBODY, Speediance, Tonal) nebo pilates reformerů (NordicTrack, Reform RX), kteří chtějí hlídat techniku a progres bez trenéra. Stačí stáhnout aplikaci pro iPhone nebo Android a vybrat svůj stroj, aplikace pak nabídne jen cviky, které na něm lze provádět.
+Kategorie

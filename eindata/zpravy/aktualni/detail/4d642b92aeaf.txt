@@ -1,0 +1,17 @@
+NeuLume OCR
+Extrahuje text z obrázků a videí – vypálené titulky exportuje jako SRT/WebVTT, umí i dávkové OCR a vyhledávání podle časové značky.
+O nástroji
+NeuLume OCR slouží k extrakci textu z obrázků a videí, včetně vyhledávání konkrétního slova a přeskočení přímo na daný snímek. Výsledky lze exportovat jako prostý text, tabulku (XLSX) nebo titulky ve formátu SRT a WebVTT. Nástroj rozpoznává čínštinu, angličtinu, japonštinu, korejštinu a španělštinu v obrazovém textu, zvuk ale nepřepisuje. K dispozici je dávkové zpracování až 1 000 obrázků nebo videí najednou s obnovitelným nahráváním a exportem do ZIP, dále import seznamu URL z Excelu nebo CSV (po přihlášení) a hromadné vyhledávání napříč soubory. Soubory se nahrávají až po potvrzení a po zpracování nebo zrušení jsou odstraněny, výsledky zůstávají ke stažení 24 hodin. Platba funguje na principu pay-as-you-go bez předplatného – balíček za 4,99 USD pokryje 21 600 nahraných obrázků nebo zhruba 30 hodin videa při 1 fps. Nástroj nabízí API pro vývojáře umožňující nahrávání dávek, sledování průběhu a získávání časových razítek, k dispozici je i varianta pro podniky s pravidelnými dávkovými zpracováními a vyhrazeným nasazením.
+Klíčové vlastnosti
+- Export titulků jako SRT a WebVTT
+- Dávkové zpracování až 1 000 souborů najednou
+- Vyhledávání slova s přeskokem na snímek
+- Rozpoznává 5 jazyků v obrazovém textu
+Časté dotazy
+Co přesně NeuLume OCR umí?
+Extrahuje text z obrázků a videí, umožňuje vyhledat konkrétní slovo a přeskočit na daný snímek. Výsledky lze exportovat jako text, tabulku XLSX nebo titulky SRT a WebVTT.
+Kolik to stojí?
+Platí se bez předplatného podle spotřeby – balíček za 4,99 USD pokryje 21 600 nahraných obrázků nebo přibližně 30 hodin videa při 1 fps.
+Jak se dá nástroj používat a pro koho je určen?
+Stačí nahrát obrázky nebo videa, případně vložit přímé URL, a po zpracování stáhnout výsledky (dostupné 24 hodin). Hodí se pro zpracování titulků, archivaci i hromadné vyhledávání napříč soubory, k dispozici je i API pro vývojáře a varianta pro firmy.
+Kategorie

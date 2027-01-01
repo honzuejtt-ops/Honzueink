@@ -1,0 +1,17 @@
+Free AI Image Editor
+Online nástroj převede plochý JPG, PNG, WebP nebo HEIC obrázek na vrstvený soubor PSD s odděleně upravitelnými objekty a textem.
+O nástroji
+Nástroj rozdělí nahraný obrázek do samostatných vrstev – lidé, produkty a dekorace jsou vyříznuty a prostor za nimi je AI doplněn, aby vznikla kompletní podkladová vrstva. Text, který se podaří rozpoznat, se převede na skutečnou textovou vrstvu s přibližně odpovídajícím fontem, kterou lze přepsat; text, jenž nelze spolehlivě přečíst, zůstává jako obrazová vrstva. Výsledkem ke stažení je vrstvený soubor PSD a ZIP s průhlednými PNG vrstvami, obojí lze před stažením v náhledu přetahovat, zvětšovat, skrývat nebo mazat. Maximální počet vrstev lze zvolit na 5, 10, 20, případně 60 (pokud je dostupné). Po přihlášení přes Google má uživatel k dispozici jedno bezplatné rozdělení v rozlišení 1K až do 5 vrstev včetně pozadí; vyšší limity vyžadují zakoupené kredity, přičemž platí sazba 2 kredity za každou neprázdnou vrstvu s minimem 10 kreditů za rozdělení. Placený balíček začíná u 4,90 USD. Nahrávat lze soubory do 20 MiB u bezplatného rozdělení nebo do 30 MB u placeného, bezplatné výsledky zůstávají dostupné ke stažení 3 dny, u placených kreditů 30 dní.
+Klíčové vlastnosti
+- Rozdělení obrázku na samostatné vrstvy objektů
+- AI doplnění pozadí za vyříznutými objekty
+- Rozpoznaný text jako upravitelná textová vrstva
+- Úprava vrstev před stažením (přesun, zvětšení, skrytí)
+Časté dotazy
+Co nástroj přesně umí?
+Z nahraného JPG, PNG, WebP nebo HEIC obrázku vytvoří vrstvený PSD soubor – lidé, produkty a dekorace se vyříznou na vlastní vrstvy, pozadí za nimi AI doplní a rozpoznaný text se převede na upravitelnou textovou vrstvu.
+Kolik to stojí?
+První rozdělení do 5 vrstev v 1K rozlišení je po přihlášení přes Google zdarma, další rozdělení se platí kredity (2 kredity za neprázdnou vrstvu, minimálně 10 kreditů), balíček kreditů začíná na 4,90 USD.
+Jak začít?
+Stačí nahrát obrázek, zvolit maximální počet vrstev (5 zdarma, nebo 10/20/60 za kredity) a po vygenerování lze vrstvy upravit a stáhnout jako PSD nebo ZIP s PNG.
+Kategorie

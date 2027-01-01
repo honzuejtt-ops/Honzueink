@@ -1,0 +1,17 @@
+SlangSwitch
+Bezplatný online překladač anglického slangu do srozumitelné angličtiny a naopak, bez nutnosti registrace.
+O nástroji
+SlangSwitch je webový nástroj, který převádí internetový a generaci Z slang do běžné angličtiny, případně naopak – ze spisovné angličtiny vytvoří hovorovou slangovou verzi. Stačí vložit text do 1 000 znaků, bez registrace, a výsledek se zobrazí během několika sekund. Nástroj zohledňuje kontext věty, protože stejný výraz může mít různý význam podle situace (např. „cooked“ může znamenat vyčerpání i problém). Na stránce jsou k dispozici i ukázkové příklady překladů a vysvětlení běžných slangových výrazů jako „left on read“, „lowkey“, „bet“ nebo „no cap“. Podle FAQ nástroj neukládá vstupní text ani výsledek do historie či databáze – text je odeslán ke zpracování službě OpenAI, která jej zpracovává podle vlastních zásad ochrany soukromí. Rozhraní je v angličtině a nástroj nepřekládá do češtiny.
+Klíčové vlastnosti
+- Obousměrný překlad slangu a spisovné angličtiny
+- Zohlednění kontextu věty při výkladu výrazu
+- Limit 1 000 znaků na jeden překlad
+- Bez registrace a bez ukládání historie
+Časté dotazy
+Co přesně SlangSwitch umí?
+Převádí anglický internetový a generaci Z slang do srozumitelné angličtiny a naopak, přičemž bere v úvahu kontext věty – stejný výraz jako „cooked“ tak může znamenat vyčerpání nebo problém podle situace.
+Je nástroj zdarma a musím se registrovat?
+Ano, SlangSwitch je zcela zdarma a nevyžaduje žádný účet; stačí vložit text do 1 000 znaků a během pár sekund se zobrazí výsledek.
+Ukládá si nástroj můj text?
+Ne, text ani výsledek se neukládají do historie, databáze ani úložiště prohlížeče – vstup se odešle ke zpracování službě OpenAI podle jejích zásad ochrany soukromí.
+Kategorie

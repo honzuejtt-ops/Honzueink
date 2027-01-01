@@ -1,0 +1,17 @@
+Nora3D
+AI nástroj pro tvorbu a úpravu CAD modelů funkčních dílů – import STEP souborů nebo tvorba od nuly s exportem do STEP či STL.
+O nástroji
+Nora3D je webová aplikace pro CAD modelování zaměřená na funkční 3D díly, například držáky, organizéry, kryty nebo úchytky. Uživatel může importovat existující STEP model, nebo vytvořit díl od nuly pomocí popisu a zadání rozměrů, následně model upravovat prompty i manuálními CAD nástroji (úprava rozměrů, otvorů, sketch jako vstup) a exportovat výsledek jako STEP nebo STL pro tisk či další CAD zpracování. Nástroj funguje napříč zařízeními – na telefonu, tabletu i počítači – takže lze rozpracovaný návrh dokončit na jiném zařízení bez nutnosti znovu stavět projekt. Cenově nabízí bezplatnou variantu s jednorázovým balíčkem 1000 AI kreditů (přibližně 5 jednoduchých modelů), platnou 30 dní, po jejímž vypršení zůstávají manuální CAD nástroje a export zdarma. Placený tarif Starter za 9,90 USD měsíčně přidává 5000 AI kreditů měsíčně, tedy zhruba 25 jednoduchých modelů nebo odpovídající počet úprav rozměrů či prvků. Neúspěšné nebo zamítnuté AI pokusy kredity nečerpají.
+Klíčové vlastnosti
+- Import STEP/STL s editací existující geometrie
+- Tvorba dílu od nuly popisem a rozměry
+- Úprava prompty i manuálními CAD nástroji
+- Export hotového modelu do STEP nebo STL
+Časté dotazy
+Co přesně Nora3D umí?
+Umožňuje importovat STEP soubor nebo vytvořit funkční 3D díl od nuly podle popisu a rozměrů, následně ho upravovat prompty nebo CAD nástroji (rozměry, otvory) a exportovat jako STEP či STL pro tisk nebo další CAD zpracování.
+Kolik Nora3D stojí?
+Zdarma je jednorázový balíček 1000 AI kreditů (cca 5 jednoduchých modelů) na 30 dní, poté zůstává zdarma manuální editace a export. Placený tarif Starter za 9,90 USD měsíčně přidává 5000 AI kreditů měsíčně.
+Pro koho je Nora3D vhodná a jak začít?
+Je určena makerům s konkrétním fyzickým cílem – existujícím modelem nebo jasnými rozměry, např. pro úpravu držáků, organizérů, krytů či úchytek. Stačí nahrát STEP soubor nebo popsat díl a rozměry a rovnou začít upravovat.
+Kategorie

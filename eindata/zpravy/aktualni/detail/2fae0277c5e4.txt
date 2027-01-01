@@ -1,0 +1,17 @@
+ReplaceImageColor
+Online nástroj pro změnu barvy obrázku přímo v prohlížeči – přesné nahrazení HEX kódem nebo AI rozpoznáním objektu, bez nutnosti registrace.
+O nástroji
+ReplaceImageColor umožňuje měnit barvy v obrázcích dvěma způsoby: lokálním režimem Exact-HEX, který zpracovává soubory do 50 MB přímo v prohlížeči bez nahrávání na server, a AI Object režimem pro složitější scény, kde se optimalizovaná kopie nahraje a po 24 hodinách smaže. Nástroj nabízí nastavení tolerance a feather efektu, zachování osvětlení (Preserve Lighting) a možnost převodu na průhlednost. Export je dostupný ve formátech PNG, JPG a WebP s rozlišením až 16 MP. Mezi typická využití patří přebarvování produktových fotek pomocí více HEX pravidel najednou, úprava PNG log se zachováním průhlednosti, odstranění pozadí na alfa kanál, testování odstínů vlasů na portrétech nebo náhled barevných variant oblečení a nábytku. Služba funguje bez registrace a bez vodoznaku, lokální Exact-HEX režim je podle poskytovatele zcela zdarma s neomezenými úpravami, zatímco AI Object režim nabízí omezený počet bezplatných úprav denně.
+Klíčové vlastnosti
+- Lokální Exact-HEX režim bez nahrávání na server
+- AI Object režim pro složité scény s rozpoznáním objektu
+- Nastavení tolerance a feather efektu
+- Zachování osvětlení (Preserve Lighting)
+Časté dotazy
+Co přesně ReplaceImageColor umí?
+Mění barvy v obrázcích buď přesným nahrazením podle HEX kódu v lokálním režimu Exact-HEX, nebo pomocí AI rozpoznání objektu pro složitější scény. Umí zachovat osvětlení, nastavit toleranci a feather efekt a exportovat výsledek v PNG, JPG nebo WebP až do 16 MP.
+Kolik nástroj stojí?
+Lokální režim Exact-HEX je zcela zdarma s neomezenými úpravami, AI Object režim nabízí omezený počet bezplatných úprav denně (1 denně podle webu).
+Pro koho je nástroj vhodný a jak začít?
+Hodí se pro přebarvování produktových fotek, úpravu log se zachováním průhlednosti, odstranění pozadí nebo testování barevných variant oblečení či vlasů. Stačí nahrát obrázek do 50 MB přímo v prohlížeči bez registrace a kliknout na barvu, kterou chcete změnit.
+Kategorie

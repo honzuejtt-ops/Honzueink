@@ -1,0 +1,17 @@
+redlite
+Redlite je bezplatný online prohlížeč Redditu pro procházení libovolného subredditu bez účtu, reklam a sledování.
+O nástroji
+Redlite umožňuje číst obsah Redditu bez nutnosti vytvářet si účet. Stačí zadat název subredditu do vyhledávacího pole s automatickým doplňováním a ihned lze procházet příspěvky, obrázky i videa v přehledném layoutu. Nástroj interně využívá veřejné Reddit API k anonymnímu načítání obsahu a podporuje řazení Hot, New, Top či Rising. K dispozici je rychlý přístup k populárním subredditům (např. gaming, technology, worldnews, science), obrázky se zobrazují v responzivním masonry layoutu a delší textové příspěvky lze rozbalit tlačítkem „Read more“. Videa a GIFy se přehrávají přímo v rozhraní, odkazy se otevírají v nových kartách. Podle informací na webu je redlite zcela zdarma, bez reklam, prémiových plánů a skrytých poplatků. Nástroj zároveň netrackuje ani neukládá aktivitu uživatelů a nevyžaduje registraci ani přihlášení, což z něj dělá soukromou alternativu k běžnému prohlížení Redditu.
+Klíčové vlastnosti
+- Vyhledávání subredditů s automatickým doplňováním
+- Řazení příspěvků Hot, New, Top, Rising
+- Responzivní masonry layout pro obrázky
+- Přehrávání videí a GIFů přímo v rozhraní
+Časté dotazy
+Co redlite umí?
+Redlite je online prohlížeč Redditu, který umožňuje procházet libovolný subreddit bez účtu – zobrazuje příspěvky, obrázky i videa v přehledném layoutu s podporou řazení Hot, New, Top či Rising.
+Kolik redlite stojí?
+Redlite je zcela zdarma, bez reklam, prémiových plánů a skrytých poplatků.
+Jak začít redlite používat?
+Stačí zadat název subredditu do vyhledávacího pole s automatickým doplňováním – registrace ani přihlášení se nevyžaduje, obsah se načítá anonymně přes veřejné Reddit API.
+Kategorie

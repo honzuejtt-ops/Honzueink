@@ -1,0 +1,23 @@
+|T|Rok 2026 optikou open-source světa|D|01.01.2027 00:00|P|Máme za sebou dalších 365 dnů, během kterých se děly velké věci. Než se ale vrhneme do hlubin AI revoluce, která letos vypukla naplno, podívejme se, c...|M|Root|X|Připomeňme úvodem, že jedna z posledních věcí roku loňského – tedy vlastně už předloňského – byla elegie proti AI. Tou bychom mohli rok 2026 začít, kompletně celý projít a i zakončit. Dnes toto ale vynechme, tématu AI v roce 2026 se můžeme věnovat jindy. Z těch nejdůležitějších věcí snad zmiňme jako nápovědu jediné jméno, které tuto radikální změnu symbolizuje asi nejvíc: Levent Alpöge. A nyní zpět do starého světa, navazujeme na shrnutí roku 2025 a odhad pro rok 2026.
+- Rok 2025: GIMP 3.0, AI, stará CPU, RMS v Liberci či 30letá Java
+- Rok 2025: všude prostupující AI, Chat Control, XLibre či otevřené ovladače
+- Nově svobodná díla v roce 2026 nebo třeba IceWM 4.0.0
+- Co přinese rok 2026: nechutné ceny pamětí, více AI a JPEG XL
+Začátkem roku jsme se podívali na PC od Fujitsu-Siemens z roku 2016, které je i dnes stále plně použitelné pro základní desktop. I nyní po téměř dalším roce se na vyznění článku nezměnilo nic, stroj aktuálně běží se Zorin OS 18.2 a pohání všechny činnosti běžného uživatele, a to při stále stejně nízké spotřebě za běhu. Mimochodem letmý pohled do nabídky obchodů s repasovanými PC říká, že ceny šly v roce 2026 spíše nahoru, a to i u těchto základních strojů s minimální 8GB pamětí. Stejně tak se ukazuje, že stále použitelný je i Radeon HD 7970 z konce roku 2011 či výrazně novější Radeon RX 580 s 8GB pamětí, který už ale také má téměř 10 křížků.
+Milión družic na orbitě
+V únoru se Elon Musk zasnil a nakonec si i skrze úřady zajistil povolení pro postupné vypuštění až 1 miliónů družic. A jen tak mimochodem také loni řešil spojení SpaceX a Tesla, které se však realizovat nakonec nebude.
+V únoru se Jirka Eischmann rozepsal o MeshCore, bezdrátové síti, která může jednoho dne hrát významnou roli. Neopomněl ani letošní loňské nové verze GNOME 50 a GNOME 51. Přidali jsme také jeho zamyšlení nad tím, čím nahradit reklamou zavalený Google.
+Nové verze distribucí
+Z distribučního hlediska jsme se podívali mimo jiné na zoubek aktuálnímu vydání Zorin OS 18 (plus květnový dodatek, co vývojáři plánují).
+Vyšlo samozřejmě i dubnové Ubuntu 26.04 LTS a říjnové Ubuntu 26.10 a Canonical jako obvykle schytal nenulové množství kritiky.
+V létě nás pak po letech poctila již desátá dáma z Francie, tedy stále stejná, přesto nová Mageia 10. Nechyběly samozřejmě i další, od Fedory, přes Mint až třeba po různá BSDčka.
+Vulkan, Francie a evropské svobody
+Že je API Vulkan záchranou hráčů, kteří na Windows často zažívají jen políčky a postupující nefunkčnost starších herních titulů, víme a připomněli jsme si to i na jaře.
+V tomto kontextu se sluší též připomenout, že Microsoft jako americká korporace je povinen spolupracovat s tamními orgány, takže data evropských uživatelů tak úplně GDPR nechrání a Evropa si postupujícími léty Donaldových vlád více a více uvědomuje, že závislost na produktech redmondské korporace není optimální řešení.
+Takže třeba Švýcarsko, Německo, Francie, Nizozemsko a další, nemluvě o vlivu amerických sankcí na chod internetu.
+Ve Francii ale mají vedle pragmatických nápadů i nápady na první pohled žertovné, takže po dávném HADOPI tu třeba za rok 2026 máme zdanění internetu částkou cca 1,35 Kč/GB. Podobnou peckou z podobného ranku je americký návrh federálního zákona pro ověřování věku v rámci OS pro celé USA, což odpovídá mnoha dalším orwellovsky zaváděnícím regulacím, které na internetový provoz chce vrhat tu americká, tu evropská byrokracie (viz jen poslední dva články o evropském Chat Control o souvislosti s Palantirem a snahách to prostě protlačit).
+Projekt desktopového prostředí KDE oslavil 30 let, a to výbornou verzí Plasma 6.8. Zrodil se projekt SVT-AV2, otevřená implementace video formátu AV2, po vzoru veleúspěšného SVT-AV1 z pera vývojářů Intelu.
+Rychle vyřešený problém v PHP a svobodná díla po 1.1.2027
+Před celým světem se blýsknul Onřej Surý s jeho prací na rychlé opravě pro PHP, která by jinak „mohla zamávat s většinou internetů“. U příležitosti rozhovoru si posteskl nad tím, nad čím si lidé z open-source světa posteskávají už mnoho dekád: korporáty rády stavějí na otevřených projektech, ale málo do nich něco vracení, nerady přispívají.
+Mezi svobodná díly letos přibývá opět spousta věcí, jak shrnuje buď Wikipedia nebo Duke University.
+Druhá část retrospektivy roku 2026 už bude o AI. Předem se omlouvám.|E|

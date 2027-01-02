@@ -1,0 +1,17 @@
+Rizamo
+Rizamo je API a MCP server, díky kterému AI agenti (např. Claude nebo ChatGPT) publikují, odpovídají a reportují na 14 sociálních sítích najednou.
+O nástroji
+Rizamo propojuje sociální sítě – Instagram, Facebook, TikTok, Threads, LinkedIn, YouTube, Google Business Profile, Pinterest, X, Bluesky, Telegram, Discord, Mastodon a Slack – s AI agenty přes API a MCP server. Agent v Claude, ChatGPT, Claude Code, Cursoru, n8n, Make, Zapire nebo jiné MCP aplikaci podle zadání naplánuje a publikuje příspěvek na více kanálech najednou, přičemž obsah je před odesláním ověřen proti pravidlům jednotlivých sítí. Kromě publikování nástroj sjednocuje komentáře, zprávy a recenze ze všech účtů do jedné schránky, na kterou může odpovídat agent nebo uživatel sám. Webová aplikace (app.rizamo.com) zobrazuje přehled výkonu – zhlédnutí, dosah a kliknutí na odkazy – a historii akcí, takže je vidět, co vytvořil agent a co změnil člověk z týmu. Podle webu je možné začít zdarma se dvěma propojenými účty bez nutnosti zadávat platební kartu. Rozhraní i web jsou v angličtině, konkrétní placené tarify pro více účtů nejsou v dostupném textu uvedeny.
+Klíčové vlastnosti
+- Publikování na 14 sociálních sítí z jednoho zadání
+- Ověření obsahu proti pravidlům každé sítě před odesláním
+- Sjednocená schránka pro komentáře, zprávy a recenze
+- Přehled zhlédnutí, dosahu a kliknutí na odkazy
+Časté dotazy
+Co přesně Rizamo umí?
+Propojuje 14 sociálních sítí s AI agenty přes API a MCP server – agent podle zadání naplánuje a publikuje příspěvky na více kanálech najednou, odpovídá na komentáře a zprávy ze sjednocené schránky a zobrazuje přehled výkonu.
+Kolik Rizamo stojí?
+Lze začít zdarma se dvěma propojenými účty bez nutnosti zadávat platební kartu; konkrétní placené tarify pro více účtů nejsou na webu uvedeny.
+Pro koho je Rizamo a jak začít?
+Je určeno firmám i tvůrcům, kteří chtějí řídit více sociálních sítí pomocí AI agenta (Claude, ChatGPT apod.) nebo vlastní automatizace. Stačí propojit kanály na app.rizamo.com a přidat Rizamo jako MCP server do svého agenta.
+Kategorie

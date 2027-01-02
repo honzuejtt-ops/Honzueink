@@ -1,0 +1,17 @@
+SitesDesk
+Multi-site SaaS hub pro správu SEO, analytiky a obsahu – spojuje GSC, GA4, Bing a Clarity, sleduje zpětné odkazy a publikuje AI obsah na 9 CMS platforem.
+O nástroji
+SitesDesk je nástroj pro provozovatele více webů, kteří chtějí sledovat výkon svých stránek z jednoho místa. Sjednocuje data z Google Search Console, GA4, Bingu a Microsoft Clarity, k tomu přidává sledování pozic ve vyhledávání (SERP) a monitoring AI crawlerů. Portfolio přehled ukazuje kliknutí, počet aktivních uživatelů GA4, živé články a míru indexace zpětných odkazů napříč doménami. Součástí je AI psaní blogových a pSEO článků s automatickým publikováním na devět CMS platforem (WordPress, Webflow, Shopify, Ghost, Notion, Wix, GitHub a další) a na sociální sítě. Nástroj dále nabízí sledování zpětných odkazů včetně kontroly jejich živosti a vestavěný adresář backlinků. Pro vývojáře a AI agenty je k dispozici vzdálený MCP server s 25 nástroji, který lze napojit na Claude, Cursor nebo Codex. Bezplatný tarif Starter umožňuje registrovat neomezený počet webů zdarma s denním limitem 30 AI článků, 30 titulních obrázků, 200 AI úprav a 20 spuštění keyword research. Placený tarif All-in-One Growth stojí 99 dolarů měsíčně a nabízí neomezené weby na jedno předplatné, automatickou denní synchronizaci analytických zdrojů a plný přístup k publikačnímu kalendáři i backlink adresáři.
+Klíčové vlastnosti
+- Sjednocená analytika z GSC, GA4, Bingu a Clarity
+- Sledování SERP pozic a AI crawlerů
+- AI psaní blogových a pSEO článků
+- Automatické publikování na 9 CMS platforem
+Časté dotazy
+Co SitesDesk umí?
+Spojuje data z Google Search Console, GA4, Bingu a Microsoft Clarity do jednoho přehledu, sleduje SERP pozice a AI crawlery, píše AI obsah a publikuje ho na 9 CMS platforem a sleduje zpětné odkazy napříč doménami.
+Kolik SitesDesk stojí?
+Zdarma je tarif Starter s neomezeným počtem registrovaných webů a denními limity na AI obsah. Placený tarif All-in-One Growth stojí 99 dolarů měsíčně a nabízí neomezené weby a plný přístup ke všem funkcím.
+Pro koho je SitesDesk vhodný a jak začít?
+Je určený pro provozovatele více webů, kteří chtějí sledovat SEO, analytiku a obsah z jednoho místa. Stačí se zdarma zaregistrovat, propojit weby přes Google a Microsoft OAuth a začít psát AI články.
+Kategorie

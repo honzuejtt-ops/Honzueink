@@ -1,0 +1,17 @@
+NanoArt
+Studio pro generování a úpravu obrázků a videí pomocí AI – vytvoření z textu, odstranění pozadí i zpětná analýza promptů.
+O nástroji
+NanoArt je online studio, které v jednom nástroji kombinuje generování obrázků a videí, úpravu fotek, odstranění pozadí a zpětné odvození promptu z obrázku či krátkého klipu. Pro generování obrázků využívá model Nano Banana Pro (výstup až ve 4K), pro video Veo 3.1 (až 1080p) a pro analýzu promptů Gemini 3.5 Flash-Lite. Systém funguje na principu kreditů: generování nebo úprava obrázku stojí 10 kreditů, odstranění pozadí či objektu 4 kredity, analýza obrázku na prompt 1 kredit a analýza videa 2 kredity. Video se účtuje podle délky – text na video (Veo 3.1) stojí 40 kreditů za sekundu, obrázek na video pak 214 nebo 320 kreditů za klip. Pokud se generování nepodaří, kredity se automaticky vrátí do peněženky. Zdarma je k dispozici tarif s 10 kredity po registraci bez nutnosti zadávat platební kartu, výstupy jsou ve standardní kvalitě (1024×1024) a obsahují vodoznak. Placený tarif Pro stojí 19,9 USD měsíčně nebo 199 USD ročně, nabízí 1000 kreditů měsíčně, vysokou kvalitu (až 4K obrázky a 1080p video), přístup k modelům Nano Banana Pro a Veo 3.1, stažení bez vodoznaku a prioritní podporu. Výstupy lze podle uvedených informací použít i komerčně.
+Klíčové vlastnosti
+- Generování obrázků z textu pomocí Nano Banana Pro až ve 4K
+- Generování videa z textu nebo obrázku pomocí Veo 3.1
+- Odstranění pozadí či objektu s přesností okrajů
+- Zpětné odvození promptu z obrázku i krátkého videa
+Časté dotazy
+Co všechno NanoArt umí?
+Kombinuje generování a úpravu obrázků (Nano Banana Pro, až 4K), tvorbu videa z textu či obrázku (Veo 3.1, až 1080p), odstranění pozadí nebo objektu a zpětnou analýzu promptu z obrázku či videa pomocí Gemini 3.5 Flash-Lite.
+Kolik NanoArt stojí?
+Zdarma dostanete při registraci 10 kreditů bez nutnosti zadat kartu, výstupy jsou ve standardní kvalitě s vodoznakem. Tarif Pro za 19,9 USD měsíčně (nebo 199 USD ročně) přináší 1000 kreditů měsíčně, kvalitu až 4K/1080p a stažení bez vodoznaku.
+Jak začít a pro koho je nástroj vhodný?
+Stačí se zaregistrovat a popsat, co chcete vytvořit – žádná instalace ani karta nejsou potřeba. Hodí se pro tvorbu produktových fotek, portrétů, marketingových materiálů i krátkých videí, výstupy lze použít i komerčně.
+Kategorie

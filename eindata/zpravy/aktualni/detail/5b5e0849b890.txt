@@ -1,0 +1,17 @@
+Plixsa
+Online nástroj, který automaticky obarví černobílé fotografie. Export PNG do 720p je zdarma bez registrace, hlubší 2K oprava stojí kredity.
+O nástroji
+Plixsa je webová aplikace pro kolorování černobílých fotografií, která funguje přímo v prohlížeči bez nutnosti registrace. Stačí nahrát JPG, PNG, WebP, HEIC nebo HEIF soubor do 30 MB, barvy se doplní automaticky a výsledek lze stáhnout jako PNG v rozlišení do 720p zdarma a bez denního limitu. Nástroj zároveň jemně potlačuje drobné škrábance na fotografii a umožňuje porovnat původní a obarvenou verzi pomocí posuvníku. Volitelný hlubší režim zpracování ve 2K rozlišení vyžaduje nahrání fotky na zpracování přes Kie.ai a SeeAPI a je zpoplatněn formou kreditů – jednorázové balíčky začínají na 15 kreditech za 9,99 USD, k dispozici jsou i měsíční předplatná od 19,99 USD za 50 kreditů. Doplněné barvy jsou vždy jen odhadem AI na základě odstínů šedi, nikoli potvrzením skutečných původních barev, a nástroj nenabízí ruční úpravu jednotlivých barev štětcem.
+Klíčové vlastnosti
+- Automatické obarvení černobílé fotky v prohlížeči
+- Podpora formátů JPG, PNG, WebP, HEIC, HEIF do 30 MB
+- Export do 720p zdarma bez registrace a bez denního limitu
+- Porovnání před/po pomocí posuvníku a přiblížení
+Časté dotazy
+Co Plixsa přesně umí?
+Automaticky obarví nahranou černobílou fotografii přímo v prohlížeči, jemně potlačí drobné škrábance a umožní porovnat originál s výsledkem pomocí posuvníku. Výsledek lze stáhnout jako PNG.
+Kolik Plixsa stojí?
+Základní obarvení a export do 720p je zdarma bez registrace a bez limitu. Hlubší oprava ve 2K rozlišení stojí kredity – jednorázové balíčky od 15 kreditů za 9,99 USD nebo předplatné od 19,99 USD za 50 kreditů měsíčně.
+Jak začít a pro koho je nástroj vhodný?
+Stačí na web nahrát fotku ve formátu JPG, PNG, WebP, HEIC nebo HEIF do 30 MB, obarvení proběhne automaticky bez registrace. Hodí se pro kohokoliv, kdo chce rychle oživit rodinné fotoalbum nebo staré snímky.
+Kategorie

@@ -1,0 +1,17 @@
+Answerr
+Answerr je platforma pro hodnocení schopnosti pracovat s umělou inteligencí, určená pro nábor, rozvoj zaměstnanců i vysoké školy.
+O nástroji
+Answerr měří, jak dobře lidé pracují s AI – pomocí hodnoceného úkolu vytváří skóre AIQ™ na škále do 100 bodů, rozdělené do pěti dimenzí: úsudek, uvažování, kritické myšlení, kladení otázek a adaptabilita. Výsledkem je zpráva o kandidátovi nebo zaměstnanci s konkrétním skóre (např. „74 AIQ™, Top 18 %“) a credential, který lze ověřit podle jedinečného kódu a sdílet například na LinkedIn. Platforma nabízí samostatné moduly pro nábor (doklad o schopnostech uchazečů), rozvoj pracovní síly a L&D (měření pokroku zaměstnanců od výchozí hodnoty), i pro jednotlivce, kteří si mohou nechat ověřit vlastní způsob uvažování. Cílí také na konkrétní odvětví – personální agentury, účetní a poradenské firmy, profesionální služby i vysoké školství. Answerr je certifikován podle SOC 2 Type II a ISO 27001, tým stojící za nástrojem pochází z MIT, Stanfordu a Oracle. Z důkazů vyplývá placená varianta v hodnotě 50 USD, bezplatná verze není uvedena. Rozhraní je v angličtině, dostupnost API ani otevřený zdrojový kód nejsou zmíněny.
+Klíčové vlastnosti
+- Skóre AIQ™ na škále do 100 bodů v pěti dimenzích
+- Hodnocení úsudku, uvažování, kritického myšlení, kladení otázek a adaptability
+- Ověřitelný credential s jedinečným kódem pro sdílení na LinkedIn
+- Samostatné moduly pro nábor, rozvoj zaměstnanců a jednotlivce
+Časté dotazy
+Co přesně Answerr měří a jak?
+Answerr pomocí hodnoceného úkolu vytváří skóre AIQ™ (do 100 bodů) rozdělené do pěti dimenzí – úsudek, uvažování, kritické myšlení, kladení otázek a adaptabilita. Výsledkem je zpráva s konkrétním skóre a ověřitelný credential.
+Kolik Answerr stojí?
+Podle dostupných údajů je k dispozici placená varianta v hodnotě 50 USD, bezplatná verze není uvedena.
+Pro koho je Answerr určen a jak začít?
+Nástroj je určen pro nábor, rozvoj zaměstnanců a vysoké školy, s moduly pro HR agentury, účetní a poradenské firmy i jednotlivce. Začít lze vyžádáním dema nebo vyzkoušením hodnocení pro vlastní roli.
+Kategorie

@@ -1,0 +1,17 @@
+Makrosas
+Mobilní aplikace pro počítání kalorií a makroživin v češtině – stačí napsat, co jíte, nebo vyfotit talíř.
+O nástroji
+Makrosas je aplikace pro sledování stravy, která s pomocí AI rozpozná česká jídla (například svíčkovou nebo řízek) podle textového popisu, fotografie nebo naskenovaného čárového kódu. Uživatel tak rychle zjistí kalorickou hodnotu jídla i rozložení makroživin, aniž by musel ručně dohledávat jednotlivé suroviny v databázi. Rozhraní je celé v češtině a aplikace funguje bez reklam, což ji odlišuje od řady konkurenčních počítadel kalorií. K dispozici je sedmidenní bezplatné vyzkoušení, po jehož uplynutí je přístup zpoplatněn. Vzhledem k zaměření na stravu a počítání kalorií je nástroj vhodný především pro lidi, kteří chtějí mít přehled o svém jídelníčku a příjmu živin v běžném denním režimu.
+Klíčové vlastnosti
+- Rozpoznání českých jídel z fotografie talíře
+- Zadání jídla textovým popisem
+- Sken čárového kódu potravin
+- Výpočet kalorií a rozložení makroživin
+Časté dotazy
+Co přesně Makrosas umí?
+Podle fotky talíře, textového popisu nebo čárového kódu rozpozná jídlo (i typicky česká jako svíčková či řízek) a spočítá kalorie a makroživiny, takže nemusíte ručně hledat suroviny v databázi.
+Kolik Makrosas stojí?
+Aplikace nabízí sedmidenní bezplatné vyzkoušení, po jeho uplynutí je další používání zpoplatněné.
+Pro koho je Makrosas vhodný a jak začít?
+Hodí se pro lidi, kteří chtějí mít přehled o jídelníčku a příjmu živin v běžném denním režimu – stačí si stáhnout mobilní aplikaci a začít zapisovat nebo fotit jídla.
+Kategorie

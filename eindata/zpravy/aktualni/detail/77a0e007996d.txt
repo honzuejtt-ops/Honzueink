@@ -1,0 +1,17 @@
+eyebrow shape generator
+Online simulátor, kde si na vlastní fotce nebo vzorovém modelu vyzkoušíte 22 tvarů obočí a upravíte tloušťku, oblouk i barvu.
+O nástroji
+Eyebrow Simulator je webová aplikace pro virtuální zkoušení tvarů obočí. Uživatel nahraje fotku z prohlížeče (JPG, PNG, WebP nebo HEIC do 10 MB) nebo zvolí jeden ze 6 předpřipravených modelů podle tvaru obličeje (oválný, kulatý, hranatý, srdcovitý, protáhlý, diamantový) a z knihovny 22 tvarů obočí vybere styl, který si chce vyzkoušet. Lze doladit tloušťku, výšku oblouku, délku konce, úhel, rozestup, výšku i odstín barvy a zapnout zobrazení mapovacích linek pro kontrolu symetrie. Základní úpravy tvaru a mapování probíhají lokálně v zařízení uživatele bez odesílání fotky na server. Volitelná funkce „AI Realistic Render“, která vygeneruje fotorealistický náhled s texturou chloupků a rozmazáním do pleti, už fotku na server posílá a spotřebovává kredit – po přihlášení přes Google uživatel dostává 1 kredit zdarma denně, který ale exportuje jen náhled ve vodoznaku a omezeném rozlišení 768 px. Stažení PNG bez vodoznaku a ve vysokém rozlišení je placené, konkrétně dokupování kreditů za 2,99 USD.
+Klíčové vlastnosti
+- 22 tvarů obočí v knihovně stylů
+- Úprava tloušťky, oblouku, délky konce a úhlu
+- Mapovací linky pro kontrolu symetrie
+- 6 vzorových modelů podle tvaru obličeje
+Časté dotazy
+Co přesně Eyebrow Simulator umí?
+Umožňuje na vlastní fotce nebo vzorovém modelu vyzkoušet 22 tvarů obočí a upravit tloušťku, výšku oblouku, délku konce, úhel, rozestup i barvu. Základní úpravy běží lokálně v prohlížeči, volitelná funkce AI Realistic Render pak vygeneruje fotorealistický náhled s texturou chloupků.
+Kolik to stojí?
+Lokální zkoušení tvarů je zdarma a bez nutnosti registrace. Po přihlášení přes Google uživatel dostává 1 kredit zdarma denně na AI Realistic Render nebo stažení náhledu ve vodoznaku a rozlišení 768 px, stažení PNG bez vodoznaku ve vysokém rozlišení se dokupuje za 2,99 USD.
+Jak začít?
+Stačí nahrát selfie (JPG, PNG, WebP nebo HEIC do 10 MB) nebo kliknout na jeden z 6 vzorových modelů podle tvaru obličeje, poté vybrat tvar obočí z knihovny a doladit parametry.
+Kategorie

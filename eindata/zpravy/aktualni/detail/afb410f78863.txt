@@ -1,0 +1,17 @@
+Photo to PDF Converter
+Nástroj na převod fotek JPG a PNG do jednoho PDF přímo v prohlížeči, bez nahrávání na server, registrace nebo vodoznaku.
+O nástroji
+Photo to PDF Converter umožňuje spojit více fotografií ve formátu JPG, JPEG nebo PNG do jediného PDF dokumentu. Uživatel může fotky přetažením seřadit do požadovaného pořadí, zvolit velikost stránky (A4, US Letter nebo přizpůsobení fotce) a upravit okraje dokumentu před stažením. Celé zpracování probíhá lokálně v prohlížeči – fotky se nikam nenahrávají ani neukládají na serveru, což nástroj činí vhodným i pro citlivější dokumenty, jako jsou účtenky nebo podklady k odeslání. Základní funkce jsou zdarma bez nutnosti zakládat účet, výsledné PDF neobsahuje vodoznak. Nástroj nenabízí OCR, takže text na fotografiích nebude ve výsledném PDF vyhledatelný ani kopírovatelný. Funguje i v mobilním prohlížeči na iPhonu nebo Androidu bez nutnosti instalace aplikace, přičemž velikost dávky zpracovávaných fotek závisí na výkonu a paměti daného zařízení.
+Klíčové vlastnosti
+- Spojení více JPG/PNG fotek do jednoho PDF
+- Přetažením seřaditelné pořadí stránek
+- Volba velikosti stránky A4, US Letter nebo přizpůsobení fotce
+- Nastavitelné okraje dokumentu
+Časté dotazy
+Co přesně nástroj umí?
+Spojí více fotek ve formátu JPG, JPEG nebo PNG do jednoho PDF – umožňuje seřadit je přetažením, zvolit velikost stránky (A4, US Letter nebo přizpůsobení fotce) a upravit okraje před stažením.
+Kolik to stojí?
+Základní převod fotek do PDF je zdarma, bez nutnosti registrace a bez vodoznaku ve výsledném dokumentu.
+Pro koho je nástroj vhodný a jak začít?
+Hodí se pro kohokoliv, kdo potřebuje rychle spojit účtenky, naskenovaná domácí úkoly nebo podklady do jednoho PDF – stačí nahrát fotky z telefonu nebo počítače, seřadit je a stáhnout výsledný soubor, vše proběhne přímo v prohlížeči bez odeslání na server.
+Kategorie

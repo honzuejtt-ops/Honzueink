@@ -1,0 +1,17 @@
+MagicLayers
+MagicLayers rozdělí obrázek pomocí AI Nano Banana 3 na samostatné vrstvy – objekty, text a dopozadí – s PSD a PNG exportem.
+O nástroji
+MagicLayers je online nástroj, který z nahraného plochého obrázku (PNG, JPG nebo WebP, max. 20 MB) vytvoří pomocí modelu Nano Banana 3 sadu editovatelných vrstev. Uživatel nejprve zdarma uvidí návrh rozdělení – detekované objekty, postavy a textové bloky – a teprve poté odškrtnutím vybere, co se má stát samostatnou vrstvou, maximálně 6 vrstev najednou. Chybějící pozadí za odstraněnými prvky nástroj domaluje a vytvoří vyplněnou podkladovou vrstvu. Výsledek lze stáhnout jako vrstvený PSD soubor (kompatibilní s Photoshopem, Photopea nebo Affinity Photo), ZIP s průhlednými PNG vrstvami nebo jednotlivé PNG cutouty. Čitelný text je v PSD exportu převeden na upravitelné textové vrstvy napojené na Google Font, zatímco stylizované nápisy zůstávají jako pixelová vrstva. Rozdělené soubory jsou uloženy 30 dní a opakované stažení je v té době zdarma. Registrace přes Google účet přináší 2 kredity zdarma, placený plán začíná na 9,90 USD. Podle meta popisu nástroj nevyžaduje prompt ani API klíč a nabízí bezplatný plán pro prohlížení vrstev před placením.
+Klíčové vlastnosti
+- Rozdělení obrázku na vrstvy pomocí Nano Banana 3
+- Export do vrstveného PSD i ZIP s PNG
+- Editovatelné textové vrstvy napojené na Google Font
+- Domalování pozadí za odstraněnými objekty
+Časté dotazy
+Co MagicLayers přesně umí?
+Z nahraného plochého obrázku (PNG, JPG, WebP do 20 MB) pomocí Nano Banana 3 vytvoří samostatné vrstvy objektů, postav a textu, doplní chybějící pozadí a vše nabídne ke stažení jako PSD, ZIP s PNG nebo jednotlivé PNG cutouty.
+Kolik MagicLayers stojí?
+Po registraci přes Google účet dostanete 2 kredity zdarma na vyzkoušení, placený plán pak začíná na 9,90 USD. Rozdělené soubory zůstávají uložené 30 dní a opakované stažení je v té době zdarma.
+Jak se s MagicLayers začíná?
+Stačí nahrát obrázek, zdarma si prohlédnout návrh rozdělení na vrstvy a odškrtnutím vybrat max. 6 vrstev, které se mají oddělit – prompt ani API klíč nejsou potřeba.
+Kategorie

@@ -1,0 +1,17 @@
+PDF to Link
+Nástroj na sdílení jednoho nebo více PDF souborů pomocí jediného odkazu, bez nutnosti registrace pro příjemce.
+O nástroji
+PDF to Link umožňuje nahrát jeden nebo více PDF souborů a získat k nim sdílený odkaz, který si příjemce otevře přímo v prohlížeči bez nutnosti účtu. Odkazy jsou trvalé na všech tarifech, lze je zabezpečit heslem a nastavit jim expiraci (na bezplatném plánu až 7 dní, na placených plánech libovolné datum). Soubory jsou uloženy na Cloudflare R2 a šifrovány, hesla k dokumentům se ukládají jen jako haše a IP adresy návštěvníků se neukládají. Bezplatný tarif Free zahrnuje jeden odkaz a celkem 10 MB úložiště, jednotlivé PDF soubory mohou mít až 25 MB. Placený tarif Pro nabízí 3 odkazy a 500 MB, tarif Business pak neomezený počet odkazů a 5 GB úložiště; ceny začínají od 1 dolaru. Placené plány se obnovují měsíčně nebo ročně přes Stripe a první předplatné lze do 7 dnů vrátit. Na rozdíl od Free umožňují Pro a Business po publikování měnit soubory v odkazu bez změny samotné URL adresy.
+Klíčové vlastnosti
+- Sdílení jednoho i více PDF pod jedním odkazem
+- Odkaz otevřený v prohlížeči bez nutnosti účtu příjemce
+- Zabezpečení heslem a nastavení expirace odkazu
+- Trvalé odkazy na všech tarifech včetně Free
+Časté dotazy
+Co PDF to Link umí?
+Umožňuje nahrát jeden nebo více PDF souborů a získat k nim jediný sdílený odkaz, který příjemce otevře přímo v prohlížeči bez nutnosti registrace nebo účtu.
+Kolik PDF to Link stojí?
+Základní plán Free je zdarma s 1 odkazem a 10 MB úložiště, placené tarify Pro a Business začínají od 1 dolaru a nabízí více odkazů a úložiště (500 MB, respektive 5 GB).
+Pro koho je nástroj vhodný a jak začít?
+Hodí se na sdílení učebních materiálů, životopisů, jídelních lístků, zpráv nebo brožur – stačí nahrát PDF, přihlásit se a zkopírovat vygenerovaný odkaz.
+Kategorie

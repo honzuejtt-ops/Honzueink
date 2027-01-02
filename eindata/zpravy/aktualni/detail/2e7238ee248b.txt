@@ -1,0 +1,17 @@
+HappyWan Prime
+Generátor AI videí z textu, referenčních fotek nebo první a poslední snímku, s native zvukem a délkou 4–15 sekund.
+O nástroji
+HappyWan Prime je rychlejší tarif video modelu HappyWan (vzniklého spojením týmů HappyHorse a Wan od Alibaby), dostupný přes API i na tomto webu. Z textového promptu, až 50 referenčních fotek, nebo nastavením první a poslední snímku vytvoří MP4 video v délce 4–15 sekund s dialogy, zvukovými efekty a hudbou. K dispozici jsou rozlišení 480p, 720p a 1080p a více poměrů stran (21:9, 16:9, 4:3, 1:1, 3:4, 9:16). Generování ve vyšším rozlišení 720p s native zvukem stojí 15 kreditů za sekundu, placené plány začínají na 15 USD měsíčně. Registrace je zdarma, ale samotné generování videí spotřebovává kredity. Ve studiu /workspace lze zvolit i levnější tarif HappyWan Standard, případně alternativní modely Seedance 2.5, 2.0 a 2.0 Fast pro delší klipy nebo vyšší rozlišení. Prompt může mít až 20 000 znaků, nahrát lze až 50 referenčních obrázků (JPEG, PNG, WebP, max. 30 MB), a ve studiové verzi i 10 referenčních videí a 10 zvukových souborů. Nástroj je dostupný přes API a každé hotové video zaznamenává, který model jej vyrenderoval.
+Klíčové vlastnosti
+- MP4 video 4–15 sekund s native zvukem
+- Až 50 referenčních fotek nebo první/poslední snímek
+- Rozlišení 480p, 720p a 1080p
+- Poměry stran 21:9, 16:9, 4:3, 1:1, 3:4, 9:16
+Časté dotazy
+Co HappyWan Prime přesně umí vygenerovat?
+Z textového promptu, referenčních fotek nebo nastavením první a poslední snímku vytvoří MP4 video dlouhé 4–15 sekund s dialogy, zvukovými efekty a hudbou v rozlišení až 1080p.
+Kolik HappyWan Prime stojí?
+Generování ve 720p s native zvukem stojí 15 kreditů za sekundu, placené plány začínají na 15 USD měsíčně. Registrace je zdarma, kredity se spotřebovávají až při generování videí.
+Pro koho je HappyWan Prime vhodný a jak začít?
+Hodí se pro tvůrce, kteří chtějí rychleji vyrenderovat krátké video z textu nebo referenčních obrázků; stačí se zdarma zaregistrovat a zvolit prompt nebo nahrát fotky přímo na webu.
+Kategorie

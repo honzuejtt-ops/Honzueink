@@ -1,0 +1,17 @@
+Video Analyzer
+Online nástroj na analýzu videí: přepis řeči do textu, generování AI promptů ze scén a překlad titulků, včetně komprese a střihu videa.
+O nástroji
+Video Analyzer je sada online nástrojů pro práci s videem přímo v prohlížeči. Video to Text vytvoří čitelný přepis mluveného slova s časovými značkami (pro videa až do délky 120 minut), Video to Prompt popíše scény, pohyb a styl videa jako detailní prompt pro AI generátory obrazu a videa (u klipů do 3 minut) a Video Translate přidá dvoujazyčné čínsko-anglické titulky synchronizované s hlasem, které lze vypálit do videa nebo exportovat jako SRT, VTT či ASS. Editační nástroje – Video Compressor, Video Splitter a převod videa na zvuk (MP3, M4A, WAV) – běží podle uvedených informací zcela v prohlížeči bez nahrávání souboru na server, bez nutnosti registrace a bez vodoznaku. Naproti tomu AI funkce (přepis, překlad, extrakce promptu) se platí kredity: přepis stojí 1 kredit za každých započatých 10 minut videa, překlad 1 kredit za každých 5 minut a extrakce promptu 1 kredit za jeden prompt. Při registraci uživatel získá 3 kredity zdarma na Video to Text a Video Translate a ukázkové rapové video zdarma; v případě nedokončené úlohy se kredity automaticky vrátí. Součástí nabídky je i AI Rap Video Generator, který ze dvou fotografií a scény vytvoří lip-syncované rapové video. Nástroj je v angličtině, české rozhraní ani API nejsou v dostupných informacích zmíněny.
+Klíčové vlastnosti
+- Přepis řeči do textu s časovými značkami pro videa do 120 minut
+- Generování detailního AI promptu ze scény, pohybu a stylu videa
+- Dvoujazyčné čínsko-anglické titulky synchronizované s hlasem
+- Export titulků jako SRT, VTT nebo ASS, případně vypálení do videa
+Časté dotazy
+Co přesně Video Analyzer umí?
+Přepíše mluvené slovo z videa do textu s časovými značkami, vytvoří detailní AI prompt popisující scénu a styl videa, přidá dvoujazyčné čínsko-anglické titulky a navíc nabízí bezplatnou kompresi, střih a převod videa na zvuk přímo v prohlížeči.
+Kolik to stojí?
+Editační nástroje (komprese, střih, převod na audio) jsou zdarma a běží v prohlížeči bez nahrávání souboru. AI funkce se platí kredity: přepis 1 kredit za 10 minut videa, překlad 1 kredit za 5 minut a extrakce promptu 1 kredit za prompt.
+Jak začít a je něco zdarma?
+Po registraci získáte 3 kredity zdarma na Video to Text a Video Translate plus ukázkové rapové video zdarma; stačí nahrát video a vybrat požadovaný nástroj, žádná platební karta se při registraci nevyžaduje.
+Kategorie

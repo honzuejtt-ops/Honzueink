@@ -1,0 +1,30 @@
+Riziko povodně odhadne umělá inteligence i na řekách bez měření
+Český hydrometeorologický ústav pomáhal prověřit umělou inteligenci, která předpovídá povodně. Podle Světové meteorologické organizace byl na českých řekách u kratších předpovědí přesnější vlastní model ústavu.
+#umělá inteligence#voda#věda#technologie
+Když se o velké vodě ví předem, je čas se na ni připravit. V září 2024 meteorologové Českého hydrometeorologického ústavu (ČHMÚ) předpověděli velké povodně pět dní dopředu. Podle ředitele předpovědní služby Radka Tomšů se tehdy tak výraznou povodeň podařilo takhle brzy odhadnout poprvé v historii.
+Podle experimentálního modelu s umělou inteligencí se tehdy neřídil, jeho výsledky zatím porovnává s vlastními. Umělá inteligence mu teď přibývá jako další nástroj. Nejvíc slibuje tam, kde řeku nikdo dlouho neměřil a přesná předpověď je proto těžká.
+Pomůže i tam, kde řeku nikdo neměří
+Ve studii zveřejněné v březnu 2024 dokázala umělá inteligence předpovědět extrémní stav řeky až pět dní dopředu. Zvládla to i na tocích, u kterých při učení neměla žádné záznamy o průtoku. V testech odhadla situaci na pět dní dopředu v průměru stejně dobře nebo lépe, než jak ji tehdejší špičkový světový systém odhadl pro právě probíhající den.
+Tisícům lidí v Nigérii přišly peníze ještě před vrcholem povodně
+Co taková předpověď znamená pro obyčejné lidi, ukázal rok 2024 v nigerijském státě Kogi. Předpovědi tam sledovala nezisková organizace GiveDirectly. Každý den je porovnávala s tím, co viděli místní lidé, kteří hlídali hladinu řeky. Jakmile předpověď překročila stanovenou hranici, začala lidem posílat peníze.
+Dostalo je 3 250 lidí, a to několik týdnů předtím, než povodeň vyvrcholila. Podle organizace se díky tomu rodiny mohly evakuovat a ochránit majetek. Všem se ale pomoci včas nepodařilo. U dalších 1 400 lidí se nejdřív musela ověřit totožnost, a peníze jim tak přišly až tři dny po vrcholu povodně.
+První platba činila 105 amerických dolarů. Druhá, 210 dolarů, pomohla nahradit ztracený výdělek a opravit domy. Všechny vybrané komunity voda v říjnu 2024 opravdu zaplavila. Čísla pocházejí od samotné organizace.
+Na českých řekách zatím spíš pomocník
+ČHMÚ se podílel na vývoji a zkoušení modelu, který s pomocí umělé inteligence předpovídá stav řek. Podle ústavu pomohl ověřit, že dává výsledky srovnatelné s tradičními metodami.
+Jak si vedl ve čtyřech zemích včetně Česka, zveřejnila 16. prosince 2026 Světová meteorologická organizace. Na dnešek a zítřek byl podle autorů zkoušeného modelu na našich řekách přesnější český výpočet. Ten totiž průběžně pracuje s tím, co se na řekách skutečně naměří. Při předpovědi na dva až šest dní dopředu byly podle nich oba podobné, český měl nanejvýš mírný náskok. Na sedm dní dopředu byly výsledky srovnatelné. Umělé inteligenci přitom výrazně pomohlo, když se učila na datech zúčastněných zemí.
+💡 Zajímavost: Samotný výpočet předpovědi spotřebuje u modelu evropského střediska s umělou inteligencí zhruba tisíckrát méně energie než klasický výpočet.
+Ústav model s umělou inteligencí ověřuje ve zkušebním provozu, uvedla v září 2026 zpráva Pardubického kraje. Jeho výsledky zatím ústav využívá jen interně. Zhruba od dubna do října navíc provozuje automatický ukazatel rizika přívalových povodní. Ukazuje riziko, ne jistotu, a v zimě je mimo provoz.
+Pomáhá i s předpovědí počasí
+Umělá inteligence se uplatní i u běžné předpovědi počasí. Evropské středisko pro střednědobé předpovědi počasí ji používá naostro od února 2025. Klasický výpočet nenahradila, běží vedle něj. Podle střediska je nový model v mnoha ohledech lepší než nejlepší klasické modely. Třeba to, kudy potáhnou tropické cyklóny, odhadne až o pětinu lépe.
+Jeho druhá verze, spuštěná v květnu 2026, nově předpovídá i sněhovou pokrývku a vlny na moři. U výšky vln má chybu zhruba o desetinu menší než klasický model střediska. Lepší úplně ve všem ale není.
+U rekordů některé modely zatím zaostávají
+Všechno umělá inteligence neumí. U rekordních veder, mrazů a větru některé její modely narážejí na své hranice. Zkoumané modely se pletly víc než klasický výpočet evropského střediska a extrémy podceňovaly. Vědci proto radí, aby se tam, kde jde o hodně, nikdo nespoléhal jen na umělou inteligenci.
+U výstrahy si přečtěte i popis dopadů
+Od 1. července 2026 výstrahy ČHMÚ víc zohledňují možné škody. Neříkají jen, co přijde, ale i jaké potíže může počasí způsobit. U silného větru třeba upozorní na riziko lámání stromů, u vydatného deště na místní záplavy nebo potíže v dopravě. Stupně zůstávají tři: žlutý, oranžový a červený.
+Když se výstraha objeví, nedívejte se proto jen na barvu. Z popisu dopadů je vidět, na co se doma připravit.
+Ověřeno z 5 zdrojů
+- Nature – Global prediction of extreme floods in ungauged watersheds (březen 2024)
+- GiveDirectly – How AI helped send cash just before floods hit in Nigeria (podrobný rozpis plateb)
+- Světová meteorologická organizace – výsledky zkoušek předpovědí povodní ve čtyřech zemích (16. 12. 2026)
+- Evropské středisko pro střednědobé předpovědi počasí – spuštění modelu s umělou inteligencí (25. 2. 2025) a jeho druhé verze (12. 5. 2026)
+- Karlsruhe Institute of Technology – Physics-based Weather Models More Reliable Than AI for Extreme Events (4. 5. 2026)
